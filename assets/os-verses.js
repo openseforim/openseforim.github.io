@@ -27,12 +27,25 @@
     "Mo'ed Katan": "Moed Katan", "Ta'anit": "Taanit", "Me'ilah": "Meilah", "Betsah": "Beitzah",
     "Ketubbot": "Ketubot", "Pesahim": "Pesachim", "Pesaḥim": "Pesachim", "Hullin": "Chullin", "Ḥullin": "Chullin",
     "Menahot": "Menachot", "Menaḥot": "Menachot", "Hagigah": "Chagigah", "Ḥagigah": "Chagigah",
-    "Zevahim": "Zevachim", "Zevaḥim": "Zevachim", "Pe'ah": "Peah", "Avot": "Pirkei Avot", "Qiddushin": "Kiddushin"
+    "Zevahim": "Zevachim", "Zevaḥim": "Zevachim", "Pe'ah": "Peah", "Avot": "Pirkei Avot", "Qiddushin": "Kiddushin",
+    // short forms (Ma'agal Tov): "m. Shab 1:2", "b. BK 38b", "m. Shevi. 8:9"
+    "Ber": "Berakhot", "Kil": "Kilayim", "Shevi": "Sheviit", "Shevi.": "Sheviit", "Shevi'it": "Sheviit",
+    "Ter": "Terumot", "Shab": "Shabbat", "Eruv": "Eruvin", "Pes": "Pesachim", "Suk": "Sukkah", "Betzah": "Beitzah",
+    "RH": "Rosh Hashanah", "Ta'an": "Taanit", "Taan": "Taanit", "Meg": "Megillah", "MK": "Moed Katan",
+    "Ḥag": "Chagigah", "Hag": "Chagigah", "Yev": "Yevamot", "Ket": "Ketubot", "Ned": "Nedarim", "Naz": "Nazir",
+    "Sot": "Sotah", "Git": "Gittin", "Kid": "Kiddushin", "BK": "Bava Kamma", "BM": "Bava Metzia", "BB": "Bava Batra",
+    "Sanh": "Sanhedrin", "San": "Sanhedrin", "Mak": "Makkot", "Shevu": "Shevuot", "Shevu.": "Shevuot",
+    "AZ": "Avodah Zarah", "Hor": "Horayot", "Zev": "Zevachim", "Men": "Menachot", "Ḥul": "Chullin", "Hul": "Chullin",
+    "Bekh": "Bekhorot", "Bek": "Bekhorot", "Arakh": "Arakhin", "Tem": "Temurah", "Ker": "Keritot", "Tam": "Tamid",
+    "Nid": "Niddah", "Uktz": "Oktzin", "Uktzin": "Oktzin"
   };
   var MIDRASH = {
     "Gen. Rab.": "Bereshit Rabbah", "Bereshit Rabbah": "Bereshit Rabbah", "Genesis Rabbah": "Bereshit Rabbah",
     "Lev. Rab.": "Vayikra Rabbah", "Leviticus Rabbah": "Vayikra Rabbah", "Vayikra Rabbah": "Vayikra Rabbah",
-    "Pirkei de-Rabbi Eliezer": "Pirkei DeRabbi Eliezer"
+    "Pirkei de-Rabbi Eliezer": "Pirkei DeRabbi Eliezer",
+    "Gen. Rabbah": "Bereshit Rabbah", "Exod. Rabbah": "Shemot Rabbah", "Exodus Rabbah": "Shemot Rabbah",
+    "Lev. Rabbah": "Vayikra Rabbah", "Num. Rabbah": "Bamidbar Rabbah", "Numbers Rabbah": "Bamidbar Rabbah",
+    "Deut. Rabbah": "Devarim Rabbah", "Deuteronomy Rabbah": "Devarim Rabbah"
   };
   // Bible English: the Koren Jerusalem Bible; JPS 1917 only where Koren has no text
   var HE_BIBLE = "Miqra according to the Masorah", EN_BIBLE = "The Koren Jerusalem Bible",

@@ -1,11 +1,10 @@
 /* Open Seforim shared header strip, display settings (theme, text size, Hebrew font) and footer. v2.
    Each reader page loads it with: <script src="/assets/os.js" defer></script>
-   The work's metadata comes from /<slug>/work.json. */
+   The footer is in the page (tools/postbuild.py writes it); the work's data comes from <script id="os-work"> in the
+   page, else from /<slug>/work.json. */
 (function () {
   // short work titles, written by build.py from the works' work.json (no flash of the slug)
   var TITLES = /*TITLES*/{"emden": "*Megillat Sefer*", "immanuel": "*Maḥberot*", "tahkemoni": "*Taḥkemoni*", "maagal-tov": "*Ma'agal Tov*", "meor-einayim": "*Me'or Einayim*", "weiss": "*Dor Dor ve-Dorshav*", "frankel-mevo": "*Mevo ha-Yerushalmi*", "frankel-darkhe": "*Darkhe ha-Mishnah*", "hyman": "*Toldot Tannaim ve-Amoraim*", "bochart": "*Hierozoicon*", "lewysohn": "*Zoologie des Talmuds*", "loew": "*Flora der Juden*", "barhebraeus": "*Chronography*", "defus": "Defus"}/*END*/;
-  // download files per work (plain text, TEI, EPUB in /downloads/<slug>/), written by build.py
-  var DOWNLOADS = /*DOWNLOADS*/{"emden": ["jacob-emden-megillat-sefer.txt", "jacob-emden-megillat-sefer.tei.xml", "jacob-emden-megillat-sefer.epub"], "immanuel": ["immanuel-of-rome-mahberot.txt", "immanuel-of-rome-mahberot.tei.xml", "immanuel-of-rome-mahberot.epub"], "tahkemoni": ["judah-al-harizi-tahkemoni.txt", "judah-al-harizi-tahkemoni.tei.xml", "judah-al-harizi-tahkemoni.epub"], "maagal-tov": ["hida-maagal-tov.txt", "hida-maagal-tov.tei.xml", "hida-maagal-tov.epub"], "meor-einayim": ["azariah-de-rossi-meor-einayim.txt", "azariah-de-rossi-meor-einayim.tei.xml", "azariah-de-rossi-meor-einayim.epub"], "weiss": ["i-h-weiss-dor-dor-ve-dorshav.txt", "i-h-weiss-dor-dor-ve-dorshav.tei.xml", "i-h-weiss-dor-dor-ve-dorshav.epub"], "frankel-mevo": ["zacharias-frankel-mevo-ha-yerushalmi.txt", "zacharias-frankel-mevo-ha-yerushalmi.tei.xml", "zacharias-frankel-mevo-ha-yerushalmi.epub"], "frankel-darkhe": ["zacharias-frankel-darkhe-ha-mishnah.txt", "zacharias-frankel-darkhe-ha-mishnah.tei.xml", "zacharias-frankel-darkhe-ha-mishnah.epub"], "hyman": ["aaron-hyman-toldot-tannaim-ve-amoraim.txt", "aaron-hyman-toldot-tannaim-ve-amoraim.tei.xml", "aaron-hyman-toldot-tannaim-ve-amoraim.epub"], "bochart": ["samuel-bochart-hierozoicon.txt", "samuel-bochart-hierozoicon.tei.xml", "samuel-bochart-hierozoicon.epub"], "lewysohn": ["ludwig-lewysohn-die-zoologie-des-talmuds.txt", "ludwig-lewysohn-die-zoologie-des-talmuds.tei.xml", "ludwig-lewysohn-die-zoologie-des-talmuds.epub"], "loew": ["immanuel-loew-die-flora-der-juden.txt", "immanuel-loew-die-flora-der-juden.tei.xml", "immanuel-loew-die-flora-der-juden.epub"], "barhebraeus": ["barhebraeus-chronography.txt", "barhebraeus-chronography.tei.xml", "barhebraeus-chronography.epub"]}/*END*/;
   // GoatCounter site code (privacy-friendly page counts, no cookies). Empty = off.
   var GOATCOUNTER = 'openseforim';  // dashboard: https://openseforim.goatcounter.com/ (switched on 23-Nov-2026)
   var KEY = 'os-theme';
@@ -206,13 +205,14 @@
     root.classList.add('os-float');
   }
 
-  // ---- footer from work.json ----
+  // ---- the work: data and footer ----
+  // tools/postbuild.py writes the footer (edition, citation, downloads, corrections) into every page, with the
+  // work's data in <script id="os-work">; here only what needs a browser: the "accessed" date, the copy and PDF
+  // buttons, and the "Start reading" button. A page without that block falls back to work.json (no footer).
   if (!slug) return;
   // the work's home page (its contents page) gets a prominent "Start reading" button, from work.json "start"
   var isHome = location.pathname === base || location.pathname === base + 'index.html';
   if (isHome) document.documentElement.classList.add('os-home');
-  fetch(base + 'work.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (w) { if (w) { if (isHome) startButton(w); footer(w); } }).catch(function () {});
 
   function startButton(w) {
     if (!w.start || document.querySelector('a.os-start')) return;
@@ -228,99 +228,44 @@
     else document.body.insertBefore(b, document.body.firstChild);
   }
 
-  function a(href, text) { var x = el('a', { href: href }, text); if (/^https?:/.test(href)) x.rel = 'noopener'; return x; }
-  function para(parts) {
-    var p = el('p');
-    parts.forEach(function (x) { p.appendChild(typeof x === 'string' ? document.createTextNode(x) : x); });
-    return p;
-  }
-
   function footer(w) {
     if (workLink && w.short_title) workLink.innerHTML = ital(w.short_title);
-    var f = el('footer', { 'class': 'os-foot' });
-    var fi = el('div', { 'class': 'os-foot-in' });
-
-    var c1 = el('div');
-    c1.appendChild(el('h2', {}, 'About this edition'));
-    var st = el('p');
-    st.innerHTML = ital(w.title);
-    if (w.status_label) { st.appendChild(document.createTextNode(' ')); st.appendChild(el('span', { 'class': 'os-status' }, w.status_label)); }
-    c1.appendChild(st);
-    if (w.base_edition) {
-      var be = ['Source text: ' + w.base_edition.label];
-      if (w.base_edition.scan_url) { be.push(' · '); be.push(a(w.base_edition.scan_url, 'page scans')); }
-      var r = w.base_edition.scan_rights;
-      if (r) { be.push(' ('); be.push(r.url ? a(r.url, r.name) : r.name); be.push(')'); }
-      c1.appendChild(para(be));
-    }
-    if (w.method) c1.appendChild(para(['Method: ' + w.method]));
-    fi.appendChild(c1);
-
-    var c2 = el('div');
-    c2.appendChild(el('h2', {}, 'Cite and reuse'));
-    var cite = (w.cite || (w.title + '. Open Seforim')) + '. ' + (w.doi ? 'https://doi.org/' + w.doi : 'https://openseforim.org' + base) + ' (accessed ' + today() + ').';
-    var cp = el('p', { 'class': 'os-cite' });
-    cp.innerHTML = ital(cite);
-    c2.appendChild(cp);
-    cite = plain(cite);
-    var btn = el('button', { type: 'button', 'class': 'os-copy' }, 'Copy citation');
-    btn.addEventListener('click', function () {
-      var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy citation'; }, 1600); };
-      if (navigator.clipboard) navigator.clipboard.writeText(cite).then(done, function () {});
-    });
-    c2.appendChild(btn);
-    if (w.licence) {
-      c2.appendChild(para(['Licence: ', w.licence.url ? a(w.licence.url, w.licence.name) : w.licence.name]));
-    }
-    var files = DOWNLOADS[slug] || [];
-    if (files.length) {
-      var names = { txt: 'Plain text', xml: 'TEI XML', epub: 'EPUB' }, dl = ['Download the whole work: '];
-      files.forEach(function (fn, i) {
-        var ext = fn.split('.').pop(), x = a('/downloads/' + slug + '/' + fn, names[ext] || ext);
-        x.setAttribute('download', '');
-        if (i) dl.push(' · ');
-        dl.push(x);
+    var f = document.querySelector('footer.os-foot');
+    if (!f) return;
+    var acc = ' (accessed ' + today() + ')';
+    var cp = f.querySelector('.os-acc');
+    if (cp) cp.textContent = acc;
+    var cite = plain((w.cite || (w.title + '. Open Seforim')) + '. ' +
+      (w.doi ? 'https://doi.org/' + w.doi : 'https://openseforim.org' + base) + acc + '.');
+    var btn = f.querySelector('button.os-copy');
+    if (btn) {
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy citation'; }, 1600); };
+        if (navigator.clipboard) navigator.clipboard.writeText(cite).then(done, function () {});
       });
-      var dlp = para(dl);
-      c2.appendChild(dlp);
-      // this chapter alone: plain text and TEI (tools/export.py writes downloads/<slug>/chapters/<page>.*), and
-      // PDF through the browser's print dialog with the print stylesheet of os.css (issue #15)
-      var page = location.pathname.replace(new RegExp('^/' + slug + '/'), '').replace(/\.html$/, '').replace(/\//g, '-');
-      if (page && page !== 'index' && document.querySelector('.row, .en')) {
-        var pdf = el('a', { href: '#', 'class': 'os-pdf', title: 'Opens the print dialog: choose "Save as PDF"' }, 'PDF');
-        pdf.addEventListener('click', function (ev) { ev.preventDefault(); window.print(); });
-        var cp2 = para(['This chapter: ', pdf]);
-        c2.insertBefore(cp2, dlp.nextSibling);
-        var cbase = '/downloads/' + slug + '/chapters/' + page;
-        fetch(cbase + '.txt', { method: 'HEAD' }).then(function (r) {
-          if (!r.ok) return;
-          var t = a(cbase + '.txt', 'Plain text'), x2 = a(cbase + '.tei.xml', 'TEI XML');
-          t.setAttribute('download', ''); x2.setAttribute('download', '');
-          cp2.replaceChildren('This chapter: ', t, ' · ', x2, ' · ', pdf);
-        }, function () {});
-      }
     }
-    if (w.doi) c2.appendChild(para(['DOI: ', a('https://doi.org/' + w.doi, w.doi)]));
-    fi.appendChild(c2);
+    // this chapter as PDF: the browser's print dialog with the print stylesheet of os.css (issue #15)
+    Array.prototype.forEach.call(f.querySelectorAll('.os-chap, .os-pdfw'), function (x) { x.hidden = false; });
+    Array.prototype.forEach.call(f.querySelectorAll('a.os-pdf'), function (x) {
+      x.addEventListener('click', function (ev) { ev.preventDefault(); window.print(); });
+    });
+    reportLink = f.querySelector('a.os-report-link');
+  }
 
-    var c3 = el('div');
-    c3.appendChild(el('h2', {}, 'Corrections'));
-    if (w.repo) {
-      reportLink = a(w.repo + '/issues/new', 'Report a mistake');
-      c3.appendChild(para(['Found a misreading or a wrong translation? ', reportLink, '.']));
-      c3.appendChild(para([a(w.repo, 'Code and data'), ' on GitHub']));
+  function initWork() {
+    var data = document.getElementById('os-work'), w = null;
+    try { w = data && JSON.parse(data.textContent); } catch (e) { w = null; }
+    function go(w) {
+      if (!w) return;
+      work = w;
+      if (isHome) startButton(w);
+      footer(w);
+      showPassage(true);  // page opened at an address: a passage only, not a note or note mark
     }
-    fi.appendChild(c3);
-
-    var b = el('div', { 'class': 'os-brand' });
-    b.appendChild(para([a('/', 'Open Seforim'), ' — open readers for Hebrew and Judaica texts, by Ezra Brand · ',
-      a('/about/', 'About'), ' · ', a('/#works', 'All works'), ' · ', a('https://www.ezrabrand.com/', 'ezrabrand.com')]));
-    fi.appendChild(b);
-
-    f.appendChild(fi);
-    document.body.appendChild(f);
-    work = w;
-    showPassage(true);  // page opened at an address: a passage only, not a note or note mark
+    if (w) go(w);
+    else fetch(base + 'work.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(go).catch(function () {});
   }
 
   // ---- cite this passage: a bar for the passage in the address (#anchor) ----
@@ -424,4 +369,5 @@
       if (t && t.contains(l)) setTimeout(showPassage, 0);
     }
   }, true);
+  initWork();
 })();

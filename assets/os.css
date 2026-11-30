@@ -135,7 +135,17 @@ html:not(.os-own-palette):not(#os-none) :is(h1,h2,h3,h4):is(.he,.sub-he,[lang="h
 /* the strip replaces the readers' own theme selects */
 .os-hidden{display:none !important}
 
-/* ---- shared footer (inserted by os.js from work.json) ---- */
+/* ---- previous / next page (tools/postbuild.py, for readers without their own) ---- */
+.os-pager{max-width:1250px;margin:40px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:10px 14px;
+  justify-content:space-between;align-items:center;font:15px/1.4 var(--os-sans)}
+.os-pager a{color:var(--os-accent);background:var(--os-card);border:1px solid var(--os-line);border-radius:6px;
+  padding:8px 12px;text-decoration:none;max-width:42%}
+.os-pager a:hover,.os-pager a:focus-visible{border-color:var(--os-accent)}
+.os-pager a[rel="next"]{margin-left:auto;text-align:right}
+.os-pager .os-pager-toc{max-width:none}
+@media (max-width:600px){.os-pager a{max-width:100%;flex:1 1 100%;text-align:center}.os-pager a[rel="next"]{text-align:center}}
+
+/* ---- shared footer (written into each page by tools/postbuild.py) ---- */
 .os-foot{border-top:1px solid var(--os-line);margin-top:48px;background:var(--os-bg);color:var(--os-muted);font:14px/1.6 var(--os-sans)}
 .os-foot-in{max-width:1250px;margin:0 auto;padding:18px 16px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 32px}
 .os-foot h2{font:600 13px/1.4 var(--os-sans);text-transform:uppercase;letter-spacing:.04em;color:var(--os-fg);margin:0 0 4px}
@@ -233,7 +243,7 @@ html.os-scan-on:not(#os-none) body{margin-right:var(--os-scan-w)}
 @media print{
   html,body{background:#fff!important;color:#000!important}
   *{box-shadow:none!important;text-shadow:none!important}
-  .os-strip,.os-disp,.os-disp-btn,.os-scan,.os-scan-btn,.os-passage,.os-vpop,nav.crumb,.ln,.os-copy,
+  .os-strip,.os-disp,.os-disp-btn,.os-scan,.os-scan-btn,.os-passage,.os-vpop,nav.crumb,.os-pager,.os-skip,.ln,.os-copy,
   .os-foot .os-brand,.os-foot-in>div:not(:nth-child(2)),.os-foot h2,.os-print,.fnback,button{display:none!important}
   a{color:inherit!important;text-decoration:none!important}
   a.warn,sup.fn a{color:#555!important}

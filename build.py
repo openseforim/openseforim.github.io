@@ -236,21 +236,24 @@ if __name__ == "__main__":
     print(f"next/index.html: {len(cands)} candidates", flush=True)
     import subprocess
     # downloads: plain text, TEI and EPUB of every text work (tools/export.py), in downloads/<slug>/
+    # The pages' footers (written by tools/postbuild.py) list the download files, and their prev/next links follow
+    # the exported chapters: when a work's set of download files changes, its pages get the post-build pass again.
     if "--no-export" not in sys.argv:
         for w in ws:
             if w.get("kind") != "catalogue":
-                subprocess.run([sys.executable, str(HERE / "tools" / "export.py"), w["slug"], str(w["_base"]),
-                                str(HERE / "downloads" / w["slug"])], check=True)
-    order = {"txt": 0, "xml": 1, "epub": 2}
-    downloads = {w["slug"]: sorted((p.name for p in (HERE / "downloads" / w["slug"]).glob("*.*")),
-                                   key=lambda n: order.get(n.rsplit(".", 1)[1], 9))
-                 for w in ws if (HERE / "downloads" / w["slug"]).is_dir()}
-    # short titles for the strip, and the download files, for os.js (shown at once, before work.json loads)
+                out = HERE / "downloads" / w["slug"]
+                before = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()) if out.is_dir() else []
+                subprocess.run([sys.executable, str(HERE / "tools" / "export.py"), w["slug"], str(w["_base"]), str(out)],
+                               check=True)
+                after = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file())
+                if after != before:
+                    subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), w["slug"], str(w["_base"])],
+                                   check=True)
+    # short titles for the strip, for os.js (shown at once, with no flash of the slug)
     js = HERE / "assets" / "os.js"
     titles = json.dumps({w["slug"]: w.get("short_title", w["title"]) for w in ws}, ensure_ascii=False)  # *...* = italics, rendered by os.js
     t = js.read_text(encoding="utf-8")
     t = re.sub(r"/\*TITLES\*/.*?/\*END\*/", lambda m: "/*TITLES*/" + titles + "/*END*/", t, flags=re.S)
-    t = re.sub(r"/\*DOWNLOADS\*/.*?/\*END\*/", lambda m: "/*DOWNLOADS*/" + json.dumps(downloads) + "/*END*/", t, flags=re.S)
     js.write_text(t, encoding="utf-8")
     sitemap(ws)
     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)

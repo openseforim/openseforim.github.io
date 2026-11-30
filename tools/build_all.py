@@ -1,0 +1,108 @@
+"""Build the whole site in one run: every reader, the org site, the downloads, then the checks. Stops at the first failure.
+
+py -3.13 tools/build_all.py                  every reader's build, then build.py, check_downloads.py, the link check
+py -3.13 tools/build_all.py --only weiss,bochart     only these readers (then the site steps as above)
+py -3.13 tools/build_all.py --postbuild-only  no reader builds: the post-build pass over every reader's pages only
+py -3.13 tools/build_all.py --no-site         no build.py and no check_downloads.py (readers and the link check only)
+py -3.13 tools/build_all.py --no-export       build.py without the downloads (as build.py --no-export)
+
+Writes a log to logs/build_all_<YYYY-MM-DD_HHMM>.log as well as to the screen. The reader clones must be beside this
+repo (paths in build.py WORKS). Nothing is committed or pushed.
+"""
+import html, re, subprocess, sys, time
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import unquote
+
+sys.stdout.reconfigure(encoding="utf-8")
+HERE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(HERE))
+from build import WORKS, ROOT  # noqa: E402
+
+# each reader's build command, relative to its clone; the last element is run with the clone as working folder
+BUILDS = {
+    "emden": "scripts/build_site.py", "immanuel": "scripts/build_page.py", "tahkemoni": "scripts/build_page.py",
+    "maagal-tov": "scripts/build_site.py", "meor-einayim": "scripts/build_page.py", "weiss": "scripts/build_site.py",
+    "frankel-mevo": "scripts/build_site.py", "frankel-darkhe": "scripts/build_site.py",
+    "hyman": "pipeline/build_site.py",  # the machine-translation pages (mt/) come from ..\hyman-mt-test\build_site.py
+    "bochart": "build_site.py", "lewysohn": "build_site.py", "loew": "build_site.py", "barhebraeus": "build_site.py",
+    "defus": "../hebrew-print-inventory/portal/build_site.py",
+}
+SKIP = {"pipeline", "node_modules", ".git", "scans", "data", ".venv"}
+LOG = HERE / "logs" / f"build_all_{datetime.now():%Y-%m-%d_%H%M}.log"
+
+
+def say(msg):
+    print(msg, flush=True)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(msg + "\n")
+
+
+def run(cmd, cwd):
+    say(f"$ {' '.join(str(c) for c in cmd)}   (in {cwd})")
+    t0 = time.time()
+    p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    for line in (p.stdout + p.stderr).splitlines():
+        say("  " + line)
+    say(f"  -> exit {p.returncode}, {time.time() - t0:.0f} s")
+    if p.returncode:
+        say("STOPPED: the step above failed.")
+        sys.exit(p.returncode)
+
+
+def link_check(slugs):
+    """Every local href/src in the built pages must point to a file (site paths /<slug>/... and /assets/... too)."""
+    mounts = {s: ROOT / f / src for s, (f, src) in WORKS.items()}
+    roots = [("", HERE)] + [(s, mounts[s]) for s in slugs]
+    missing, n = [], 0
+    for slug, base in roots:
+        for page in base.rglob("*.html"):
+            rel = page.relative_to(base)
+            if SKIP & set(rel.parts[:-1]) or (not slug and rel.parts[0] in mounts):
+                continue
+            t = page.read_text(encoding="utf-8", errors="replace")
+            for u in re.findall(r'(?:href|src)="([^"]+)"', t):
+                u = html.unescape(u).split("#")[0].split("?")[0]
+                if not u or re.match(r"^[a-z][a-z0-9+.-]*:|^//", u, re.I) or re.search(r"[{'+]", u):  # JS strings in pages
+                    continue
+                if u.startswith("/"):
+                    first = u.lstrip("/").split("/", 1)
+                    target = (mounts[first[0]] / (first[1] if len(first) > 1 else "")) if first[0] in mounts \
+                        else HERE / u.lstrip("/")
+                else:
+                    target = page.parent / u
+                target = Path(unquote(str(target)))
+                n += 1
+                if not (target.is_file() or (target.is_dir() and (target / "index.html").is_file())):
+                    missing.append(f"{slug or '(site)'}/{rel.as_posix()}: {u}")
+    say(f"link check: {n} local links, {len(missing)} missing")
+    for m in sorted(set(missing))[:200]:
+        say("  missing " + m)
+    if missing:
+        say("STOPPED: missing link targets.")
+        sys.exit(1)
+
+
+def main():
+    LOG.parent.mkdir(exist_ok=True)
+    args = sys.argv[1:]
+    only = next((a.split("=", 1)[1] if "=" in a else args[args.index(a) + 1] for a in args if a.startswith("--only")), "")
+    slugs = [s for s in WORKS if not only or s in only.split(",")]
+    say(f"build_all {datetime.now():%d-%b-%Y %H:%M}: {', '.join(slugs)}")
+    for s in slugs:
+        folder, src = WORKS[s]
+        clone = ROOT / folder
+        if "--postbuild-only" in args:
+            run([sys.executable, str(HERE / "tools" / "postbuild.py"), s, str(clone / src)], HERE)
+        else:
+            script = (clone / BUILDS[s]).resolve()
+            run([sys.executable, str(script)], script.parent if s == "defus" else clone)
+    if "--no-site" not in args:
+        run([sys.executable, str(HERE / "build.py")] + (["--no-export"] if "--no-export" in args else []), HERE)
+        run([sys.executable, str(HERE / "tools" / "check_downloads.py")], HERE)
+    link_check(slugs)
+    say(f"build_all: done. Log: {LOG}")
+
+
+if __name__ == "__main__":
+    main()

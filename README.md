@@ -6,11 +6,10 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   `https://openseforim.org/<repo>/` without its own CNAME.
 - `assets/os.css` + `assets/os.js` are the shared theme (v1): one palette (light, paper, dark) mapped onto the
   readers' own variable names, the Open Seforim strip with one theme control (`localStorage` key `os-theme`),
-  and a footer built from the work's `work.json` (edition, scans, method, licence, citation, report a mistake).
-  Each reader's build script puts this before `</head>`, after its own CSS:
+  the display panel, the skip link, and the browser parts of the footer (copy citation, PDF, "accessed" date).
+  Each reader's build script puts this before `</head>`, after its own CSS (`tools/postbuild.py` adds it when missing):
 
   ```html
-  <script>var osT=localStorage.getItem('os-theme');osT&&osT!='auto'&&document.documentElement.setAttribute('data-theme',osT)</script>
   <link rel="stylesheet" href="/assets/os.css">
   <script src="/assets/os.js" defer></script>
   ```
@@ -22,7 +21,14 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
 - `build.py` makes `index.html` (cards), `works.json` and `sitemap.xml` from each reader's `work.json`.
 - `tools/export.py` writes `downloads/<slug>/<slug>.txt|.tei.xml|.epub` from a work's built pages (build.py runs it for
   every text work; `py -3.13 build.py --no-export` skips it). The footer of each work links them.
-- `tools/postbuild.py` (run by every reader's build) also writes Google Scholar `citation_*` tags.
+- `tools/postbuild.py` (run by every reader's build; the build stops if it fails) writes the head tags (canonical, Open
+  Graph, Google Scholar `citation_*`, `?v=` stamps), the work's footer (edition, citation, licence, downloads of the
+  whole work and of the chapter, corrections) and, for the chapters that `export.py` exported, `<link rel="prev/next">`
+  and a shared pager when the page has no previous/next links of its own. `build.py` runs it again for a work whose
+  download files changed.
+- `tools/build_all.py` builds every reader, then `build.py`, `check_downloads.py` and a check of all local links, with
+  a log in `logs/`; it stops at the first failure. `--only weiss,bochart`, `--postbuild-only`, `--no-site`,
+  `--no-export`. Sitemap dates come from git; mark a commit that changes only `<head>` tags with `[head-only]`.
 - `tools/citation_files.py` writes `CITATION.cff` and `.zenodo.json` into each work's repo, for GitHub's "Cite this
   repository" and Zenodo DOIs. Add `"doi"` to a work.json after Zenodo mints one; the footer and tags then use it.
 - `assets/os.js`: set `GOATCOUNTER` to the GoatCounter site code to turn on page counts. A `#anchor` in the address

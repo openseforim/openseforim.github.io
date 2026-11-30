@@ -10,11 +10,17 @@ For each HTML page under site_dir it:
   - adds ?v=<hash> to local .css/.js links, and to the shared /assets/*.css|js of this site repo, so browsers fetch
     new files after a deploy (an old ?v= is replaced by the current hash);
   - removes the old inline theme script (the early script below replaces it), and adds the shared os.css / os.js
-    when a page does not load them.
+    when a page does not load them;
+  - writes the work's footer before </body> (<!--os:foot--> ... <!--/os:foot-->): edition, citation, licence, the
+    download files in downloads/<slug>/ (whole work, and this chapter), corrections; the work's data for os.js in
+    <script id="os-work">;
+  - gives every exported chapter <link rel="prev/next"> in the order of the contents page, and a shared pager
+    (nav.os-pager) at the foot when the page has no previous/next links of its own.
 Every reader's build script calls this at its end.
 """
-import hashlib, html, json, re, sys
+import hashlib, html, json, os, re, sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.stdout.reconfigure(encoding="utf-8")
 SITE = "https://openseforim.org"
@@ -132,7 +138,172 @@ def site_jsonld():
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 
-def process(page, root, slug, work):
+# ---- the work's footer, written into the page (was built by os.js after a fetch of work.json) ----
+DOWNLOADS = SITE_ROOT / "downloads"
+FOOT_BLOCK = re.compile(r"\n?<!--os:foot-->.*?<!--/os:foot-->\n?", re.S)
+DL_NAMES = {"txt": "Plain text", "xml": "TEI XML", "epub": "EPUB"}
+DL_ORDER = {"txt": 0, "xml": 1, "epub": 2}
+H1 = re.compile(r"(?is)<h1[^>]*>(.*?)</h1>")
+
+
+def ital(s):
+    """Escape, then *Book Title* in italics (work.json marks titles with asterisks), as os.js does."""
+    return re.sub(r"\*(.+?)\*", r"<i>\1</i>", esc(s))
+
+
+def link(href, text_html, extra=""):
+    rel = ' rel="noopener"' if href.startswith("http") else ""
+    return f'<a href="{esc(href)}"{rel}{extra}>{text_html}</a>'
+
+
+def h1_text(t):
+    """The page's h1 as plain text, without the subtitle (span.sub, small)."""
+    m = H1.search(t)
+    if not m:
+        return ""
+    s = re.sub(r'(?is)<span class="sub">.*?</span>|<small\b.*?</small>', " ", m.group(1))
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split())
+
+
+def chapter_file(rel):
+    """downloads/<slug>/chapters/<name>.txt for the page at rel (tools/export.py: page path, / -> -)."""
+    return rel[:-5].replace("/", "-")
+
+
+def work_files(slug):
+    d = DOWNLOADS / slug
+    if not slug or not d.is_dir():
+        return []
+    return sorted((p.name for p in d.glob("*.*") if p.is_file()), key=lambda n: DL_ORDER.get(n.rsplit(".", 1)[1], 9))
+
+
+def reading_order(root, slug):
+    """{page: (previous page, next page, contents page)}: the order of the links in a contents page (index.html;
+    the one in the page's own folder first), keeping only pages that tools/export.py exported as chapters."""
+    cdir = DOWNLOADS / slug / "chapters" if slug else None
+    if not cdir or not cdir.is_dir():
+        return {}
+    have = {p.name for p in cdir.glob("*.txt")}
+    out = {}
+    indexes = [p for p in root.rglob("index.html") if not SKIP_DIRS & set(p.relative_to(root).parts[:-1])]
+    for idx in sorted(indexes, key=lambda p: -len(p.relative_to(root).parts)):
+        seen, seq = set(), []
+        for h in re.findall(r'<a\b[^>]*?\shref="([^"#?]+\.html)(?:[#?][^"]*)?"', idx.read_text(encoding="utf-8")):
+            if h.startswith(("http", "/", "..")) or h == "index.html":
+                continue
+            f = (idx.parent / h).resolve()
+            if f in seen or not f.is_file():
+                continue
+            try:
+                rel = f.relative_to(root).as_posix()
+            except ValueError:
+                continue
+            if chapter_file(rel) + ".txt" in have:
+                seen.add(f)
+                seq.append(f)
+        if seq and all(re.fullmatch(r"p\d+\.html", p.name) for p in seq):
+            seq.sort(key=lambda p: int(p.stem[1:]))
+        for i, f in enumerate(seq):
+            out.setdefault(f, (seq[i - 1] if i else None, seq[i + 1] if i + 1 < len(seq) else None, idx))
+    return out
+
+
+def own_link(body, href, arrow, rel):
+    """Does the page already link href as its own previous/next link (rel, an arrow or the word)?"""
+    h = re.escape(href)
+    return bool(re.search(rf'<a\b[^>]*\shref="(?:\./)?{h}(?:#[^"]*)?"[^>]*\srel="{rel}"', body)
+                or re.search(rf'<a\b[^>]*\srel="{rel}"[^>]*\shref="(?:\./)?{h}(?:#[^"]*)?"', body)
+                or re.search(rf'<a\b[^>]*\shref="(?:\./)?{h}(?:#[^"]*)?"[^>]*>(?:(?!</a>).){{0,200}}?(?:{arrow})',
+                             body, re.S))
+
+
+def short(s, n=60):
+    return s if len(s) <= n else s[:n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def pager_html(page, prev, nxt, idx, titles):
+    def href(f):
+        return Path(os.path.relpath(f, page.parent)).as_posix()
+    parts = []
+    if prev:
+        parts.append(f'<a rel="prev" href="{esc(href(prev))}"><span aria-hidden="true">←</span> {esc(short(titles(prev)))}</a>')
+    parts.append(f'<a class="os-pager-toc" href="{esc(href(idx))}">All parts</a>')
+    if nxt:
+        parts.append(f'<a rel="next" href="{esc(href(nxt))}">{esc(short(titles(nxt)))} <span aria-hidden="true">→</span></a>')
+    return '<nav class="os-pager" aria-label="Previous and next page">' + "".join(parts) + "</nav>"
+
+
+def issue_url(work, where, url):
+    title = (work.get("short_title") or work["title"]).replace("*", "") + ": " + where
+    body = "Passage: " + url + "\n\nWhat is wrong (the reading or the translation), and what it should be:\n\n"
+    return work["repo"] + "/issues/new?title=" + quote(title, safe="") + "&body=" + quote(body, safe="")
+
+
+def foot_html(w, slug, rel, url, body, chapter):
+    """The footer that os.js used to build: edition, citation, downloads, corrections."""
+    base = f"/{slug}/"
+    c1 = ["<div><h2>About this edition</h2>"]
+    st = f"<p>{ital(w['title'])}"
+    if w.get("status_label"):
+        st += f' <span class="os-status">{esc(w["status_label"])}</span>'
+    c1.append(st + "</p>")
+    be = w.get("base_edition")
+    if be:
+        s = "Source text: " + ital(be["label"])
+        if be.get("scan_url"):
+            s += " · " + link(be["scan_url"], "page scans")
+        r = be.get("scan_rights")
+        if r:
+            s += " (" + (link(r["url"], esc(r["name"])) if r.get("url") else esc(r["name"])) + ")"
+        c1.append(f"<p>{s}</p>")
+    if w.get("method"):
+        c1.append(f"<p>Method: {ital(w['method'])}</p>")
+    c1.append("</div>")
+
+    c2 = ["<div><h2>Cite and reuse</h2>"]
+    cite = (w.get("cite") or (w["title"] + ". Open Seforim")) + ". " + \
+        ("https://doi.org/" + w["doi"] if w.get("doi") else SITE + base)
+    c2.append(f'<p class="os-cite">{ital(cite)}<span class="os-acc"></span>.</p>')
+    c2.append('<button type="button" class="os-copy" hidden>Copy citation</button>')
+    lic = w.get("licence")
+    if lic:
+        c2.append("<p>Licence: " + (link(lic["url"], esc(lic["name"])) if lic.get("url") else esc(lic["name"])) + "</p>")
+    files = work_files(slug)
+    if files:
+        dl = " · ".join(link(f"/downloads/{slug}/{fn}", DL_NAMES.get(fn.rsplit(".", 1)[1], fn.rsplit(".", 1)[1]), " download")
+                        for fn in files)
+        c2.append(f"<p>Download the whole work: {dl}</p>")
+        # this chapter alone: plain text and TEI (tools/export.py), and PDF through the print dialog (os.js)
+        if rel != "index.html" and re.search(r'class="(?:[^"]*\s)?(?:row|en)(?:\s[^"]*)?"', body):
+            pdf = '<a href="#" class="os-pdf" title="Opens the print dialog: choose &quot;Save as PDF&quot;">PDF</a>'
+            if chapter:
+                cb = f"/downloads/{slug}/chapters/{chapter}"
+                c2.append(f'<p class="os-chap">This chapter: {link(cb + ".txt", "Plain text", " download")} · '
+                          f'{link(cb + ".tei.xml", "TEI XML", " download")}<span class="os-pdfw" hidden> · {pdf}</span></p>')
+            else:
+                c2.append(f'<p class="os-chap" hidden>This chapter: <span class="os-pdfw" hidden>{pdf}</span></p>')
+    if w.get("doi"):
+        c2.append("<p>DOI: " + link("https://doi.org/" + w["doi"], esc(w["doi"])) + "</p>")
+    c2.append("</div>")
+
+    c3 = ["<div><h2>Corrections</h2>"]
+    if w.get("repo"):
+        ch = h1_text(body) if rel != "index.html" else ""
+        rep = issue_url(w, ch, url) if ch else w["repo"] + "/issues/new"
+        c3.append(f'<p>Found a misreading or a wrong translation? {link(rep, "Report a mistake", " class=\"os-report-link\"")}.</p>')
+        c3.append(f'<p>{link(w["repo"], "Code and data")} on GitHub</p>')
+    c3.append("</div>")
+
+    brand = ('<div class="os-brand"><p><a href="/">Open Seforim</a> — open readers for Hebrew and Judaica texts, by Ezra Brand · '
+             '<a href="/about/">About</a> · <a href="/#works">All works</a> · '
+             '<a href="https://www.ezrabrand.com/" rel="noopener">ezrabrand.com</a></p></div>')
+    data = {k: w[k] for k in ("title", "short_title", "cite", "repo", "start", "start_label", "doi") if w.get(k)}
+    js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return ('<footer class="os-foot"><div class="os-foot-in">' + "".join(c1) + "".join(c2) + "".join(c3) + brand +
+            '</div></footer>\n<script type="application/json" id="os-work">' + js + "</script>")
+
+
+def process(page, root, slug, work, order=None, titles=None):
     t = page.read_text(encoding="utf-8")
     if "</head>" not in t:
         return False
@@ -145,6 +316,7 @@ def process(page, root, slug, work):
     path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
     url = f"{SITE}/{slug + '/' if slug else ''}{path}"
     head, body = t.split("</head>", 1)
+    body = FOOT_BLOCK.sub("\n", body, count=1)
 
     title_m = re.search(r"(?is)<title>(.*?)</title>", head)
     title = html.unescape(" ".join(title_m.group(1).split())) if title_m else "Open Seforim"
@@ -194,6 +366,20 @@ def process(page, root, slug, work):
         if "Noto+Serif:" not in head:
             tags.insert(0, '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400'
                            '&family=Noto+Serif+Hebrew:wght@400;600&display=swap">')
+    # reading order: <link rel="prev/next"> for every chapter page, and a pager at the foot when the page has none
+    pos = (order or {}).get(page.resolve())
+    pager = ""
+    if pos:
+        prev, nxt, idx = pos
+        for f, r in ((prev, "prev"), (nxt, "next")):
+            if f and not re.search(rf'<link\s+rel="{r}"', head):
+                tags.append(f'<link rel="{r}" href="{esc(Path(os.path.relpath(f, page.parent)).as_posix())}">')
+        rp = Path(os.path.relpath(prev, page.parent)).as_posix() if prev else None
+        rn = Path(os.path.relpath(nxt, page.parent)).as_posix() if nxt else None
+        if (prev or nxt) and not (
+                (rp and own_link(body, rp, "←|‹|«|&larr;|&lsaquo;|&laquo;|&#8592;|[Pp]revious", "prev")) or
+                (rn and own_link(body, rn, "→|›|»|&rarr;|&rsaquo;|&raquo;|&#8594;|[Nn]ext", "next"))):
+            pager = pager_html(page, prev, nxt, idx, titles)
     # the shared theme, for a page whose build does not write it (last in <head>, after the page's own CSS)
     if "/assets/os.css" not in head:
         tags.append('<link rel="stylesheet" href="/assets/os.css">')
@@ -206,6 +392,13 @@ def process(page, root, slug, work):
     body = re.sub(r'(src)="([^"?]+\.js)(?:\?v=[0-9a-f]{8})?"', lambda m: stamp(m, page.parent), body)
     body = re.sub(r"<(\w+)((?:\s[^<>]*?)?\sdir=[\"']rtl[\"'][^<>]*?)>([^<]{0,200})", add_lang, body)
     body = re.sub(r'<(\w+)((?:\s[^<>]*?)?\sclass="(?:[^"]*\s)?he(?:\s[^"]*)?"[^<>]*?)>([^<]{0,200})', add_lang, body)
+    if work and slug:
+        chapter = chapter_file(rel)
+        if not (DOWNLOADS / slug / "chapters" / (chapter + ".txt")).is_file():
+            chapter = None
+        foot = "<!--os:foot-->\n" + pager + foot_html(work, slug, rel, url, body, chapter) + "\n<!--/os:foot-->\n"
+        i = body.rfind("</body>")
+        body = body[:i].rstrip("\n") + "\n" + foot + body[i:] if i >= 0 else body.rstrip("\n") + "\n" + foot
     t = head.rstrip("\n") + "\n" + block + "</head>" + body
     if t != orig:
         page.write_text(t, encoding="utf-8")
@@ -219,7 +412,14 @@ def main():
     work = json.loads(wj.read_text(encoding="utf-8")) if wj.exists() else None
     pages = [p for p in root.rglob("*.html")
              if not SKIP_DIRS & set(p.relative_to(root).parts[:-1]) and p.name != "404.html"]
-    changed = sum(process(p, root, slug, work) for p in sorted(pages))
+    order = reading_order(root, slug) if work else {}
+    cache = {}
+
+    def titles(f):
+        if f not in cache:
+            cache[f] = h1_text(f.read_text(encoding="utf-8")) or f.stem
+        return cache[f]
+    changed = sum(process(p, root, slug, work, order, titles) for p in sorted(pages))
     print(f"postbuild {slug or '(root)'}: {changed}/{len(pages)} pages updated", flush=True)
 
 

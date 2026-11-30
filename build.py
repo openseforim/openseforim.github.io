@@ -3,7 +3,7 @@
 py -3.13 build.py   (run from this folder; the reader clones are siblings in ..\\)
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
-import html, json, re, sys
+import html, json, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
@@ -73,7 +73,6 @@ def landing(works):
 <meta name="description" content="Open readers for Hebrew and Judaica texts: source text, page scans and English translation side by side.">
 <meta property="og:title" content="Open Seforim"><meta property="og:type" content="website">
 <link rel="canonical" href="https://openseforim.org/">
-<script>var osT=localStorage.getItem('os-theme');osT&&osT!='auto'&&document.documentElement.setAttribute('data-theme',osT)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
@@ -177,19 +176,46 @@ def next_page(cands):
 '''
 
 
+HEAD_ONLY = "[head-only]"  # in a commit subject: the commit changed only tags in <head>, not the text (no new lastmod)
+
+
+def commit_dates(repo):
+    """{absolute path: YYYY-MM-DD of the last commit that changed it}, from one git log of the repo.
+    Commits marked [head-only] are skipped, so a site-wide tag pass does not make every page look new."""
+    out = subprocess.run(["git", "-C", str(repo), "log", "--format=%x00%cs %s", "--name-only"],
+                         capture_output=True, text=True, encoding="utf-8").stdout
+    dates = {}
+    for entry in out.split("\0")[1:]:
+        lines = entry.strip("\n").split("\n")
+        day, _, subject = lines[0].partition(" ")
+        if HEAD_ONLY in subject:
+            continue
+        for name in lines[1:]:
+            if name:
+                dates.setdefault(str((repo / name).resolve()), day)
+    return dates
+
+
+def lastmod(page, dates):
+    """The page's last content commit; for a page not committed yet, its file date."""
+    return dates.get(str(page.resolve())) or date.fromtimestamp(page.stat().st_mtime).isoformat()
+
+
 def sitemap(works):
-    urls = ["https://openseforim.org/", "https://openseforim.org/about/", "https://openseforim.org/next/"]
+    site_dates = commit_dates(HERE)
+    urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
+            for rel in ("", "about/", "next/")]
     for w in works:
         base = w["_base"]
+        dates = commit_dates(ROOT / WORKS[w["slug"]][0])
         pages = sorted(p for p in base.rglob("*.html")
                        if not SKIP_PARTS & set(p.relative_to(base).parts) and p.name != "404.html")
         for p in pages:
             rel = p.relative_to(base).as_posix()
             rel = "" if rel == "index.html" else rel.removesuffix("index.html")
-            urls.append(f"https://openseforim.org/{w['slug']}/{rel}")
+            urls.append((f"https://openseforim.org/{w['slug']}/{rel}", lastmod(p, dates)))
         print(f"{w['slug']}: {len(pages)} pages", flush=True)
-    today = date.today().isoformat()
-    body = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
     (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + body + "</urlset>\n", encoding="utf-8")

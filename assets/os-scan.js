@@ -65,12 +65,11 @@
   var panel = document.createElement('aside');
   panel.className = 'os-scan'; panel.setAttribute('aria-label', 'Page scan'); panel.hidden = true;
   panel.innerHTML = '<div class="os-scan-head"><span class="os-scan-lbl"></span>' +
-    '<a class="os-scan-ext" rel="noopener" target="_blank">Open in the library viewer ↗</a>' +
     '<button type="button" class="os-scan-x" aria-label="Close the scan">×</button></div>' +
     '<div class="os-scan-img"><img alt="" decoding="async"><p class="os-scan-wait">Loading the scan…</p></div>';
   document.body.appendChild(panel);
   var img = panel.querySelector('img'), lbl = panel.querySelector('.os-scan-lbl'),
-    ext = panel.querySelector('.os-scan-ext'), wait = panel.querySelector('.os-scan-wait');
+    ext = null, wait = panel.querySelector('.os-scan-wait');
   img.addEventListener('load', function () { wait.hidden = true; });
   img.addEventListener('error', function () { wait.hidden = false; wait.textContent = 'The scan could not be loaded. Use the link above.'; });
 
@@ -82,6 +81,12 @@
     if (img.getAttribute('src') !== src) { wait.hidden = false; wait.textContent = 'Loading the scan…'; img.src = src; }
     img.alt = 'Scan: ' + labelOf(a);
     lbl.textContent = labelOf(a);
+    if (!ext) {  // made here, with its address, so the page never has a link without href (Lighthouse: crawlable links)
+      ext = document.createElement('a');
+      ext.className = 'os-scan-ext'; ext.rel = 'noopener'; ext.target = '_blank';
+      ext.textContent = 'Open in the library viewer ↗';
+      lbl.parentNode.insertBefore(ext, lbl.nextSibling);
+    }
     ext.href = a.href;
   }
   function current() {

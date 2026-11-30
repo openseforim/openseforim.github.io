@@ -7,7 +7,10 @@ For each HTML page under site_dir it:
     Open Graph / Twitter tags, the site icons and, on the work's home page, JSON-LD from work.json;
   - adds a meta description when the page has none (from the first English paragraph);
   - adds lang="he" / "syr" / "ar" to right-to-left elements that have no lang attribute;
-  - adds ?v=<hash> to local .css/.js links that have no version, so browsers fetch new files after a deploy.
+  - adds ?v=<hash> to local .css/.js links, and to the shared /assets/*.css|js of this site repo, so browsers fetch
+    new files after a deploy (an old ?v= is replaced by the current hash);
+  - removes the old inline theme script (the early script below replaces it), and adds the shared os.css / os.js
+    when a page does not load them.
 Every reader's build script calls this at its end.
 """
 import hashlib, html, json, re, sys
@@ -15,6 +18,11 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 SITE = "https://openseforim.org"
+SITE_ROOT = Path(__file__).resolve().parents[1]  # the openseforim-site clone: /assets/... resolves here
+ASSET_REF = re.compile(r'(href|src)="([^"?]+\.(?:css|js))(?:\?v=[0-9a-f]{8})?"')
+# the old per-page theme script, from before the early script (os:early) took over
+LEGACY_THEME = re.compile(r"<script>var osT=localStorage\.getItem\('os-theme'\);osT&&osT!='auto'&&"
+                          r"document\.documentElement\.setAttribute\('data-theme',osT\)</script>\n?")
 OG_IMAGE = SITE + "/assets/og.png"
 SKIP_DIRS = {"pipeline", "node_modules", ".git", "scans", "data", ".venv"}
 BLOCK = re.compile(r"\n?<!--os:seo-->.*?<!--/os:seo-->\n?", re.S)
@@ -73,9 +81,12 @@ def meta(attr, key, value):
 
 def stamp(m, base):
     attr, url = m.group(1), m.group(2)
-    if "?" in url or url.startswith(("http", "//", "/", "data:")):
+    if url.startswith("/assets/"):
+        f = SITE_ROOT / url.lstrip("/")
+    elif url.startswith(("http", "//", "/", "data:")):
         return m.group(0)
-    f = base / url
+    else:
+        f = base / url
     if not f.is_file():
         return m.group(0)
     h = hashlib.md5(f.read_bytes()).hexdigest()[:8]
@@ -128,6 +139,7 @@ def process(page, root, slug, work):
     orig = t
     t = BLOCK.sub("\n", t, count=1)
     t = EARLY_BLOCK.sub("", t, count=1)
+    t = LEGACY_THEME.sub("", t)
     t = re.sub(r"(?i)(<head\b[^>]*>)", lambda m: m.group(1) + EARLY, t, count=1)
     rel = page.relative_to(root).as_posix()
     path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
@@ -182,10 +194,16 @@ def process(page, root, slug, work):
         if "Noto+Serif:" not in head:
             tags.insert(0, '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400'
                            '&family=Noto+Serif+Hebrew:wght@400;600&display=swap">')
+    # the shared theme, for a page whose build does not write it (last in <head>, after the page's own CSS)
+    if "/assets/os.css" not in head:
+        tags.append('<link rel="stylesheet" href="/assets/os.css">')
+    if "/assets/os.js" not in head:
+        tags.append('<script src="/assets/os.js" defer></script>')
     block = "<!--os:seo-->\n" + "\n".join(x for x in tags if x) + "\n<!--/os:seo-->\n"
 
-    head = re.sub(r'(href|src)="([^"]+\.(?:css|js))"', lambda m: stamp(m, page.parent), head)
-    body = re.sub(r'(src)="([^"]+\.js)"', lambda m: stamp(m, page.parent), body)
+    head = ASSET_REF.sub(lambda m: stamp(m, page.parent), head)
+    block = ASSET_REF.sub(lambda m: stamp(m, page.parent), block)
+    body = re.sub(r'(src)="([^"?]+\.js)(?:\?v=[0-9a-f]{8})?"', lambda m: stamp(m, page.parent), body)
     body = re.sub(r"<(\w+)((?:\s[^<>]*?)?\sdir=[\"']rtl[\"'][^<>]*?)>([^<]{0,200})", add_lang, body)
     body = re.sub(r'<(\w+)((?:\s[^<>]*?)?\sclass="(?:[^"]*\s)?he(?:\s[^"]*)?"[^<>]*?)>([^<]{0,200})', add_lang, body)
     t = head.rstrip("\n") + "\n" + block + "</head>" + body

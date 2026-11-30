@@ -108,7 +108,7 @@
     panel.appendChild(r);
     return r;
   }
-  var sel = el('select', { 'aria-label': 'Colour theme' });
+  var sel = el('select', { id: 'os-theme-sel', name: 'os-theme', 'aria-label': 'Colour theme' });
   [['auto', 'Auto (as device)'], ['light', 'Light'], ['paper', 'Paper'], ['dark', 'Dark']].forEach(function (o) {
     sel.appendChild(el('option', { value: o[0] }, o[1]));
   });
@@ -167,6 +167,13 @@
 
   strip.appendChild(inner);
   document.body.insertBefore(strip, document.body.firstChild);
+  // "Skip to text": the first stop for keyboard users, to the page's <main> (or the first heading's block)
+  var mainEl = document.querySelector('main, [role="main"]') ||(document.querySelector('h1') || {}).parentNode;
+  if (mainEl && mainEl !== document.body) {
+    if (!mainEl.id) mainEl.id = 'os-main';
+    if (!mainEl.hasAttribute('tabindex')) mainEl.setAttribute('tabindex', '-1');
+    document.body.insertBefore(el('a', { 'class': 'os-skip', href: '#' + mainEl.id }, 'Skip to text'), strip);
+  }
   document.body.insertBefore(panel, strip.nextSibling);
 
   // hide the readers' own theme selects and size buttons (the display panel replaces them)
@@ -356,7 +363,7 @@
       reportLink.href = ch0 ? issueUrl(ch0, location.origin + location.pathname) : work.repo + '/issues/new';
     }
     var id = decodeURIComponent(location.hash.slice(1));
-    if (!work || !id || id === 'notes' || id === 'top') return;
+    if (!work || !id || id === 'notes' || id === 'top' || id === 'os-main') return;
     var t = document.getElementById(id);
     if (!t || t.closest('footer, .os-foot, nav')) return;
     if (onLoad === true && !isPassage(t)) return;

@@ -222,6 +222,11 @@ html.os-scan-on:not(#os-none) body{margin-right:var(--os-scan-w)}
 @media (hover:none){.row:hover:not(:target),.nl-row:hover:not(:target){background:transparent}}
 @keyframes os-flash{to{background-color:transparent}}
 .row:target,.nl-row:target,section.blk:target,.cell:target{animation:os-flash 1.6s ease-in 1.2s forwards}
+/* "Skip to text" link (os.js): hidden until it has keyboard focus */
+.os-skip{position:absolute;left:8px;top:-60px;z-index:60;padding:8px 14px;background:var(--os-bg);color:var(--os-accent);
+  border:2px solid currentColor;border-radius:6px;font:600 15px/1.2 var(--os-sans);text-decoration:none}
+.os-skip:focus{top:8px}
+#os-main:focus{outline:none}
 /* print / "Save as PDF" (issue #15, step 1): the text and its translation side by side, light colours, no controls;
    the footer keeps only the citation, licence and DOI */
 @page{margin:14mm 12mm}

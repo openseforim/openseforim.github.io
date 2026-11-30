@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Simona</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344875.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344875.html"><head>Rav Simona</head>
+<ab xml:id="s1" xml:lang="he">הוא לא נזכר בגמראה ואך באגרת דרש&quot;ג ח&quot;ב פ&quot;ד מביא שרב עינא ורב סימונא הכניסו כמה סברות בגמרא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is not mentioned in the Gemara, and only in Iggeret Rav Sherira Gaon part 2 chapter 4 he brings that Rav Eina and Rav Simona introduced several reasoned arguments [sevarot] into the Gemara.</ab>
+<ab xml:id="s2" xml:lang="he">ובדר תו&quot;א יאמר שהם תקנו פרקי דכולהו תנויי כסדרן, ועיין דורות הראשונים ח&quot;ג פ&quot;יז שהאריך בזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Seder Tannaim ve-Amoraim it says that they arranged the chapters of all the tractates according to their order; and see Dorot HaRishonim part 3 chapter 17, which elaborated on this.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zevid of Nehardea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710587.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710587.html"><head>Rav Zevid of Nehardea</head>
+<ab xml:id="s1" xml:lang="he">הוא אינו סתם רב זביד כמפורש קידושין עב: שא&quot;ל רב אשי לאמימר והא בי רב זביד לא מתני הכי, אפ&quot;ה לא קיבלה מיניה משום דשמיע ליה מרב זביד מנהרדעא, וכן פרש&quot;י שם, ואמימר קיבל ממנו וכן מצינו ב&quot;מ עג: אמר אמימר אמריתא לשמעתא קמיה דרב זביד מנהרדעא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is not the unspecified Rav Zevid, as is made explicit in Kiddushin 72b, where Rav Ashi said to Ameimar, &quot;Why, in the school of Rav Zevid they do not teach thus!&quot; Even so, he did not accept it from him because he had heard it from Rav Zevid of Nehardea, and so Rashi explained there. And Ameimar received [traditions] from him, and so we find in Bava Metzia 73b: &quot;Ameimar said: I stated this legal tradition before Rav Zevid of Nehardea.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ורב כהנא (חבירו דרב אשי) אמר תמיד לשמעתיה קמיה כיבמות יח: מח:, כתובות מ., ב&quot;ק טז. עא:, ב&quot;מ סט., סנהדרין סט:, ע&quot;ז סג:, ערכין ו., ובכתובות סג: יסופר שכלתיה דרב זביד אימרדה ותפסה חד שיראי יתיב אמימר ומר זוטרא ורב אשי ויתיב רב גמדא גבייהו – א&quot;ל משום דרב זביד גברא רבה הוא מחנפיתו ליה? ולפי דעת הרב בעל דורות הראשונים ח&quot;ג צד לו. שהוא רב זביד מנהרדעא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And Rav Kahana (the colleague of Rav Ashi) regularly stated his legal traditions before him, as in Yevamot 18b, 48b; Ketubot 40a; Bava Kamma 16a, 71b; Bava Metzia 69a; Sanhedrin 69b; Avodah Zarah 63b; Arakhin 6a. And in Ketubot 63b it is recounted that &quot;the daughter-in-law of Rav Zevid rebelled [against her husband] and seized one silk garment. Ameimar, Mar Zutra, and Rav Ashi were sitting, and Rav Gamda was sitting beside them — he said to them: Because Rav Zevid is a great man, you flatter him?&quot; And according to the opinion of the Rabbi, the author of Dorot HaRishonim, Part 3, page 36a, this is Rav Zevid of Nehardea.</ab>
+<ab xml:id="s3" xml:lang="he">ורב כהנא (רביה דרב אשי) ספדיה בפום נהרא (שלא בפניו) כמו&quot;ק כז:, ונראה שנהרדעא ופום נהרא המה ערים קרובות זו לזו כי בכל ערוך מלים מביא שהעיר דרוקרת קרובה לנהרדעא. ובני פום נהרא מצינו ששאלו לר&quot;נ בר רב חסדא כב&quot;ב לו:, ור&quot;נ בר&quot;ח היה בדרוקרת בתענית כא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And Rav Kahana (the teacher of Rav Ashi) eulogized him in Pum Nahara (not in his presence), as in Moed Katan 27b. And it appears that Nehardea and Pum Nahara are cities close to one another, for in every lexicon it is brought that the city of Darokart is close to Nehardea. And we find that the people of Pum Nahara asked [a question] of Rav Naḥman bar Rav Ḥisda, as in Bava Batra 36b, and Rav Naḥman bar Rav Ḥisda was in Darokart in Taanit 21b.</ab>
+</div>
+</body></text>
+</TEI>

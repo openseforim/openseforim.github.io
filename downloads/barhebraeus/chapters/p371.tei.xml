@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 371</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p371.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p371.html"><head>Page 371</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ ܙܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The seventeenth dynasty.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܪܒ݂ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܲܛܪܝܼܦܘܿܠܝܼܣ ܐܲܫ̣ܠܸܡ ܒܪܹܗ ܙܥܘܿܪܵܐ ܕܲܢܪܲܒ݂ܹܝܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">of Tripoli, he entrusted his young son to him to bring him up.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܙܲܒ݂ܢܵܐ ܡܝܼܬ݂ ܗ݀ܘ ܛܲܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And after some time that boy died,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܦܵܫ̣ ܦܘܼܩܕܵܢܵܐ ܠܐܸܡܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and the rule was left to his mother.</ab>
+<ab xml:id="s6" xml:lang="syr">ܗܵܕܹܐ ܕܹܝܢ ܐܲܪܡܝܲܬ݂ ܥܲܝܢܵܗ̇ ܥܲܠ ܐܢܵܫ ܕܲܫܡܹܗ ܟܲܝ (ܓܝ̣ scta n n):</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Now she set her eyes on a man named Guy (Guy):</ab>
+<ab xml:id="s7" xml:lang="syr">ܗܵܘ̇ ܕܠܵܘ ܡ̣ܢ ܛܘܿܗܡܵܐ ܗ̄ܘ̣ܵܐ ܕܡܲܠܟܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">who was not of the lineage of the kings,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܗܘ݀ܵܬ݂ ܠܹܗ ܐܲܢ̄ܬ݁ܬ݂݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and she became his wife,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܲܠܒܸܫ̣ܬܹܗ ܬܵܓܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and she clothed him with her crown.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܐܸܬ݂ܟ݁ܫܸܠ̣ ܗܘ ܡܵܪܵܗ̇ ܕܲܛܪܝܼܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Therefore, the lord of Tripoli took offence,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܙܲܠ̣ ܢܩܸܦ݂ ܠܨ̇ܠܵܐܚ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and he went and joined Saladin,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܓ݂ܘܼ̈ܡܵܨܐ ܫܲܪܝܼ ܚܵܦܲܪ ܠܡܲܠܟ݁ܬ݂ܵܐ ܕܛܒܲܪܝܼܵܐ ܘܲܠܫܲܪܟܵܐ ܕܲܒ̈ܢܲܝ ܬܵܘܕܝܼܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and began digging pits for the queen of Tiberias and for the rest of his co-religionists.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܩܦܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in the year one thousand four hundred and eighty-three [of the Greeks],</ab>
+<ab xml:id="s14" xml:lang="syr">583 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">[the year] 583 of the Arabs,</ab>
+<ab xml:id="s15" xml:lang="syr">ܟܲܕ݂ ܚ̣ܙܵܐ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ ܕܲܦܪܲܝܢܣ ܐܲܪܢܵܐܛ ܥ̣ܒܲܪ ܥܲܠ ܡܵܘ̈ܡܵܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">when Saladin saw that Prince Reynald had violated his oaths,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܠܲܤ̣ܛܝܼ ܫܝܵܪܬܵܐ ܕܬܲܓܵܪܹ̈ܐ ܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and had plundered the caravan of Arab merchants,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܟܲܢܸܫ ܚܲܝܠܵܐ ܘܲܡܥܲܬܲܕ݂ ܠܲܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and had gathered an army and prepared for war,</ab>
+<ab xml:id="s18" xml:lang="syr">ܢ̣ܤܲܒ݂ ܚܲܝܠܵܐ ܪܲܒܵܐ ܘܐܸܙܲܠ̣ ܥܲܠ ܟܲܪܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">he took a great army and went against Karak,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܓܲܡܸܡ̣ܘ ܐܝܼ̈ܠܵܢܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and they cut down its trees,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܚ̣ܪܲܒ݂ (ܘܐܲܚ̣ܪܸܒ݂) ܩܘܼܪ̈ܝܵܐ ܕܲܚܕܵܪܹ̈ܝܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and he laid waste to the villages around it.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܫܲܒ݂ܩܵܗ̇ ܘܐܸܙܲܠ̣ ܥܲܠ ܫܵܘܒܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And he left it and went against Shaubak,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܗܹܝ ܟܲܕ݂ ܗ݀ܝ ܤ̣ܥܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and did the very same thing.</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܵܦ ܡܵܠܹܟ̇ ܐܲܦܵܨܵܠ ܒܪܹܗ ܐܸܙܲܠ̣ ܠܛܒܲܪܝܼܵܐ ܘܲܒ݂ܵܐ ܠܐܲܬ݂ܪܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Moreover, al-Malik al-Afdal, his son, went to Tiberias and ravaged its territory.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܦܪ̈ܲܢܓܵܝܹܐ ܘܲܦܓܲܥܼܘ ܒܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And the Franks came out and encountered the Arabs,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܒ݂ܨܝܼܪ ܩܲܠܝܼܠ ܡܸܬ݁ܬܲܒܪܝܼܢ ܗ̄ܘ̣ܵܘ ܛܲܝ̈ܝܹ̈ܐ ܬܒ݂ܵܪܬ݂݂ܵܐ ܒܝܼܫܬܵܐ ܘܥܵܪܩ̇ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and very nearly were the Arabs grievously crushed and put to flight,</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܸܠܘܼܠܵܐ ܕܚܲܡܲܤܸܢܘ ܚܵܠܵܒܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">had not the men of Aleppo held firm.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ܘ ܦܪ̈ܲܢܓܵܝܹܐ ܠܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And the Franks returned to the city,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܲܦ݁ܨܵܠ ܥܲܡ ܗܵܢܘܿܢ ܕܥܲܡܹܗ ܐܲܙܲܠ̣ ܠܘܵܬ݂ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and al-Afdal, together with those who were with him, went to Saladin.</ab>
+<ab xml:id="s29" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܐܸܬ݂ܟܲܢܲܫܼܘ ܡܲܠܟܹ̈ܐ ܕܲܦܪ̈ܲܢܓܵܝܹܐ ܘܪܵܘܪ̈ܒ݂ܵܢܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Then the kings of the Franks and their nobles gathered together,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܸܬ݂ܡܲܠܲܟ݂ܘ ܥܲܡ ܚ̈ܕܵܕܹܐ ܡܸܛܠ ܦܸܓ݂ܥܵܐ ܕܥܲܡ ܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and took counsel with one another concerning the encounter with the Arabs.</ab>
+<ab xml:id="s31" xml:lang="syr">ܩܘܿܡܝܼܣ ܕܹܝܢ ܡܵܪܵܗ̇ ܕܲܛܪܝܼܦܘܿܠܝܼܣ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Now the count, the lord of Tripoli, said:</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܕܲܥܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">&quot;Know,</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܘܿ ܐܲܚܲܝ̈:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">O my brothers,</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܠܵܐ ܒܨܝܼܪ ܩܹܘܲܢܕܹܢܘܿܣ ܕܦܸܓ݂ܥܵܐ ܕܲܒ݂ܗܵܢܵܐ ܓܲܒ݂ܪܵܐ ܨ̇ܠܵܐܚ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">that the danger of an encounter with this man, Saladin, is not small.</ab>
+<ab xml:id="s35" xml:lang="syr">ܝܵܕ݂ܥ̇ܝܼܬ݁ܘܿܢ ܠܹܗ ܓܹܝܪ ܕܡܵܢܵܐ ܗ̄ܘ̣ܵܐ ܡܸܢܩܕܝܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">For you know what he was formerly,</ab>
+<ab xml:id="s36" xml:lang="syr">ܚܲܕ݂ ܡ̣ܢ ܫܚܝܼ̈ܡܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">one of the common people;</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܗܵܐ ܥܲܠ ܟܠܵܗ̇ ܡܸܨܪܹܝܢ ܘܦܵܠܸܤܛܝܼܢܝܼ ܥܕܲܡܵܐ ܠܡܲܕ݂ܢ̱ܚܵܐ ܐܸܫܬܲܠܲܛ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and behold, he has gained dominion over all Egypt and Palestine as far as the East.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܗܵܝ̇ ܕܥܵܕ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And what is beneficial,</ab>
+<ab xml:id="s39" xml:lang="syr">ܡܸܬ݂ܚܲܙܝܵܐ ܠܝܼ ܕܢܸܥܒܸ݁ܕ݂ ܥܲܡܹܗ ܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">it seems to me, is that we make peace with him,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܢܸܬ݁ܬ݁ܢܝܼܚ ܟܠܚܲܕ݂ ܡܸܢܲܢ ܒܕ݂ܘܼܟ݁ܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and that each one of us rest in his place.&quot;</ab>
+<ab xml:id="s41" xml:lang="syr">ܓܝܼ ܕܹܝܢ ܡܲܠܟܵܐ ܫܲܪܘܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Guy, however, the newly-made king,</ab>
+<ab xml:id="s42" xml:lang="syr">ܗܵܘ̇ ܕܢܲܤ̣ܒܵܗ̇ ܗ̄ܘ̣ܵܐ ܠܡܲܠܟ݁ܬ݂ܵܐ ܕܛܒܲܪܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">he who had married the queen of Tiberias,</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܸܬ݂ܪܵܘܪܲܒ݂ ܒܢܲܦ̮ܫܹܗ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">magnified himself and said:</ab>
+<ab xml:id="s44" xml:lang="syr">ܕܠܲܝܬ ܠܝܼ ܦܘܼܪܤܵܐ ܡ̣ܢ ܦܸܓ݂ܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">&quot;There is no alternative for me but an encounter.&quot;</ab>
+<ab xml:id="s45" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܐܸܡܲܪ ܩܘܿܡܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Then the count said:</ab>
+<ab xml:id="s46" xml:lang="syr">ܕܐܲܢ̄ܬ݁ ܬܸܚܙܸܐ ܚܲܪܬ݂ܵܐ ܕܨܸܒ݂ܝܵܢܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">&quot;You will see the end of your desire.&quot;</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܵܦ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ ܟܲܢܸܫ̣ ܠܪܵܘܪ̈ܒ݂ܵܢܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Saladin also gathered his nobles,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܬ݂ܡܲܠܲܟ݂ ܒܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and took counsel with them.</ab>
+<ab xml:id="s49" xml:lang="syr">ܤܸܒܲܠܠܵܐ ܐܘ ܐܝܼܐܵܒܲܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Sibyl, or Isabella,</ab>
+<ab xml:id="s50" xml:lang="syr">ܚܵܬܹܗ ܕܒ݂ܘܿܥܕܘܹܝܢ ܕܐܲܪܒ݁ܥܵܐ ܡܲܠܟܵܐ ܕܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">sister of Baldwin the Fourth, king of Jerusalem,</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܐܸܡܹܗ ܕܒ݂ܘܿܥܕܘܹܝܢ ܕܚܲܡܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">and mother of Baldwin the Fifth,</ab>
+<ab xml:id="s52" xml:lang="syr">ܟܲܕ݂ ܐܲܪܡ̣ܠܲܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">when she was widowed,</ab>
+<ab xml:id="s53" xml:lang="syr">ܐܸܬ݂ܝܲܗ̣ܒܲܬ݂ ܒܢܸܫܹ̈ܐ ܠܓܝܼ ܕܠܘܼܤܸܢܝܵܢ ܡ̣ܢ ܐܲܚܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">was given in marriage to Guy of Lusignan by her brother.</ab>
+<ab xml:id="s54" xml:lang="syr">ܘܟܲܕ݂ ܬܪܲܝܗܘܿ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">And when both</ab>
+<ab xml:id="s55" xml:lang="syr">ܒܘܿܥܕܘܹܝܢ ܡܝܼܬܘܐ ܡܛܵܬ݂ ܠܵܗ̇ ܟܠܵܗ̇ ܡܲܠܟ݁ܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">Baldwins died, the entire kingdom fell to her,</ab>
+<ab xml:id="s56" xml:lang="syr">ܘܐܦ ܒܲܥܠܵܗ̇ ܗܘܵܐ ܡܲܠܟܵܐ ܕܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">and her husband also became king of Jerusalem,</ab>
+<ab xml:id="s57" xml:lang="syr">ܘܠܵܘ ܕܛܸܒܲܪܝܼܵܐ ܒܲܠܚܘܿܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">and not of Tiberias alone.</ab>
+</div>
+</body></text>
+</TEI>

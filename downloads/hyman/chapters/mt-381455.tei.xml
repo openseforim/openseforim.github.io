@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Tzitai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381455.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381455.html"><head>Bar Tzitai</head>
+<ab xml:id="s1" xml:lang="he">ביבמות כא: א&quot;ל אביי לרבא כגון כלתה דבי בר ציתאי, ובמו&quot;ק ד: רב יהודה שרא לבני בר ציתאי למעבד בנכי לכרמיהן (ופרש&quot;י ציתאי שם מקום, אבל מיבמות כא: משמע שהוא שם משפחה.)</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yevamot 21b, Abaye said to Rava, &quot;Such as the daughter-in-law of the house of Bar Tzitai,&quot; and in Moed Katan 4b, &quot;Rav Yehuda permitted those of the house of Bar Tzitai to make mounds for their vineyards&quot; (and Rashi explained that Tzitai is the name of a place, but from Yevamot 21b it is implied that it is a family name).</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 4</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p004.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p004.html"><head>Page 4</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒܲܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܟܠܗܹܝܢ ܫܢܲܝ̈ܵܐ ܕܲܚܼܝܵܐ ܐܵܕܵܡ ܬܫܲܥܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">All the years that Adam lived were nine hundred and thirty years.</ab>
+<ab xml:id="s3" xml:lang="syr">ܒܙܲܒ݂ܢܹܗ ܕܫܹܝܬ݂ ܟܲܕ݂ ܐܸܬ݂ܥܗܸܕܘ ܒܢܵܘ̈ܗܝ ܠܚܲܝܹ̈ܐ ܛܘܼܒ̈ܬܵܢܹܐ ܕܲܒ݂ܦܲܪܕܲܝܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">In the time of Seth, when his sons remembered the blessed life that was in Paradise,</ab>
+<ab xml:id="s4" xml:lang="syr">ܤܠܸܩܼܘ ܠܛܘܼܪܵܐ ܕܚܸܪܡܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">they went up to Mount Hermon,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܚܵܐܹܝܢ ܒܕ݂ܘܼܒܵܪܹ̈ܐ ܕܟܲܝ̈ܵܐ ܘܩܲܕܝܼ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and lived in pure and holy conduct,</ab>
+<ab xml:id="s6" xml:lang="syr">ܟܲܕ݂ ܪܲܚܝܼܩܝܼܢ ܡ̣ܢ ܙܘܼܘܵܓ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">remaining far from marriage.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܥܲܠ ܗܵܕܹܐ ܐܸܬ݂ܩܲܪܝܼܘ ܥܝܼܪܹ̈ܐ ܘܲܒ݂ܢܲܝ̈ ܐܲܠܘܿܗܝܼܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And on this account they were called &#x27;Watchers&#x27; and &#x27;Sons of God&#x27;.</ab>
+<ab xml:id="s8" xml:lang="syr">ܗ݀ܘ ܕܹܝܹܢ ܫܹܝܬ݂ ܒܲܪ ܫܢܲܝ̈ܵܐ ܡܲܐܬܹܝܢ ܘܚܲܡܸܫ ܐܵܘܠܸܕ݂ ܠܐܵܢܘܿܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Now that Seth, at the age of two hundred and five years, begot Enosh.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܟ݂ܠܗܹܝܢ ܫܢܲܝ̈ܵܐ ܕܲܚ̣ܝܵܐ ܫܹܝܬ݂ ܬܫܲܥܡܵܐܐ ܘܬܲܪܬܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And all the years that Seth lived were nine hundred and twelve.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܵܬܲܪ ܫܹܝܬ݂ ܐܵܢܘܿܫ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">After Seth, Enosh his son.</ab>
+<ab xml:id="s11" xml:lang="syr">ܗ݀ܘ ܤܲܒܲܪ (ܤ̣ܦܲܪ؟ ܕܢܸܩܪܸܐ ܒܲܫܡܹܗ ܕܡܵܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">He hoped (or sought? {OCR?}) to call upon the name of the Lord;</ab>
+<ab xml:id="s12" xml:lang="syr">ܟܹܐܡܲܬ݂ ܐܵܦܸܢ ܠܙܘܼܘܵܓܵܐ ܐܸܬ݂ܪܡ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">that is to say, even though he was drawn into marriage,</ab>
+<ab xml:id="s13" xml:lang="syr">ܡ̣ܢ ܗܵܝ̇ ܕܢܸܫܦܲܪ ܓܐܲܠܵܗܵܐ ܠܵܐ ܐܲܗܡ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">he did not neglect pleasing God,</ab>
+<ab xml:id="s14" xml:lang="syr">ܝܲܬ݁ܝܼܪ ܡ̣ܢ ܗܵܢܘܿܢ ܕܚܲܝܹ̈ܐ ܒܬ݂ܘܼܠܵܝܹ̈ܐ ܓܒ݂ܵܘ ܘܲܠܛܘܼܪܹ̈ܐ ܤܠܸܩܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">more so than those who chose the virgin life and went up to the mountains,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܠܵܐ ܩܵܘܝܼܘ ܒܲܩܝܵܡܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and did not abide by their covenant.</ab>
+<ab xml:id="s16" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܐܵܢܘܿܫ ܒܲܪ ܡܵܐܐ ܘܬܸܫܥܝܼܢ ܫܢܝܲܢ ܐܵܘܠܸܕ ܠܩܲܝܢܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Now that Enosh, at the age of one hundred and ninety years, begot Cainan.</ab>
+<ab xml:id="s17" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܬܫܲܥܡܵܐܐ ܘܚܲܡܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">All his life was nine hundred and five.</ab>
+<ab xml:id="s18" xml:lang="syr">ܒܵ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">After {OCR?} his son.</ab>
+<ab xml:id="s19" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܫܲܒ݂ܥܝܼܢ ܐܵܘܠܸܕ݂ ܠܡܲܗܠܵܠܵܐܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">At the age of one hundred and seventy, he begot Mahalaleel.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟ݂ܠܗܹܝܢ ܫܢܲܝ̈ 1 ܚܲܝܵܘ̈ܗܝ ܬܡܵܢܹܡܵܐܐ ܘܲܥܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And all the years {OCR?} of his life were eight hundred and ten.</ab>
+<ab xml:id="s21" xml:lang="syr">ܒܵܬܲܪ ܩܲܝܢܵܢ ܡܲܗܠܵܠܵܐܹܝܠ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">After Cainan, Mahalaleel his son.</ab>
+<ab xml:id="s22" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܸܫܬ݁ܝܼܢ ܘܚܲܡܸܫ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܝܲܪܕ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">At the age of one hundred and sixty-five years, he begot Jared.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܟ݂ܠܗܹܝܢ ܫܢܲܝ ܚܲܝܵܘ̈ܗܝ ܬܡܢܹܡܵܐܐ ܘܬܸܫܥܝܼܢ ܘܚܲܡܸܫ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And all the years of his life were eight hundred and ninety-five years.</ab>
+<ab xml:id="s24" xml:lang="syr">ܒܵܬܲܪ ܡܲܗܠܵܠܵܐܝܠ ܝܲܪܪ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">After Mahalaleel, Jared {OCR?} his son.</ab>
+<ab xml:id="s25" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܸܫܬ݁ܝܼܢ ܘܬܲܪܬܹܝܢ ܫܢܝܼ̈ܢ ܐܵܘܠܸܕ݂ ܠܲܚܢܘܿܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">At the age of one hundred and sixty-two years, he begot Enoch.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܟ݂ܠܗܹܝܢ ܫܢܲܝ̈ ܚܲܝܵܘ̈ܗܝ ܬܫܲܥܡܵܐܐ ܘܸܫܬ݁ܝܼܢ ܘܬܲܪܬܹܝܢ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And all the years of his life were nine hundred and sixty-two years.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܲܪܒ̇ܥܝܼܢ ܕܝܲܪܕܵ ܐܵܘܟܹܝܬ݂ ܒܫܲܢ̄ܬܵܐ ܕܐܲܠܦܵܐ ܕܥܵܠܡܵܐ ܢܚܸܬ݂ܘ ܒܢܲܝ̈ ܐܲܠܘܿܗܝܼܡ ܡ̣ܢ ܛܘܼܪܵܐ ܕܚܸܪܡܘܿܢ ܐܲܝܟ݂ ܡܲܐܬܹܝܢ ܢܲܦ̮ܫ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And in the fortieth year of Jared, that is, in the year one thousand of the world, the sons of God came down from Mount Hermon, about two hundred souls,</ab>
+<ab xml:id="s28" xml:lang="syr">ܡܸܛܠ ܕܲܦ݂ܤܲܩܘ ܤܲܒ݂ܪܵܐ ܡ̣ܢ ܦܘܼܢܵܝܵܐ ܕܲܠܦܲܪܕܲܝܤܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">because they lost hope of returning to Paradise.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܪܲܓ݂ܪܲܓܼܘ ܠܢܸܩܦܵܐ ܢܸܫܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And when they lusted after sexual intercourse with women,</ab>
+<ab xml:id="s30" xml:lang="syr">ܫܵܛ̣ܘ ܐܸܢܘܿܢ ܐܲܚܲܝ̈ܗܘܿܢ ܒܢܲܝ̈ ܫܹܝܬ݂ ܘܐܵܢܘܿܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">their brothers, the sons of Seth and Enosh, despised them,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܲܝܟ݂ ܕܲܠܥܵܒ݂ܪ̈ܲܝ ܥܲܠ ܩܝܵܡܵܐ ܘܠܵܐ ܐܲܫܸܦ݂ܘ ܕܢܸܬ݁ܠܘܼܢ ܠܗܘܿܢ ܒܢܵܬ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and treated them as transgressors of the covenant, and did not agree to give them their daughters.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܥܲܠܗܵܕܹܐ ܐܸܙܲܠܼܘ ܠܘܵܬ݂ ܒܢܲܝ̈ ܩܵܐܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And on this account they went to the sons of Cain,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܢܤܲܒ݂ܘ ܢܸܫܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and took wives,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܵܘܠܸܕ݂ܘ ܓܲܢ̄ܒܵܪܹ̈ܐ ܕܲܫ̈ܡܵܗܵܬ݂ܵܐ ܟܹܐܡܲܬ݂ ܡܫܲܡ̈ܗܹܐ ܒܩܸܛ̈ܠܹܐ ܘܒܲܒ݂ܙܘܼ̈ܙܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and begot men of renown—that is to say, famous in slaughter and plunder.</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܵܦ ܐܲܩܝܼܡ̣ܘ ܠܗܘܿܢ ܡܲܠܟܵܐ ܩܲܕ݂ܡܵܝܵܐ ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܤܲܡܝܵܙܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">They also set up for themselves as first king a certain man whose name was Samyazos.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܟܲܕ݂ ܫܲܪܝܼܘ ܠܡܸܬ݂ܓܲܪܵܝܘܼ ܒܐܲܚܲܝ̈ܗܘܿܢ ܒܢܲܝ̈ ܫܹܝܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And when they began to stir up strife against their brothers, the sons of Seth,</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܲܤ̣ܢܸܩܘ ܐܸܢܘܿܢ ܕܐܵܦ ܗܸܢܘܿܢ ܢܩܝܼܡܘܼܢ ܠܗܘܿܢ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">they compelled them to also set up a king for themselves.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܐܲܩܝܼܡ̣ܘ ܠܗܘܿܢ ܡܲܠܟܵܐ ܩܲܕ݂ܡܵܝܵܐ ܐ̄ܢܵܫ ܗܵܘ̇ ܕܲܫܡܹܗ ܐܲܠܘܿܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And they set up for themselves as first king a certain man whose name was Aloros;</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܕܲܬ݂ܪܹܝܢ ܐܲܠܦܲܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and the second, Alparos;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܕܲܬ݂ܠܵܬ݂ܵܐ ܐܲܠܡܝܼܠܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and the third, Almilon;</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܕܲܐܪܒ݁ܥܵܐ ܐܲܡܡܵܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and the fourth, Ammenon;</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܲܕܚܲܡܫܵܐ ܡܹܓܲܠܵܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and the fifth, Megalaros;</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܕܸܫܬܵܐ ܕܵܐܘܿܢܘܿܣ ܪܵܥܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and the sixth, Daonos the shepherd;</ab>
+<ab xml:id="s44" xml:lang="syr">2 ܤܥܕܘ ܘܩܘܝܼܘ ܒܩܝܡܗܘܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">[footnote] {OCR?} ... and they kept their covenant.</ab>
+<ab xml:id="s45" xml:lang="syr">(ܕܩܝܡܐ ܕܝܠܗܘܢ)</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">[footnote] (of their covenant)</ab>
+</div>
+</body></text>
+</TEI>

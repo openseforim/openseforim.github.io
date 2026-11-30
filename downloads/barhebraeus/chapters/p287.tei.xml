@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 287</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p287.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p287.html"><head>Page 287</head>
+<ab xml:id="s1" xml:lang="syr">ܢܘܒܠܐ ܝܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The tenth dynasty.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹܐܐܲܪܒܹܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܩܪܲܒ݂ܬ݂ܵܢܵܐ ܤܢܝܼܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">a capable warrior was needed,</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܲܡܨܐ ܩܵܐܹ̇ܡ ܠܘܼܩܒܲܠ ܦܪ̈ܲܢܓܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">who could stand against the Franks,</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܗܵܐ ܠܟ݂ܠܵܗ̇ ܛܲܚܵܘܼܬ݂݂ܵܐ ܐܲܙܝܼܥܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">for behold, they had terrified the entire region.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܪܡܲܙܘ ܥܲܠ ܐܵܬܵܐܒܵܓ݁ ܙܲܢܓ݁ܝܼ ܒܲܪ ܩܵܐܤܹܡ ܐܲܠܕܵܘܠܵܗ ܐܵܩܤܸܢܩܘܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And they pointed to Atabeg Zengi, the son of Qasim al-Dawlah Aq Sunqur,</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܫܸܚܢܵܗ ܕܘܵܐܤܹܛ ܘܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">who was the military governor (shihnah) of Wasit and Baghdad.</ab>
+<ab xml:id="s8" xml:lang="syr">ܫܠܸܡ ܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">The Sultan consented,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܤܝܼܓܝܼܠܝܼܘܿܢ ܠܙܲܢܓ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he gave a diploma (sigillion) to Zengi,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܫܲܕܪܹܗ ܠܡܵܘܨܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and sent him to Mosul.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܙܲܠ̣ ܩܲܕ݂ܡܵܐܝܼܬ݂ ܐܸܫܬܲܠܲܛ̣ ܥܲܠ ܒܲܘܵܐܙܝܼܓ݂ (ܒܹܝܬ݂ ܘܵܙܝܼܩ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And he went first and took control over Bawazij (Bayt Waziq?),</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܙܲܠ̣ ܠܡܵܘܨܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and from there he went to Mosul.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܢܦܲܩ̣ ܓܲܐܘܵܠܝܼ ܠܐܘܼܪܥܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And Jawali went out to meet him,</ab>
+<ab xml:id="s14" xml:lang="syr">ܝܲܗ̣̄ܒ݂ ܠܹܗ ܪܲܚܒ݁ܘܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he gave him Rahbut,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܫܲܕܪܹܗ ܠܬܲܡܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and sent him there.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܗ݀ܘ ܙܲܢܓ݁ܝܼ ܥܲܠ̣ ܠܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And this Zengi entered Mosul,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܗܸܓ݂ܡܘܿܢܘܼܬܵܐ ܕܚܸܤܢܵܐ ܠܨ̇ܠܵܐܚ ܝܵܐܓܘܼܒܤܵܐܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and he gave the governorship of the fortress to Salah Yaghisiyani,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܕܲܝܵܢܘܼܬ݂ܵܐ ܕܡܵܘܨܸܠ ܘܲܕ݂ܟ݂ܠ ܐܲܬ݂ܪܵܐ ܕܡܸܫܬܲܠܲܛ ܥܠܵܘܗܝ ܠܒܲܪ ܫܲܗܵܪܙܘܼܪܝܼ ܓܹܗ ܘܲܠܙܲܪܥܹܗ ܠܥܵܠܲܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and the judgeship of Mosul and of every territory over which he ruled, to the son of Shahrazuri and to his seed forever.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܙܲܢܓ݁ܝܼ ܠܓ݂ܙܲܪܬܵܐ ܘܐܲܪܒܹܝܠ ܘܲܠܫܝܼܓ݂ܵܪ ܘܲܠܪܲܚܒܘܼܬ݂ ܘܲܠܚܵܠܵܒ݁ ܘܠܲܚܡܵܬ݂ ܘܲܠܚܸܡܨ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And Zengi captured Jazira, Erbil, Sinjar, Rahbut, Aleppo, Hamath, and Homs.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܐܬܠܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And in the year one thousand four hundred and thirty-eight,</ab>
+<ab xml:id="s21" xml:lang="syr">1438 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">1438 of the Greeks [1126–1127 AD],</ab>
+<ab xml:id="s22" xml:lang="syr">ܦܓܲܥܼܘ ܬܘܼܒ݂ ܓܵܐܙܝܼ ܘܥܲܪܵܒ݁ ܒܲܚ̈ܕ݂ܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Ghazi and Arab met each other again in battle,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼ ܥܲܪܵܒ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and Arab was defeated.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܪܕܲܦ ܒܵܬ݂ܪܹܗ ܓܵܐܙܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And Ghazi pursued after him,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܙ ܝܵܪ̈ܝܼܥܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and plundered his tents.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܙܲܠ̣ ܫ̣ܪܵܐ ܥܲܠ ܩܘܿܡܵܐܢܵܐ ܘܐܲܢܩܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And he went and encamped against Comana and Ankara,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܠܲܝܗܹܝܢ ܬܲܩܝܼܦܵܐܝܼܬ݂ ܘܲܢ̣ܤܲܒ݂ ܐܸܢܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and fought against them fiercely and took them,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܲܦܸܩ̣ ܠܲܒ݂ܪܹܗ ܡܵܚܲܡܵܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and brought out his son Muhammad,</ab>
+<ab xml:id="s29" xml:lang="syr">ܕܬܲܡܵܢ ܚܒ݂ܝܼܫ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܡܵܠܹܟ ܥܲܪܵܒ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">who had been imprisoned there by Malik Arab.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܟܲܢܸܫ̣ ܥܲܪܵܒ݁ ܘܲܦܓܲܥ̣ ܒܓ݂݂ܵܐܙܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And again Arab gathered an army and encountered Ghazi,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and was defeated.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܟܲܕ݂ ܥܪܹܩ ܠܘܵܬ݂ ܝܵܘܢܵܝܹ̈ܐ ܐܸܒܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And when he fled to the Greeks, he perished,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܠܵܐ ܢܦܲܩ̣ ܠܹܗ ܛܸܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and no report of him came forth.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܬܠܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And in the year one thousand four hundred and thirty-eight,</ab>
+<ab xml:id="s35" xml:lang="syr">1438 ܢܦܲܩ ܡ̣ܢ ܪܗܘܿܡܝܼ ܒܘܿܗܵܝܡܘܿܢܕ ܒܲܪ ܒܘܿܗܵܝܡܘܿܢܕ̄ ܦܪܲܢܓܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">1438, Bohemond, son of Bohemond the Frank, came out from Rome,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܐܲܢܛܝܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and came and reigned over Antioch.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܢܸܦ݂ܠܲܬ݀ ܒܹܝܬ݂ ܦܪ̈ܲܢܓܵܝܹܐ ܦܠܝܼܓ݂ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And dissension fell among the Franks,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܫ݂ܒ݂ܵܐ ܓ̰ܘܿܤܠܹܝܢ ܠܟ݂ܠܹܗ ܐܲܬ݂ܪܵܐ ܕܐܲܢܛܝܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and Joscelin raided the whole territory of Antioch.</ab>
+<ab xml:id="s39" xml:lang="syr">ܗܵܝܕܲܝܢ ܦܵܛܪܝܼܵܪܟܵܐ ܕܝܼܠܗܘܿܢ ܪܓܸܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Then their patriarch became angry,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܸܚܲܕ݂ ܬܲܪ̈ܥܹܐ ܕܥܹ̈ܕܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and shut the doors of the churches,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܒܲܛܸܠ̣ ܠܢܵܩܘܿܫܹ̈ܐ ܘܲܨ̈ܠܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and silenced the semantra and prayers,</ab>
+<ab xml:id="s42" xml:lang="syr">ܥܕܲܡܵܐ ܕܐܲܗܦ݂ܟ݂ܵܗ̇ ܓ̰ܘܿܤܠܹܝܢ ܠܟ݂ܠܵܗ̇ ܫܒ݂ܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">until Joscelin restored all the plunder.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܬܠܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And in the year one thousand four hundred and thirty-nine,</ab>
+<ab xml:id="s44" xml:lang="syr">1439 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">1439 of the Greeks [1127–1128 AD],</ab>
+<ab xml:id="s45" xml:lang="syr">ܟܲܕ݂ ܢܸܦ݂ܠܲܬ݀ ܕܸܚܠ̱ܬܹܗ ܕܓ̰ܘܿܤܠܹܝܢ ܥܲܠ ܛܲܝ̈ܝܹ̈ܐ ܕܚܵܠܵܒ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">when the fear of Joscelin fell upon the Arabs of Aleppo,</ab>
+<ab xml:id="s46" xml:lang="syr">ܐܲܩܝܼܡ̣ܘ ܕܢܸܬ݁ܠܘܼܢ ܠܹܗ ܒܟ݂ܠ ܫܢܵܐ ܬܪܸܥܤܲܪ ܐܲܠܦܲܝ̈ܵܐ ܕܹܝܹܢܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">they agreed to give him twelve thousand dinars every year,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܠܵܐ (ܘܐܸܠܵܐ) ܢܹܐܠܘܿܨ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">so that he would not oppress them.</ab>
+<ab xml:id="s48" xml:lang="syr">ܗܵܝܕܲܝܢ ܫܲܕ݂ܠܼܘ ܗܵܢܘܿܢ ܬܘܼܪ̈ܟܵܝܹܐ ܕܚܵܠܵܒ݁ ܠܐ̄ܢܵܫ̈ܝܼܢ ܦܪ̈ܲܢܓܵܝܹܐ ܡܲܓܝܼܪ̈ܤܹܐ ܕܓ̰ܘܿܤܠܹܝܢ ܒܝܲܕ݂ ܕܲܗܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">Then those Turks of Aleppo bribed with gold certain Frankish servants of Joscelin,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܲܫܩ̣ܝܘܼܗܝ ܠܓ̰ܘܿܤܠܹܝܢ ܘܠܸܫܬܵܐ ܦܲܪܵܫܹܐ ܥܲܡܹܗ ܩܲܡܵܐ ܕܡܵܘܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and they gave Joscelin and six horsemen with him deadly poison to drink.</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܗܵܢ̄ܘܿܢ ܫܬܵܐ ܡܝܼܬܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">And those six died,</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܓ̰ܘܿܤܠܹܝܢ ܒܲܒ݂ܛܝܼܠܘܼܬܵܐ ܕܐܲܠܵܗܵܐ ܘܕܘܼܒܵܪܵܐ ܕܐܵܤܵܘ̈ܵܬ݂ܵܐ ܐܸܬ݂ܦ݂ܪܸܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">but Joscelin, by the care of God and the treatment of physicians, was saved;</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܲܩܛܲܠ̣ ܠܗܵܢܘܿܢ ܕܐܲܫܩ̣ܝܘܼܗܝ ܘܠܲܒ݂ܢܲܝ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and he killed those who gave him the drink, and their sons.</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܥܲܠ ܛܘܼܓ݂ܪܸܠ ܐܲܪܤܠܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">And in the same year, Toghril Arslan entered,</ab>
+<ab xml:id="s54" xml:lang="syr">ܗܵܘ̇ ܕܐܸܬ݂ܢܲܤ̣ܒܲܬ݀ ܡܸܢܹܗ</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">he from whom had been taken</ab>
+</div>
+</body></text>
+</TEI>

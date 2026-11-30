@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Taḥlifa bar Avdimi or Avimi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334433.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334433.html"><head>Rav Taḥlifa bar Avdimi or Avimi</head>
+<ab xml:id="s1" xml:lang="he">נראה ברור שהוא שם של אמורא אחד ואך ע&quot;פ טעות סופרים כתבו לפעמים בשם אבדימי או אבימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It seems clear that this is the name of a single Amora, and it is only due to a scribal error that they sometimes wrote the name as Avdimi or Avimi.</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה תלמיד שמואל כדמצינו רב תחליפא בר אבימי אמר שמואל כפסחים קז., סוכה י:, מו&quot;ק טז. כד., יבמות צו., כתובות סד. עז., חולין קז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a disciple of Shmuel, as we find: Rav Taḥlifa bar Avimi said in the name of Shmuel, in Pesaḥim 107a, Sukkah 10b, Moed Katan 16a [and] 24a, Yevamot 96a, Ketubot 64a [and] 77a, Ḥullin 107b.</ab>
+<ab xml:id="s3" xml:lang="he">ובן רב תחליפא בר אבדימי אמר שמואל כפסחים ק. (ובדק&quot;ס אבימי), ע&quot;ז ו., וב&quot;ב ח: אמר לו שמואל לר&quot;ת בר אבדימי (ובקד&quot;ס אבימי) עביד חד כיסא ואתני עלה, וביצה טז: ר&quot;ת בר אבדימי (בדק&quot;ס אבימי) עבד עובדא כותיה דשמואל אמר רב תחלת הוראה דהאי צורבא מרבנן לקלקולא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise, Rav Taḥlifa bar Avdimi said in the name of Shmuel, in Pesaḥim 100a (and in Dikdukei Soferim: Avimi), Avodah Zarah 6a; and in Bava Batra 8b: Shmuel said to Rav Taḥlifa bar Avdimi (and in Dikdukei Soferim: Avimi), &quot;Make one purse and stipulate concerning it&quot;; and in Beitzah 16b: Rav Taḥlifa bar Avdimi (in Dikdukei Soferim: Avimi) acted in accordance with [the ruling of] Shmuel, [and] Rav said, &quot;The first ruling of this young rabbinic scholar is for ruin.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן מביא ביוחסין רב תחליפא בר אבדימי ואמרי לה אבימי, וביוחסין השלם רב תחליפא בר אבימי (ג&quot;א אבדימי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise, it brings in Yuḥasin: &quot;Rav Taḥlifa bar Avdimi, and some say Avimi,&quot; and in Yuḥasin ha-Shalem: &quot;Rav Taḥlifa bar Avimi (another version: Avdimi).&quot;</ab>
+</div>
+</body></text>
+</TEI>

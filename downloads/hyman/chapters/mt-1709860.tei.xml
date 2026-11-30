@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava) b. Rav Yitzḥak</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709860.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709860.html"><head>Rabbah (or Rava) b. Rav Yitzḥak</head>
+<ab xml:id="s1" xml:lang="he">מצינו תמיד רבה בר&quot;י אמר רב כיבמות עא:, ב&quot;ב עז., חולין מה:, ובקידושין כז., סנהדרין צח: צט: איתא רבא בר רב יצחק אמר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">We always find &quot;Rabbah b. Rav Yitzḥak said [in the name of] Rav&quot;, as in Yevamot 71b, Bava Batra 77a, Ḥullin 45b; while in Kiddushin 27a, Sanhedrin 98b [and] 99b, there is found &quot;Rava b. Rav Yitzḥak said [in the name of] Rav&quot;.</ab>
+<ab xml:id="s2" xml:lang="he">ואח&quot;כ ישב לפני רב יהודה כע&quot;ז נה. א&quot;ל רבא בר רב יצחק לרב יהודה. ובמנחות כו. א&quot;ל רבי יהודה לרבה בר&quot;י אסברא לך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And afterwards he sat before Rav Yehuda, as in Avodah Zarah 55a: &quot;Rava b. Rav Yitzḥak said to Rav Yehuda&quot;. And in Menaḥot 26a: &quot;R&#x27; Yehuda [read: Rav Yehuda] said to Rabbah b. Rav Yitzḥak: &#x27;I will explain it to you.&#x27;&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו סוטה מו: רבינא אלוי לרבא בר יצחק ד&#x27; אמות בעיר, מטא לידיה הזיק ואינצל, אבל הוא ט&quot;ז והגרסא הנכונה מצאתי בתוס&#x27; על התורה ס&quot;פ שופטים ושם הגרסא האמיתית רבינא אלויה לר&quot;נ בר יצחק, ובסה&quot;ד לא הרגיש בזה שהוא ט&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find [in] Sotah 46b: &quot;Ravina accompanied Rava b. Yitzḥak four cubits in the city; danger came to his hand and he was saved.&quot; However, this is a printing error [ט&quot;ז = טעות זעצער, typesetter&#x27;s error / scribal error], and I found the correct reading in Tosafot on the Torah, at the end of Parashat Shoftim, and there the true reading is: &quot;Ravina accompanied Rav Naḥman b. Yitzḥak&quot;; and in Seder ha-Dorot he did not notice this, that it is a scribal error.</ab>
+</div>
+</body></text>
+</TEI>

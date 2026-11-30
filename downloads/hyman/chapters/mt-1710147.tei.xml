@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Dostai b. R&#x27; Matun</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710147.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710147.html"><head>R&#x27; Dostai b. R&#x27; Matun</head>
+<ab xml:id="s1" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of the baraita).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר ברכות ז: תניא נמי הכי ר&#x27; דוסתאי ב&quot;ר מתון אומר מותר להתגרות ברשעים בע&quot;הז, אך בדא&quot;ר פ&quot;ב מובא המאמר ע&quot;ש ר&#x27; דוסתאי ב&quot;ר יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Berakhot 7b: &quot;It was also taught thus in a baraita: R&#x27; Dostai b. R&#x27; Matun says: It is permitted to contend with the wicked in this world.&quot; However, in Derekh Eretz Rabbah Chapter 2, the statement is brought in the name of R&#x27; Dostai b. R&#x27; Yehuda.</ab>
+<ab xml:id="s3" xml:lang="he">ומה שמצינו יומא ל: ר&#x27; דוסתאי בר מתון א&quot;ר יוחנן הוא ט&quot;ס וצ&quot;ל ר&#x27; יוסטאי בר מתון כזבחים צט, וכן מובא הגרסא בדק&quot;ס ברכות ז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And that which we find in Yoma 30b, &quot;R&#x27; Dostai bar Matun said in the name of R&#x27; Yoḥanan,&quot; is a scribal error, and one must read &quot;R&#x27; Yustai bar Matun,&quot; as in Zevaḥim 99a; and this reading is also brought in Dikdukei Soferim on Berakhot 7b.</ab>
+</div>
+</body></text>
+</TEI>

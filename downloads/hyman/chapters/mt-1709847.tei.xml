@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava, and in the Yerushalmi: Abba) bar Ḥiyya Ketosfa&#x27;ah [of Ctesiphon]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709847.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709847.html"><head>Rabbah (or Rava, and in the Yerushalmi: Abba) bar Ḥiyya Ketosfa&#x27;ah [of Ctesiphon]</head>
+<ab xml:id="s1" xml:lang="he">הוא היה תלמידו דרב כב&quot;ב צג: רבא ב&quot;ח קטוספאה משמיה דרב הבורר צרורות מגורנו של חבירו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Rav, as in Bava Batra 93b: Rava bar Ḥiyya Ketosfa&#x27;ah [said] in the name of Rav: &quot;One who removes pebbles from the threshing floor of his fellow, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן הוא בירושלמי כלאים רפ&quot;ב ר&#x27; יעקב בר אחא, אבא בר&#x27; חייא בשם רב הבורר צרורות וכו&#x27;, והמאמר מובא ביצה לח: ושם חסר תיבת רבה בר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And so it is in Yerushalmi Kilayim, start of chapter 2: R&#x27; Yaakov bar Aḥa, Abba bar R&#x27; Ḥiyya in the name of Rav: &quot;One who removes pebbles, etc.&quot; And the statement is brought in Beitzah 38b, and there the words &quot;Rabbah bar&quot; are missing.</ab>
+<ab xml:id="s3" xml:lang="he">וביבמות קד. רבה ב&quot;ח קטוספאה עשה חליצה לפני שמואל, ואמר עליו שמואל כמה רב גובריה דעביד כיחידאי, (ע&quot;ש ברש&quot;י).</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yevamot 104a: Rabbah bar Ḥiyya Ketosfa&#x27;ah performed ḥalitzah before Shmuel, and Shmuel said about him: &quot;How great is his strength that he acts in accordance with an individual opinion&quot; (see Rashi there).</ab>
+<ab xml:id="s4" xml:lang="he">ובסה&quot;ד מביא כתב רש&quot;ג באילין שנין דהוה רבה בר נחמני בפומבדיתא, רבה בר חייא היה מרביץ תורה בסורא, ובמחילה מכבודו שלא ראה שטעות נפל באגרת דרש&quot;ג וצ&quot;ל שם רבה בר רב הונא כבנוסח ב&quot;ג ולונדון כמבואר בערכו ובערך רבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Seder HaDorot he brings [that] Rav Sherira Gaon wrote: &quot;In those years when Rabbah bar Naḥmani was in Pumbedita, Rabbah bar Ḥiyya was disseminating Torah in Sura.&quot; And begging his pardon, he did not see that an error fell into the Epistle of Rav Sherira Gaon, and one must read there &quot;Rabbah bar Rav Huna,&quot; as in the version of Goldberg and London, as is explained in his entry and in the entry for Rabbah.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 389</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p389.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p389.html"><head>Page 389</head>
+<ab xml:id="s1" xml:lang="syr">ܘܚܲܕ݂ ܝܵܘܡܵܐ ܟܲܕ݂ ܡܚܵܘ ܛܲܝܵܝܹ̈ܐ ܥܲܠ ܝܼܩܲܪܬܵܐ ܕܲܦܪ̈ܲܢܓ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">And one day, when the Arabs attacked the baggage train of the Franks,</ab>
+<ab xml:id="s2" xml:lang="syr">ܐܸܬ݂ܚܲܡܲܬ݂ ܡܲܠ ܕܐܸܢܓܸܠܬܲܝܪܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the King of England became enraged,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܪܕܲܦ ܥܲܠ ܛܲܝ̈ܝܹ̈ܐ ܒܥܘܼܙܵܐ ܥܲܫܝܼܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he pursued the Arabs with mighty force.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܬ݂ܦܲܠܗܲܕ݂ܘ ܛܲܝ̈ܝܹ̈ܐ ܘܲܥܪܲܩܼܘ ܤܘܿܓ݂ܐܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And the Arabs were scattered, and most of them fled;</ab>
+<ab xml:id="s5" xml:lang="syr">ܠܵܐ ܦܵܫܼܘ ܨܹܝܕ݂ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܐܸܠܵܐ ܫܒܲܬܲܥܤܲܪ ܓܲܒ݂ܪܹ̈ܐ ܒܲܠܚܘܿܕ݂ ܡ̣ܢ ܓܒ݂ܵܝ̈ܵܐ ܕܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">there remained with Saladin only seventeen men from among the chosen of the Arabs,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘ̄ܩܵܪ̈ܝܼܝܐ ܒܩܲܪ̈ܢܵܬ݂ܵܐ ܘܲܛܥܝܼ̈ܢܲܝ ܐܵܬ݂ܘ̈ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">together with the horn-blowers and the standard-bearers.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܸܠܘܼܠܵܐ ܕܚܸܠܼܘ ܦܪ̈ܲܢܓܵܝܹܐ ܡ̣ܢ ܗܵܝ̇ ܕܲܠܡܵܐ ܟܡܹܐܢܵܐ ܢܗܹܐ ܘܐܸܬ݂ܩܦܸܤܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And had not the Franks feared lest there might be an ambush and held back,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܠܵܐ ܒܹܗ ܒܝܵܘܡܵܐ ܐܸܚܲܕ݂ܘ ܗ̄ܘ̣ܵܘ ܠܹܗ ܠܨ݁ܠܵܐܚ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">otherwise, on that very day they would have captured Saladin,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܢܸܦ݂ܠܲܬ̤ ܗ̄ܘܵܬ݂ ܩܵܝܼܡܬܵܐ (ܩܝܵܡܬܵܐ؟ ܕܛܲܝ̈ܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and the cause of the Arabs would have fallen.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܒ݂ܗܘܿܢ ܒܝܵܘ̈ܡܵܬ݂ܵܐ ܫܲܕܲܪ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܐܲܪ̈ܕ݂ܟ݂ܠܹܐ ܘܐ̄ܢܵܫ̈ܝܼܢ ܦܲܪ̈ܵܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in those days Saladin sent architects and some horsemen,</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܢܹܐܙܠ̄ܘܼܢ ܢܤܲܦܩܘܼܢ ܚܸܤܢܵܐ ܕܒܲܓ݂ܪܵܐܣ ܡ̣ܢ ܡܵܙܘܿܢܵܐ ܘܢܲܚܪܒ݂ܘܼܢܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">that they might go and empty the fortress of Baghras of provisions and dismantle it.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܟܲܕ݂ ܐܸܙܲܠܼܘ ܘܐܲܚ̣ܪܸܒ݂ܘ ܩܲܠܝܼܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And when they went and dismantled a little of it,</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܡܲܥܼܘ ܕܠܹܐܘܿܢ ܫܲܠܝܼܛܵܐ ܕܩܝܼܠܝܼܩܝܼܵܐ ܡܸܬ݂ܥܲܬܲܕ݂ ܕܢܸܟ݂ܒ݁ܘܿܫ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">they heard that Leo, the ruler of Cilicia, was preparing to attack them,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܫܒܲܩܼܘ ܘܲܥܪܲܩ̣ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and they abandoned it and fled.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܫܡܲܥܼܘ ܐܲܢܛܝܼ̈ܘܿܟ݂ܵܝܹܐ ܒܲܥܪܘܼܩܝܼܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And the Antiochenes heard of their flight,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܠܒܲܓ݂ܪܵܐܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and they came to Baghras,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܸܫܟܲܚܼܘ ܒܹܗ (ܒܚܸܤܢܵܐ؟ ܬܪܸܥܤܲܪ ܐܲܠܦܲܝ̈ܵܐ ܡܲܟ݁ܘܼ̈ܟܹܐ (ܝ2s؟) ܚܸܛܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and found in it twelve thousand measures of wheat.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܵܘܒܸܠܼܘ ܐܸܢܹܝܢ ܠܐܲܢܛܝܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And they brought them to Antioch,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܗ݀ܘܵܐ ܠܗܘܿܢ ܒܘܼܝܵܐܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and it was a great relief to them,</ab>
+<ab xml:id="s20" xml:lang="syr">ܡܸܛܠ ܕܲܥ̣ܫܸܢ ܗ̄ܘ̣ܵܐ ܟܲܦܢܵܐ ܗܵܝܕܲܝܟ̇ ܬܲܡܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">because famine had grown severe there at that time.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܝܵܘ̈ܡܵܬܵܐ ܐܸܬ݂ܵܐ ܠܹܐܘܿܢ ܘܐܸܬ݂ܚܲܝܲܠ ܥܲܠ ܦܪ̈ܲܢܓܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And after some days Leo came and prevailed over the Franks,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܡܸܢܗܘܿܢ ܒܲܓ݂ܪܵܐܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and took Baghras from them.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܫܲܕܲܪ ܨ̇ܠܵܐܚ ܐܲܠܕܝܼܢ ܘܐܲܚ̣ܪܸܒ݂ ܠܐܲܫܩܵܠܘܿܢ ܘܤܲܦ݂ܩܵܗ̇ ܡ̣ܢ ܐ̄ܢܵܫܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And Saladin sent and dismantled Ashkelon and emptied it of people,</ab>
+<ab xml:id="s24" xml:lang="syr">ܡܸܛܠ ܕܲܦܪ̈ܲܢܓܵܝܹܐ ܡܸܢܟܲܕܘܼ ܒܢܵܐܘܼܗ̇ ܗ̄ܘ̣ܵܘ ܠܝܘܿܦܹܐ ܘܝܼܬܸܒ݂ܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">because the Franks had already rebuilt Jaffa and settled in it,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܝܼܬܹܝܗ̇ ܒܹܝܬ݂ ܐܘܿܪܸܫܠܸܡ ܠܐܲܫܩܵܠܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and it lies between Jerusalem and Ashkelon.</ab>
+<ab xml:id="s26" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܐܸܡܲܪܘ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">For this reason the Arabs said,</ab>
+<ab xml:id="s27" xml:lang="syr">ܕܠܵܐ ܡܨܹܝܢܲܢ ܕܢܸܛܪܝܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">&quot;We are not able to guard it.&quot;</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܙܲܠ̣ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܠܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And Saladin went to Jerusalem,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܒ݂ܩ݂ܵܗ̇ ܘܚܲܤܢܵܗ̇ ܒܲܓܲܒ݂ܪܹ̈ܐ ܘܲܤܛܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and inspected it and fortified it with men and so forth.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܒ݂ܗܘܿܢ ܒܝܵܘ̈ܡܵܬ݂ܵܐ ܐܸܬ݂ܵܐ ܠܘܵܬܹܗ ܡܘܼܥܹܙ ܐܲܠܕܝܼܢ ܡܵܪܵܐ ܕܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And in those days Mu&#x27;izz al-Din, the lord of Melitene, came to him,</ab>
+<ab xml:id="s31" xml:lang="syr">ܟܲܕ݂ ܩܵܒܹ݁̇ܠ ܥܲܠ ܐܲܒ݂ܘܼܗܝ ܤܘܼܠܛܵܐܢ ܩܸܠܸܓ̰ ܐܲܪܤܠܵܐܢ ܘܥܲܠ ܐܲܚܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">complaining against his father, Sultan Qilij Arslan, and against his brothers,</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܨܵܒܹ̇ܝܢ ܕܢܲܥܕܘܿܢ ܡܸܢܹܗ ܡܝܼܠܝܼܛܝܼܢܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">that they wished to take Melitene away from him.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܩܲܒ݁ܠܹܗ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ ܒܐܝܼܩܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And Saladin received him with honor,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܒܲܪ̄ܬ݂ ܡܵܠܹܟ݂ ܥܵܐܕܹܠ ܐܲܚܘܼܗܝ ܐܲܢ̄ܬ݁ܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and gave him the daughter of his brother al-Malik al-&#x27;Adil as a wife,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܫܲܕܪܹܗ ܠܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and sent him back to Melitene,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܠܲܒ݁ܒܹܗ ܕܠܵܐ ܬܘܼܒ݂ ܢܸܕ݂ܚܲܠ ܡ̣ܢ ܐܲܚܵܘ̈ܗܝ ܐܵܘ ܡ̣ܢ ܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and encouraged him no longer to fear his brothers or his father.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܡܲܠܟܵܐ ܕܐܸܢܓܸܠܬܲܝܪܵܪܵܐ ܫܲܕܲܪ ܐܝܼܙܓܲܕܵܐ ܠܘܵܬ݂ ܨ̇ܠܵܐܚ ܐܲܠܕܝܼܢ ܘܐܸܡܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And the King of England sent an envoy to Saladin and said to him:</ab>
+<ab xml:id="s38" xml:lang="syr">ܕܗܵܐ ܐܸܬ݂ܓܪܸܤܘ ܒܚܲܪܒܵܐ ܒܢܲܝ̈ ܓܲܒܲܢ ܘܓܲܒܟ݂ܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">&quot;Behold, the men of our side and of your side have been consumed by the sword,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܥܕܲܡܵܐ ܠܐܸܡܲܬܹܝ ܗܵܟܲܢܵܐ؟ ܕܗܵܐ ܪܘܝܼܘ ܤܲܝ̈ܦܲܝܢ ܘܤܲܝ̈ܦܲܝܟ݁ܘܿܢ ܒܲܕ݂ܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and until when shall it be like this? For our swords and your swords are drunk with blood.</ab>
+<ab xml:id="s40" xml:lang="syr">ܐܲܗܦܸܟ݂ ܡܸܟܹ݁ܝܠ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܲܢ̱ܤܲܒ݂ܬ݁ ܡܸܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Restore now the lands that you took from us,</ab>
+<ab xml:id="s41" xml:lang="syr">ܡܵܠܘܿܢ ܕܹܝܢ ܠܐܘܿܪܸܫܠܸܡ ܒܹܝܬ݂ ܤܸܓ݂ܕܬܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">especially Jerusalem, our house of worship,</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܡܸܛܠܵܬ݂ܵܗ̇ ܢܦܲܩ̣ܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">for the sake of which we set out,</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܢܸܫܒ݁ܘܿܩ ܘܢܹܐܙܲܠ</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">so that we may leave and depart.&quot;</ab>
+</div>
+</body></text>
+</TEI>

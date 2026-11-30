@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥiyya bar Asi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716886.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716886.html"><head>Rav Ḥiyya bar Asi</head>
+<ab xml:id="s1" xml:lang="he">נזכר עירובין נט: וגרסת דק&quot;ס בר אשי, וכן תענית יח. ר&quot;ח בר אסי אמר רב גרסת דק&quot;ס בר אשי, ובירושלמי קידושין פ&quot;ג ה&quot;ח ר&quot;ח בר אסי בשם אסא ואולי גם שם צ&quot;ל בר אשי כגיטין פ&quot;ח ה&quot;ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Eruvin 59b, and the reading of Dikdukei Soferim is &quot;bar Ashi&quot;; and similarly in Taanit 18a, &quot;Rav Ḥiyya bar Asi said that Rav said,&quot; the reading of Dikdukei Soferim is &quot;bar Ashi.&quot; And in Yerushalmi Kiddushin 3:8, &quot;R&#x27; Ḥiyya bar Asi in the name of Asa,&quot; and perhaps there too one must read &quot;bar Ashi,&quot; as in [Yerushalmi] Gittin 8:9.</ab>
+<ab xml:id="s2" xml:lang="he">ומה שמובא במד&#x27; תהלים פ&quot;עב־ו אר&quot;ח בר אסי בשם ר&#x27; יוחנן עתידה א&quot;י שתוציא גלוסקאות צ&quot;ל ר&quot;ח בר יוסף ככתובות קיא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And that which is brought in Midrash Tehillim 72:6, &quot;R&#x27; Ḥiyya bar Asi said in the name of R&#x27; Yoḥanan: Eretz Yisrael is destined to produce baked loaves,&quot; one must read &quot;R&#x27; Ḥiyya bar Yosef,&quot; as in Ketubot 111b.</ab>
+<ab xml:id="s3" xml:lang="he">ובגיטין כב. ר&quot;ח בר אסי משמיה דעולא צ&quot;ל ר&quot;ח בר אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Gittin 22a, &quot;Rav Ḥiyya bar Asi in the name of Ulla,&quot; one must read &quot;Rav Ḥiyya bar Ami.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 70</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p070.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p070.html"><head>Page 70</head>
+<ab xml:id="s1" xml:lang="syr">70 ܡܲܟ݂ܬܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒ݂ܕ ܥܸܒ݂ܪ̈ܝܐ ܒܲܪ ܥܲܡܬܹܗ (ܦܠܵܩܝܼܕܝܵܐ؟) ܥܲܒ݂ܕܹܗ ܩܹܤܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">70 Chronography of Bar Hebraeus. His cousin (Placidia&#x27;s son?) he made Caesar,</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܫܲܕܪܹܗ ܠܪܗܘܿܡܹܐ ܥܲܡ ܐܸܡܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and sent him to Rome with his mother.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒ݂ܵܬܲܪܟܸܢ ܟܠܝܼܠ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܫܲܕܲܪ ܠܹܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And afterwards he sent him the royal crown;</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܘܵܠܲܝܢܛܝܼܢܝܵܢܘܣ ܬܠܝܼܬܵܝܵܐ؟) ܫ̈ܢܲܝܼܵܐ ܬܠܵܬ݂ܝܼܢ ܘܬܲܪܬܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and Valentinian the Third reigned for thirty-two years.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܬܹܐܘܿܕܘܿܤܝܘܿܣ ܐܲܡܝܼܢ ܗ̄ܘ̣ܵܐ ܨܵܘܡܵܐ ܘܒܲܨܠܘܿܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And Theodosius was constant in fasting and in prayer;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܒ݂ܝܘܿܡ ܐܲܪܒ݁ܥܵܐ ܘܲܥܪܘܼܒ݂ܬܵܐ ܨܵܘܡܵܐ ܪܲܡܫܵܝܵܐ ܨܵܐ̇ܡ ܗ̄ܘ̣ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and on Wednesday and Friday he used to fast the evening fast.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܲܦܸܤܩܘܿܦܵܐ ܕܚܸܒ݂ܪܘܿܢ ܟܲܕ݂ ܥ̣ܢܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And when the bishop of Hebron died,</ab>
+<ab xml:id="s8" xml:lang="syr">ܢ̣ܤܲܒ݂ ܗ݀ܘ ܡܲܠܟܵܐ ܠܟ݂ܘܿܬ݁ܝܼܢܹܗ ܟܲܕ݂ ܨܵܐܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">that king took his tunic while it was dirty,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܠܲܒ݂ܫܵܗ̇ ܕܢܸܬ݂ܒܲܪܲܟ݂ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and put it on so that he might be blessed by it.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܝܲܙܕܓܲܪܕ ܡܲܠܟܵܐ ܕܦܵܪ̈ܤܵܝܹܐ ܡܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">At this time Yazdegerd, king of the Persians, died.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܩܵܡ̣ ܘܲܪܗܵܪܵܢ ܒܪܹܗ ܒܵܬ݂ܪܹܗ ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܬܲܪܬܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And Bahram his son arose after him for twenty-two years.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܒ݂ܛܸܠ݂ ܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And peace ceased.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܸܙܕܲܝܲܢܘ ܦܵܪ̈ܤܵܝܹܐ ܠܘܼܩܒܲܠ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And the Persians armed themselves against the Romans;</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܪ̈ܗܘܿܡܵܝܹܐ ܙܟ݂ܵܘ ܘܲܫܒ݂ܵܘ ܠܦܵܪ̈ܤܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and the Romans conquered and took the Persians captive.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܗ݀ܘܵܐ ܒܵܬܲܪ ܗܵܠܹܝܢ ܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And after these things there was peace,</ab>
+<ab xml:id="s16" xml:lang="syr">ܟܲܕ݂ ܪܕܘܼܦܝܵܐ ܕܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܠܵܐ ܒܛܸܠ̣ ܒܦܵܪܹܣ ܒܟ݂ܠܹܗ ܙܲܒ݂ܢܵܐ ܕܘܲܪܗܵܪܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">while the persecution of the Christians did not cease in Persia during the whole time of Bahram.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܝܢܵܐ ܐܲܡ̣ܪܲܚܘ ܦܵܪ̈ܤܵܝܹܐ ܘܲܤ̣ܠܸܩܘ ܥܲܠ ܪܹܫܥܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And after the peace, the Persians grew insolent and marched up against Resh&#x27;aina;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ܘ ܡܸܢܵܗ̇ ܒܒܸܗܬ݁ܬ݂݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and they turned back from it in shame.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܤܠܸܩܼܘ ܒܚܹܐܦܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And again they marched up with great force,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and they were defeated.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܫܒ݂ܵܘ ܪ̈ܗܘܿܡܵܝܹܐ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܐܲܪܙܵܢ (ܕܐܲܪܙܘܿܢ) ܫܲܒ݂ܥܵܐ ܐܲܠܦܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And the Romans took seven thousand captives from the region of Arzan (Arzon);</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܵܠܹܝܢ ܕܲܙܒܲܢ ܚܲܪܲܪ ܐܸܢܘܿܢ ܐܲܦܸܤܩܘܿܦܵܐ ܐܵܩܲܩܝܘܿܣ ܕܐܵܡܹܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">these whom Acacius, bishop of Amida, bought and liberated,</ab>
+<ab xml:id="s23" xml:lang="syr">ܟܲܕ݂ ܙܲܒܲܢ ܠܟ݂ܵܤܹ̈ܐ ܘܲܠܦܝ̈ܢܟܹܐ ܕܕܲܗܒ݂ܵܐ ܘܲܕ݂ܤܹܐܡܵܐ ܕܥܹ̈ܕܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">when he sold the cups and platters of gold and silver belonging to the churches.</ab>
+<ab xml:id="s24" xml:lang="syr">ܒܹܗ ܒܙܲܒ݂ܢܵܐ ܥܲܡܵܐ ܒܘܼܪ̈ܓܲܢܙܝܼܣ ܕܚܵܐܹ̇ܝܢ ܡ̣ܢ ܢܲܓܵܪܘܼܬ݂ܵܐ ܘܝܵܬ݂ܒ݁ܝܼܢ ܒܫܸܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">At this time, the Burgundian people, who lived by carpentry and dwelt in quietness,</ab>
+<ab xml:id="s25" xml:lang="syr">ܟܲܕ݂ ܗܘ̣̈ܢܵܝܹܐ ܫܵܒܹ̇ܝܢ ܗ̄ܘ̣ܵܘ ܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">when the Huns were taking them captive,</ab>
+<ab xml:id="s26" xml:lang="syr">ܗܲܝܡܸܢܼܘ ܘܲܥܡܲܕ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">believed and were baptized.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܡܸܚܕܵܐ ܬܠܵܬ݂ܵܐ ܐܲܠܦܝ̈ܢ ܡܸܢܗܘܿܢ ܠܥܸܤܪܵܐ ܐܲܠܦܝ̈ܢ ܕܗܘܼ̈ܢܵܝܹܐ ܚܪܲܒ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And immediately three thousand of them destroyed ten thousand of the Huns;</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܫܬܲܪܲܪܘ ܒܗܲܝܡܵܢܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and they were confirmed in the faith.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܬܹܐܘܿܕܘܿܤܝܘܿܣ ܫܲܕܲܪ ܒܵܬܲܪ ܘܵܠܲܝܢܛܝܼܢܝܵܢܘܿܣ ܒܲܪ ܥܲܡܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And Theodosius sent for Valentinian, his cousin,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܲܝܼܬܝܹܗ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and brought him to Constantinople,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܒܲܪܬܹܗ ܐܘܼܕܘܿܟ݁ܤܝܵܐ ܐܲܢ̄ܬ݁ܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and gave him his daughter Eudoxia as a wife;</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܢܲܤ̣ܒܵܗ̇ ܘܐܸܙܲܠ̣ ܠܪܗܘܿܡܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and he took her and went to Rome.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܤܸܓܝܲܬ݂ ܗܸܪܬܵܐ ܒܹܝܬ݂ ܡܲܠܟ̈ܘܵܬ݂ܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܠܲܕ݂ܦܵܪ̈ܤܵܝܹܐ ܒܥܸܠܲܬ݂ ܪܕܘܼܦܝܵܐ ܕܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܒܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And at this time dispute increased between the empires of the Romans and of the Persians because of the persecution of the Christians in Persia.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܵܦ ܠܬܲܓܵܪܹ̈ܐ ܤܲܓ݁ܝ̈ܐܹܐ ܛܠܲܡ̣ ܡܲܠܟܵܐ ܕܦܵܪ̈ܤܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And also many merchants the king of the Persians wronged,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܢܤܲܒ݂ ܬܹܐܓ݂ܪ̈ܵܬ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and seized their goods.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܠܐܘܼ̈ܡܵܢܹܐ ܚܵܫܠܲܝ̈ ܕܲܗܒ݂ܵܐ ܟܪܸ̈ܤܛܝܵܢܹܐ ܐܐܸܓܲܪ ܛܠܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And he hired Christian craftsmen, goldsmiths, whom he defrauded,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܠܵܐ ܝܲܗ̣̣̄ܒ݂ ܐܲܓ݂ܪܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and did not give their wages.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܥܲܠ ܗܵܕܹܐ (ܘܥܲܠ ܗܵܠܹܝܢ) ܢܲܚܸܬ݂ܘ ܪ̈ܗܘܿܡܵܝܹܐ ܠܐܲܪܡܵܢܝܼܵܐ ܘܲܫܒ݂ܵܘ ܘܒܲܙܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And on this account {OCR?: or, on these accounts}, the Romans went down into Armenia, and took captives and plundered;</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܩ̣ܛܲܠܘ ܠܫܲܒ݂ܥܵܐ ܪܲܒܲܝ ܚܲܝܠܵܐ ܕܦܵܪ̈ܤܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and they killed seven generals of the Persians,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܫܲܪܟܵܐ ܒܲܦܪܵܬ݂ ܐܸܬ݂ܚܲܢܲܩܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and the rest drowned in the Euphrates,</ab>
+<ab xml:id="s41" xml:lang="syr">ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܛܲܝ̈ܝܹ̈ܐ ܕܐܲܝܼܬ݁ܝܼܘ ܗ̄ܘ̣ܵܘ ܠܥܘܼܕܪܵܢܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">especially the Arabs whom they had brought to their aid.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܗܵܠܹܝܢ ܗ݀ܘܵܐ ܫܲܝܢܵܐ ܘܢܲܚ ܪܕܘܼܦܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And after these things, there was peace, and the persecution subsided.</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܸܠܵܐ ܒܲܪܒܪ̈ܵܝܹ̈ܐ ܢܦܲܩܼܘ ܘܲܫ̣ܒ݂ܵܘ ܡ̣ܢ ܬܲܪܩܝܼ ܘܐܝܼܠܘܼܪܝܼܩܘܿܢ ܥܲܡܵܐ ܤܲܓ݁ܝܼܐܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">However, barbarians came out and took captive from Thrace and Illyricum a great populace.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܬ݂ܚܙܝܼ</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And there appeared</ab>
+</div>
+</body></text>
+</TEI>

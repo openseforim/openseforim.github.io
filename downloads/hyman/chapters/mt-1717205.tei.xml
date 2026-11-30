@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanin (of the Yerushalmi)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717205.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717205.html"><head>R&#x27; Ḥanin (of the Yerushalmi)</head>
+<ab xml:id="s1" xml:lang="he">בברכות לב: א&quot;ר חנין א&quot;ר חנינא, וגרסת דק&quot;ס אמר ר&#x27; חנין ואיתימא ר&#x27; חנינא, וכן הוא בעירובין סד: אמר רב וצ&quot;ל רבי) חנין ואיתימא ר&#x27; חנינא, וב&quot;ב פ&quot;חה ה&quot;ח ר&#x27; חנין בשם ריב&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Berakhot 32b: R&#x27; Ḥanin said that R&#x27; Ḥanina said, and the reading of Dikdukei Soferim is &quot;R&#x27; Ḥanin said, and some say R&#x27; Ḥanina&quot;; and so it is in Eruvin 64b: &quot;Rav (and one must read: R&#x27;) Ḥanin said, and some say R&#x27; Ḥanina&quot;; and in Yerushalmi Bava Batra 8:8: R&#x27; Ḥanin in the name of R&#x27; Yehoshua ben Levi.</ab>
+<ab xml:id="s2" xml:lang="he">ובסוכה ה: אמר ר&#x27; חנין כל הפסוק כולה לשיעורין נאמר, וברכות מא. ר&#x27; חנן וגרסת דק&quot;ס ר&#x27; חנין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Sukkah 5b: R&#x27; Ḥanin said, &quot;This entire verse was stated for [halakhic] measurements&quot;; and in Berakhot 41a [it reads] R&#x27; Ḥanan, and the reading of Dikdukei Soferim is R&#x27; Ḥanin.</ab>
+<ab xml:id="s3" xml:lang="he">וע&quot;פ רוב מצינו מאמריו באגדה כשבת לב. אמר מאי קרא, ושם קמט. אל תפנו אל מדעתכם. ומגילה יד. דרש הפסוק רמתים אדם הבא מבני אדם שעומדין ברומו של עולם. וכן נזכר בירושלמי יבמות פי&quot;א ה&quot;ב א&quot;ר חנין פשט הוא לן על דברי ר&quot;מ ע&quot;כ יעזב וכו&#x27;, ובסוטה פ&quot;ז ה&quot;ה א&quot;ר חנינן (צ&quot;ל חנין) פשט לן ד&#x27; מיני אבנים הן. ובמנחות קג: ר&#x27; ביבי השיב לר&#x27; זריקא דאמר ר&#x27; חנין והיו חייך תלואים לך מנגד זה הלוקח תבואה משנה לשנה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">For the most part we find his statements in aggadah, as in Shabbat 32a he said, &quot;What is the verse?&quot;, and there on 149a, &quot;Do not turn to [idols—that is, do not turn God] out of your mind.&quot; And in Megillah 14a he expounded the verse &quot;Ramataim&quot; [as]: &quot;a man who comes from two men who stand at the height of the world.&quot; And similarly he is mentioned in Yerushalmi Yevamot 11:2: R&#x27; Ḥanin said, &quot;He expounded the plain sense [of the verse] for us according to the words of R&#x27; Meir: &#x27;Therefore a man shall leave,&#x27; etc.&quot;; and in Yerushalmi Sotah 7:5: R&#x27; Ḥaninan (one must read: Ḥanin) said, &quot;He expounded for us: there are four kinds of stones.&quot; And in Menaḥot 103b: R&#x27; Bibi replied to R&#x27; Zerika [with] that which R&#x27; Ḥanin said: &quot;&#x27;And your life shall hang in doubt before you&#x27;—this is one who buys grain from year to year, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

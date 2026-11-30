@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Ilai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333125.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333125.html"><head>R&#x27; Abba bar Ilai</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי סוף ברכות ותענית פ&quot;ג ה&quot;ט ר&#x27; ברכיה ור&#x27; חלבו ור&#x27; אבא בר עילאי בשם רב מאי עד בלי די עד שיבלו שפתותיכם מלומר די, והמאמר הזה מובא שבת לב: על שם רמי בר רב בשם רב, ובויק&quot;ר ספל&quot;ה ע&quot;ש ר&#x27; אבא בר כהנא בשם רב, ובספר משפחות סופרים צד 94 מביא ממד&#x27; לקח טוב בראשית פ&quot;ב-יח ששם נזכר ר&#x27; אבא בר עילא ולא עיין כי שם הוא רבא בר עולא כי המאמר נובע מיבמות סב: שאמר רבא בר עולא השרוי בלא אשה שרוי בלא שלום, ובר&quot;ה פ&quot;ד ה&quot;י ר&quot;ז ר&#x27; אבא בר עילאי בשם רב צריך להריע מתוך פשוטה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In the Yerushalmi, end of Berakhot and Ta&#x27;anit 3:9: R&#x27; Berekhiah and R&#x27; Ḥelbo and R&#x27; Abba bar Ilai in the name of Rav: &quot;What is [the meaning of] &#x27;until there is no more suffice [blai dai]&#x27;? Until your lips wear out [yiblu] from saying &#x27;enough [dai]!&#x27;&quot; And this statement is brought in Shabbat 32b in the name of Rami bar Rav in the name of Rav, and in Vayikra Rabbah end of chapter 35 in the name of R&#x27; Abba bar Kahana in the name of Rav. And in the book Mishpaḥot Soferim, page 94, he brings from Midrash Lekaḥ Tov, Bereishit 2:18, that R&#x27; Abba bar Ila is mentioned there; and he did not look closely, for there it is Rava bar Ulla, because the statement stems from Yevamot 62b, where Rava bar Ulla said: &quot;One who dwells without a wife dwells without peace.&quot; And in Yerushalmi Rosh Hashanah 4:10: R&#x27; Zeira, R&#x27; Abba bar Ilai in the name of Rav: &quot;One must sound the teru&#x27;ah out of a tekiah [peshutah].&quot;</ab>
+</div>
+</body></text>
+</TEI>

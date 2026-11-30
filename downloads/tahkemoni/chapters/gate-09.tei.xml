@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Ninth Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-09.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-09.html"><head>The Ninth Gate</head>
+<ab xml:id="s1" xml:lang="he">נְאֻם הֵימָן הָאֶזְרָחִי: פָּנִיתִי מִכָּל מַעֲשַׂי לָשֶׁבֶת עִם הַמְּבִינִים בְּבָתֵּי יְשִׁיבָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: I turned from all my business to sit with the men of understanding in their houses of study,</ab>
+<ab xml:id="s2" xml:lang="he">וְלִשְׁמֹע דִּבְרֵי חֲכָמִים וְחִידוֹתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and to hear the words of the wise and their riddles [Prov 1:6].</ab>
+<ab xml:id="s3" xml:lang="he">וַיְהִי הַיּוֹם וַאֲנִי עִם חֲבֵרִים .</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it came to pass one day, when I was with companions,</ab>
+<ab xml:id="s4" xml:lang="he">אֲצִילִים וּגְבִירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">nobles and lords,</ab>
+<ab xml:id="s5" xml:lang="he">לְמַעֲרֶכֶת הַשִּׁיר נִגָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">drawing near to the battle-line of poetry,</ab>
+<ab xml:id="s6" xml:lang="he">וְהָיָה מִסְפָּרָם שְׁלֹשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and their number was thirty.</ab>
+<ab xml:id="s7" xml:lang="he">וַיַּעַן אִישֹ מֵהֶם וַיֹּאמַר: מִי הָעוֹלֶה בְּמַעֲלוֹת הַשִּׁירִים הַגְּבוֹהִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">One of them answered and said: &quot;Whoever goes up the ascents of the lofty songs,</ab>
+<ab xml:id="s8" xml:lang="he">וּבוֹקֵעַ מִשְּׁחָרָיו נְגוֹהִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and breaks out in brightness from his dawn,</ab>
+<ab xml:id="s9" xml:lang="he">יְגַלֶּה הַיּוֹם לְעֵינֵינוּ מַעֲלָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">let him reveal today before our eyes his rank,</ab>
+<ab xml:id="s10" xml:lang="he">וְיֶחֱשׂף אֶת זְרוֹעַ מְלִיצָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and bare the arm of his eloquence [Isa 52:10],</ab>
+<ab xml:id="s11" xml:lang="he">וְאֶת יְקָר תִּפְאֶרֶת גְדֻלָּתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and the precious splendour of his greatness [Esth 1:4].&quot;</ab>
+<ab xml:id="s12" xml:lang="he">אָמְרוּ לוֹ הָעָם: בַּמֶּה יִבָּחֵן הַמְשׁוֹרֵר וְכֹחוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">The people said to him: &quot;By what shall the poet and his strength be tested,</ab>
+<ab xml:id="s13" xml:lang="he">וְאֵיך נוּכַל לָדַעַת אֶת הָאִישׁ וְאֶת שִׂיחוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and how can we know the man and his talk [2 Kgs 9:11]?&quot;</ab>
+<ab xml:id="s14" xml:lang="he">אָמַר לָהֶם: דְּעוּ כִּי יֵשׁ לַשִּׁירִים דְּרָכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">He said to them: &quot;Know that poems have ways,</ab>
+<ab xml:id="s15" xml:lang="he">וְלַחֲרוּזִים נְתִיבוֹת וּמַהְלְכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and rhymes have paths and courses,</ab>
+<ab xml:id="s16" xml:lang="he">וְלָהֶם מְלָאכוֹת נְסוּכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and they have crafts that are fixed,</ab>
+<ab xml:id="s17" xml:lang="he">שְׁמוּרוֹת וַעֲרוּכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">ordered and kept [2 Sam 23:5].</ab>
+<ab xml:id="s18" xml:lang="he">וּמִבְחַר הַמְּלָאכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And the choicest of the crafts</ab>
+<ab xml:id="s19" xml:lang="he">לָקַחַת מִסִּפְרֵי הַנְּבִיאִים פָּסוּק .</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">is to take a verse from the books of the prophets,</ab>
+<ab xml:id="s20" xml:lang="he">וְלִבְנוֹת עָלָיו עִנְיָן נֶחְמָד וְחָשׁוּק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and to build on it a theme lovely and desired.&quot;</ab>
+<ab xml:id="s21" xml:lang="he">וְהָיָה בְתֹוךְ הַקְּרוּאִים אִישׁ זָקֵן מַרְאֵהוּ נוֹרָא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Now among the guests there was an old man, terrible of appearance [Judg 13:6],</ab>
+<ab xml:id="s22" xml:lang="he">וְהוּא יוֹשֵׁב לְבַדּוֹ רָחוֹק מִן הַחֲבוּרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he sat alone, far from the company.</ab>
+<ab xml:id="s23" xml:lang="he">אֲבָל הָיָה מְבַקֵּע הַלְּבָבוֹת בְּפַטִּישׁ מִלָּיו .</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">But he split hearts with the hammer of his words [Jer 23:29],</ab>
+<ab xml:id="s24" xml:lang="he">וּמַחְפִּיר הַפְּנִינִים בִּפְנִינֵי מְשָׁלָיו .</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and put pearls to shame with the pearls of his parables.</ab>
+<ab xml:id="s25" xml:lang="he">וְהָיוּ מְכֻסִּים פָּנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">His face was covered,</ab>
+<ab xml:id="s26" xml:lang="he">וְלֹא יָכֹלְתִּי לִרְאוֹת כִּי אִם עֵינָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and I could see only his eyes.</ab>
+<ab xml:id="s27" xml:lang="he">וַיַּעַן וַיּאמַר: שִׁמְעוּ אֵלַי אַנְשֵׁי לבָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">He answered and said: &quot;Hear me, men of heart [Job 34:10],</ab>
+<ab xml:id="s28" xml:lang="he">וְאַל יֵלֵךְ לְבַבְכֶם שׁוֹבָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and let not your heart go astray [Isa 57:17].</ab>
+<ab xml:id="s29" xml:lang="he">כִּי אִם הַדֶּרֶךְ הַזֶּה תְבַקֵּשׁוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">If it is this way that you seek,</ab>
+<ab xml:id="s30" xml:lang="he">וְלָבוֹא בַּשַּׁעַר הַזֶּה תִּדְרֹשׁוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and to come into this gate that you ask,</ab>
+<ab xml:id="s31" xml:lang="he">קְחוּ מאִתְּכֶם מְחַזֵּק הַבֶּדֶק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">take from among you the repairer of the breach [2 Kgs 12:6],</ab>
+<ab xml:id="s32" xml:lang="he">וּמוֹרֶה הַצֶּדֶק .</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and the teacher of righteousness.</ab>
+<ab xml:id="s33" xml:lang="he">וְעַתָּה בַּחֲרוּ לָכֶם אִישׁ וְיֵרֵד אֵלַי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And now choose a man for yourselves, and let him come down to me [1 Sam 17:8],</ab>
+<ab xml:id="s34" xml:lang="he">עַד תַּכִּירוּ מְשָׁלַי .</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">until you know my parables,</ab>
+<ab xml:id="s35" xml:lang="he">וְתִבְחֲנוּ מִלָּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and test my words.&quot;</ab>
+<ab xml:id="s36" xml:lang="he">וַיִּגַּשׁ אֵלָיו אִישׁ מִן הַחֲבוּרָה וַיּאמֶר לוֹ: אִם רְצוֹנְךָ אֵשׁ הַשֵּׂכֶל לִקְדֹּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">A man of the company came near to him and said to him: &quot;If you wish to kindle the fire of the intellect,</ab>
+<ab xml:id="s37" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְקֹוֵי ה&#x27; יַחֲלִיפוּ כֹחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">make a poem whose end shall be: &#x27;But those who hope in the Lord shall renew their strength&#x27; [Isa 40:31].&quot;</ab>
+<ab xml:id="s38" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And he took up his parable and said:</ab>
+<ab xml:id="s39" xml:lang="he">בֶּן אִישׁ בְּטַח עַל צוּרְךָ יוֹם צִירְךָ כִּי בוֹ יְגֵעִים יִמְצְאוּ מָנוֹחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Son of man, trust in your Rock on the day of your pain, for in Him the weary find rest.</ab>
+<ab xml:id="s40" xml:lang="he">הַבּוטְחִים עַל רִיק לְרִיק יָגְעוּ, אֲבָל קֹוֵי אֲדנָי יַחֲלִיפוּ כֹחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Those who trust in emptiness labour in vain [Isa 65:23], but those who hope in the Lord shall renew their strength [Isa 40:31].</ab>
+<ab xml:id="s41" xml:lang="he">וַיַּעַן הַשֵּׁנִי מִן הַחֲבוּרָה וַיּאמֶר לוֹ: אִם רְצוֹנְךָ לְהָעִיר יְשֵׁנֵי זְמָמֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">The second of the company answered and said to him: &quot;If you wish to wake the sleepers of your thoughts,</ab>
+<ab xml:id="s42" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וּבְרֹב גְּאוֹנְךָ תַהֲרֹס קָמֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">make a poem whose end shall be: &#x27;And in the greatness of Your majesty You overthrow those who rise against You&#x27; [Exod 15:7].&quot;</ab>
+<ab xml:id="s43" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And he took up his parable and said:</ab>
+<ab xml:id="s44" xml:lang="he">אִם בַּעֲבוֹדַת אֵל תְּכַל יָמֶיךָ תִּהְיֶה פְאֵר עַל רֹאשׁ בְּנֵי עַמֶּךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">If you spend your days in the service of God, you shall be a glory on the head of the sons of your people.</ab>
+<ab xml:id="s45" xml:lang="he">כִּי אָז מְשַׂנְאֶיךָ לְךָ יִכָּחְשׁוּ וּבְרֹב גְּאוֹנְךָ תַּהֲרֹס קָמֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">For then your haters will cringe before you [Deut 33:29], and in the greatness of your majesty you will overthrow those who rise against you [Exod 15:7].</ab>
+<ab xml:id="s46" xml:lang="he">וַיַּעַן הַשְּׁלִישִׁי וַיּאמֶר לוֹ: אִם תַּחְפֹּץ לְנַקּוֹת שִׁירְךָ מִכָּל שֶׁמֶץ וָחֶרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">The third answered and said to him: &quot;If you desire to cleanse your poem of every taint and flaw,</ab>
+<ab xml:id="s47" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְלֹא לָאֱמוּנָה גָבְרוּ בָאָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">make a poem whose end shall be: &#x27;And not for faithfulness have they grown strong in the land&#x27; [Jer 9:2].&quot;</ab>
+<ab xml:id="s48" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And he took up his parable and said:</ab>
+<ab xml:id="s49" xml:lang="he">אַבִּיט לְצַד יָמִין וְאֶפְנֶה עַל שְׂמֹאל לֹא אֶחֱזֶה יָשָׁר וְגוֹדֵר פָּרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">I look to the right hand and turn to the left [Ps 142:5]; I see none upright, none to fence up the breach [Ezek 22:30],</ab>
+<ab xml:id="s50" xml:lang="he">כִּי אִם מְתֵי רֶשַׁע וְאַנְשֵׁי שָׁוְא אֲשֶׁר לֹא לָאֱמוּנָה גָבְרוּ בָאָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">but only men of wickedness and men of falsehood, who not for faithfulness have grown strong in the land [Jer 9:2].</ab>
+<ab xml:id="s51" xml:lang="he">וַיַּעַן הָרְבִיעִי וַיּאמֶר לוֹ: אִם תִּרְצֶה לְבָרֵר שִׁירְךָ מחֵטְא וְאָוֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">The fourth answered and said to him: &quot;If you would purify your poem of sin and iniquity,</ab>
+<ab xml:id="s52" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: שְׁלַח אֶצְבַּע וְדַבֵּר אָוֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">make a poem whose end shall be: &#x27;the putting forth of the finger, and speaking wickedness&#x27; [Isa 58:9].&quot;</ab>
+<ab xml:id="s53" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">And he took up his parable and said:</ab>
+<ab xml:id="s54" xml:lang="he">שׁוּבָה אֱנוֹשׂ אֶל אֵל בְּטֶרֶם מוֹתְךָ כִּי טָבְעָה רַגְלָךְ בְּטִיט הַיָּוֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">Return, O man, to God before your death, for your foot has sunk in the mire of the deep [Ps 69:3].</ab>
+<ab xml:id="s55" xml:lang="he">תִּצְלַח בְעֵת תָּסִיר לְךָ מִתּוֹכְךָ מוֹטָה שְׂלַח אֶצְבַּע וְדַבֵּר אָוֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">You will prosper when you take away from your midst the yoke, the putting forth of the finger, and speaking wickedness [Isa 58:9].</ab>
+<ab xml:id="s56" xml:lang="he">וַיַּעַן הַחֲמִישִׁי וַיּאמֶר לוֹ: אִם תְּאַוֶּה לְהַרְאוֹת לָנוּ חָכְמָתְךָ אֲשֶׁר חָכָמְתָּ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">The fifth answered and said to him: &quot;If you long to show us the wisdom you have gained,</ab>
+<ab xml:id="s57" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: מַה הַחֲלוֹם הַזֶּה אֲשֶׂר חָלָמְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">make a poem whose end shall be: &#x27;What is this dream that you have dreamed?&#x27; [Gen 37:10].&quot;</ab>
+<ab xml:id="s58" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">And he took up his parable and said:</ab>
+<ab xml:id="s59" xml:lang="he">בֶּן אִישׁ לְמָתַי עֵינְךָ עָצַמְתָּ אוֹי כִּי בְּחֵק הַתַּאֲוָה נִרְדָּמְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">Son of man, how long will you shut your eye? Alas, you have fallen asleep in the bosom of lust.</ab>
+<ab xml:id="s60" xml:lang="he">הַבְלֵי חֲלוֹמֶיךָ לְבָבָךְ לִבְּבוּ מַה הַחֲלוֹם הַזֶּה אֲשֶׁר חָלָמְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">The vanities of your dreams have ravished your heart [Song 4:9]; what is this dream that you have dreamed [Gen 37:10]?</ab>
+<ab xml:id="s61" xml:lang="he">וַיַּעַן הַשִּׁשִׁי וַיּאמַר: אִם תִּרְצֶה אַדְנֵי שִׂכְלְךָ לְיַסֵּד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">The sixth answered and said: &quot;If you wish to lay the bases of your intellect,</ab>
+<ab xml:id="s62" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: כִּי אִם עֲשׂוֹת מִשְׁפָּט וְאַהֲבַת חֶסֶד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">make a poem whose end shall be: &#x27;but to do justice and to love mercy&#x27; [Mic 6:8].&quot;</ab>
+<ab xml:id="s63" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">And he took up his parable and said:</ab>
+<ab xml:id="s64" xml:lang="he">הִכּוֹן אֱנוֹשׁ לִקְרַאת אֱלֹהֶיךָ אֲשֶׁר נָטָה כְדֹק שַׁחַק וְאֶרֶץ יִסֵּד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">Prepare, O man, to meet your God [Amos 4:12], who stretched out the sky like a curtain [Isa 40:22] and founded the earth.</ab>
+<ab xml:id="s65" xml:lang="he">כִּי מָה אֱלֹהֶיךָ מְבַקֵּשׁ מִמְּךָ כִּי אִם עֲשׂוֹת מִשְׁפָּט וְאַהְבַת חֶסֶד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">For what does your God seek of you but to do justice and to love mercy [Mic 6:8]?</ab>
+<ab xml:id="s66" xml:lang="he">וַיַּעַן הַשְּׁבִיעִי וַיּאמֶר לוֹ: אִם חָכְמָתְךָ כְּכַלָּה יְפַת לֶחִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">The seventh answered and said to him: &quot;If your wisdom is like a bride fair of cheek,</ab>
+<ab xml:id="s67" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וַיִּמְרְחוּ עַל הַשְּׁחִין וַיֶּחִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">make a poem whose end shall be: &#x27;And they laid it on the boil, and he recovered&#x27; [Isa 38:21].&quot;</ab>
+<ab xml:id="s68" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">And he took up his parable and said:</ab>
+<ab xml:id="s69" xml:lang="he">שַׁדַּי, שְׁחִין חֶטְאִי לְבָבִי הֶחֱלָה וּשְׁמָךְ רְפוּאָתִי וְחַיֵּי רוּחִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">Shaddai, the boil of my sins has made my heart sick, and Your name is my healing and the life of my spirit [Isa 38:16].</ab>
+<ab xml:id="s70" xml:lang="he">לָקְחוּ סְעִפַּי מֶרְקְחוֹת טוּב זִכְרְךָ וַיִּמְרְחוּ עַל הַשְּׁחִין וַיֶּחִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">My thoughts took the salves of Your good remembrance, and laid them on the boil, and it recovered [Isa 38:21].</ab>
+<ab xml:id="s71" xml:lang="he">וַיַּעַן הָשְּׁמִינִי וַיּאמֶר לוֹ: אִם לְגַלּוֹת שִׂכְלְךָ אַתָּה בוֹחֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">The eighth answered and said to him: &quot;If you choose to reveal your intellect,</ab>
+<ab xml:id="s72" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: מְלֵאָתְךָ וְדִמְעֲךָ לֹא תְאַחֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">make a poem whose end shall be: &#x27;Your fullness and your outflow you shall not hold back&#x27; [Exod 22:28].&quot;</ab>
+<ab xml:id="s73" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">And he took up his parable and said:</ab>
+<ab xml:id="s74" xml:lang="he">אֱנוֹשׁ חָלְפוּ יְמוֹתֶיךָ בְּהֶבֶל וְעַד מָתַי פְּנֵי אֵל לֹא תְשַׁחֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">Man, your days have passed in vanity; how long will you not seek the face of God?</ab>
+<ab xml:id="s75" xml:lang="he">וְעֵינָךְ מָלְאָה דֶמַע וְעַל כֵּן מְלֵאָתָךְ וְדִמְעָךְ לֹא תְאַחֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">Your eye is full of tears, and therefore do not hold back your fullness and your tears [Exod 22:28].</ab>
+<ab xml:id="s76" xml:lang="he">וַיַּעַן הַתְּשִׁיעִי וַיּאמֶר לוֹ: אִם תַּשְׂכִּיל הַסּוֹד אֲשֶׁר בְּלִבִּי עָרַכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">The ninth answered and said to him: &quot;If you can grasp the secret that I have set in order in my heart,</ab>
+<ab xml:id="s77" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: אִם תֵּלְכִי עִמִּי וְהָלַכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">make a poem whose end shall be: &#x27;If you will go with me, I will go&#x27; [Judg 4:8].&quot;</ab>
+<ab xml:id="s78" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">And he took up his parable and said:</ab>
+<ab xml:id="s79" xml:lang="he">עוּרִי יְמִין הָאֵל הֲכִי לִבִּי נָמֵס כְּמַיִם בִּי וְנִשְׁפַּכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">Awake, right hand of God [Isa 51:9], for my heart is melted like water within me, and I am poured out [Ps 22:15].</ab>
+<ab xml:id="s80" xml:lang="he">אִם תַּעְזְרִי אוֹתִי אֱהִי נֶעְזָר אוֹ תִּסְמְכִי יָדִי וְנִסְמָכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">If you help me, I shall be helped; or if you hold up my hand, I shall be held up.</ab>
+<ab xml:id="s81" xml:lang="he">וּבְעֵת בְּדֶרֶךְ אֶפְחֲדָה מִצָּר אִם תֵּלְכִי עִמִּי וְהָלָכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">And when on the way I fear the foe, if you will go with me, I will go [Judg 4:8].</ab>
+<ab xml:id="s82" xml:lang="he">וַיַּעַן הָעֲשִׂירִי וַיּאמֶר לוֹ: אִם תִּרְצֶה לְהָעִיר שִׂכְלְךָ עַד יֵצֵא כַנֹּגַהּ צִדְקוֹ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">The tenth answered and said to him: &quot;If you wish to rouse your intellect until its righteousness goes forth as brightness [Isa 62:1],</ab>
+<ab xml:id="s83" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְנָחַל ה&#x27; אֶת יְהוּדָה חֶלְקוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">make a poem whose end shall be: &#x27;And the Lord shall inherit Judah as His portion&#x27; [Zech 2:16].&quot;</ab>
+<ab xml:id="s84" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">And he took up his parable and said:</ab>
+<ab xml:id="s85" xml:lang="he">עֵת כָּל אֱנוֹשׁ יָשִׂים בְּתֵבֵל סִפְקוֹ אָשִׂים בְּאֵל חִשְׁקִי וְאֶשְׁמֹר חֻקּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">When every man puts his fill in the world, I put my desire in God and keep His law.</ab>
+<ab xml:id="s86" xml:lang="he">וּבְעֵת בְּנֵי אִישׁ יִנְחֲלוּ נַחְלַת יְקָר נָחַל אֲדֹנָי אֶת יְהוּדָה חֶלְקוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">And when the sons of men inherit an inheritance of honour, the Lord has inherited Judah as His portion [Zech 2:16].</ab>
+<ab xml:id="s87" xml:lang="he">וַיַּעַן הָאַחַד עָשָׂר וַיּאמֶר לוֹ: אִם תִּכְסֹף לְהָפִיץ מִשִּׂכְלְךָ טוּב רִקְחוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">The eleventh answered and said to him: &quot;If you long to spread from your intellect the goodness of its spice,</ab>
+<ab xml:id="s88" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: לֹא כָהֲתָה עֵינוֹ וְלֹא נָס לֵחֹה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">make a poem whose end shall be: &#x27;His eye was not dim, nor his vigour fled&#x27; [Deut 34:7].&quot;</ab>
+<ab xml:id="s89" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">And he took up his parable and said:</ab>
+<ab xml:id="s90" xml:lang="he">בֶּן-אִישׁ עֲצֵי יֹשֶׁר נְטַע בִּלְבָבְךָ יִצְמַח פְּרִי צִדְקָךְ וְיִתֵּן רֵיחוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">Son of man, plant trees of uprightness in your heart; the fruit of your righteousness will grow and give its scent.</ab>
+<ab xml:id="s91" xml:lang="he">וּבְמוֹתְךָ צוּר יַחֲלִיץ אֶת גּוּפְךָ לֹא כָהֲתָה עֵינוֹ וְלֹא נָס לֵחֹה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">And at your death the Rock will make your body strong [Isa 58:11]; its eye will not grow dim, nor its vigour flee [Deut 34:7].</ab>
+<ab xml:id="s92" xml:lang="he">וַיַּעַן הַשְּׁנֵים עָשָׂר וַיֹּאמֶר לוֹ: אִם תִּכְסֹף לְהַלְבִּישׁ שִׁירְךָ סוּת נֹעַם כְּמַדּוֹ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">The twelfth answered and said to him: &quot;If you long to clothe your poem in a robe of delight as its garment,</ab>
+<ab xml:id="s93" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">make a poem whose end shall be: &#x27;It is not good that the man should be alone&#x27; [Gen 2:18].&quot;</ab>
+<ab xml:id="s94" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">And he took up his parable and said:</ab>
+<ab xml:id="s95" xml:lang="he">חָכְמָה לְרֹאשׂ אַנְשֵׂי יְקָר הִיא נֵזֶר הַרְחֵק יְקַר תֵּבֵל וּבָה תֵּעָזֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">Wisdom is a crown on the head of men of worth; put away the honour of the world, and by her be helped.</ab>
+<ab xml:id="s96" xml:lang="he">בָּחַר אֱלֹהִים בָּה וְשָׂח: לֹא טוֹב הֱיוֹת אָדָם לְבַדּוֹ אֶעֱשֶׂה לוֹ עֵזֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">God chose her and said: &quot;It is not good that man should be alone; I will make him a help&quot; [Gen 2:18].</ab>
+<ab xml:id="s97" xml:lang="he">וַיַּעַן הַשְּׂלֹשָׂה עָשָׂר וַיּאמֶר לוֹ: אִם תִּרְצֶה לְהַעֲצִיב כָּל מְקַנְאֶיךָ וּלְהַחֲלִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">The thirteenth answered and said to him: &quot;If you wish to grieve all who envy you and make them sick [Isa 53:10],</ab>
+<ab xml:id="s98" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְהֵסִיר ה&#x27; מִמְּךָ כָּל חֹלִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">make a poem whose end shall be: &#x27;And the Lord will take away from you all sickness&#x27; [Deut 7:15].&quot;</ab>
+<ab xml:id="s99" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">And he took up his parable and said:</ab>
+<ab xml:id="s100" xml:lang="he">לִבִּי לְאֵל שׁוּבָה בְּעֵת יֵצַר לְךָ כִּי בוֹ צֳרִי צִירִי וּמַרְפֵּא חִילִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">My heart, return to God when you are in distress, for in Him is the balm for my pangs and the healing of my anguish.</ab>
+<ab xml:id="s101" xml:lang="he">אִלּוּ בְעֵת צִירָךְ בְּצוּרָּךְ תִּבְטְחָה הֵסִיר ייָ מִמִּךָ כָּל חֹלִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">Had you trusted in your Rock in the time of your pangs, the Lord would have taken away from you all sickness [Deut 7:15].</ab>
+<ab xml:id="s102" xml:lang="he">וַיַּעַן הָאַרְבָּעָה עָשָׂר וַיּאמֶר לוֹ: אִם מַעֲלַת שִׁירְךָ נִשְׂגָּבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">The fourteenth answered and said to him: &quot;If the rank of your poem is exalted,</ab>
+<ab xml:id="s103" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: קָמָה אֲלֻמָּתִי וְגַם נִצָּבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">make a poem whose end shall be: &#x27;My sheaf arose and also stood upright&#x27; [Gen 37:7].&quot;</ab>
+<ab xml:id="s104" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">And he took up his parable and said:</ab>
+<ab xml:id="s105" xml:lang="he">אָמְנָם לְשׂוֹנִי יוֹם קְרָבוֹת נֶחְשְׁבָה חֶרֶב וְאָחוֹר לֹא לְעוֹלָם שָׁבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">Indeed my tongue, on the day of battles, is counted a sword, and it has never turned back.</ab>
+<ab xml:id="s106" xml:lang="he">וּבְעֵת אֲלֻמּוֹת בַּעֲלֵי שִׁיר אִלְּמוּ קָמָה אֲלֻמָּתִי וְגַם נִצָּבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">And when the sheaves of the masters of song fall mute, my sheaf arose and also stood upright [Gen 37:7].</ab>
+<ab xml:id="s107" xml:lang="he">וַיַּעַן הַחֲמִשָּׁה עָשָׂר וַיּאמֶר לוֹ: אִם תִּרְצֶה לְהַכְנִיעַ כָּל עוֹזְרֵי רַהַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">The fifteenth answered and said to him: &quot;If you wish to humble all the helpers of Rahab [Job 9:13],</ab>
+<ab xml:id="s108" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וַיַּעֲשׂוּ לָהֶם אֱלֹהֵי זָהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">make a poem whose end shall be: &#x27;And they made themselves gods of gold&#x27; [Exod 32:31].&quot;</ab>
+<ab xml:id="s109" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">And he took up his parable and said:</ab>
+<ab xml:id="s110" xml:lang="he">הַקֹּפְצִים יָדָם וְהוֹנָם יִמְנְעוּ יוֹם דִּין הֲלֹא יִשָּׂרְפוּ בַלַּהַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">Those who shut their hand [Deut 15:7] and hold back their wealth, on the day of judgment, will they not be burned in the flame?</ab>
+<ab xml:id="s111" xml:lang="he">עָזְבוּ אֱלֹהֵיהֶם וְכַסְפָּם עָבְדוּ וַיַּעֲשׂוּ לָהֶם אֱלֹהֵי זָהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">They forsook their God and served their silver, and made themselves gods of gold [Exod 32:31].</ab>
+<ab xml:id="s112" xml:lang="he">וַיַּעַן הַשִּׁשָׁה עָשָׂר וַיּאמֶר לוֹ: אם תִּרְצֶה לִהְיוֹת רֵיחַ שִׁירְךָ כְּרָאשֵׁי בְשָׂמִים .</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">The sixteenth answered and said to him: &quot;If you wish the scent of your poem to be like the chief spices [Exod 30:23],</ab>
+<ab xml:id="s113" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: חֲבָלִים נָפְלוּ לִי בַנְּעִימִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">make a poem whose end shall be: &#x27;The lines have fallen to me in pleasant places&#x27; [Ps 16:6].&quot;</ab>
+<ab xml:id="s114" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">And he took up his parable and said:</ab>
+<ab xml:id="s115" xml:lang="he">בּעֵת כָל אִישׁ יְהִי חוֹשֵׁק בְּתֵבֵל אֲנִי אֶחְשֹׁק בְּצוּר שׁוֹכֵן מְרוֹמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">When every man is in love with the world, I am in love with the Rock who dwells on high.</ab>
+<ab xml:id="s116" xml:lang="he">וְאֹמַר עֵת יְהִי חֶלְקִי בְדָתוֹ חֲבָלִים נָפְלוּ לִי בַנְּעִימִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">And I say, when my portion is in His law: the lines have fallen to me in pleasant places [Ps 16:6].</ab>
+<ab xml:id="s117" xml:lang="he">וַיַּעַן הַשִּׁבְעָה עָשָׂר וַיּאמֶר לוֹ: אִם תְּבַקֵשׁ לְחַבֵּר נִיב כְּנַפְשִׂי וּלְבָבִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">The seventeenth answered and said to him: &quot;If you seek to compose speech after my soul and my heart [1 Sam 2:35],</ab>
+<ab xml:id="s118" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְאֶקְרַא סְגוֹר לִבָּם וְאֹכְלֵם שָׁם כְּלָבִיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">make a poem whose end shall be: &#x27;And I will rend the enclosure of their heart, and there I will devour them like a lion&#x27; [Hos 13:8].&quot;</ab>
+<ab xml:id="s119" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">And he took up his parable and said:</ab>
+<ab xml:id="s120" xml:lang="he">לְשִׁירִי נוֹזְלֵי שִׁיר נִצְּבוּ נֵד בְּעֵת אֹמַר לְצוּלָתָם חֳרָבִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">Before my poems the streams of song stood up as a heap [Exod 15:8], when I say to their deep: Be dry [Isa 44:27].</ab>
+<ab xml:id="s121" xml:lang="he">וְאִם אֶקְדַּח יְקֹד הַשִּׁיר בְּמִזְרָח יְלַהֵט שׁוֹכְנֵי מַעְרָב לְהָבִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">If I kindle the blaze of song in the east, my flame sets ablaze those who dwell in the west.</ab>
+<ab xml:id="s122" xml:lang="he">וְאַכְנִיעַ מְתֵי שֵׂכֶל וְאֶקְרַע סְגוֹר לִבָּם וְאֹכְלֵם שָׁם כְּלָבִיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">I humble the men of intellect, and I rend the enclosure of their heart, and there I devour them like a lion [Hos 13:8].</ab>
+<ab xml:id="s123" xml:lang="he">וַיַּעַן הַשְּׁמֹנָה עָשָׂר וַיּאמֶר לוֹ: אִם תִּרְצֶה לְנַקּוֹת שִׁירְךָ מִכָּל מוּם וְכַחַשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">The eighteenth answered and said to him: &quot;If you wish to cleanse your poem of every blemish and falsehood,</ab>
+<ab xml:id="s124" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְהַמַּטֶּה אֲשֶׁר נֶהְפַּךְ לְנָחָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">make a poem whose end shall be: &#x27;and the rod that was turned into a serpent&#x27; [Exod 7:15].&quot;</ab>
+<ab xml:id="s125" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">And he took up his parable and said:</ab>
+<ab xml:id="s126" xml:lang="he">נְעִים שִׁירִי בְלִי רֶגֶל יְשוֹטֵט וְיַבִּיעַ בְּלִי לָשׁוֹן וְרַחַשׁ</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">The sweetness of my song roams about without a foot, and pours forth without tongue or murmur;</ab>
+<ab xml:id="s127" xml:lang="he">וְלִי הָעֵט אֲשֶׁר יִטְרֹף כְּאַרְיֵה וְהַמַּטֶּה אֲשֶׁר נֶהְפַּךְ לְנָחָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">and mine is the pen that tears like a lion, and the rod that was turned into a serpent [Exod 7:15].</ab>
+<ab xml:id="s128" xml:lang="he">וַיַּעַן הַתִּשְׁעָה עָשָׂר וַיּאמֶר לוֹ: אִם תָּבִין סוֹד הַשִּׁיר וְרָזָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">The nineteenth answered and said to him: &quot;If you understand the secret of poetry and its mysteries,</ab>
+<ab xml:id="s129" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: נָקַבְתָּ בְּמַטָּיו רֹאשׂ פּרָזָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">make a poem whose end shall be: &#x27;You pierced with his own shafts the head of his warriors&#x27; [Hab 3:14].&quot;</ab>
+<ab xml:id="s130" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">And he took up his parable and said:</ab>
+<ab xml:id="s131" xml:lang="he">נְטֵה הָעֵט כְּמוֹ מַטֶּה עֲלֵי יַם תְּעוּדָה, עַד תְּגַל סוֹדוֹ וְרָזָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">Stretch out the pen like a rod over the sea [Exod 14:16] of testimony, until it lays bare its secret and its mysteries.</ab>
+<ab xml:id="s132" xml:lang="he">וְהַךְ בּוֹ רֹאשׂ מְקַנֵּא עַד כְּלוֹתוֹ וְנָקַבְתָּ בְמַטָּיו רֹאשׁ פְּרָזָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">And strike with it the head of the envier until he is finished, and you have pierced with his own shafts the head of his warriors [Hab 3:14].</ab>
+<ab xml:id="s133" xml:lang="he">וַיַּעַן הָעֶשְׂרִים וַיּאמֶר לוֹ: אִם תִּרְצֶה לְהַרְאוֹת בּשִׁירֶיךָ יְפִי מִלֵּיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">The twentieth answered and said to him: &quot;If you wish to show in your poems the beauty of their words,</ab>
+<ab xml:id="s134" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: כִּי בַדָּבָר אֲשֶׁר זָדוּ עלֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">make a poem whose end shall be: &#x27;for in the very thing in which they dealt proudly against them&#x27; [Exod 18:11].&quot;</ab>
+<ab xml:id="s135" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">And he took up his parable and said:</ab>
+<ab xml:id="s136" xml:lang="he">לְבָבִי פָצְעוּ עֵינֵי צְבִי חֵן בְּקַשְׁתָּם כִּי כְלֵי חָמָס כְּלֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">The eyes of a graceful gazelle wounded my heart with their bow, for weapons of violence are their weapons [Gen 49:5].</ab>
+<ab xml:id="s137" xml:lang="he">וְעַל כֵּן פָּצְעוּ עֵינֵי לְחָיָיו וּבַדָּבָר אֲשֶׁר זָדוּ עֲלֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">And therefore my eyes wounded his cheeks, in the very thing in which they dealt proudly against them [Exod 18:11].</ab>
+<ab xml:id="s138" xml:lang="he">וַיַּעַן הָאֶחָד וְעֶשְׂרִים וַיּאמֶר לוֹ: תִּרְצֶה לְהָפִיץ מֵי שִׂכְלְךָ כַּנָּהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">The twenty-first answered and said to him: &quot;If you wish to spread the waters of your intellect like the river,</ab>
+<ab xml:id="s139" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: הִשָּׂמְרוּ לָכֶם עֲלוֹת בָּהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">make a poem whose end shall be: &#x27;Take heed to yourselves not to go up into the mountain&#x27; [Exod 19:12].&quot;</ab>
+<ab xml:id="s140" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">And he took up his parable and said:</ab>
+<ab xml:id="s141" xml:lang="he">הַגַּאֲוָה כָּהָר וְעוֹלֶה בָּהּ יִפֹּל וּפִתְאֹם אַרְצָה יִגְהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">Pride is like a mountain, and he who climbs it will fall, and suddenly crouch to the ground [1 Kgs 18:42].</ab>
+<ab xml:id="s142" xml:lang="he">לָכֵן מְתֵי שֵׂכֶל וְאַנְשֵׁי לֵב הִשָּׁמְרוּ לָכֶם עֲלֹות בָּהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">Therefore, men of intellect and men of heart, take heed to yourselves not to go up into the mountain [Exod 19:12].</ab>
+<ab xml:id="s143" xml:lang="he">וַיַּעַן הַשְּׁנַיִם וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תִּרְצֶה לִהְיוֹת שִׁירְךָ עָרֵב לְכָל אָזְנַיִם .</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">The twenty-second answered and said to him: &quot;If you wish your poem to be sweet to all ears,</ab>
+<ab xml:id="s144" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: עֵינָיו כְּיוֹנִים עַל אֲפִיקֵי מָיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">make a poem whose end shall be: &#x27;His eyes are like doves beside the channels of water&#x27; [Song 5:12].&quot;</ab>
+<ab xml:id="s145" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">And he took up his parable and said:</ab>
+<ab xml:id="s146" xml:lang="he">עֹפֶר יְפֵה מַרְאֶה יְפֵה עֵינַיִם יִקְרַע לְבַב הַחֹשְׁקִים לִשְׁנַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">A fawn fair of look, fair of eyes [1 Sam 16:12], tears the heart of the lovers in two.</ab>
+<ab xml:id="s147" xml:lang="he">לֶחְיוֹ אֲפִיקֵי נַחֲלֵי עֵדֶן, אֲבָל עֵינָיו כְּיוֹנִים עַל אֲפִיקֵי מָיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">His cheek is channels of the streams of Eden, but his eyes are like doves beside the channels of water [Song 5:12].</ab>
+<ab xml:id="s148" xml:lang="he">וַיַּעַן הַשְּׁלשָׁה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם עַל מְלֶאכֶת הַשִּׁיר יָכוֹל תּוּכַל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">The twenty-third answered and said to him: &quot;If you are well able [Num 13:30] for the craft of poetry,</ab>
+<ab xml:id="s149" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וְהֵבֵאתָ לְאָבִיךָ וְאָכָל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">make a poem whose end shall be: &#x27;and bring it to your father, that he may eat&#x27; [Gen 27:10].&quot;</ab>
+<ab xml:id="s150" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">And he took up his parable and said:</ab>
+<ab xml:id="s151" xml:lang="he">בְּכָל-לִבְּךָ יְרָא הוֹרָךְ וּמוֹרָךְ וְאָז תֶּחְכַּם בְּמַעְשֶׂיךָ וְתִשְׂכָּל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">With all your heart fear the one who begot you and the one who taught you, and then you will be wise in your deeds and understand.</ab>
+<ab xml:id="s152" xml:lang="he">וְלַקֶּט-נָא בְּגַן שִׂכְלָךְ פְּרִי בִין וְהֵבֵאתָ לְאָבִיךָ וְאָכָל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">And gather now in the garden of your intellect the fruit of understanding, and bring it to your father, that he may eat [Gen 27:10].</ab>
+<ab xml:id="s153" xml:lang="he">וַיַּעַן הָאַרְבָּעָה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תֶּאֱהַב לְהַחֲרִיד בְּשִׂירֶיךָ לֵב שׂוֹמְעֵיהֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">The twenty-fourth answered and said to him: &quot;If you love to make the heart of those who hear your poems tremble,</ab>
+<ab xml:id="s154" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: וּבָאֵשׁ יִשְׂרְפוּ אוֹתוֹ וְאֶתְהֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">make a poem whose end shall be: &#x27;With fire they shall burn both him and them&#x27; [Lev 20:14].&quot;</ab>
+<ab xml:id="s155" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">And he took up his parable and said:</ab>
+<ab xml:id="s156" xml:lang="he">אֱנוֹשׁ נִלְכַּד בְּרֶשֶׁת תַּאֲוֹתָיו לְמַעַן כִּי כְלֵי חָמָס כְּלֵיהֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">A man caught in the net of his lusts, for weapons of violence are their weapons [Gen 49:5]:</ab>
+<ab xml:id="s157" xml:lang="he">וּבַסוֹף תֶּאֱבַל נַפְשׁוֹ וְרוּחוֹ וּבָאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">in the end his soul and his spirit will mourn, and with fire they shall burn both him and them [Lev 20:14].</ab>
+<ab xml:id="s158" xml:lang="he">וַיַּעַן הַחֲמִשָּׁה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תְּסַקֵּל לִמְלֶאכֶת הַשִּׁיר נְתִיבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">The twenty-fifth answered and said to him: &quot;If you will clear a path [Isa 62:10] for the craft of poetry,</ab>
+<ab xml:id="s159" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: מִכָּל אֲשֶׁר יַעֲשֶׂה לְאַשְׁמָה בָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">make a poem whose end shall be: &#x27;of all that he does to incur guilt by it&#x27; [Lev 5:26].&quot;</ab>
+<ab xml:id="s160" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">And he took up his parable and said:</ab>
+<ab xml:id="s161" xml:lang="he">כָּל-אִישׁ אֲשֶׁר יַעְזֹב רְצוֹן צוּרוֹ נַפְשׁוֹ תְּהִי דָוָה עֲלֵי חוֹבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">Every man who forsakes the will of his Rock, his soul will be sick for his guilt,</ab>
+<ab xml:id="s162" xml:lang="he">וּגְמוּל יְהִי מוֹצֵא עֲלֵי אַחַת מִכֹּל אֲשֶׁר יַעֲשֶׂה לְאַשְׁמָה בָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">and he shall find recompense for any one of all that he does to incur guilt by it [Lev 5:26].</ab>
+<ab xml:id="s163" xml:lang="he">וַיַּעַן הַשִּׁשָׁה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תִּתְאַו לְהָעִיר לְשִׁירֶיךָ זְמָמָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">The twenty-sixth answered and said to him: &quot;If you long to rouse my thoughts with your poems,</ab>
+<ab xml:id="s164" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: אַל תַּעֲלֵנִי בַחֲצִי יָמָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">make a poem whose end shall be: &#x27;Do not take me away in the midst of my days&#x27; [Ps 102:25].&quot;</ab>
+<ab xml:id="s165" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">And he took up his parable and said:</ab>
+<ab xml:id="s166" xml:lang="he">רוּחַ אֲנָחוֹת נָשְׁבָה בִי עַד הִתְקַדְּרוּ בַעְנַן בְּכִי שָׁמָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">A wind of sighs blew in me, until my skies grew black [1 Kgs 18:45] with the cloud of weeping.</ab>
+<ab xml:id="s167" xml:lang="he">צוּרִי רְפָא צִירִי וְעַל חֶטְאִי אַל תַּעֲלֵנִי בַחֲצִי יָמָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">My Rock, heal my pain, and for my sins do not take me away in the midst of my days [Ps 102:25].</ab>
+<ab xml:id="s168" xml:lang="he">וַיַּעַן הַשִּׁבְעָה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תַּחְפֹּץ לְהַלְאוֹת בְּשִׁירֶיךָ כָל מִי יְנַסֵּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">The twenty-seventh answered and said to him: &quot;If you desire with your poems to weary all who would try them,</ab>
+<ab xml:id="s169" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: יִשְׁלַח דְּבָרוֹ וְיַמְסֵם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">make a poem whose end shall be: &#x27;He sends out His word and melts them&#x27; [Ps 147:18].&quot;</ab>
+<ab xml:id="s170" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">And he took up his parable and said:</ab>
+<ab xml:id="s171" xml:lang="he">עַל רֹב פְּשָׂעַי דְּמָעַי גָּבְרוּ וְאֵידִי יְכַסֵּם</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">For my many sins my tears grew strong, and my ruin covers them;</ab>
+<ab xml:id="s172" xml:lang="he">קָפְאוּ אֲבָל אֵשׁ לְבָבִי יִשְׁלַח דְּבָרוֹ וְיַמְסֵם</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">they froze, but the fire of my heart sends out its word and melts them [Ps 147:18].</ab>
+<ab xml:id="s173" xml:lang="he">וַיַּעַן הַשְּׁמוֹנָה וְעֶשְׂרִים וַיֹּאמֶר לוֹ: אִם תִּרְצֶה לִהְיוֹת סוֹד שִׂכְלְךָ מְפֹרָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">The twenty-eighth answered and said to him: &quot;If you wish the secret of your intellect to be made plain,</ab>
+<ab xml:id="s174" xml:lang="he">עֲשֵׂה שִׁיר יְהִי סוֹפוֹ: יָבוֹא אֱלֹהֵינוּ וְאַל יֶחֱרַשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">make a poem whose end shall be: &#x27;Our God shall come and shall not keep silent&#x27; [Ps 50:3].&quot;</ab>
+<ab xml:id="s175" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">And he took up his parable and said:</ab>
+<ab xml:id="s176" xml:lang="he">הָאֵל אֲשֶׁר אֶל שׁוֹאֲלוֹ נִדְרָשׁ עַמָּךְ דְּלֵה מִיָּם עֳנִי נִגְרָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">God, who is found by those who ask for Him [Isa 65:1], draw up Your people, tossed in a sea of affliction [Isa 57:20].</ab>
+<ab xml:id="s177" xml:lang="he">לַעְשׂוֹת בְּאוֹיְבִים מִשְׁפְּטֵי נָקָם יָבוֹא אֱלֹהֵינוּ וְעַל יֶחְרָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">To execute judgments of vengeance on the enemies, our God shall come and shall not keep silent [Ps 50:3].</ab>
+<ab xml:id="s178" xml:lang="he">וַיַּעַן הַתִּשְׁעָה וְעֶשְׂרִים וַיּאמֶר לוֹ: אִם תִּתְאַו לִהְיוֹת מַעֲלָתְךָ נְסוּכָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">The twenty-ninth answered and said to him: &quot;If you long for your rank to be established [Prov 8:23],</ab>
+<ab xml:id="s179" xml:lang="he">עֲשֵׂה שִׁיר יְהִי בְּסוֹפוֹ: וְהָיְתָה לַה&#x27; הַמְּלוּכָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">make a poem whose end shall be: &#x27;And the kingdom shall be the Lord&#x27;s&#x27; [Obad 1:21].&quot;</ab>
+<ab xml:id="s180" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">And he took up his parable and said:</ab>
+<ab xml:id="s181" xml:lang="he">חֲמֹל שַׁדַּי עֲלֵי עֵדָה נְבוּכָה גְּבֶרֶת אַךְ לְכָל-רֶגֶל דְרוּכָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">Have pity, Shaddai, on a bewildered congregation [Exod 14:3], a mistress [Isa 47:7], yet trodden down by every foot.</ab>
+<ab xml:id="s182" xml:lang="he">גְּאַל מַלְכוּתְךָ מִיַּד עֲבָדִים וְהָיְתָה לַאדנָי הַמְּלוּכָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">Redeem Your kingdom from the hand of slaves [Lam 5:8], and the kingdom shall be the Lord&#x27;s [Obad 1:21].</ab>
+<ab xml:id="s183" xml:lang="he">וַיַּעַן הַשְּׁלוֹשִׁים וַיֹּאמֶר לוֹ: אִם תִּרְצֶה לִהְיוֹת שִׁירְךָ נֶחְמָד לְכָל לֵב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">The thirtieth answered and said to him: &quot;If you wish your poem to be lovely to every heart,</ab>
+<ab xml:id="s184" xml:lang="he">עֲשֵׂה שִׁיר וּבְסוֹפוֹ: מְשׁוֹךְ חַסְדְּךָ לְיוֹדְעֶיךָ וְצִדְקָתְךָ לְיִשְׁרֵי לֵב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">make a poem, and at its end: &#x27;Continue Your lovingkindness to those who know You, and Your righteousness to the upright in heart&#x27; [Ps 36:11].&quot;</ab>
+<ab xml:id="s185" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">And he took up his parable and said:</ab>
+<ab xml:id="s186" xml:lang="he">רְאֵה שַׁדַּי הֲכִי שַׁחְתִּי וְנִשְׁכַּחְתִּי כְּמֵת מִלֵּב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">See, Shaddai, how I am bowed down [Ps 38:7], and forgotten like the dead, out of mind [Ps 31:13].</ab>
+<ab xml:id="s187" xml:lang="he">מְשֹׁךְ חַסְדָּךְ לְיוֹדְעֶיךָ וְצִדְקָתָךְ לְיִשְרֵי לֵב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">Continue Your lovingkindness to those who know You, and Your righteousness to the upright in heart [Ps 36:11].</ab>
+<ab xml:id="s188" xml:lang="he">אָמַר הַמַּגִּיד: וְכַאֲשֶׁר שָׁמְעָה מְלִיצָתוֹ אָזְנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">Said the teller: When my ear heard his eloquence,</ab>
+<ab xml:id="s189" xml:lang="he">נִבְהַל לְבָבִי וְרַעְיוֹנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">my heart and my thoughts were confounded,</ab>
+<ab xml:id="s190" xml:lang="he">וְשַׂמְתִּי עָלָיו עֵינִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">and I set my eyes upon him [Gen 44:21],</ab>
+<ab xml:id="s191" xml:lang="he">וְהִנֵה הוּא חֶבֶר הַקֵּינִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">and behold, it was Ḥever the Kenite,</ab>
+<ab xml:id="s192" xml:lang="he">אֲבִי כָּל יוֹשֵׁב אָהֳלֵי תוּשִׁיּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">father of all who dwell in the tents [Gen 4:20] of wisdom,</ab>
+<ab xml:id="s193" xml:lang="he">וּמַפְלִיא פְלִילִיּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">and worker of wonders of judgment.</ab>
+<ab xml:id="s194" xml:lang="he">וּבִרְאוֹתִי זִיו פָּנָיו נִגְלוּ פָּנָי .</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">When I saw the radiance of his face, my own face was unveiled,</ab>
+<ab xml:id="s195" xml:lang="he">וְנָגֹלּוּ שְׁמֵי יְגוֹנָי .</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">and the heavens of my grief were rolled up [Isa 34:4].</ab>
+<ab xml:id="s196" xml:lang="he">וְשָׂמַח לְבָבִי עִמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">My heart rejoiced in him,</ab>
+<ab xml:id="s197" xml:lang="he">וְסָר יְגוֹנוֹ וְזַעְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">and its grief and its anger went away,</ab>
+<ab xml:id="s198" xml:lang="he">עֵקֶב הָיְתָה רוּחַ אַחֶרֶת עִמּוֹ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">because another spirit was with him [Num 14:24].</ab>
+<ab xml:id="s199" xml:lang="he">וְעָמַדְנוּ בְחֶבְרָה נְעִימָה שְׁנֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">And the two of us stayed in pleasant company,</ab>
+<ab xml:id="s200" xml:lang="he">עַד עָבְרָה רוּחַ קִנְאָה עַל זְמַנֵּנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">until a spirit of jealousy passed over our time [Num 5:14],</ab>
+<ab xml:id="s201" xml:lang="he">וְהִפְרִיד בֵּינֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">and parted us.</ab>
+</div>
+</body></text>
+</TEI>

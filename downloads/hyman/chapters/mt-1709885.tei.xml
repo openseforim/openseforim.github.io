@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah Zuti (or Rava – R&#x27; Abba Zuti)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709885.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709885.html"><head>Rabbah Zuti (or Rava – R&#x27; Abba Zuti)</head>
+<ab xml:id="s1" xml:lang="he">הוא היה חבירו דרב אשי ולקח עמו חלק גדול בסידור הש&quot;ס כמנחות לא: שאמר לרב אשי הכי אמר ר&#x27; ירמיה מדיפתי משמיה דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the colleague of Rav Ashi and took a large part with him in the redaction of the Talmud, as in Menaḥot 31b, where he said to Rav Ashi, &quot;Thus said R&#x27; Yirmeyah of Difti in the name of Rava.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ושם נב. אמר לרב אשי ת&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there [Menaḥot] 52a, he said to Rav Ashi, &quot;Come and hear.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וביצה לב:, ב&quot;ב קכ. אמר לרב אשי אלא מעתה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Beitzah 32b and Bava Batra 120a, he said to Rav Ashi, &quot;If so, then etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובכורות לו. אמר לרבינא אנן משמיה דר&#x27; אילעא מתנינן לה, ושם איתא רבא זוטי, וגרסת היוחסין שאמר לר&quot;נ וצ&quot;ל שהוא ר&quot;נ בר ר&quot;ה האחרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Bekhorot 36a, he said to Ravina, &quot;We teach it in the name of R&#x27; Il&#x27;a&quot;; and there it reads Rava Zuti. And the reading of the Yuḥasin is that he said it to Rav Naḥman, and one must say that this is the later Rav Naḥman bar Rav Huna.</ab>
+<ab xml:id="s5" xml:lang="he">ונזכר ב&quot;ק קח:, זבחים כד. רבה זוטי בעי לה הכי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he is mentioned in Bava Kamma 108b and Zevaḥim 24a: &quot;Rabbah Zuti asked it thus.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ובמנחות טו: איתא ר&#x27; אבא זוטי, אך בדפוסים הישנים ובשיטה מקובצת איתא רבה זוטי, ואבא הוא רבה או רבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Menaḥot 15b it reads R&#x27; Abba Zuti, but in the old printings and in the Shitah Mekubetzet it reads Rabbah Zuti, and Abba is Rabbah or Rava.</ab>
+</div>
+</body></text>
+</TEI>

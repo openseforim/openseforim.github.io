@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 58</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p058.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p058.html"><head>Page 58</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܵܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">68 ܫ̈ܢܲܝܵܐ ܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">68. [reigned] seven years.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܲܡ̣ܠܸܟ݂ ܒܦܵܪܹܣ ܘܲܪܗܵܪܵܢ ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in that same year, Bahram reigned in Persia for three years.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܘܲܪܗܵܪܵܢ ܒܪܹܗ ܫ̈ܢܲܝܵܐ ܫܒܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And after him, Bahram his son, seventeen years.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܤܘܿܛܪܵܢܝܼܠܘܿܤ ܤܵܛܘܼܪܢܝܼܢܘܿܣ؟) ܗܹܘܦܲܪܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And Sotranilus (Saturninus?) the prefect,</ab>
+<ab xml:id="s6" xml:lang="syr">ܟܲܕ݂ ܒܥܵܐ ܕܢܸܡܪܲܕ݂ ܘܿܙܲܡܠܸܟ݂ ܥܲܠ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">when he sought to rebel and make himself king over the Romans,</ab>
+<ab xml:id="s7" xml:lang="syr">ܫܲܪܝܼ ܕܢܸܒ݂ܢܸܐ ܠܐܲܢܛܝܘܿܟ݂ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">began to build Antioch,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܛܸܠ ܒܐܲܦܵܡܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he was killed in Apamea.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܵܦ ܦܪܘܿܒ݁ܘܿܣ ܩܹܤܲܪ ܫܢܲܝܵܐ ܐܸܬ݂ܩܛܸܠ ܒܤܸܪܡܝܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And Probus Caesar was also killed in Sirmium, [having reigned] years {OCR?}</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܵܬܲܪ ܦܪܘܿܒ݁ܘܿ ܬܲܪܬܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">after Probus, two.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܟܲܕ݂ ܩܵܪܘܿܣ ܡܝܼܬ݂ ܒܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ ܕܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And when Carus died in Mesopotamia of Syria,</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܵܦ ܒܪܹܗ ܢܘܼܡܲܝܪܝܵܢܘܿܣ ܐܸܬ݂ܩ̣ܛܸܠ ܒܐܲܬ݂ܪܵܐ ܕܐܲܦܪܝܼܩܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">his son Numerian was also killed in the region of Africa.</ab>
+<ab xml:id="s13" xml:lang="syr">ܩܵܪܝܼܢܘܿܣ ܕܹܝܢ ܒܪܹܗ ܐ̄ܚܪܹܢܵܐ ܬܘܼܒ݂ ܒܲܩܪܵܒ݂ܵܐ ܕܥܲܡ ܓܲܪ̈ܡܵܢܵܝܹܐ ܐܸܬ݂ܩܲܛܸܠ ܓܸܕ݂ܫܵܢܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Carinus, however, his other son, was likewise killed by chance in the war against the Germans.</ab>
+<ab xml:id="s14" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܚܸ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">twenty {OCR?} years.</ab>
+<ab xml:id="s15" xml:lang="syr">ܲܕ݂ ܬܠܵܬ݂ܐ ܐ̄ܚܪ̈ܵܢܹܐ ܬܘܼܒ݂ ܐܲܡ̣ܠܸܟ݂ܘ ܥܲܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And {OCR?} three others also reigned with him:</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܲܟܤܝܼܡܝܵܢܘܿܣ ܕܝܲܗ̣̄ܒ݂ ܠܹܗ ܠܲܕ݂ܝܘܿܩܠܲܝܛܝܵܢܵܐ ܒܲܪܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Maximian, who gave his daughter to Diocletian,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܸܬ݂ܪܲܢ̣ܝܼ ܗܲܝܪܩܘܼܠܝܼܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and was called Herculius;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܬ݂ܪܲܝܗܘܿܢ ܒܡܲܕ݂ܢ̱ܚܵܐ ܓܵܘܵܢܵܐܝܼܬ݂ ܡܕܲܒ݁ܪܝܼܢ ܗ̄ܘ̣ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and both of them jointly administered in the East.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܡܲܟܤܲܢܛܝܼܘܿܣ ܒܪܹܗ ܕܡܲܟܤܝܼܡܝܵܢܘܿܣ ܕܲܡܕܲܒܲܪ ܗ̄ܘ̣ܵܐ ܒܪܗܘܿܡܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And Maxentius, the son of Maximian, who governed in Rome.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܩܘܼܤܛܲܢܛܝܼܢܘܿܣ (ܩܘܼܤܛܲܢܛܝܼܘܿܣ؟ ܒܓܲܠܠܝܼܵܐ ܘܒܲܒܲܪܘܼܛܘܿܢܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And Constantius (Constantius?) in Gaul and in Britain.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܡ̣ܢ ܫܲܢ̄ܬܵܐ ܩܲܕ݂ܡܵܝܬܵܐ ܕܲܕܝܘܿܩܠܲܝܛܝܵܢܘܿܣ ܕܗܹܝ ܫܢܲܬ݂ ܚܲܡܸܫܡܵܐܐ ܘܬܸܫܥܝܼܢ ܘܚܲܡܸܫ ܕܝܵܘ̈ܢܵܝܹܐ (284 ܠܡܵܪܲܢ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And from the first year of Diocletian, which is the year five hundred and ninety-five of the Greeks (284 of our Lord?);</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܫܢܲܬ݂ ܚܲܡܫܵܐ ܐܲܠܦܹ̈ܐ ܘܲܫܒܲܥܡܵܐܐ ܘܫܲܒ݂ܥܝܼܢ ܘܚܲܡܸܫ ܡ̣ܢ ܐܵܕܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and the year five thousand seven hundred and seventy-five from Adam;</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܡܫܲܪܸܐ ܡܸܢܝܵܢܵܐ ܕܐܝܼܓ݂ܘܼܦܛܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and from here begins the era of the Egyptians.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܿܒܹܗ ܒܙܲܒ݂ܢܵܐ ܡܸܪܕܲܬ̤݀ ܐܝܼܓ݂ܘܼܦܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And at that time Egypt rebelled,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܪ̈ܗܘܿܡܵܝܹܐ ܘܫܲܥ̣ܒ݁ܕ݂ܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and the Romans went and subjugated it,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܩܲܛܸܓܼܘ ܠܤܲܓ݁ܝܹ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and they slaughtered {OCR?} many.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܚܕܲܥܸܤܪܹ̈ܐ ܕܲܕ݂ܝܘܿܩܠܲܝܛܝܵܢܘܿܣ ܐܲܡ̣ܠܸܟ݂ ܒܦܵܪܹܣ ܢܲܪܤܲܝ ܫ̈ܢܲܝܵܐ ܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And in the eleventh year of Diocletian, Narseh reigned in Persia for seven years.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܒܪܹܗ ܗܘܿܪܡܹܝܙܕ ܫ̈ܢܲܝܵܐ ܚܲܡܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And after him, his son Hormizd, five years.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܫܲܥܸܤܪܹ̈ܐ ܕܲܕ݂ܝܘܿܩܠܲܝܛܝܵܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And in the nineteenth year of Diocletian,</ab>
+<ab xml:id="s30" xml:lang="syr">ܟܲܕ݂ ܩܲܪܝܼܒ݂ ܥܹܐܕܵܐ ܪܲܒܵܐ ܕܦܸܨܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">as the great feast of Pascha drew near,</ab>
+<ab xml:id="s31" xml:lang="syr">ܦ݂ܩܲܕ݂ ܕܢܸܤܬܲܬ݂ܪ̈ܵܢ ܥ̈ܲܕܵܬ݂ܵܐ ܕܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܥܕܲܡܵܐ ܠܫܲܬ݂ܐܤܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">he commanded that the churches of the Christians be demolished to the foundations,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܟ݂ܬܵܒܹ̈ܐ ܢܹܐܩܕ݂ܘܼܢ ܒܢܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and that the books be burned with fire,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܟ݂ܠ ܕܠܵܐ ܢܕܲܒܲܚ ܢܡܘܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and that whoever would not sacrifice should die.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܤܲܓ݁ܝܹ̈ܐܹܐ ܤܵܗ̈ܕܹܐ ܓܒ݂ܝ̈ܵܐ ܘܚܲܝ̈ܠܬ݂ܵܢܹܐ ܐܸܫܬܲܡ̣ܠܝܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And many chosen and valiant martyrs were perfected:</ab>
+<ab xml:id="s35" xml:lang="syr">ܩܲܪܓ݁ܝܼܣ ܘܒ݂ܵܟ݁ܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">George and Bacchus;</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܦ݂ܤܲܩ ܠܸܫܵܢܹܗ ܕܪܘܿܡܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and he cut off the tongue of Romanus.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܬܹܗ ܐܸܬ݁ܬ݁ܕܲܝܼܢ ܢܝܼܩܵܠܹܐܘܿܣ ܤܵܗܕܵܐ ܘܥܲܙܵܙܐܹܝܠ ܫܡܝܼܫܵܛܵܐ (ܫܡܝܼܫܵܛܵܝܵܐ؟ ܤܵܗܕܵܐ ܢܲܨܝܼܚܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And in his days Nicolaus the martyr was judged, and Azazael of Samosata {OCR?}, the illustrious martyr.</ab>
+<ab xml:id="s38" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܕܝܘܿܩܠܲܝܛܝܵܢܘܿܣ ܟܲܕ݂ ܒܠܲܥ̣ ܡ̣ܢ ܡܵܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">Now that Diocletian, when he was stricken by the Lord,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܸܬ݂ܡ̣ܤܝܼ ܚܲܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and his palate {OCR?} was wasted away,</ab>
+<ab xml:id="s40" xml:lang="syr">ܐܲܪܓܸܫ̣ ܕܲܡܚܘܿܬ݂ܵܐ ܗ̣̄ܝ ܕܡ̣ܢ ܐܲܠܵܗܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">perceived that it was a plague from God;</ab>
+<ab xml:id="s41" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܟܬܲܒ݂ ܠܟ݂ܠ ܕܘܿܟ݁̃:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">therefore he wrote to every place</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܢܸܬ݁ܕܲܒܪܘܼܢ ܟܪܸ̈ܤܛܝܵܢܹܐ ܒܲܥܝܵܕܲܝ̈ܗܘܿܢ ܓܲܠܝܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">that the Christians should openly conduct themselves according to their customs,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܢܸܒ݂ܢܘܿܢ ܥܹܕܵܬ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and should rebuild their churches.</ab>
+</div>
+</body></text>
+</TEI>

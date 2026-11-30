@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav bar Shaba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709731.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709731.html"><head>Rav bar Shaba</head>
+<ab xml:id="s1" xml:lang="he">זכה עוד לראות את רב נחמן כחולין קיא. רב בר שבא איקלע לבי ר&quot;נ אייתו ליה כבדא שליקא לא אכל אמרו ליה לר&quot;נ בר בי רב דלגיו (תלמיד שנתארח אצלך) לא אכיל א&quot;ל ר&quot;נ גאמו לשבא, ומזה אנו רואין שבימי ר&quot;נ היה מן התלמידים, ובימי ר&quot;כ (רבו דרב אשי) ור&quot;פ היה כבר מגדולי הדור כברכות יט: שתרגמא רב בר שבא קמיה דר&quot;כ אחיכו עליה, אר&quot;כ גברא רבה אמר מלתא לא תחיכו עליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was still privileged to see Rav Naḥman, as in Ḥullin 111a: &quot;Rav bar Shaba happened to come to the house of Rav Naḥman. They brought him boiled liver, [and] he did not eat. They said to Rav Naḥman: &#x27;The young scholar inside&#x27; (a student who is lodging with you) &#x27;is not eating.&#x27; Rav Naḥman said to them: &#x27;Force-feed Shaba!&#x27;&quot; And from this we see that in the days of Rav Naḥman he was among the students, and in the days of Rav Kahana (the teacher of Rav Ashi) and Rav Papa he was already among the great men of the generation, as in Berakhot 19b, where &quot;Rav bar Shaba interpreted it before Rav Kahana, [and] they laughed at him. Rav Kahana said: &#x27;A great man has said a matter; do not laugh at him.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ומו&quot;ק כו. א&quot;ל לר&quot;כ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And [in] Moed Katan 26a he spoke to Rav Kahana.</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;מ סו: רב בר שבא הוה מסיק בי ר&quot;כ זוזי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And [in] Bava Metzia 66b: &quot;Rav bar Shaba was claiming zuzim from the household of Rav Kahana, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובשבועות ל: רב בר שבא הוה ליה דינא קמיה דר&quot;פ אותביה ואותיב נמי לבע&quot;ד, (ושם איתא בר שרביא אבל בדק&quot;ס איתא בר שבא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Shevuot 30b: &quot;Rav bar Shaba had a lawsuit before Rav Papa. He seated him and also seated his litigant&quot; (and there the text reads &quot;bar Sheravya&quot;, but in Dikdukei Soferim the text reads &quot;bar Shaba&quot;).</ab>
+<ab xml:id="s5" xml:lang="he">ובעירובין לג: אותיב לר&quot;פ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Eruvin 33b he raised an objection to Rav Papa.</ab>
+<ab xml:id="s6" xml:lang="he">אבל מה שמצינו ברכות יד. רב בר שבא איקלע לגביה דרבינא שם צ&quot;ל רבא בר שבא והוא אמורא מאוחר כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">However, that which we find [in] Berakhot 14a: &quot;Rav bar Shaba happened to come to Ravina,&quot; there one must read Rava bar Shaba, and he is a later Amora, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

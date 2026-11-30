@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Tovi bar Rav Matanah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334376.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334376.html"><head>Rav Tovi bar Rav Matanah</head>
+<ab xml:id="s1" xml:lang="he">היה לו אח בשם רב אחדבוי, וגם אחות, כאשר יסופר ב&quot;ב קנא. שאחותו כתבה לנכסה בצפרא לרב טובי, אתא אחיו רב אחדבוי אליה וקא בכי וא&quot;ל השתא יאמרו שאחי צורבא מרבנן ולא אני, כתבה לנכסה לרב אחדבוי בערב, ופסק ר&quot;נ שהאחרון קנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He had a brother named Rav Aḥadvoi, and also a sister, as is recounted in Bava Batra 151a: that his sister wrote over her property in the morning to Rav Tovi; his brother Rav Aḥadvoi came to her and wept and said to her, &quot;Now they will say that my brother is a rabbinic scholar and I am not.&quot; She wrote over her property to Rav Aḥadvoi in the evening, and Rav Naḥman ruled that the latter acquired it.</ab>
+<ab xml:id="s2" xml:lang="he">ובימי רב יוסף היה כבר גדול הדור כב&quot;ב כג. שאמר רב יוסף לאביי הכי אמר רב טובי בר מתנה. ובב&quot;ק לו: ההוא גברא דתקע לחבריה שלחיה רב טוביה (ובדק&quot;ס רב טובי) בר מתנה לקמיה דרב יוסף סלע צורי תנן או סלע מדינה תנן א&quot;ל תניתוהו - א&quot;ל תנא כי דוכלא ליתני וליזיל? ובחולין לט: שלח רב טובי בר מתנה לקמיה דרב יוסף כה&quot;ג מאי שלח ליה הכי אמר ר&quot;י אמר שמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in the days of Rav Yosef he was already a great man of the generation, as in Bava Batra 23a, where Rav Yosef said to Abaye, &quot;Thus said Rav Tovi bar Matanah.&quot; And in Bava Kamma 36b: &quot;A certain man struck his fellow; Rav Toviyah (and in Dikdukei Soferim: Rav Tovi) bar Matanah sent him before Rav Yosef [inquiring]: Did we learn a Tyrian sela or did we learn a provincial sela? He said to him: You have learned it — he said to him: Should the Tanna recite and go on like a peddler&#x27;s basket?&quot; And in Ḥullin 39b: &quot;Rav Tovi bar Matanah sent [an inquiry] before Rav Yosef: In such a case, what is the law? He sent to him: Thus said Rav Yehudah in the name of Shmuel.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ומזה משמע שהיה דיין בעירו סמוך לפומבדיתא מקום רב יוסף. וכן מוכח במו&quot;ק טז. שההוא טבחי דאיתפקד ברב טובי בר מתנה אימנו עליה אביי ורבא ושמתוהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And from this it is implied that he was a judge in his town near Pumbedita, the place of Rav Yosef. And so it is proven in Moed Katan 16a, that a certain butcher behaved insolently toward Rav Tovi bar Matanah; Abaye and Rava formed a quorum against him and excommunicated him.</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר ר&quot;ה יט. לענין אי בטלה מגילת תענית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned in Rosh Hashanah 19a regarding whether Megillat Taanit was nullified.</ab>
+<ab xml:id="s5" xml:lang="he">ומקום קבורתו מצינו ג&quot;כ שהיה במקום אביי בפומבדיתא, כאשר יסופר ב&quot;ב נח. ההוא אמנושי דהוה חטיט שכבי כי מטא למערתא דרב טובי ב&quot;מ תפשיה בדוקניה אתא אביי א&quot;ל במטותא מינך שבקיה, לשנה אחריתא הדר תפשיה אתא אביי ובקשו ולא שבקיה עד שהוצרכו לחתוך הזקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And the place of his burial we also find was in the place of Abaye in Pumbedita, as is recounted in Bava Batra 58a: &quot;There was a certain grave-marker [inspector] who used to dig up the dead. When he reached the cave of Rav Tovi bar Matanah, [Rav Tovi] seized him by his beard. Abaye came and said to him: I beg of you, let him go. The next year he returned, and [Rav Tovi] seized him. Abaye came and begged him, and he did not let him go until they had to cut off the beard.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 318</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p318.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p318.html"><head>Page 318</head>
+<ab xml:id="s1" xml:lang="syr">ܥܲܟ݂ܬܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus:</ab>
+<ab xml:id="s2" xml:lang="syr">ܕܲܢܚܲܠܸܨ ܝܲܡܝܼܢܹܗ؟ ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܐܸܙܲܠ̣ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܠܐܲܬ݂ܪܵܐ ܕܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">to deliver his right hand? And in this year, Nur al-Din went to the territory of Damascus,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܫܠܲܚ̣ ܠܕܲܪ̈ܡܤܘܿܩܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he sent word to the Damascenes:</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܠܵܘ ܠܡܲܩܪܵܒ݂ܘܼ ܥܲܡܟ݂ܘܿܢ ܐܸܬܹܝ̇ܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">&quot;I have not come to wage war with you,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܸܠܵܐ ܕܐܲܪܝܼܡ ܡܸܢܟ݂ܘܿܢ ܚܸܤܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">but to remove the reproach from you.</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܗܵܐ ܬܚܹܝܬ݂ ܡܲܕܲܐܬ݂ܵܐ ܕܲܦܪ̈ܲܢܓܵܝܹܐ ܟܕܝܼܢܝܼܬܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">For behold, you are subjugated under the tribute of the Franks,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܒ݂ܲܢܲܝ ܬ݂ܪܟ݂ܘܿܢ ܘܲܒ̈ܢܵܬ݂ܗܘܿܢ (ܘܲܒ̈ܢܵܬ݂ܟ݂ܘܿܢ) ܐܲܤܝܼܪܹ̈ܐ ܥܲܡ ܦܪ̈ܲܢܓܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and your sons and your daughters are captives with the Franks,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܠܲܝܬ݁ ܠܗܘܿܢ ܐܝܼܲܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and they have no helper.&quot;</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܲܪ̈ܡܤܘܿܩܵܝܹܐ ܕܹܝܢ ܫܠܲܚܼܘ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">The Damascenes, however, sent back to him:</ab>
+<ab xml:id="s10" xml:lang="syr">ܕܲܚܢܲܢ ܥܲܡ ܦܪ̈ܲܢܓܵܝܹܐ ܒܫܲܝܢܵܐ ܚܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">&quot;We are at peace with the Franks,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܠܵܐ ܤܢܝܼܩܝܼܢܲܢ ܥܲܠ ܥܘܼܕ݂ܪܵܢܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and we have no need of your help.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܸܢ ܠܵܐ ܫܵܒܹ̇ܩ ܐܲܢ̄ܬ݁ ܘܗܵܦܲܟ݂ ܠܐܲܬ݂ܪܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And if you do not leave and return to your own land,</ab>
+<ab xml:id="s13" xml:lang="syr">ܗܵܐ ܡܫܲܕܪܝܼܢܲܢ ܒܵܬܲܪ ܦܪ̈ܲܢܓܵܝܹܐ ܕܢܹܐܬ݂ܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">behold, we will send after the Franks to come,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܚܢܲܢ ܥܲܡܗܘܿܢ ܒܤܲܝܦܵܐ ܐܵܪܥ̇ܝܼܢܲܢ ܠܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and we together with them will meet you with the sword.&quot;</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܢܘܼܪ ܐܲܠܕܝܼܢ ܐܝܼܙܓܲܕܘܼܬܵܐ ܕܐܲܝܟ݂ ܗܵܕܐ ܐܸܬ݂ܓܵܘܙܲܠ ܒܚܸܡܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And when Nur al-Din heard an embassy such as this, he was inflamed with wrath,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܨܒ݂ܵܐ ܕܢܹܐܙܲܠ ܢܸܫܪܸܐ ܥܠܹܝܗ̇ ܕܲܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and he wanted to go and encamp against the city.</ab>
+<ab xml:id="s17" xml:lang="syr">ܗܵܝܕܲܝܢ ܫܲܕܲܪ ܐܲܠܵܗܵܐ ܡܸܛܪܹ̈ܐ ܬܟ݂ܝ̈ܒܹܐ ܘܙܵܪ̈ܝܼܦ̮ܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Then God sent heavy and pouring rains,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܸܬ݂ܥܲܟܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and he was hindered.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܠܘܵܬܹܗ ܪܵܘܪ̈ܒ݂ܵܢܲܝ ܕܲܪܡܤܘܿܩ ܘܫܲܝܢܼܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And the magnates of Damascus came out to him and pacified him,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܲܟ݂ܪܸܙܘ ܠܹܗ ܒܵܬܲܪ ܟ݂ܲܠܝܼܦܵܗ ܘܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and they proclaimed him after the Caliph and Sultan.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܫܒܲܩ̣ ܐܸܢܘܿܢ ܘܲܦܢܵܐ ܠܚܵܠܵܒ݁ ܘܒܲܫܢܲܬ݂ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And he left them and returned to Aleppo. And in the year</ab>
+<ab xml:id="s22" xml:lang="syr">ܐܬܵܤܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">one thousand four hundred and sixty-three {OCR?: 1463}</ab>
+<ab xml:id="s23" xml:lang="syr">1403 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">of the Greeks,</ab>
+<ab xml:id="s24" xml:lang="syr">(1152 ܕܡܵܪܲܢ؟) ܬܘܼܒ݂ ܦܪ̈ܲܢܓܵܝܹܐ ܢܦܲܩܼܘ ܡ̣ܢ ܪܗܘܿܡܝܼ ܒܚܸܡܬܵܐ ܥܲܠ ܝܵܘ̈ܢܵܝܹܐ ܢܟ݂ܝ̈ܠܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">(1152 of our Lord?), again the Franks went forth from Rome in wrath against the deceitful Greeks,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܐܵܘܼܩܸܕ݂ܘ ܠܟ݂ܠܹܗ ܐܲܬ݂ܪܵܐ ܕܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and they came and burned the whole territory of Constantinople.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܢܦܲܩ̣ܼܘ ܐܵܦ ܠܦܵܠܸܤܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And they also went forth into Palestine,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܩܘܼܪ̈ܝܵܐ ܤܲܓܲܝ̈ܐܬܵܐ ܐܘܼܩܸܕ݂ܘ ܒܐܲܬ݂ܪܵܐ ܕܐܲܫܩܵܠܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and they burned many villages in the territory of Ascalon,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܫܲܕ݂ܘ ܕܡܵܐ ܤܲܓ݁ܝܵܐܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܘܛܲܝܵ̈ܝܹ̈ܐ ܕܐܸܫܟܲܚܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and they shed much blood of the Turks and Arabs whom they found.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܐܵܦ ܒܐܝܼܓ݂ܘܼܦܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And they also went forth into Egypt,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܡܕܝܼ̈ܢܵܬܵܐ ܘܩܘܼܪ̈ܝܵܐ ܤܘܿܓ݂ܵܐܐ ܐܲܚ̣ܪܸܒ݂ܼܘ ܘܐܵܘܼܩܸܕ݂ܘ ܒܡܲܥܲܪܒ݂ܵܗ̇ (ܒܡܲܥ̱ܪܒ݂ܵܝܵܗ̇) ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and they destroyed and burned many cities and villages in the west of Egypt,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܦܢܵܘ ܠܐܲܬ݂ܪܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and they returned to their own land.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܡܝܼܬ݂ ܕܵܘܠܵܗ ܡܵܪܵܗ̇ ܕܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And in the same year died Dawlah, the lord of Melitene,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܲܡܠܸܟ݂ ܒܵܬܪܹܗ ܕܘܼܐ̄ܠܩܲܪܢܲܝܢ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and his son Dhu&#x27;l-Qarnayn reigned after him.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܡܲܤܥܘܼܕ ܤܘܼܠܛܵܐܢ ܕܐܝܼܩܘܿܢܝܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And when Mas&#x27;ud, the Sultan of Iconium, heard this,</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܸܬ݂ܵܐ ܥܲܠ ܝܲܥܩܘܼܒ̇ ܐܲܪܤܠܵܐܢ ܐܲܚܘܼܗܝ ܕܕܵܘܠܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">he came against Ya&#x27;qub Arslan, the brother of Dawlah.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܟܲܕ݂ ܫܲܥܲܒ݁ܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And when he had subjugated him,</ab>
+<ab xml:id="s37" xml:lang="syr">ܫܸܪܵܐ ܥܲܠ ܫܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">he encamped against Melitene,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܠܟ݂ܠܗܹܝܢ ܦܲܐܵܝ̈ܬ݂ܐ ܕܠܲܩܚܵܗ̇ ܚܲܒܸ݁ܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and devastated all the orchards around it.</ab>
+<ab xml:id="s39" xml:lang="syr">ܗܵܝܕܲܝܢ ܢܸܦ݂ܩܲܬ̤ ܠܘܵܬܹܗ ܡܹܗ ܕܛܲܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Then the mother of the youth came out to him,</ab>
+<ab xml:id="s40" xml:lang="syr">ܡܸܛܠ ܕܒܲܪ̈ܵܬ݂ ܐܲܚܘܼܗܝ ܗ̄ܘ̣ܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">because she was his niece,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܲܦܝܼܤܬܹܗ ܡܸܛܠ ܒܪܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and she interceded with him on behalf of her son.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܘܼܠܛܵܐܢ ܕܹܝܢ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And the Sultan said:</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܐܸܢ ܢܵܦܹ̇ܩ ܠܘܵܬ݂ܝ ܘܡܸܫܬܲܥܒܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">&quot;If he comes out to me and submits,</ab>
+<ab xml:id="s44" xml:lang="syr">ܡܸܬ݂ܩܲܒܲܠ ܡܹܢܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">he will be received by me,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܦܵܝܵܫܵܐ ܠܹܗ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and the city shall remain his.&quot;</ab>
+<ab xml:id="s46" xml:lang="syr">ܗܵܝܕܲܝܢ ܢܦܲܩ̣ ܛܲܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">Then the youth came out,</ab>
+<ab xml:id="s47" xml:lang="syr">ܟܲܕ݂ ܛܥܝܼܢ ܤܲܝܦܵܐ ܘܥܘܼܦܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">bearing a sword and a burial shroud.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܩܲܒ݁ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And he received him,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܫܲܪܪܹܗ ܒܪܹܫܵܢܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and confirmed him in the rulership,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܲܫ̣ܒܲܩ ܘܐܸܙܲܠ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and he departed and went away.</ab>
+<ab xml:id="s51" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܸܡܹܗ ܐܸܫ̣ܬܲܠܛܲܬ݀ ܥܲܠ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">Then his mother gained control over the city,</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܒ݂ܝܼ̈ܫܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܬܵܐ ܐܲܤܒ݁ܠܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and she inflicted many evils,</ab>
+<ab xml:id="s53" xml:lang="syr">ܠܵܘ ܒܲܠܚܘܿܕ݂ ܠܲܟ݂ܪܸ̈ܤܛܝܹܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">not only upon the Christians,</ab>
+<ab xml:id="s54" xml:lang="syr">ܓܠܵܐ ܘܲܠܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">but also upon the Muslims,</ab>
+<ab xml:id="s55" xml:lang="syr">ܝܲܬ݁ܝܲܪ ܒܲܫ̈ܩܘܼܠܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">especially by levying taxes.</ab>
+<ab xml:id="s56" xml:lang="syr">ܘܟܲܢܫܲܬ̤݀ ܠܘܵܬ݂ܵܗ̇ ܢܸܫܹ̈ܐ ܚܲܪ̈ܵܫܵܬ݂ܵܐ ܘܡܲܤ̈ܩܵܬ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">And she gathered around herself sorceresses and women who cast spells</ab>
+</div>
+</body></text>
+</TEI>

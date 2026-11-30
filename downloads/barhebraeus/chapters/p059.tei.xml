@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 59</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p059.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p059.html"><head>Page 59</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܐ ܙܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">[Page] 59 {OCR?}.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Kings of the Romans.</ab>
+<ab xml:id="s3" xml:lang="syr">ܡܲܟܤܝܼܡܝܵܢܘܿܣ ܕܹܝܢ ܟܲܕ݂ ܠܵܐ ܨܒ݂ܵܐ ܒܲܛܸܠ̣ ܠܲܪܕ݂ܘܼܦܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Now Maximian, although unwillingly, stopped the persecution;</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܒܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and after a little while he invented [a pretext],</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܐܲܠܵܗܹ̈ܐ ܠܲܡ ܓܠܼܵܘ ܠܹܗ ܕܙܵܕܲܩ ܕܢܸܬ݂ܪܲܕܦܘܼܢ ܟܪܸ̈ܤܛܝܵܢܹܐ ܡ̣ܢ ܡܕܝܼ̈ܢܵܬܵܐ ܓܐܓ݂ܘܼܪ̈ܤܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">saying that the gods had revealed to him that it was right that the Christians should be driven out from the cities and the country-places {OCR?}.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܟܲܕ݂ ܬܘܼܒ݂ ܐܸܬ݁ܬ݁ܥܝܼܪ ܪܕ݂ܘܼܦܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And when the persecution was again stirred up,</ab>
+<ab xml:id="s7" xml:lang="syr">ܪܕܵܗ̇ ܐܲܠܵܗܵܐ ܠܐܲܪܥܵܐ ܒܟܲܦܢܵܐ ܘܡܵܘܬܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">God chastised the earth with famine and pestilence,</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܲܝܟܲܢܵܐ ܕܡܘܿܕܝܵܐ ܕܚܸܛܹ̈ܐ ܒܡܲܐܬܲܝܢ ܘܚܲܡܫܝܼܢ ܡܥܝ̈ܢ (ܡܢܝ̈ܢ؟ ܢܸܙܕܲܒܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">so that a modius of wheat was sold for two hundred and fifty obols (minas?),</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܥܤܲܪ ܫ̈ܠܲܕܹܐ ܒܚܲܕ݂ ܩܲܒ݂ܪܵܐ ܢܸܬ݁ܬܲܪ̈ܡܝܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and ten corpses were cast into one grave.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܗ݀ܘ ܡܲܟܤܝܼܡܝܵܢܘܿܣ ܕܲܕ ܒܲܩܪܵܒ݂ܵܐ ܕܥܲܡ ܐܲܪ̈ܡܢܵܝܹܐ ܥܦ݂ܐ (ܥܢܸܐ؟ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And this Maximian, while {OCR?} he was occupied {OCR?} in the war with the Armenians,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܲܕܪܟܹܗ ܫܲܒ݂ܛܵܐ ܕܟܹܐܢܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">the rod of justice overtook him,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܒ݂ܠܲܥ̣ ܒܟܹܐܒ݂ܵܐ ܩܲܫܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and he was smitten with a grievous disease,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܡܝܼܬ݂ ܐܵܦ ܗ݀ܘ ܥܲܡ ܕܝܘܿܩܠܲܝܛܝܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and he also died along with Diocletian.</ab>
+<ab xml:id="s14" xml:lang="syr">ܗܵܘ̇ ܕܲܒ݂ܝܵܘ̈ܡܲܝ ܕܝܘܿܩܠܲܝܛܝܵܢܘܿܣ ܡܲܠܟܵܐ ܗ̄ܘ̣ܵܐ ܒܓܲܠܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">[Constantine the Great (Constantius?)] who in the days of Diocletian was king in Gaul,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܗܸܘܝܘܼ ܐܲܒ݂ܘܼܗܝ ܕܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܙܲܟܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and he is the father of Constantine the Victorious.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܐܲܡ̣ܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And when he reigned,</ab>
+<ab xml:id="s17" xml:lang="syr">ܬܲܪܬܹܝܢ ܢܸܫܝ̈ܢ ܐܝܼܬ݂ ܗ̄ܘܲܝ̈ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he had two wives:</ab>
+<ab xml:id="s18" xml:lang="syr">ܚܕܵܐ ܗܹܠܹܢܝܼ ܐܸܡܹܗ ܕܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܙܲܟܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">one, Helena, the mother of Constantine the Victorious,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܐ̄ܚܪܹܬ݂ܵܐ ܬܹܐܘܿܕܘܿܪܵܐ ܒܲܪܬܹܗ ܕܡܲܟܤܝܼܡܝܵܢܘܿܣ ܛܪܘܼܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and the other, Theodora, the daughter of Maximian the tyrant.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܠܗܵܢܵܐ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܪܲܒܵܐ (ܩܘܼܤܛܲܢܛܝܼܘܿܣ؟) ܤܝܼܠܒܲܤܛܪܘܿܣ ܐܲܦܸܤܩܘܿܦܵܐ ܕܪܗܘܿܡܹܐ ܬܲܠ̣ܡܕܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And this Constantine the Great (Constantius?), Sylvester, bishop of Rome, made him a disciple,</ab>
+<ab xml:id="s21" xml:lang="syr">ܒܗܵܝ̇ ܕܓܲܪܒܵܢܵܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">because he was a leper;</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܗܲܝܡܸܢ ܘܲܥܡܲܕ݂ ܘܐܸܬ݂ܐܲܤܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he believed and was baptized and was healed.</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܲܡ̣ܠܸܟ݂ ܕܹܝܢ ܫ̈ܢܲܝܵܐ ܬܲܪܬܲܥܸܤܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Now he reigned twelve years;</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܟܲܕ݂ ܒܲܫܢܲܬ݂ ܬܡܵܢܹܐ ܕܡܲܠܟ݁ܘܼܬܹܗ ܐܲܩ̣ܝܼܡ ܓܠܹܗ ܫܵܘܬܵܦܵܐ ܒܡܲܠܟ݁ܘܼܬܹܗ ܠܲܒ݂ܪܵܐ ܕܝܼܠܹܗ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܙܲܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and when in the eighth year of his reign, he set up for himself {OCR?} as partner in his kingdom his own son Constantine the Victorious {OCR?}.</ab>
+<ab xml:id="s25" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܬܠܵܬܹܝܼܢ ܘܬܲܪܬܲܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">[Constantine the Victorious reigned] thirty-two years,</ab>
+<ab xml:id="s26" xml:lang="syr">ܤܛܲܪ ܡ̣ܢ ܬܠܵܬ݂ ܫܢܝ̈ܢ ܕܐܲܡ̣ܠܸܟ݂ ܥܲܡ ܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">apart from the three years that he reigned with his father.</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܲܡ̣ܠܸܟ݂ ܕܹܝܢ ܒܲܫܢܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Now he began to reign in the year</ab>
+<ab xml:id="s28" xml:lang="syr">ܤܟܓ .623.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">623</ab>
+<ab xml:id="s29" xml:lang="syr">ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">of the Greeks</ab>
+<ab xml:id="s30" xml:lang="syr">(312 ܠܡܵܪܲܢ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">(312 of our Lord?),</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡ̣ܢ ܐܵܕܵܡ ܗܦܝܙ .5817.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and from Adam 5817,</ab>
+<ab xml:id="s32" xml:lang="syr">ܒܲܨܚܵܚܹ̈ܐ ܐ̄ܚܪ̈ܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">[or] in other manuscripts,</ab>
+<ab xml:id="s33" xml:lang="syr">ܗܦܝܓ .5813.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">5813.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܲܪܬܲܝܢ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And in his second year,</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܡ̣ܠܸܟ݂ ܥܲܠ ܦܵܪ̈ܤܵܝܹܐ ܫܵܒ݂ܘܿܪ ܒܲܪ ܗܘܿܪܡܹܝܙܕ ܫ̈ܢܲܝܵܐ ܫܬ݁ܝܼܢ ܘܲܬ݂ܫܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Shapur son of Hormizd reigned over the Persians for sixty-nine years.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܗ݀ܘ̇ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܟܲܕ݂ ܐܸܙܲܠ̣ ܠܲܩܪܵܒ݂ܵܐ ܥܲܠ ܡܲܟܤܲܢܛܝܼܘܿܣ ܛܪܘܼܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And this Constantine, when he went to war against Maxentius the tyrant,</ab>
+<ab xml:id="s37" xml:lang="syr">ܚ̣ܙܵܐ ܒܡܸܨܥܲܬ݂ ܐܝܼܡܵܡܵܐ ܨܠܝܼܒ݂ܵܐ ܒܲܕ݂ܡܘܼܬ݂ܵܐ ܕܐܸܤܛܘܿܢܵܐ ܕܢܘܼܗܪܵܐ ܒܐܵܬ݂ܝܼܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">saw in the middle of the day a cross in the likeness of a pillar of light in the sky,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܒܹܗ ܟܬ݂ܝ̈ܒ݂ܵܬ݂ܐ ܕܐܵܡܪ̈ܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and on it writings which said:</ab>
+<ab xml:id="s39" xml:lang="syr">ܕܲܒ݂ܗܵܢܵܐ ܙܵܟܹ̇ܐ ܐܲܢ̄ܬ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">&quot;By this you shall conquer.&quot;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܒ݂ܠܸܠܝܵܐ ܬܘܼܒ݂ ܐܸܬ݂ܚܙܝܼ ܠܹܗ ܡܵܪܲܢ () ܠܵܐ ܗ̄ܘܵܐ ܗܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And at night also our Lord appeared to him. [Footnote:] (1) It was not this one,</ab>
+<ab xml:id="s41" xml:lang="syr">ܕܡܵܪܝ ܤܝܼܥܒ݂ܤܬܪܘܣ ܕܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܪܲܒܵܐ ܘܙܲܟܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">whom Mar Sylvester {OCR?} [and the father] of Constantine the Great and Victorious.</ab>
+<ab xml:id="s42" xml:lang="syr">ܪܲܠܡܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">made a disciple {OCR?},</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܗܲܝܡܸܢ ܘܲܥܡܲܕ ܘܐܸܬ݂ܐܤ̣ܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and he believed and was baptized and was healed,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܲܠܵܐ ܒܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">but his son,</ab>
+<ab xml:id="s45" xml:lang="syr">ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܪܲܒܵܐ ܘܙܲܟܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Constantine the Great and Victorious.</ab>
+<ab xml:id="s46" xml:lang="syr">4) ܡܲܠܟܐ ܗܵܢܐ ܡܸܬ݂ܩܪܐ ܩܘܼܤܛܲܢܛܝܼܘܿܣ ܟܠܘܿܪܘܿܣ: ܘܐܝܼܬܵܘܗܝ ܐܲܒ݂ܘܼܗܝ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">(2) This king is called Constantius Chlorus, and he is the father</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Yoḥai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1706752.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1706752.html"><head>Yoḥai</head>
+<ab xml:id="s1" xml:lang="he">(יוחא‪ ,‬דברי הימים א פ&quot;ח־טז)</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. (Yoḥa, I Chronicles 8:16)</ab>
+<ab xml:id="s2" xml:lang="he">ר&#x27; יעקב בר יוחאי ילמדנו תשא־ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">R&#x27; Yaakov bar Yoḥai, Yelammedenu Ki Tisa 4.</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; שמעון בן יוחאי הנודע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">R&#x27; Shimon ben Yoḥai the well-known.</ab>
+<ab xml:id="s4" xml:lang="he">ובהקדמות הזהר א&quot;ר רחומאי, יוחאי‬ חברינו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in the Introductions to the Zohar, R&#x27; Raḥumai said: &quot;Yoḥai our colleague.&quot;</ab>
+</div>
+</body></text>
+</TEI>

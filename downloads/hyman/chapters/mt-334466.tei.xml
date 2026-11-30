@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tanḥum bar Yudan (or Yehuda)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334466.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334466.html"><head>R&#x27; Tanḥum bar Yudan (or Yehuda)</head>
+<ab xml:id="s1" xml:lang="he">נזכר בירושלמי ברכות פ&quot;ו ה&quot;א-לט: אומר על דברי ר&#x27; חייא בר אבא שצ&quot;ל ברוך ש&quot;כ מלכותו לע&quot;ו, (וזה כאנת היוחסין שמביא ר&quot;ת בר יודן עם ר&#x27; חייא בר אבא ובס&quot;הד כתב לא מצאתי). ושם ספ&quot;ז, ופ&quot;ט ה&quot;ה אמר צריך לברך בין על מדת הרחמים בין על מדת הדין (ושם איתא ר&#x27; תנחומא בן יהודה אך בויק&quot;ר רפכ&quot;ד מובא המאמר ר&#x27; תנחום בר יודן), יומא פ&quot;א ה&quot;א ב:, פ&quot;ב ה&quot;א-ח:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Berakhot 6:1, 39b: commenting on the words of R&#x27; Ḥiyya bar Abba that one must say &quot;Blessed be the name of the glory of His kingdom forever and ever,&quot; (and this is the perspective of Sefer Yuḥasin, which brings R&#x27; Tanḥum bar Yudan together with R&#x27; Ḥiyya bar Abba, while in Seder HaDorot he wrote &quot;I did not find it&quot;). And there at the end of chapter 7, and in 9:5 he said: &quot;One must recite a blessing both over the attribute of mercy and over the attribute of justice&quot; (and there the text reads R&#x27; Tanḥuma ben Yehuda, but in Vayikra Rabbah, start of chapter 24, the statement is brought [in the name of] R&#x27; Tanḥum bar Yudan); Yerushalmi Yoma 1:1, 2b; 2:1, 8b.</ab>
+</div>
+</body></text>
+</TEI>

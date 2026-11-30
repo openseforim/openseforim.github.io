@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Avin (Ravin) bar Rav Adda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333297.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333297.html"><head>R&#x27; Avin (Ravin) bar Rav Adda</head>
+<ab xml:id="s1" xml:lang="he">הוא ואחיו רבא היו תלמידי דרב יהודה כביצה לג: שאמרו כי הוינן בי רב יהודה הוה מפשח ויהיב לן, ובתענית כד:, כתובות מ: אמרו שניהם משמיה דרב יהודה, וביומא נג: אמרו משמיה דרב וצ&quot;ל משמיה דרב יהודה כגרסת דק&quot;ס, ובקידושין ע: ר&#x27; אבין בר רב אדא אמר רב, וגרסת הילקוט תהלים פרשה קכב אמר רבא אמר רב אדא אמר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He and his brother Rava were disciples of Rav Yehuda, as in Beitzah 33b, where they said: &quot;When we were at the academy of Rav Yehuda, he used to strip off [splinters from the wood] and give [them] to us.&quot; And in Ta&#x27;anit 24b [and] Ketubot 40b, they both spoke in the name of Rav Yehuda. And in Yoma 53b, they spoke in the name of Rav, and one must read: &quot;in the name of Rav Yehuda,&quot; according to the reading of Dikdukei Soferim. And in Kiddushin 70b: &quot;R&#x27; Avin bar Rav Adda said [in the name of] Rav,&quot; while the reading of the Yalkut on Psalms, section 122, is: &quot;Rava said [that] Rav Adda said [in the name of] Rav.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו ברכות ו., פסחים ח: א&quot;ר אבין בר רב אדא א&quot;ר יצחק, וכן צ&quot;ל בפסחים לד. ושם איתא בטעות ר&#x27; אבין בר רב אחא. וכן מצינו עירובין ח. יא. צט:, ב&quot;מ קטז: שאמר בשם ר&#x27; יצחק, וכן צ&quot;ל בקידושין כה. כבנדה סו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Similarly we find [in] Berakhot 6a [and] Pesaḥim 8b: &quot;R&#x27; Avin bar Rav Adda said [that] R&#x27; Yitzḥak said,&quot; and so one must read in Pesaḥim 34a, where it erroneously has &quot;R&#x27; Avin bar Rav Aḥa.&quot; And similarly we find [in] Eruvin 8a, 11a, 99b, [and] Bava Metzia 116b that he spoke in the name of R&#x27; Yitzḥak, and so one must read in Kiddushin 25a, as in Niddah 66b.</ab>
+<ab xml:id="s3" xml:lang="he">ובנדה כז. א&quot;ר אבין בר רב אדא אמר רב מנחם איש כפר שערים, וביומא ג. אמר לרבא (וצ&quot;ל לרבה) אמרי תלמידך, רב עמרם וכל גדולי הדור וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Niddah 27a: &quot;R&#x27; Avin bar Rav Adda said [that] Rav Menaḥem of Kefar She&#x27;arim said.&quot; And in Yoma 3a, he said to Rava (and one must read: &quot;to Rabbah&quot;): &quot;Your disciples say, Rav Amram and all the great men of the generation, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ומכל זה אנו רואין שהיה תלמידו דרב יהודה וחבר לרבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">From all this we see that he was a disciple of Rav Yehuda and a colleague of Rabbah.</ab>
+</div>
+</body></text>
+</TEI>

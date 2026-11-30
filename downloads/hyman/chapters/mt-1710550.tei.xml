@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Huna ha-Kohen bar Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710550.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710550.html"><head>R&#x27; Huna ha-Kohen bar Avin</head>
+<ab xml:id="s1" xml:lang="he">נזכר פס&#x27; רבתי פ&#x27; ביום כלות משה ס&quot;ג כה. אמר בשם ר&#x27; אחא. ובמדרש חהלים פק&quot;י־ג אמר בשם ר&#x27; ביבי. ובפס&#x27; רבתי פ&#x27; אנכי מנחמכם אמר בשם ר&#x27; יוסף, במ&quot;ר פ&quot;ז-ד אמר בשם ר&#x27; שמואל בר נחמן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Pesikta Rabbati, section &quot;Be-Yom Kallot Moshe&quot;, end of [page] 3, 25a [perhaps section 6, 25a], where he spoke in the name of R&#x27; Aḥa. And in Midrash Tehillim 110:3 he spoke in the name of R&#x27; Bivi. And in Pesikta Rabbati, section &quot;Anokhi Menaḥemkhem&quot;, he spoke in the name of R&#x27; Yosef. In Bemidbar Rabbah 7:4 he spoke in the name of R&#x27; Shmuel bar Naḥman.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר מד&#x27; תהלים פק&quot;ז־א ותנחומא וישלח־יא, שמות־א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned in Midrash Tehillim 107:1, and in Tanḥuma Vayishlaḥ 11 [and] Shemot 1.</ab>
+<ab xml:id="s3" xml:lang="he">ובפס&#x27; רבתי פ&quot;ה ר&quot;ה הכהן בר אביו וצ&quot;ל בר אבין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Pesikta Rabbati chapter 5 [it reads] R&#x27; Huna ha-Kohen bar Avיו, and one must read &quot;bar Avin&quot;.</ab>
+<ab xml:id="s4" xml:lang="he">ובמ&#x27; תהלים פק&quot;ו ר&#x27; הונא הכהן בשם ר&#x27; אבין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Midrash Tehillim chapter 106 [it reads] R&#x27; Huna ha-Kohen in the name of R&#x27; Avin.</ab>
+<ab xml:id="s5" xml:lang="he">ור&#x27; תנחומא בר אבא היה תלמידו כבמדבר רבה פ&quot;ג־ז אמר ר&#x27; תנחומא בר אבא אני שאלתי ולמדתי לפני ר&#x27; אבא הונא הכהן בר&#x27; אבין, והוא ר&quot;ה כדמסיים שם וא&quot;ל ר&#x27; הונא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And R&#x27; Tanḥuma bar Abba was his disciple, as in Bamidbar Rabbah 3:7: &quot;R&#x27; Tanḥuma bar Abba said: I asked and studied before R&#x27; Abba Huna ha-Kohen bar R&#x27; Avin,&quot; and this is R&#x27; Huna, as it concludes there: &quot;And R&#x27; Huna said to him.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava (or Rabbah) bar Rav Adda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709740.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709740.html"><head>Rava (or Rabbah) bar Rav Adda</head>
+<ab xml:id="s1" xml:lang="he">הוא ורבין בר רב אדא (אפשר שהוא אחיו) היו תלמידי דרב יהודה כביצה לג: שאמרו כי הוינן בי רב יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He and Ravin bar Rav Adda (possibly his brother) were students of Rav Yehuda, as in Beitzah 33b, where they said, &quot;When we were at the academy of Rav Yehuda.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ושניהם אמרו משמיה דרב יהודה כתענית כד:, כתובות ז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And both of them reported in the name of Rav Yehuda, as in Ta&#x27;anit 24b, Ketubot 7b.</ab>
+<ab xml:id="s3" xml:lang="he">ושניהם אמרו משמיה דרבה כיומא נג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And both of them reported in the name of Rabbah, as in Yoma 53b.</ab>
+<ab xml:id="s4" xml:lang="he">וכן מצינו רבה בר רב אדא אמר רב כקידושין ע., רבה בר רב אדא אמר רב אדא אמר רב כמנחות לט., ואפשר שגם ביומא ובקידושין חסר תיבת רב אדא באמצע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise we find: &quot;Rabbah bar Rav Adda said in the name of Rav,&quot; as in Kiddushin 70a; &quot;Rabbah bar Rav Adda said in the name of Rav Adda who said in the name of Rav,&quot; as in Menaḥot 39a; and it is possible that also in Yoma and in Kiddushin the words &quot;Rav Adda&quot; are missing in the middle.</ab>
+<ab xml:id="s5" xml:lang="he">ומכות יח. רבא בר אדא א&quot;ר יצחק, ובסוכה ג. רבה בר רב אדא אמר לא נצרכה וכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Makkot 18a: &quot;Rava bar Adda said in the name of R&#x27; Yitzḥak&quot;; and in Sukkah 3a: &quot;Rabbah bar Rav Adda said: It is not necessary, etc.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ובדפוס ווינציא כתוב רב&#x27; ונעשה מזה רבה ובאמת היה שמו רבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in the Venice edition it is written &quot;Rav&#x27;&quot; [abbreviated], and from this it became &quot;Rabbah,&quot; whereas in truth his name was Rava.</ab>
+</div>
+</body></text>
+</TEI>

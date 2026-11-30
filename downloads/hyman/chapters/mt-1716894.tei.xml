@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Zarnuki</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716894.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716894.html"><head>R&#x27; Ḥiyya bar Zarnuki</head>
+<ab xml:id="s1" xml:lang="he">בסנהדרין כו. יסופר שהלך עם ר&#x27; שמעון בן יהוצדק ב) לעבר השנה, בעסיא פגע בהו ר&quot;ל איטפל בהדייהו, אמר איזיל איחזי היכי עבדי עובדא, חזייא (ר&quot;ל) לההוא גברא דקא כריב, אמר להו כהן וחורש? א&quot;ל יכול לומר וכו&#x27;, כי מטו להתם סליקו לאיגרא שלפוה לדרגא מתותיה (שלא יעלה ר&quot;ל), אתא לקמיה דר&quot;י א&quot;ל בני אדם החשודין על השביעית כשרין לעבר שנה? הדר אמר לא קשיא לי, מידי דהוה אשלשה רועי בקר – כי אתו לקמיה דר&quot;י אמרו לו קרי לן רועי בקר ולא א&quot;ל מר ולא מידי, א&quot;ל ואי קרי לכו רועי צאן מאי אמינא ליה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sanhedrin 26a it is recounted that he went with R&#x27; Shimon ben Yehotzadak the second to intercalate the year in Assia. Resh Lakish met them [and] joined them. He said: &quot;I will go [and] see how they carry out the procedure.&quot; He (Resh Lakish) saw a certain man who was plowing. He said to them: &quot;A priest and he plows [in the Sabbatical year]?&quot; They said to him: &quot;He can say, etc. [that he is an imperial tax collector in the field].&quot; When they arrived there, they went up to the upper chamber [and] removed the ladder from beneath him (so that Resh Lakish would not come up). He came before R&#x27; Yoḥanan [and] said to him: &quot;Are people who are suspected regarding the Sabbatical year fit to intercalate a year?&quot; Then he said: &quot;It is not difficult for me, as it is analogous to [the case of] three cowherds&quot;—when they came before R&#x27; Yoḥanan they said to him: &quot;He called us cowherds and the master did not say anything to him!&quot; He said to them: &quot;And had he called you shepherds of sheep, what could I have said to him?&quot;</ab>
+</div>
+</body></text>
+</TEI>

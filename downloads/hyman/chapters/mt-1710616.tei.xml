@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Mar Zutra Ḥasida</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710616.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710616.html"><head>Mar Zutra Ḥasida</head>
+<ab xml:id="s1" xml:lang="he">לא נמצאו ממנו הלכות אך מעשיו הגדולים כמו&quot;ק יז: ונדרים ז: כי מחייב צורבא מרבנן שמתא, כרישא משמת נפשיה והדר משמת לדידיה, כי הוה עייל באושפיזיה שדי ליה לנפשיה והדר שרי ליה לדידיה, ובירושלמי מע&quot;ש פ&quot;ה ה&quot;ה אמרו כגון מר זוטרא דמצלי על חורנין ומתעני ועל נפשיה לא מתעני, ונראה שהוא מר זוטרא חסידא, וב&quot;ק פא: שהיה שקיל (צרור מגדר אחרים) וא&quot;ל לשמעיה זיל שירקיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">No halakhot are found from him, only his great deeds, as in Moed Katan 17b and Nedarim 7b: &quot;When a rabbinic scholar incurred a ban, he first placed himself under a ban and then placed the other under a ban; when he entered his home, he released it for himself and then released it for the other.&quot; And in Yerushalmi Maaser Sheni 5:5 they said: &quot;Such as Mar Zutra, who prays for others and is answered, and for himself is not answered,&quot; and it appears that this is Mar Zutra Ḥasida. And in Bava Kamma 81b: that he took (asplinter from the fence of others) and said to his attendant, &quot;Go smear it [back into the fence].&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובב&quot;מ כד. יסופר שפ&quot;א אגניב ליה כסא דכספא חזא בר בי רב דמשי ידיה ונגיב בגלימא דחבריה אמר, האי הוא דגנב כפתיה ואודי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bava Metzia 24a it is recounted that once &quot;a silver cup was stolen from him. He saw a student of the study hall who washed his hands and dried them on his fellow&#x27;s cloak. He said: &#x27;This is the one who stole [it]!&#x27; He bound him, and he confessed.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ונראה שהיה ריש גלותא כדמצינו סנהדרין ז: מר זוטרא חסידא כי הוו מכתפי ליה בשבתא דריגלא אמר הכי כי לא לעולם חוסן וביומא פז. גרס רב זוטרא אך בע&quot;י שם גרס מר זוטרא חסידא, ואולי הוא מר זוטרא הנזכר בסדר עולם זוטא ושכיב מר זוטרא ועמד אחריו כהנא בנו, אך יען שס&quot;ע זוטע משובש הרבה לכן א&quot;א לידע אל נכון באיזה דור היה, ובספר פירושים והארות צד 58 ירצה לומר שהוא מר זוטרא רבה ויפלפל הרבה והעלה חרס בידו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it appears that he was an Exilarch, as we find in Sanhedrin 7b: &quot;Mar Zutra Ḥasida, when they carried him on their shoulders on the Shabbat of the festival, used to say thus: &#x27;For riches are not forever&#x27; [Proverbs 27:24].&quot; And in Yoma 87a the reading is Rav Zutra, but in Ein Yaakov there the reading is Mar Zutra Ḥasida. And perhaps he is the Mar Zutra mentioned in Seder Olam Zuta: &quot;And Mar Zutra died, and Kahana his son arose after him&quot;; however, since Seder Olam Zuta is very corrupt, it is therefore impossible to know with certainty in which generation he lived. And in the book Perushim ve-He&#x27;arot, page 58, he wishes to say that he is Mar Zutra Rabbah, and he engages in much casuistry, and came up with a potsherd in his hand [accomplished nothing].</ab>
+</div>
+</body></text>
+</TEI>

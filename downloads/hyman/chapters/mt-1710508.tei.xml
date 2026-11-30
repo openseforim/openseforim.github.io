@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Daniel b. Rav Katina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710508.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710508.html"><head>Rav Daniel b. Rav Katina</head>
+<ab xml:id="s1" xml:lang="he">מצינו תמיד רב דניאל בר רב קטינא אמר רב כמו&quot;ק ח: יב., חגיגה ה:, ב&quot;ק צז., וכן קיבל מאביו שהיה אדם גדול כירושלמי סוכה פ&quot;ד ה&quot;ג שלח שאיל ר&#x27; זעירא לרב דימי בריה דרב קטינא שמעת מאביך (אם ערבה) טעונה ברכה, ואחרי פטירת רב ישב לפני ר&quot;ה, וכדמצינו כתובות צז. ר&quot;ד בר&quot;ק אמר ר&quot;ה, ובעירובין פ&quot;א ה&quot;י, פ&quot;ב סה&quot;א אמר בשם רב חונא (הוא רב הונא), ובשבת רפ&quot;ג דניאל בריה דרב קטינא בשם ר&#x27; אסי (והוא רב אסי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">We always find &quot;Rav Daniel b. Rav Katina said in the name of Rav,&quot; as in Moed Katan 8b, 12a; Ḥagigah 5b; Bava Kamma 97a. Similarly, he received [traditions] from his father, who was a great man, as in Yerushalmi Sukkah 4:3: &quot;R&#x27; Zeira sent to ask Rav Dimi the son of Rav Katina: &#x27;Have you heard from your father (whether the willow branch) requires a blessing?&#x27;&quot; And after the passing of Rav, he sat before Rav Huna, as we find in Ketubot 97a: &quot;Rav Daniel b. Rav Katina said in the name of Rav Huna.&quot; And in Yerushalmi Eruvin 1:10 and 2:1 (at the end of the halakhah), he said [traditions] in the name of Rav Ḥuna (who is Rav Huna), and in Yerushalmi Shabbat at the beginning of chapter 3: &quot;Daniel the son of Rav Katina in the name of R&#x27; Assi&quot; (who is Rav Assi).</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר גיטין פו: שמתיב על דברי ר&#x27; יוחנן, ובחולין סב. מקשה על דברי רב יהודה, ור&quot;ז מתרץ דבריו. (ושם רחבה אמר רב יהודה אך בדק&quot;ס ליתא תיבת רחבה), והוא היה חסיד גדול כאשר יסופר עליו תענית ט: שהיה לו גינתא וכל יומא הוה אזי וסייר לה אמר הא מישרא בעיא מיא והא לא בעיא ואתא מטרא וקא משקי כל היכי דמיבעי ליה מיא, וברכות מז. לגרסת הרי&quot;ף ואור זרוע ה&#x27; סכודה ס&quot;קצב שרבה בב&quot;ח הוה עסיק ליה לבריה בי רב דניאל בר&quot;ק, וגרסא שלנו רב שמואל בר&#x27; קטינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Similarly, he is mentioned in Gittin 86b raising an objection against the words of R&#x27; Yoḥanan, and in Ḥullin 62a raising a difficulty against the words of Rav Yehuda, while R&#x27; Zeira resolves his words (and there [it reads] &quot;Raḥavah said in the name of Rav Yehuda,&quot; but in Dikdukei Soferim the word &quot;Raḥavah&quot; is absent). And he was a man of great piety, as is recounted of him in Taanit 9b, that he had a garden and every day he would go and inspect it, saying: &quot;This bed needs water and this one does not need [water],&quot; and rain would come and water wherever water was needed. And in Berakhot 47a, according to the version of the Rif and Or Zarua, Laws of the Meal, section 192, Rabbah b. Bar Ḥanah was engaging [a wife] for his son in the house of Rav Daniel b. Rav Katina; whereas our version reads &quot;Rav Shmuel b. R&#x27; Katina.&quot;</ab>
+</div>
+</body></text>
+</TEI>

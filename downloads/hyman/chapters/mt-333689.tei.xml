@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Elisha Ba&#x27;al Kenafayim [Master of Wings]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333689.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333689.html"><head>Elisha Ba&#x27;al Kenafayim [Master of Wings]</head>
+<ab xml:id="s1" xml:lang="he">חסיד גדול ועליו יסופר שבת מט. שפ&quot;א גזרו שכל המניח תפלין ינקרו את מוחו והיה אלישע מניח ויוצא לשוק, מצאו שוטר המלך וא&quot;ל מה זה בידך א&quot;ל כנפי יונה וכן נמצא, ולכן קראוהו בשם בעל כנפים, ומתוך הנעשה נראה שהיה בימי התנאים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great pious man, and concerning him it is recounted [in] Shabbat 49a that once they decreed that anyone who puts on tefillin would have his brains pierced out, and Elisha would put [them] on and go out to the marketplace. A royal officer found him and said to him, &quot;What is that in your hand?&quot; He said to him, &quot;The wings of a dove,&quot; and so it was found [to be], and therefore they called him by the name Ba&#x27;al Kenafayim [Master of Wings]. And from what occurred, it appears that he was in the days of the Tannaim.</ab>
+</div>
+</body></text>
+</TEI>

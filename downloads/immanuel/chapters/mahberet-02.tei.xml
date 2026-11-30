@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Immanuel of Rome, Maḥberot: The Second Maḥberet</title>
+<author>Immanuel of Rome</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/immanuel/mahberet-02.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Dov Yarden (Mosad Bialik, 1957), text from Project Ben-Yehuda <ref target="https://benyehuda.org/read/36886">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each Hebrew line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/immanuel/mahberet-02.html"><head>The Second Maḥberet</head>
+<ab xml:id="s1" xml:lang="he">אָמַר עִמָּנוּאֵל הַמְחַבֵּר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Said Immanuel the author:</ab>
+<ab xml:id="s2" xml:lang="he">הִנֵּה נָא הוֹאַלְתִּי לְדַבֵּר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">See now, I have taken it upon me to speak [Gen 18:27]:</ab>
+<ab xml:id="s3" xml:lang="he">כַּאֲשֶׁר הִתְעוּ אוֹתִי אֱלֹהִים מִבֵּית אָבִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">When God made me wander from my father&#x27;s house [Gen 20:13],</ab>
+<ab xml:id="s4" xml:lang="he">וְנָחַנִי הַזְּמָן בֵּית הַשָּׂר, נֵר הַמַּעֲרָבִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and Time led me to the house of the Prince, the Western Lamp [b. Shabbat 22b],</ab>
+<ab xml:id="s5" xml:lang="he">הַנּוֹדָע בִּיהוּדָה וּבְיִשְׂרָאֵל גָדוֹל שְׁמוֹ</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">whose name is known in Judah and great in Israel [Ps 76:2],</ab>
+<ab xml:id="s6" xml:lang="he">לְהוֹשִׁיבִי עִם נְדִיבִים עִם נְדִיבֵי עַמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">to seat me with nobles, the nobles of his people [Ps 113:8],</ab>
+<ab xml:id="s7" xml:lang="he">הָיִינוּ מִתְעַלְסִים בָּאֳהָבִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">we took our fill of love&#x27;s delights [Prov 7:18],</ab>
+<ab xml:id="s8" xml:lang="he">וּמְדַבְּרִים מֵאוֹדוֹת הַשִׁירִים הָעֲרֵבִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and talked of sweet songs</ab>
+<ab xml:id="s9" xml:lang="he">וְהַמְּלִיצוֹת הַנִּמְרָצוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and of the forceful flights of rhetoric [Job 6:25],</ab>
+<ab xml:id="s10" xml:lang="he">אֲשֶׁר הֵם צְבִי לְכָל הָאֲרָצוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">which are the glory of all lands [Ezek 20:6].</ab>
+<ab xml:id="s11" xml:lang="he">וְכָל רוֹאֵינוּ יְרוּצוּן וְיִכּוֹנָנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">All who saw us ran up and took their stands [Ps 59:5],</ab>
+<ab xml:id="s12" xml:lang="he">כִּי אֲשֶׁר לֹא סֻפַּר לָהֶם רָאוּ וַאֲשֶׁר לֹא שָׂמְעוּ הִתְבּוֹנָנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">for what had not been told them they saw, and what they had not heard they understood [Isa 52:15].</ab>
+<ab xml:id="s13" xml:lang="he">הָיוּ מְשׁוֹרְרֵי הַזְּמָן לְטוֹבָה יִזְכְּרוּנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">The poets of the age remembered us for good;</ab>
+<ab xml:id="s14" xml:lang="he">יִשָּׂאוּנוּ עַל כָּתֵף, יִסְבְּלוּנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">they bore us on the shoulder, they carried us [Isa 46:7];</ab>
+<ab xml:id="s15" xml:lang="he">הֶעֱלוּ בְפִיהֶם לַשָּׁמַיִם שִׂיאֵנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">with their mouths they raised our stature to the sky [Job 20:6]</ab>
+<ab xml:id="s16" xml:lang="he">וּמִמַּעַל לְכוֹכְבֵי אֵל יָשִׂימוּ כִסְאֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and set our throne above the stars of God on high [Isa 14:13].</ab>
+<ab xml:id="s17" xml:lang="he">וּנְדִיבֵי עַמִּים נֶאֱסָפוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">The nobles of the peoples gathered [Ps 47:10]</ab>
+<ab xml:id="s18" xml:lang="he">וְלָשֵׂאת מִדַּבְּרוֹתֵינוּ נִכְסָפוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and longed to carry off some of our sayings [Deut 33:3];</ab>
+<ab xml:id="s19" xml:lang="he">וַיְהִי כְּנוֹחַ עֲלֵיהֶם רוּחֵנוּ – וַיִּתְנַבְּאוּ וְלֹא יָסָפוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and when our spirit rested on them, they prophesied and did not cease [Num 11:25].</ab>
+<ab xml:id="s20" xml:lang="he">הֶעֱלוּ עַל שְׂפָתָם תְּהִלָּתֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">They raised our praise upon their lips,</ab>
+<ab xml:id="s21" xml:lang="he">אָמְרוּ כִּי רָאוּ בָנוּ אֲשֶׁר לֹא רָאוּ בְזוּלָתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and said that they saw in us what they had seen in no one else.</ab>
+<ab xml:id="s22" xml:lang="he">וַיְהִי הַיּוֹם עָלִינוּ הַשַׁעְרָה אֶל הַזְּקֵנִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">One day we went up to the gate, to the elders [Deut 25:7],</ab>
+<ab xml:id="s23" xml:lang="he">וְהִנֵּה שָׁם עֲדַת שָׂרִים וּקְצִינִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and there sat an assembly of princes and officers,</ab>
+<ab xml:id="s24" xml:lang="he">וְחֶבְרַת חַכְמֵי לֵבָב וּנְבוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and a company of the wise of heart and the discerning.</ab>
+<ab xml:id="s25" xml:lang="he">וְכִרְאוֹתָם אוֹתָנוּ מֵרָחוֹק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">When they saw us from afar [Gen 37:18],</ab>
+<ab xml:id="s26" xml:lang="he">בְּטֶרֶם נִקְרַב אֲלֵיהֶם נִמְלָא פִיהֶם שְחוֹק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">before we came near them, their mouth was filled with laughter [Ps 126:2],</ab>
+<ab xml:id="s27" xml:lang="he">וּפָעֲרוּ פִיהֶם לִבְלִי חֹק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and they opened their mouths without measure [Isa 5:14].</ab>
+<ab xml:id="s28" xml:lang="he">וַיֹּאמְרוּ: בּוֹא יָבוֹאוּ בִרְנָנָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">They said: &quot;Let them come, let them come with singing,</ab>
+<ab xml:id="s29" xml:lang="he">נוֹשְׂאֵי אֲלֻמּוֹת הַתְּבוּנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">the bearers of the sheaves of understanding [Ps 126:6]!</ab>
+<ab xml:id="s30" xml:lang="he">מַה נִּכְבָּד הַיּוֹם זֶה הַמּוֹשָׁב וְחִין עֶרְכּוֹ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">How honoured is this session today, and how fair its array [Job 41:4],</ab>
+<ab xml:id="s31" xml:lang="he">אַחֲרֵי אֲשֶר הַמַּזָּל הֵבִיא רָאשֵׁי הַמְשׁוֹרְרִים עַד כֹּה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">now that fortune has brought the chief of the poets this way!&quot;</ab>
+<ab xml:id="s32" xml:lang="he">וּכְשָׁמְעֵנוּ דִבְרֵיהֶם צָמְחָה בְלִבֵּנוּ גַאֲוָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">When we heard their words, pride sprouted in our heart,</ab>
+<ab xml:id="s33" xml:lang="he">כִּי נְתָנָם הַזְּמָן לְפָנֵינוּ לְרַאֲוָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">for Time had set them before us to gaze upon [Ezek 28:17].</ab>
+<ab xml:id="s34" xml:lang="he">וְהִשְׁתַּחֲוֵינוּ אֲלֵיהֶם בְּמוּסָר וּבַעֲנָוָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">We bowed to them with courtesy and humility,</ab>
+<ab xml:id="s35" xml:lang="he">וַנֹּאמֶר אִישׁ אֶל אָחִיו: נַעֲשֶׂה לָנוּ שֵׁם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and we said, each man to his brother: &quot;Let us make us a name [Gen 11:4],</ab>
+<ab xml:id="s36" xml:lang="he">בְּשִׁירִים וּבִמְלִיצֹות נְחַדְּשֵם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">with songs and figures that we shall make new,</ab>
+<ab xml:id="s37" xml:lang="he">וּבְחִידוֹת נִכְבָּדוֹת הָיוּ לָנוּ לְמוֹרָשָׁה וִירַשְׁנוּם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and with noble riddles that came to us as a heritage, and we inherited them,</ab>
+<ab xml:id="s38" xml:lang="he">לְמַעַן יֵדְעוּ כִי קִדַּשְׁנוּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">so that they may know that we have hallowed them [Ezek 20:12].&quot;</ab>
+<ab xml:id="s39" xml:lang="he">וַיְהִי בְּשִבְתֵּנוּ בְרֹאשׁ הַחֲבוּרוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">While we sat at the head of the companies,</ab>
+<ab xml:id="s40" xml:lang="he">וְהִנֵּה חֶבְרַת נָשִׁים עוֹבְרוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">a company of women came passing by,</ab>
+<ab xml:id="s41" xml:lang="he">וּבְרֹאשָׁם שְׁתַּיִם גְּבִירוֹת</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and at their head two ladies</ab>
+<ab xml:id="s42" xml:lang="he">בִּלְבוּשׁ מַלְכוּת, תְּכֵלֶת וָחוּר, וַעֲטֶרֶת זָהָב גְּדוֹלָה בְרֹאשָׁם</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">in royal apparel, blue and white, with a great crown of gold on their heads [Esth 8:15]</ab>
+<ab xml:id="s43" xml:lang="he">וַעֲדִי זָהָב עַל לְבוּשָׁם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and ornaments of gold upon their apparel [2 Sam 1:24].</ab>
+<ab xml:id="s44" xml:lang="he">הָאַחַת – מִלְּאָה הָעוֹלָם בְּיָפְיָהּ זֹהַר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">The one filled the world with the radiance of her beauty;</ab>
+<ab xml:id="s45" xml:lang="he">וְלוּ הָיְתָה בִימֵי נֹחַ עֲשָׂאָהּ לַתֵּבָה צֹהַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">had she lived in the days of Noah, he would have made her the window of the ark [Gen 6:16].</ab>
+<ab xml:id="s46" xml:lang="he">וְהִיא כְמַעֲשֵׂה לִבְנַת הַסַּפִּיר וּכְעֶצֶם הַשָּׁמַיִם לָטֹהַר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">She was like a pavement of sapphire, and like the very heaven for clearness [Exod 24:10].</ab>
+<ab xml:id="s47" xml:lang="he">נָשְׂאָה חֵן בְעֵינֵי הָרוֹאִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">She found favour in the eyes of all who saw her [Esth 2:15],</ab>
+<ab xml:id="s48" xml:lang="he">וְהָיִינוּ לָהּ מִשְׁתָּאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and we stood and wondered at her [Gen 24:21].</ab>
+<ab xml:id="s49" xml:lang="he">וְלוּ הָיוּ בְמַחֲנֶהָ אֶלְדָּד וּמֵידַד הָיוּ בְרוּחָה מִתְנַבְּאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Had Eldad and Medad been in her camp, they would have prophesied by her spirit [Num 11:26].</ab>
+<ab xml:id="s50" xml:lang="he">וְהַשֵּׁנִית – עֶבְרָה וָזַעַם וְצָרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">And the second: wrath, and fury, and trouble [Ps 78:49];</ab>
+<ab xml:id="s51" xml:lang="he">חָשַׁךְ מִשְּׁחוֹר תָּאֳרָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">her form was darker than black [Lam 4:8].</ab>
+<ab xml:id="s52" xml:lang="he">בְּזַעַם תִּצְעַד אָרֶץ וְ׳טָמֵא טָמֵא!׳ יִקְרָא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">In fury she marches through the earth [Hab 3:12], and &quot;Unclean, unclean!&quot; she cries [Lev 13:45].</ab>
+<ab xml:id="s53" xml:lang="he">וְכִרְאוֹתִי אוֹתָה מֵרָחוֹק חָשַׁבְתִי לִכְרֹעַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">When I saw her from afar I thought to bow the knee;</ab>
+<ab xml:id="s54" xml:lang="he">וְכַאֲשֶׁר קָרַבְתִי אֵלֶיהָ אָמַרְתִּי: עֵת לִקְרֹעַ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">when I came near her I said: &quot;A time to rend!&quot; [Eccl 3:7]</ab>
+<ab xml:id="s55" xml:lang="he">וְהַזְּקֵנִים וְכָל הָעָם אָמְרוּ: שְׁבֹר זְרוֹעַ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">And the elders and all the people said: &quot;Break the arm!&quot; [Ps 10:15]</ab>
+<ab xml:id="s56" xml:lang="he">לֹא רָאִיתִי כָמוֹהָ בְּכָל אֶרֶץ מִצְרַיִם לָרֹעַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">I have not seen her like for badness in all the land of Egypt [Gen 41:19].</ab>
+<ab xml:id="s57" xml:lang="he">וַיִתְמְהוּ הָאֲנָשִׁים אִישׁ אֶל רֵעֵהוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">The men looked at one another in wonder [Gen 43:33],</ab>
+<ab xml:id="s58" xml:lang="he">וְאִישׁ יַמְתִּיק בְּפִיו שְׂחוֹק – בְּתוֹךְ חִכּוֹ יִמְנָעֵהוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">and each one, though laughter was sweet in his mouth, held it back under his palate [Job 20:12-13],</ab>
+<ab xml:id="s59" xml:lang="he">כִּי גָדַל הַכְּאֵב מְאֹד בְּעֵינֵי הַזְּקֵנִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">for the pain was very great in the eyes of the elders [Job 2:13],</ab>
+<ab xml:id="s60" xml:lang="he">בִּרְאוֹתָם הָאֲרוּרָה בְּמִרְקָחוֹת וּזְנִים וְכֵלִים מִכֵּלִים שׁוֹנִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">when they saw the accursed woman [2 Kgs 9:34] in perfumes and spices of every kind [2 Chr 16:14], and in vessels each different from the other [Esth 1:7].</ab>
+<ab xml:id="s61" xml:lang="he">וַיֹּאמְרוּ כָל הָעֵדָה לִרְגֹּם אוֹתָהּ בָּאֲבָנִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">The whole congregation said to stone her with stones [Num 14:10],</ab>
+<ab xml:id="s62" xml:lang="he">כִּי אָמְרוּ: אִם תִּחְיֶה זֹאת – תַּחֲזִיר הָעוֹלָם לְתֹהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">for they said: &quot;If this one lives, she will turn the world back to chaos.</ab>
+<ab xml:id="s63" xml:lang="he">הֲנִהְיָה כַּדָּבָר הַגָּדוֹל הַזֶּה אוֹ הֲנִשְׁמַע כָּמוֹהוּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">Has there ever been such a great thing as this, or has the like of it been heard?&quot; [Deut 4:32]</ab>
+<ab xml:id="s64" xml:lang="he">וַיֹּאמְרוּ הַזְּקֵנִים וְכָל הָעָם: זֹאת נוֹלְדָה עַל חַטֹּאת יָרָבְעָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">And the elders and all the people said: &quot;This one was born on account of the sin of Jeroboam.</ab>
+<ab xml:id="s65" xml:lang="he">לֹא נָשׁוּב אֶל בָּתֵּינוּ עַד חֲיָלִים נְגַבֵּר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">We will not return to our houses [Num 32:18] until we put forth our strength [Eccl 10:10],</ab>
+<ab xml:id="s66" xml:lang="he">וְעַל אוֹדוֹת הַגְּבִירוֹת נְדַבֵּר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">and speak about these ladies,</ab>
+<ab xml:id="s67" xml:lang="he">וְשִׁירִים וּמְלִיצוֹת עֲלֵיהֶם נְחַבֵּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">and compose songs and figures upon them.&quot;</ab>
+<ab xml:id="s68" xml:lang="he">וָאֹמְרָה אֶל הַשָּׂר הַנִּכְבָּד וְהָאָיֹם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">Then I said to the Prince, the honoured and the dread [Hab 1:7]:</ab>
+<ab xml:id="s69" xml:lang="he">בִּשְׁתַּיִם תִּתְחַתֵּן בִּי הַיּוֹם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">&quot;By the two of them you shall be allied to me this day [1 Sam 18:21]:</ab>
+<ab xml:id="s70" xml:lang="he">אֶחָד מִמֶּנּוּ יְשַׁבַּח הַהֲדוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">one of us shall praise the fair one,</ab>
+<ab xml:id="s71" xml:lang="he">וְהַשֵּׁנִי יְגַנֶּה הַכְּעוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">and the other shall shame the ugly one,</ab>
+<ab xml:id="s72" xml:lang="he">וְנַפְלִיג בְּשֶׁבַח וּבִגְנוּת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">and we shall go to the limit in praise and in blame,</ab>
+<ab xml:id="s73" xml:lang="he">עַד יִבָּקְעוּ כָּל מַעְיְנוֹת הַשִּׁיר וַאֲרֻבּוֹת הַמְּלִיצָה תִּפָּתַחְנָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">until all the fountains of song are broken up and the windows of rhetoric are opened [Gen 7:11],</ab>
+<ab xml:id="s74" xml:lang="he">עַד אֲשֶׁר לְנֶגְדֵּנוּ כָּל בְּנוֹת הַשִּׁיר תִּשַּׁחְנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">until all the daughters of song are brought low before us [Eccl 12:4].&quot;</ab>
+<ab xml:id="s75" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אַחֲרֵי אֲשֶׁר חֲנָנְךָ הַזְּמָן אֵשֶׁת חֵן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">The Prince said: &quot;Since Time has graced you with a woman of grace [Prov 11:16],</ab>
+<ab xml:id="s76" xml:lang="he">לְשֶׁבַח הַיָּפָה תִּבָּחֵן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">you shall be tested in the praise of the fair one.</ab>
+<ab xml:id="s77" xml:lang="he">וַאֲנִי אֶפְקֹד הָאֲרוּרָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">And I will see to the accursed woman [2 Kgs 9:34],</ab>
+<ab xml:id="s78" xml:lang="he">וְאָשִׂים פָּנַי לְגַנּוֹת הַכְּעוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">and set my face to shame the ugly one,</ab>
+<ab xml:id="s79" xml:lang="he">וְאַקְרִיב לְפָנֶיהָ אֵשׁ זָרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">and offer strange fire before her [Lev 10:1].&quot;</ab>
+<ab xml:id="s80" xml:lang="he">וַיִּיטְבוּ בְעֵינֵי הַשּׁוֹמְעִים דְּבָרֵינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">Our words were good in the eyes of the hearers,</ab>
+<ab xml:id="s81" xml:lang="he">וַיַּטּוּ אָזְנֵיהֶם לִשְׁמֹעַ מַאֲמָרֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">and they bent their ears to hear our sayings.</ab>
+<ab xml:id="s82" xml:lang="he">וָאָחֵל לְהַלֵּל הַיָּפָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">So I began to praise the fair one,</ab>
+<ab xml:id="s83" xml:lang="he">וְהַשָּׂר הֵחֵל לְגַנּוֹת הַכְעוּרָה וּלְהַשְׂבִּיעָהּ חֶרְפָּה וּגְדוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">and the Prince began to shame the ugly one and to give her her fill of reproach and reviling.</ab>
+<ab xml:id="s84" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר תִּשָּׂא עֵינֶיהָ הַשָּׁמַיְמָה וְתוֹצִיא צְבָאָם בְּמִסְפָר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">And I answered and said: Tamar lifts her eyes to heaven and brings out its host by number [Isa 40:26];</ab>
+<ab xml:id="s85" xml:lang="he">וְאֶל אֶרֶץ תַּבִּיט וְתָקִיץ יְשֵׁנֵי אַדְמַת עָפָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">she looks to the earth and wakes those who sleep in the dust [Dan 12:2].</ab>
+<ab xml:id="s86" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה תַּהֲרֹג הָאֶפְעֶה בְעֵינֶיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">And the Prince said: Beriah kills the viper with her eyes;</ab>
+<ab xml:id="s87" xml:lang="he">וְלוּ רָאָה אוֹתָה הַשָּׂטָן בָּרַח מִפָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">had Satan seen her, he would have fled from her face.</ab>
+<ab xml:id="s88" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לְסַפֵר הוֹדָה נִלְאֵינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">And I answered and said: Tamar: we have wearied of telling her splendour.</ab>
+<ab xml:id="s89" xml:lang="he">וְלוּ פָגְעָה בִּבְנֵי אֵלִים יֹאמְרוּ לָהּ: הִנֶנּוּ וְעָלִינוּ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">Had she met the sons of the gods, they would have said to her: &quot;Here we are, and we will go up!&quot; [Num 14:40]</ab>
+<ab xml:id="s90" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה טוֹבָה בִּימֵי בִכּוּרֵי עֲנָבִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">And the Prince said: Beriah is good, in the days of the first ripe grapes [Num 13:20],</ab>
+<ab xml:id="s91" xml:lang="he">לִתְלוֹתָה עַל הָאִילָן לְהַבְרִיחַ הַזְּאֵבִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">to hang upon the tree to drive the wolves away.</ab>
+<ab xml:id="s92" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אִלּוּ יְדָעוּהָ הַמַּלְאָכִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">And I answered and said: Tamar: had the angels known her,</ab>
+<ab xml:id="s93" xml:lang="he">הֶעֱמִידוּהָ עַל נֵס לְהַחֲיוֹת הַנְּשׁוּכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">they would have set her upon a pole to give life to the bitten [Num 21:8-9].</ab>
+<ab xml:id="s94" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – תָּמֵהַּ אֲנִי אֵיךְ לֹא יִקְשְרוּהָ הַשָּׂרִים עַל הַמַּשְׁקוֹף</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">And the Prince said: Beriah: I wonder that the princes do not tie her to the lintel,</ab>
+<ab xml:id="s95" xml:lang="he">לְשַׂחֵק בָּה לְדִמְיוֹן הַקּוֹף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">to play with her in place of the ape.</ab>
+<ab xml:id="s96" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר תֹּאמַר לַשֶּׁמֶש הַזּוֹרֵחַ: עֲלֵה קֵרֵחַ, עֲלֵה קֵרֵחַ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">And I answered and said: Tamar says to the rising sun: &quot;Go up, bald head! Go up, bald head!&quot; [2 Kgs 2:23]</ab>
+<ab xml:id="s97" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – אִלּוּ זְכַרְתִּיהָ בְמִיתַת אָבִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">And the Prince said: Beriah: had I remembered her at the death of my father,</ab>
+<ab xml:id="s98" xml:lang="he">שִׁוִּיתִיהָ לְנֶגְדִּי לְעוֹרֵר כְּאֵבִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">I would have set her before me [Ps 16:8] to stir up my pain.</ab>
+<ab xml:id="s99" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר פָּרְצָה בִגְבוּל הַיֳפִי פָּרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">And I answered and said: Tamar has breached a breach in the border of beauty [Gen 38:29];</ab>
+<ab xml:id="s100" xml:lang="he">אִלּוּ יְדָעוּהָ בְנֵי אֵלִים – לֹא הִנִּיחוּהָ בָאָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">had the sons of the gods known her, they would not have left her on the earth [Gen 6:2].</ab>
+<ab xml:id="s101" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – כְּבָר הֱמִיתָהּ הַזְּמָן בְּחֵץ בָּרָק וְקוֹל רָעַם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">And the Prince said: Beriah: Time would have killed her long ago with the arrow of lightning and the voice of thunder,</ab>
+<ab xml:id="s102" xml:lang="he">לוּלֵי הִשְׁאִירָהּ לְעוֹרֵר הָאֵבֶל בְּעֵת הַזָּעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">had it not kept her to stir up mourning in the day of wrath.</ab>
+<ab xml:id="s103" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר תַּשְׁקִיף מִן הַחַלּוֹן</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">And I answered and said: Tamar looks out from the window</ab>
+<ab xml:id="s104" xml:lang="he">וְתֹאמַר: שֶׁמֶשׁ בְּגִבְעוֹן דֹּם, וְיָרֵחַ בְּעֵמֶק אַיָּלוֹן!</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">and says: &quot;Sun, stand still at Gibeon, and moon, in the valley of Aijalon!&quot; [Josh 10:12]</ab>
+<ab xml:id="s105" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – אִלּוּ רְאִיתִיהָ בְרֵאשִׁית הַשָּׁנָה נִבְעַתִּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">And the Prince said: Beriah: had I seen her at the beginning of the year, I would have been in terror,</ab>
+<ab xml:id="s106" xml:lang="he">פֶּן תִּדְבָּקֵנִי הָרָעָה וָמַתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">lest the evil cleave to me and I die [Gen 19:19].</ab>
+<ab xml:id="s107" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר בְּיָפְיָהּ תְּחַזֵּק כָּל בֶּדֶק</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">And I answered and said: Tamar by her beauty repairs every breach [2 Kgs 12:6],</ab>
+<ab xml:id="s108" xml:lang="he">וְתַחְפִּיר בְּעֵינֶיהָ נֹגַהּ וָצֶדֶק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">and with her eyes puts Venus and Jupiter to shame.</ab>
+<ab xml:id="s109" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – אִלּוּ זְכַרְתִּיהָ בִּהְיוֹתִי עִם יַעֲלָה עַל עֶרֶשׂ רַעֲנָנָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">And the Prince said: Beriah: had I remembered her when I lay with a doe upon a fresh green bed [Song 1:16],</ab>
+<ab xml:id="s110" xml:lang="he">לֹא תִהְיֶה לִי כָּל הַלַּיְלָה עֶדְנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">I would have had no pleasure all that night [Gen 18:12].</ab>
+<ab xml:id="s111" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר לָקְחָה מִן הַהִדּוּרִים צְבִי תִפְאַרְתָּם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">And I answered and said: Tamar has taken from all splendours the glory of their beauty,</ab>
+<ab xml:id="s112" xml:lang="he">וּמֵהַמַּעֲלוֹת הָרָמוֹת צַמַּרְתָּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">and from the high virtues their topmost bough [Ezek 17:3].</ab>
+<ab xml:id="s113" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – לוּ הָיוּ כָמוֹהָ כָל הַצְּבִיּוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">And the Prince said: Beriah: had all the gazelles been like her,</ab>
+<ab xml:id="s114" xml:lang="he">לֹא הֻצְרַךְ לְהִצְטַוּוֹת עַל הָעֲרָיוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">there would have been no need to command us about forbidden unions.</ab>
+<ab xml:id="s115" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר יָפְיָהּ נֶאְדָּר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">And I answered and said: Tamar: her beauty is majestic;</ab>
+<ab xml:id="s116" xml:lang="he">יִקְדְּרוּ הַמְּאוֹרוֹת וְהִיא לֹא תִקְדָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">the lights of heaven grow dark [Joel 2:10], and she does not grow dark.</ab>
+<ab xml:id="s117" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – לוּ תִהְיֶה נְתוּנָה בְגַלְגַּלִּים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">And the Prince said: Beriah: were she set among the spheres,</ab>
+<ab xml:id="s118" xml:lang="he">מִשֵּׂתָהּ יָגוּרוּ אֵלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">at her rising the mighty would be afraid [Job 41:17].</ab>
+<ab xml:id="s119" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר גָּבְרָה בְיֹפִי וּבְמַעֲלָה וּבְמוּסָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">And I answered and said: Tamar excels in beauty, in rank and in manners;</ab>
+<ab xml:id="s120" xml:lang="he">תֶּחְסַר הַיָרֵחַ וְהִיא לֹא תֶחְסָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">the moon wanes, and she does not wane.</ab>
+<ab xml:id="s121" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – תָּמַהְתִּי אֵיךְ לֹא יַחֲזִיקוּהָ הַיְהוּדִים לִפְנֵיהֶם בְּקָרְאָם אֵיכָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">And the Prince said: Beriah: I wonder that the Jews do not hold her before them when they read Lamentations,</ab>
+<ab xml:id="s122" xml:lang="he">וְאֵיךְ לֹא הִסְכִּימוּ הַשֵּׁדִים לְהַמְלִיכָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">and that the demons have not agreed to make her their queen.</ab>
+<ab xml:id="s123" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – עַל אַבְנֵי חֵן הָטְבְּעוּ אֲדָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">And I answered and said: Tamar: her pedestals were sunk upon precious stones [Song 5:15; Job 38:6].</ab>
+<ab xml:id="s124" xml:lang="he">בָּחַרְתִּי הֱיוֹת פַּרְעֹש וְלָמוּת בֵּין צִפָּרְנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">I would choose to be a flea, and to die between her fingernails.</ab>
+<ab xml:id="s125" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה לֹא נִבְרֵאת רַק לְהַעֲצִיב הָרוֹאִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">And the Prince said: Beriah was created only to grieve those who see her,</ab>
+<ab xml:id="s126" xml:lang="he">וּלְהַפִּיל בַּעֲצוּמֶיהָ חֵלְכָּאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">and to bring down the helpless by her might [Ps 10:10].</ab>
+<ab xml:id="s127" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – מִי יִתְּנֵנִי עָפָר וְתִדְרְכֵנִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">And I answered and said: Tamar: would that I were dust and she would tread on me,</ab>
+<ab xml:id="s128" xml:lang="he">אוֹ חֲמוֹר – וּבַעֲבוֹתוֹת אַהֲבָה תִמְשְׁכֵנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">or an ass, and she would draw me with cords of love [Hos 11:4].</ab>
+<ab xml:id="s129" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – תָּמַהְתִּי אִם יְצַפּוּ הַיְהוּדִים לִמְשִׁיחָם בְּחַיֶּיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">And the Prince said: Beriah: I wonder if the Jews will look for their Messiah while she lives,</ab>
+<ab xml:id="s130" xml:lang="he">וְאִם לֹא תְשַׁכֵּל הָאָרֶץ בְּיָמֶיהָ גּוֹיֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">and if the land will not bereave its nations in her days [Ezek 36:13-14].</ab>
+<ab xml:id="s131" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אֵין טוֹב בַּזְּמָן כִּרְאוֹת הוֹדָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">And I answered and said: Tamar: there is no good in Time like the sight of her splendour,</ab>
+<ab xml:id="s132" xml:lang="he">וְלֹא נִמְצָא עֹנֶשׁ כְּפֵרוּדָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">and no punishment has been found like parting from her.</ab>
+<ab xml:id="s133" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה תַּפְחִיד הָרוֹאִים וְתוֹבִישׁ מֶבָּטָן</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">And the Prince said: Beriah frightens those who see her and puts their hope to shame [Zech 9:5],</ab>
+<ab xml:id="s134" xml:lang="he">וְתֹאמַר וְאִם תַּחֲרִישׁ: הִנֵּה אָנֹכִי יָצָאתִי לְשָׂטָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">and even when she is silent she says: &quot;Behold, I have come out as an adversary&quot; [Num 22:32].</ab>
+<ab xml:id="s135" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – יָצָאתִי בַחֲצוֹת לַיְלָה פַּעַם וּפַעֲמַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">And I answered and said: Tamar: I went out at midnight once and twice,</ab>
+<ab xml:id="s136" xml:lang="he">לִרְאוֹת אִם יֵשׁ לָנוּ תְּמוּרַת עֵינֶיהָ בְּכוֹכְבֵי הַשָׁמָיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">to see if among the stars of heaven we have an exchange for her eyes.</ab>
+<ab xml:id="s137" xml:lang="he">וָיֹּאמֶר הַשָּׂר: בְּרִיעָה חֶרְפַּת כָּל אֻמָּתָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">And the Prince said: Beriah is the reproach of all her nation,</ab>
+<ab xml:id="s138" xml:lang="he">וּתְמִיָּה לִי אִם יִזְכְּרוּ הַשֵׁם לְעֻמָּתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">and I would wonder if they speak the Name in her presence.</ab>
+<ab xml:id="s139" xml:lang="he">וָאַעַן וָאֹמַר: נִפְלֵאתִי בִרְאוֹתִי הַשֶּׁמֶש קוֹדֵר לְלֹא סִבָּה מְחַיֶּבֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">And I answered and said: I marvelled when I saw the sun grow dark with no cause to compel it,</ab>
+<ab xml:id="s140" xml:lang="he">עַד רָאִיתִי תָּמָר בֵּית נְתִיבוֹת נִצֶּבֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">until I saw Tamar standing where the paths meet [Prov 8:2].</ab>
+<ab xml:id="s141" xml:lang="he">וַיֹּאמֶר הַשָּׂר: כְּלִמַּת בְּרִיעָה עַל כָּל כְּלִמָּה עוֹדְפָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">And the Prince said: The shame of Beriah exceeds every shame,</ab>
+<ab xml:id="s142" xml:lang="he">וְלֹא תַסְפִּיק בַּעֲדָה חֶרְפָּה וּגְדוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">and reproach and reviling are not enough for her.</ab>
+<ab xml:id="s143" xml:lang="he">וָאַעַן וָאֹמַר: אִלּוּ לֹא רָאִינוּ תָּמָר רַק פַּעַם אֶחָד בְּחֹדֶשׁ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">And I answered and said: Had we seen Tamar only one time in a month,</ab>
+<ab xml:id="s144" xml:lang="he">הִשְׁתַּחֲוֵינוּ לַייָ בְּהַדְרַת קֹדֶשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">we would have bowed down to the Lord in the splendour of holiness [Ps 29:2; b. Sanhedrin 42a].</ab>
+<ab xml:id="s145" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה כָּל דֳּפִי וְכָל חֶרְפָּה אוֹגֶרֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">And the Prince said: Beriah stores up every blemish and every reproach,</ab>
+<ab xml:id="s146" xml:lang="he">וּפִיהָ כְּפִי חֲזִיר וּכְצוֹאָה עוֹבֶרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">and her mouth is like the mouth of a pig and like passing dung [b. Berakhot 25a].</ab>
+<ab xml:id="s147" xml:lang="he">וָאַעַן וָאֹמַר: נִפְלֵאתִי בְהַבִּיטִי הַשָׁמַיִם וְנֹגַהּ אֵינֶנָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">And I answered and said: I marvelled when I looked at the heavens and Venus was not there,</ab>
+<ab xml:id="s148" xml:lang="he">עַד רָאִיתִי תָּמָר בְּפָנֶיהָ תִשָּׂאֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">until I saw Tamar, who carries her in her face.</ab>
+<ab xml:id="s149" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אִלּוּ הָיְתָה בְרִיעָה בִימֵי יְהוֹשֻׁעַ – תּוּבָל</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">And the Prince said: Had Beriah lived in the days of Joshua, she would have been brought</ab>
+<ab xml:id="s150" xml:lang="he">לַעֲמֹד עַל הַקְּלָלָה בְּהַר עֵיבָל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">to stand for the curse upon Mount Ebal [Deut 27:13].</ab>
+<ab xml:id="s151" xml:lang="he">וָאַעַן וָאֹמַר: אִלּוּ הָיְתָה תָמָר בַּשָּׁמַיִם נְתוּנָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">And I answered and said: Had Tamar been set in the heavens,</ab>
+<ab xml:id="s152" xml:lang="he">לֹא עָבְדוּ הָאֻמּוֹת הַשֶּׁמֶשׁ וְהַלְּבָנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">the nations would not have worshipped the sun and the moon.</ab>
+<ab xml:id="s153" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אִלּוּ הָיִיתִי כֹהֵן גָּדוֹל בְּיִשְׂרָאֵל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">And the Prince said: Were I high priest in Israel,</ab>
+<ab xml:id="s154" xml:lang="he">שָׁלַחְתִּי בְּרִיעָה הַמִּדְבָּרָה לַעֲזָאזֵל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">I would send Beriah into the wilderness, to Azazel [Lev 16:10].</ab>
+<ab xml:id="s155" xml:lang="he">וָאַעַן וָאֹמַר: לוּ קִוִּיתִי לִמְצוֹא בְתָמָר אַחַר מוֹתִי מַאֲוַיַּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">And I answered and said: Had I hoped to find my desires in Tamar after my death,</ab>
+<ab xml:id="s156" xml:lang="he">אָמַרְתִּי: טוֹב מוֹתִי מֵחַיָּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">I would have said: &quot;My death is better than my life&quot; [Jonah 4:3].</ab>
+<ab xml:id="s157" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – לֹא צִיְּרָהּ מַלְאָךְ וְלֹא שֵׂכֶל נִפְרָד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">And the Prince said: Beriah: no angel formed her, and no separate intellect,</ab>
+<ab xml:id="s158" xml:lang="he">כִּי כָל רוֹאֶהָ יִשֹּׁם וְיֶחֱרָד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">for everyone who sees her is appalled and trembles.</ab>
+<ab xml:id="s159" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר הָיְתָה עִם הַיֳפִי בְּאָמְנָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">And I answered and said: Tamar was brought up at the side of Beauty [Esth 2:20];</ab>
+<ab xml:id="s160" xml:lang="he">אִלּוּ יְדָעָהּ הַשֶׁמֶשׁ – לֹא הִתְחַבֵּר לַלְּבָנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">had the sun known her, he would not have joined himself to the moon.</ab>
+<ab xml:id="s161" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – עָשׂוּ אוֹתָהּ בְּנֵי אֵלִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">And the Prince said: Beriah: the sons of the gods made her</ab>
+<ab xml:id="s162" xml:lang="he">בְּיוֹם הֶרֶג רַב, בִּנְפֹל מִגְדָּלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">on the day of the great slaughter, when the towers fall [Isa 30:25].</ab>
+<ab xml:id="s163" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אִלּוּ הָיָה מֹשֶׁה בִזְמַנָּהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">And I answered and said: Tamar: had Moses lived in her time,</ab>
+<ab xml:id="s164" xml:lang="he">לְמֹשֶׁה הָיְתָה לְמָנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">she would have been Moses&#x27; portion [Lev 8:29].</ab>
+<ab xml:id="s165" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – נִתְעַבְּרָה אִמָּה בְּיוֹם אֹפֶל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">And the Prince said: Beriah: her mother conceived her on a day of gloom,</ab>
+<ab xml:id="s166" xml:lang="he">חשֶׁךְ עָנָן וַעֲרָפֶל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">darkness, cloud and thick darkness [Deut 4:11].</ab>
+<ab xml:id="s167" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אִלּוּ יְדָעָהּ אַהֲרֹן – לָהּ הִתְנַדָּב,</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">And I answered and said: Tamar: had Aaron known her, he would have offered himself to her,</ab>
+<ab xml:id="s168" xml:lang="he">וְלֹא לָקַח אֶת אֱלִישֶׁבַע בַּת עַמִּינָדָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">and he would not have taken Elisheba the daughter of Amminadab [Exod 6:23].</ab>
+<ab xml:id="s169" xml:lang="he">וַיֹּאמֶר הַשָּׂר: רָאִיתִי בְרִיעָה וְהֵבִיאָה בְּכִלְיוֹתַי בְנֵי אַשְׁפָּתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">And the Prince said: I saw Beriah, and she sent the sons of her quiver into my kidneys [Lam 3:13].</ab>
+<ab xml:id="s170" xml:lang="he">לֹא אֲסַפֵּר בִּגְנוּתָהּ פֶּן אָקֵל מֵחֶרְפָּתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">I will not tell her disgrace, lest I make her shame less than it is.</ab>
+<ab xml:id="s171" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר כְּלִילַת יֹפִי וּמְשׂוֹשׂ כָּל קִרְיָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">And I answered and said: Tamar is the perfection of beauty and the joy of every city [Lam 2:15].</ab>
+<ab xml:id="s172" xml:lang="he">לוּ הָיְתָה בִימֵי שְׁלֹמֹה – לֹא הִמְלִיךְ בִּתְיָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">Had she lived in the days of Solomon, he would not have made Bithiah queen [1 Kgs 3:1; 1 Chr 4:18].</ab>
+<ab xml:id="s173" xml:lang="he">וַיֹּאמֶר הַשָּׂר: הַמֵּת עִם בְּרִיעָה בְּיוֹם אֶחָד – אַשְׁרָיו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">And the Prince said: He who dies on one day with Beriah is happy,</ab>
+<ab xml:id="s174" xml:lang="he">כִּי מִטִּרְדַּת הַשְּׂטָנִים עָלֶיהָ יְשׁוּבוּן מִדְּלֹק אַחֲרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">for the demons will be so busy with her that they will turn back from the chase after him.</ab>
+<ab xml:id="s175" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר עֵדֶן הַזְּמָן וְאֵין זוּלָתָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">And I answered and said: Tamar is the Eden of Time, and there is none besides her.</ab>
+<ab xml:id="s176" xml:lang="he">לוּ יְדָעָהּ בְּצַלְאֵל – עָשָׂה הַכְּרוּבִים כְּתַבְנִיתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">Had Bezalel known her, he would have made the cherubim after her pattern.</ab>
+<ab xml:id="s177" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בִּבְרִיעָה מוּמִים, תִּלְאָה כָּל לָשׁוֹן לְסַפְּרָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">And the Prince said: In Beriah there are blemishes that every tongue would weary to tell.</ab>
+<ab xml:id="s178" xml:lang="he">חַי אָנִי, אִם יִרְאוּהָ הַמֵּתִים יִבְרְחוּ מִקִּבְרָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">As I live, if the dead saw her, they would flee from their graves.</ab>
+<ab xml:id="s179" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר תַּעְלִים הַשֶּׁמֶשׁ מִדֵּי צֵאתָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">And I answered and said: Tamar hides the sun whenever she goes out,</ab>
+<ab xml:id="s180" xml:lang="he">כַּאֲשֶׁר תַּעְלִים הַשֶׁמֶשׁ אוֹר הַכּוֹכָבִים בְּיִפְעָתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">as the sun in its radiance hides the light of the stars.</ab>
+<ab xml:id="s181" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אֹמַר: אֵלִי! הָמֵת בְּרִיעָה – וְהַחֲיֵינִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">And the Prince said: I say: &quot;My God! Kill Beriah and let me live,</ab>
+<ab xml:id="s182" xml:lang="he">אוֹ הַחֲיֶיהָ – וַהֲמִיתֵנִי!</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">or let her live and kill me!&quot;</ab>
+<ab xml:id="s183" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר עֲטֶרֶת זְמַנָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">And I answered and said: Tamar is the crown of her time,</ab>
+<ab xml:id="s184" xml:lang="he">וְגַנְבָה מִמְּנוֹרַת בְּצַלְאֵל יְרֵכָהּ וְקָנָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">and from the lampstand of Bezalel she stole its base and its shaft [Exod 25:31; also &quot;her thigh and her stalk&quot;].</ab>
+<ab xml:id="s185" xml:lang="he">וַיֹּאמֶר הַשָּׂר: גְּאָלֵנִי אֵל מִבְּרִיעָה לִימִינִי הִצַּבְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">And the Prince said: Redeem me, God, from Beriah, whom you have stationed at my right hand [Ps 109:6];</ab>
+<ab xml:id="s186" xml:lang="he">וְאִם אַיִן – מְחֵנִי נָא מִסִּפְרְךָ אֲשֶׁר כָּתָבְתָּ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">and if not, blot me, I pray, out of your book that you have written! [Exod 32:32]</ab>
+<ab xml:id="s187" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר מִפְּרִי מְגָדַי וּמִבְחַר נְרָדָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">And I answered and said: Tamar is of my choice fruits and my finest nard [Song 4:13].</ab>
+<ab xml:id="s188" xml:lang="he">אֲחַבְּקֶנָּה – וְלוּ לוּחוֹת הַבְּרִית עַל שְׁתֵּי יָדָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">I would embrace her, even if the tablets of the covenant were upon my two hands [Deut 9:15].</ab>
+<ab xml:id="s189" xml:lang="he">וַיֹּאמֶר הַשָּׂר: חַי אָנִי, לֹא נוֹלְדָה בְרִיעָה מֵאִישׁ וְאִשָּׁה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">And the Prince said: As I live, Beriah was not born of a man and a woman,</ab>
+<ab xml:id="s190" xml:lang="he">רַק מֵעִפּוּשׁ וְצַחֲנָה וּבָאְשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">but of mould and stench and rot [Joel 2:20].</ab>
+<ab xml:id="s191" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – יָפְיָהּ – וְלֹא יְפִי בַּת שֶׁבַע אֵשֶת אוּרִיָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">And I answered and said: Tamar: her beauty, and not the beauty of Bathsheba the wife of Uriah;</ab>
+<ab xml:id="s192" xml:lang="he">וְצַחוּת אֲמָרֶיהָ – וְלֹא דִבְרֵי יְשַׁעְיָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">the clearness of her sayings, and not the words of Isaiah.</ab>
+<ab xml:id="s193" xml:lang="he">וַיֹּאמֶר הַשָּׂר: יֹאמַר הַזְּמַן בְּחַיֵּי בְרִיעָה: נוֹלְדָה לְתוּגָתִי;</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">And the Prince said: Time says while Beriah lives: &quot;She was born for my grief&quot; [Prov 17:21];</ab>
+<ab xml:id="s194" xml:lang="he">וּבְמוֹתָה יֹאמַר: אָסַף אֱלֹהִים אֶת חֶרְפָתִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">and at her death it will say: &quot;God has taken away my reproach&quot; [Gen 30:23].</ab>
+<ab xml:id="s195" xml:lang="he">וָאַעַן וָאֹמַר: לוּ הָיְתָה תָמָר בֵין מַלְאֲכֵי רוּם –נַפְשָׁם אוֹתָהּ תִּשְׁאָף,</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">And I answered and said: Had Tamar been among the angels on high, their soul would have panted for her,</ab>
+<ab xml:id="s196" xml:lang="he">וְלֹא קִבְּלוּ עֲלֵיהֶם מִצְוַת לֹא תִנְאָף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">and they would not have accepted the commandment &quot;You shall not commit adultery.&quot;</ab>
+<ab xml:id="s197" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – תָמֵהַּ אֲנִי אִם הָעוֹלָם יִסְבְּלֶנָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">And the Prince said: Beriah: I wonder if the world will bear her,</ab>
+<ab xml:id="s198" xml:lang="he">וְאִם הָאָרֶץ אַחֲרֵי מוֹתָה תִּקְבְּרֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">and if the earth will bury her after her death.</ab>
+<ab xml:id="s199" xml:lang="he">וָאַען וָאֹמַר: תָּמָר – אִלּוּ בְרָאָהּ בְּשֵׁשֶת יְמֵי בְרֵאשִׁית אֱלֹהֵינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">And I answered and said: Tamar: had our God created her alone in the six days of creation,</ab>
+<ab xml:id="s200" xml:lang="he">מֵאֵת יְיָ הָיְתָה זֹאת, הִיא נִפְלָאת בְּעֵינֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">&quot;this is the Lord&#x27;s doing; it is marvellous in our eyes&quot; [Ps 118:23].</ab>
+<ab xml:id="s201" xml:lang="he">וַיֹּאמֶר הַשָּׂר: תָּמֵהַּ אֲנִי אִם יִמָּצֵא בִזְמַן בְּרִיעָה שְׂחוֹק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">And the Prince said: I wonder if laughter is to be found in the time of Beriah,</ab>
+<ab xml:id="s202" xml:lang="he">וְאִם יֵשׁ שָׁלוֹם לַקָּרוֹב וְלָרָחוֹק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">and if there is peace for the near and for the far [Isa 57:19].</ab>
+<ab xml:id="s203" xml:lang="he">וָאַעַן וָאֹמַר: אִלּוּ נִמְצְאוּ כָּל הַנִּמְצָאוֹת עַל יַד הַתַּלְמִיד בְּעִתַּת הַזְּמָן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">And I answered and said: If all things that exist came to be by the hand of the apprentice in one instant of time,</ab>
+<ab xml:id="s204" xml:lang="he">תִּהְיֶה בְרִיאַת תָּמָר בִּשְׁתֵּי עִתּוֹת עַל יַד הָאָמָּן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">the creation of Tamar took two instants, by the hand of the master.</ab>
+<ab xml:id="s205" xml:lang="he">וַיֹּאמֶר הַשָּׂר: לֹא נִבְרֵאת בְּרִיעָה רַק לִטְרֹף טֶרֶף</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">And the Prince said: Beriah was created only to tear prey,</ab>
+<ab xml:id="s206" xml:lang="he">וְלִהְיוֹת לִבְנֵי עַמָּהּ לְשֵׁם חֵרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">and to be a name of reproach to the sons of her people.</ab>
+<ab xml:id="s207" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – יֵלְכוּ הַחוֹשְׁקִים לְאוֹרָה וִיכַוְּנוּ דֶרֶךְ אֵלֶיהָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">And I answered and said: Tamar: lovers walk by her light and set their road toward her,</ab>
+<ab xml:id="s208" xml:lang="he">כְּאִלּוּ אָז מִסִּינַי נִצְטַוּוּ עָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">as if they had been commanded about her at that hour from Sinai.</ab>
+<ab xml:id="s209" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה תְּעוֹרֵר בְּפָנֶיהָ הָאֵבֶל</ab>
+<ab type="translation" xml:lang="en" corresp="#s209">And the Prince said: Beriah with her face stirs up mourning,</ab>
+<ab xml:id="s210" xml:lang="he">כַּאֲשֶׁר יְעוֹרְרוּ הַשָּׂשׂוֹן הַכִּנּוֹר וְהַנֵּבֶל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s210">as the harp and the lute stir up joy.</ab>
+<ab xml:id="s211" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – תֹּאבַד תִּקְוַת הַחוֹשְׁקִים לוּ אִבְּדוּהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s211">And I answered and said: Tamar: the hope of lovers would perish if they lost her,</ab>
+<ab xml:id="s212" xml:lang="he">וְלוּלֵא יִרְאַת הָאֵל עַל פְּנֵיהֶם – עֲבָדוּהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s212">and were the fear of God not upon their faces [Exod 20:17], they would worship her.</ab>
+<ab xml:id="s213" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה תֹּאמַר מִדֵּי צֵאתָה: בִּרְחוּ אַחַי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s213">And the Prince said: Beriah says whenever she goes out: &quot;Flee, my brothers,</ab>
+<ab xml:id="s214" xml:lang="he">כִּי לֹא יִרְאֵנִי הָאָדָם וָחָי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s214">for no man shall see me and live!&quot; [Exod 33:20]</ab>
+<ab xml:id="s215" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לוּלֵי קִוּוּ מַלְאֲכֵי רוּם לִרְאוֹת צַלְמָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s215">And I answered and said: Tamar: if the angels on high did not hope to see her image,</ab>
+<ab xml:id="s216" xml:lang="he">יֵרְדוּ בָאָרֶץ לִשְׁכֹּן בָּאֲדָמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s216">they would come down to the earth to dwell upon the ground.</ab>
+<ab xml:id="s217" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – לוּלֵי בִמְעִילֶיהָ תִּתְחַלֵּף,</ab>
+<ab type="translation" xml:lang="en" corresp="#s217">And the Prince said: Beriah: if she were not marked out by her robes,</ab>
+<ab xml:id="s218" xml:lang="he">לֹא הִכַּרְתִּיהָ מִן הָעֲטַלֵּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s218">I would not know her from the bat.</ab>
+<ab xml:id="s219" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לוּ רָאָה אוֹתָה אַמְנוֹן בַּחֲלוֹם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s219">And I answered and said: Tamar: had Amnon seen her in a dream,</ab>
+<ab xml:id="s220" xml:lang="he">לֹא הִתְחַל עַל תָּמָר אֲחוֹת אַבְשָׁלוֹם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s220">he would not have made himself sick for Tamar the sister of Absalom [2 Sam 13:2].</ab>
+<ab xml:id="s221" xml:lang="he">וַיֹּאמֶר הַשָּׂר: תָּמֵהַּ אֲנִי אֵיךְ בְּרִיעָה בֵּין הַגְּבִירוֹת תִּתְיַצָּב,</ab>
+<ab type="translation" xml:lang="en" corresp="#s221">And the Prince said: I wonder how Beriah takes her place among the ladies,</ab>
+<ab xml:id="s222" xml:lang="he">וְלֹא תִשְׁכֹּן עִם הַחֹלֶד וְהָעַכְבָּר וְהַצָּב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s222">and does not dwell with the weasel and the mouse and the lizard [Lev 11:29].</ab>
+<ab xml:id="s223" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אִלּוּ הָיְתָה בְמִצְרַיִם אִשָּׁה בְיָפְיָהּ וּבְמוּסָרָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s223">And I answered and said: Tamar: had there been in Egypt a woman of her beauty and her manners,</ab>
+<ab xml:id="s224" xml:lang="he">לֹא הִלְלוּ הַשָּׂרִים לְפַרְעֹה שָׂרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s224">the princes would not have praised Sarah to Pharaoh [Gen 12:15].</ab>
+<ab xml:id="s225" xml:lang="he">וַיֹּאמֶר הַשָּׂר: הַשּׁוֹמֵעַ מִפִּי בְרִיעָה שְׂחוֹק – יִתְאַבֵּל וְיִבְכֶּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s225">And the Prince said: He who hears laughter from the mouth of Beriah, let him mourn and weep,</ab>
+<ab xml:id="s226" xml:lang="he">כִּי הוּא מְעֻתָּד לַמָּוֶת, וְאִם יִתְמַהְמַהּ – לוֹ יְחַכֶּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s226">for he is appointed to death; and if it tarries, let him wait for it [Hab 2:3].</ab>
+<ab xml:id="s227" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – אֶתְמַהּ אִם יָמוּת גֶּבֶר בְּעוֹד בַחַיִּים חַיָּתָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s227">And I answered and said: Tamar: I would wonder if a man dies while she is still among the living,</ab>
+<ab xml:id="s228" xml:lang="he">אוֹ אִם יִחְיֶה אָדָם אַחֲרֵי מוֹתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s228">or if a person lives after her death.</ab>
+<ab xml:id="s229" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אִם לַזְּמַן עֶרְוָה – בְּרִיעָה עֶרְוָתוֹ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s229">And the Prince said: If Time has a nakedness, Beriah is its nakedness;</ab>
+<ab xml:id="s230" xml:lang="he">וְאִם בַּזְּמַן בָּאְשָׁה – הִיא בָאְשׁוֹ וְצַחֲנָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s230">and if there is rot in Time, she is its rot and its stench.</ab>
+<ab xml:id="s231" xml:lang="he">וָאַעַן וָאֹמַר: אִלּוּ רָאָה יוֹסֵף תָּמָר – אָמַר: אַחֲרַיִךְ אָרוּצָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s231">And I answered and said: Had Joseph seen Tamar, he would have said: &quot;I will run after you&quot; [Song 1:4],</ab>
+<ab xml:id="s232" xml:lang="he">וְלֹא עָזַב בִּגְדּוֹ בְיָדָהּ וַיָּנָס וַיֵּצֵא הַחוּצָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s232">and he would not have left his garment in her hand, and fled, and gone outside [Gen 39:12].</ab>
+<ab xml:id="s233" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה כְּכֶלֶב לְשׁוֹנָהּ תֶּחֱרַץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s233">And the Prince said: Beriah whets her tongue like a dog [Exod 11:7],</ab>
+<ab xml:id="s234" xml:lang="he">בַּעֲבוּר טָמְאָה תְּחַבֵּל וְחֶבֶל נִמְרָץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s234">&quot;because of uncleanness that destroys, with a grievous destruction&quot; [Mic 2:10].</ab>
+<ab xml:id="s235" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לִפְנֵי יִפְעָתָהּ בּוֹשָה כִימָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s235">And I answered and said: Tamar: before her radiance the Pleiades were ashamed,</ab>
+<ab xml:id="s236" xml:lang="he">וְחָפְרָה הַלְּבָנָה וּבוֹשָׁה הַחַמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s236">and the moon was confounded, and the sun was ashamed [Isa 24:23].</ab>
+<ab xml:id="s237" xml:lang="he">וַיֹּאמֶר הַשָּׂר: אִלּוּ תִשְׁכֹּן בְּרִיעָה בְּחוֹרֵי עָפָר וְכֵפִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s237">And the Prince said: Were Beriah to dwell in the holes of the dust and the rocks [Job 30:6],</ab>
+<ab xml:id="s238" xml:lang="he">אָחֲזָה רְעָדָה עֲטַלֵּפִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s238">trembling would take hold of the bats.</ab>
+<ab xml:id="s239" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לוּ הָיְתָה כְתַבְנִיתָהּ בְּתוּלָה אֲשֶׁר בַּשָּׁמַיִם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s239">And I answered and said: Tamar: had the Virgin who is in the heavens been made after her pattern,</ab>
+<ab xml:id="s240" xml:lang="he">לֹא נָסַע הַשֶּׁמֶשׁ לְעוֹלָם מִבְּתוּלָה לְמֹאזְנַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s240">the sun would never journey from the Virgin to the Scales.</ab>
+<ab xml:id="s241" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – לוּ הִפְשִׁיטוּהָ בִּגְדֵי רִקְמָתָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s241">And the Prince said: Beriah: were they to strip her of her embroidered garments [Ezek 26:16],</ab>
+<ab xml:id="s242" xml:lang="he">תַּלְבִּישׁ שָׁמַיִם קַדְרוּת וְתָשִׂים הָאָרֶץ שַׂק כְּסוּתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s242">she would clothe the heavens in blackness and make sackcloth the covering of the earth [Isa 50:3].</ab>
+<ab xml:id="s243" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – לוּ עֲשָׂאָהּ בַּשָּׁמַיִם אֵל עֵילוֹם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s243">And I answered and said: Tamar: had the Everlasting God made her in the heavens,</ab>
+<ab xml:id="s244" xml:lang="he">יָרִיבוּ עָלֶיהָ, וְלֹא הָיָה בִמְרוֹמָיו שָׁלוֹם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s244">they would quarrel over her, and there would be no peace in his high places [Job 25:2].</ab>
+<ab xml:id="s245" xml:lang="he">וַיֹּאמֶר הַשָּׂר: לֹא נִשֵּׂאת בְּרִיעָה לוּלֵי הֱיוֹת אִישָׁהּ עִוֵּר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s245">And the Prince said: Beriah would not have been married if her husband were not blind;</ab>
+<ab xml:id="s246" xml:lang="he">וְאִם אֵין זֶה – נַאֲמִין כִּי הֻכָּה בַּסַּנְוֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s246">and if it is not so, let us believe that he was struck with blindness [Gen 19:11].</ab>
+<ab xml:id="s247" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – הַנֶּפֶשׁ אֲשֶר תִּהְיֶה בַחַיִּים בְּעוֹדָהּ – אַשְׁרֶיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s247">And I answered and said: Tamar: happy is the soul that is alive while she is;</ab>
+<ab xml:id="s248" xml:lang="he">וְהָעֹנֶשׁ הָרַב לַנֶּפֶשׁ תִּשָּׁאֵר בַּחַיִּים אַחֲרֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s248">and great is the punishment of the soul that stays alive after her.</ab>
+<ab xml:id="s249" xml:lang="he">וַיֹּאמֶר הַשָּׂר: בְּרִיעָה – גְּנוּתָהּ כָּל גְּנוּת פָּרַץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s249">And the Prince said: Beriah: her disgrace has burst the bounds of all disgrace,</ab>
+<ab xml:id="s250" xml:lang="he">וְאֵין לִתְמֹהַּ אִם אֵין בְּחַיֶּיהָ חָזוֹן נִפְרָץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s250">and it is no wonder if in her lifetime no vision breaks through [1 Sam 3:1].</ab>
+<ab xml:id="s251" xml:lang="he">וָאַעַן וָאֹמַר: תָּמָר – הָיִינוּ בְּעֵת בּוֹאָהּ בְּעֵדֶן גַּן אֱלֹהִים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s251">And I answered and said: Tamar: when she came, we were in Eden, the garden of God [Ezek 28:13];</ab>
+<ab xml:id="s252" xml:lang="he">וְשַׁבְנוּ לִהְיוֹת אַחַר פְּרִידָתָהּ תְּמֵהִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s252">and after she parted from us, we were left astonished.</ab>
+<ab xml:id="s253" xml:lang="he">וַיֹּאמֶר הַשָּׂר: שָׁמַעְתִּי כִּי מָשִׁיחַ מִפַּחַד בְּרִיעָה נֶחְבָּא</ab>
+<ab type="translation" xml:lang="en" corresp="#s253">And the Prince said: I have heard that the Messiah hides for fear of Beriah,</ab>
+<ab xml:id="s254" xml:lang="he">וְעִירוֹ סוֹגֶרֶת וּמְסֻגֶּרֶת מִפָּנֶיהָ, אֵין יוֹצֵא וְאֵין בָּא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s254">and his city is shut up tight because of her; none goes out and none comes in [Josh 6:1].</ab>
+<ab xml:id="s255" xml:lang="he">וָאַעַן וָאֹמַר: בְּכָל דּוֹר פְּלִיאָה – וְתָמָר פְּלִיאַת זְמַנֵּנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s255">And I answered and said: Every generation has its wonder, and Tamar is the wonder of our time,</ab>
+<ab xml:id="s256" xml:lang="he">אֲשֶׁר לֹא רָאוּ אֲבוֹתֵינוּ וַאֲבוֹת אֲבוֹתֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s256">which our fathers and our fathers&#x27; fathers did not see [Exod 10:6].</ab>
+<ab xml:id="s257" xml:lang="he">וַיֹּאמֶר הַשָּׂר: עַד מָתַי נִהְיֶה מְחָרְפִים וּמְקַלְלִים?</ab>
+<ab type="translation" xml:lang="en" corresp="#s257">And the Prince said: How long shall we revile and curse?</ab>
+<ab xml:id="s258" xml:lang="he">נָנוּס, פֶּן בְּשׁוּב בְּרִיעָה תְּשִׂימֵנוּ חֲלָלִים!</ab>
+<ab type="translation" xml:lang="en" corresp="#s258">Let us flee, lest Beriah come back and lay us among the slain!</ab>
+<ab xml:id="s259" xml:lang="he">וָאַעַן וָאֹמַר: כָּבֵד עָלַי לְהַחֲרִישׁ מֵהַדְרַת הַיָּפָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s259">And I answered and said: It is hard for me to be silent about the splendour of the fair one,</ab>
+<ab xml:id="s260" xml:lang="he">כִּי הִיא צֳּרִי לִנְשִיכַת בְּרִיעָה וּתְרוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s260">for she is the balm and the cure for the bite of Beriah.</ab>
+<ab xml:id="s261" xml:lang="he">וַיֹּאמֶר הַשָּׂר: טוֹב דִּבַּרְתָּ, כִּי לוּלֵא הָיְתָה תָמָר צֳּרִי לִנְשִׁיכָתֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s261">And the Prince said: You have spoken well, for if Tamar were not the balm for our bite,</ab>
+<ab xml:id="s262" xml:lang="he">לֹא יַעַבְרוּ לְעוֹלָם יְמֵי בְכִיָּתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s262">the days of our weeping would never pass [Deut 34:8].</ab>
+<ab xml:id="s263" xml:lang="he">וַיְהִי כִּשְׁמוֹעַ הָעָם אֶת מְלִיצָתֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s263">When the people heard our rhetoric,</ab>
+<ab xml:id="s264" xml:lang="he">הִלְלוּ יִפְעָתֵנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s264">they praised our brilliance</ab>
+<ab xml:id="s265" xml:lang="he">וַיֹּאמְרוּ: מִי הֶאֱמִין לִשְׁמוּעָתֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s265">and said: &quot;Who would have believed our report [Isa 53:1],</ab>
+<ab xml:id="s266" xml:lang="he">כִּי תִהְיֶה כְּהַיּוֹם בְּרָכָה סְבִיבוֹת גִּבְעָתֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s266">that there would be a blessing this day round about our hill?&quot; [Ezek 34:26]</ab>
+<ab xml:id="s267" xml:lang="he">וַיְבָרְכוּ אוֹתָנוּ וַיֹּאמְרוּ: פְּרַצְתֶּם בִּגְבוּל הַמְּלִיצוֹת פָּרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s267">They blessed us and said: &quot;You have breached a breach in the border of rhetoric.</ab>
+<ab xml:id="s268" xml:lang="he">בְּרוּכִים אַתֶּם לַייָ עוֹשֵׂה שָׁמַיִם וָאָרֶץ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s268">Blessed are you of the Lord, who made heaven and earth! [Ps 115:15]</ab>
+<ab xml:id="s269" xml:lang="he">לְשֵׁמַע אֹזֶן שָׁמַעְנוּ יְפִי מְלִיצַתְכֶם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s269">By the hearing of the ear we had heard of the beauty of your rhetoric [Job 42:5],</ab>
+<ab xml:id="s270" xml:lang="he">וְהִנֵּה לֹא הֻגַּד לָנוּ הַחֵצִי מִמַּרְבִּית חָכְמַתְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s270">and behold, the half of the greatness of your wisdom was not told us [2 Chr 9:6].</ab>
+<ab xml:id="s271" xml:lang="he">לָכֶם לְבַדְּכֶם נִתְּנָה הַמְּלִיצָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s271">To you alone was rhetoric given [Job 15:19];</ab>
+<ab xml:id="s272" xml:lang="he">וּבָאתֶם יַעַר כַּרְמִלָּהּ וּמְלוֹן קִצָּהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s272">you have entered the forest of its garden-land and its farthest lodging [2 Kgs 19:23],</ab>
+<ab xml:id="s273" xml:lang="he">וַתְּהִי מְלִיצַת כָּל מֵלִיץ עִיר פְּרוּצָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s273">and the rhetoric of every other speaker has become a breached city [Prov 25:28],</ab>
+<ab xml:id="s274" xml:lang="he">וְלֹא הִגִּיעַ זוּלַתְכֶם אֶל הַמֶּחֱצָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s274">and none but you has reached the half of it.&quot;</ab>
+<ab xml:id="s275" xml:lang="he">וַיֹּאמְרוּ לָנוּ הַזְּקֵנִים וְהַחוֹרִים:</ab>
+<ab type="translation" xml:lang="en" corresp="#s275">Then the elders and the nobles said to us:</ab>
+<ab xml:id="s276" xml:lang="he">הֲלֹא תְחַבְּרוּ עַל הַגְּבִירוֹת שִׁירִים!</ab>
+<ab type="translation" xml:lang="en" corresp="#s276">&quot;Will you not compose songs upon the ladies?&quot;</ab>
+<ab xml:id="s277" xml:lang="he">וַיִּפֶן הַשָּׂר אֵלַי וַיֹּאמֶר: חַבֵּר שִׁיר בְּדִבְרֵי אֲהָבוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s277">The Prince turned to me and said: &quot;Compose a song in words of love</ab>
+<ab xml:id="s278" xml:lang="he">וּבְמִלּוֹת עֲרֵבוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s278">and in sweet words,</ab>
+<ab xml:id="s279" xml:lang="he">וְשִׂים הַיָּפָה בְגַלְגַּל עֲרָבוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s279">and set the fair one in the sphere of Aravot [the seventh heaven; a play on arevot, &quot;sweet&quot;].</ab>
+<ab xml:id="s280" xml:lang="he">וַאֲנִי אֶפְקֹד הָאֲרוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s280">And I will see to the accursed woman,</ab>
+<ab xml:id="s281" xml:lang="he">וַאֲחַבֵּר שִׁיר לִגְנוּת הַכְּעוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s281">and compose a song to shame the ugly one.</ab>
+<ab xml:id="s282" xml:lang="he">אֲרוּרָה הָאֲדָמָה בַּעֲבוּרָה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s282">Cursed is the ground for her sake!&quot; [Gen 3:17]</ab>
+<ab xml:id="s283" xml:lang="he">וַיְהִי כְשָׁמְעִי דִבְרֵי הַשָּׂר כּוֹנַנְתִּי מֵיתְרֵי שִׁירִי עַל יֶתֶר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s283">When I heard the words of the Prince, I made ready the strings of my song upon the bowstring [Ps 11:2],</ab>
+<ab xml:id="s284" xml:lang="he">וָאָשִׂים עַל רֹאשׁ הַיָפָה כֶתֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s284">and I set a crown on the head of the fair one.</ab>
+<ab xml:id="s285" xml:lang="he">וָאֶשָּׂא מְשָׁלִי וָאֹמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s285">And I took up my parable and said [Num 23:7]:</ab>
+<ab xml:id="s286" xml:lang="he">רְאוּ יַעְלָה אֲשֶׁר שֶׁמֶשׁ וְסַהַר</ab>
+<ab type="translation" xml:lang="en" corresp="#s286">See a doe, before whom the sun and the moon</ab>
+<ab xml:id="s287" xml:lang="he">שְׁחוֹחַ הוֹלְכוֹת נֶגְדָּהּ וְקוֹדְרוֹת</ab>
+<ab type="translation" xml:lang="en" corresp="#s287">walk bowed down and darkened.</ab>
+<ab xml:id="s288" xml:lang="he">וְלָכֵן לֹא לְאוֹר חַמָּה לְבַד – אַף</ab>
+<ab type="translation" xml:lang="en" corresp="#s288">So not for the light of the sun alone, but also</ab>
+<ab xml:id="s289" xml:lang="he">לְאוֹרָה אֹמְרָה: יוֹצֵר מְאוֹרוֹת!</ab>
+<ab type="translation" xml:lang="en" corresp="#s289">for her light, I say: &quot;Creator of the lights!&quot; [the Yotzer blessing]</ab>
+<ab xml:id="s290" xml:lang="he">וַיְהִי כְּהַשְׁלִימִי הַשִּׁירָה הַמְהֻלָּלָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s290">When I had finished the song that they praised,</ab>
+<ab xml:id="s291" xml:lang="he">וַיֹּאמֶר השָּׂר מְאֹד יָצָאתָ בִנְקַלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s291">the Prince said: &quot;You have got off very lightly.</ab>
+<ab xml:id="s292" xml:lang="he">קוּם חַבֵּר שִׁיר לְפִי מַהֲלָלָהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s292">Rise, compose a song that is equal to her praise [Prov 27:21],</ab>
+<ab xml:id="s293" xml:lang="he">כִּי דַעְתִּי לַעֲשׂוֹת עִם הַכְּעוּרָה כָּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s293">for my mind is to make an end of the ugly one.&quot;</ab>
+<ab xml:id="s294" xml:lang="he">וּכְשָׁמְעי דִבְרֵי הַשָּׂר חַשְׁתִּי וְלֹא הִתְמַהְמַהְתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s294">When I heard the words of the Prince, I made haste and did not delay [Ps 119:60],</ab>
+<ab xml:id="s295" xml:lang="he">וּלְחַבֵּר שִׁיר לְפָאֵר הַיָּפָה כָּמָהְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s295">and I longed to compose a song to glorify the fair one.</ab>
+<ab xml:id="s296" xml:lang="he">וָאֶשָּׂא מְשָׁלִי וָאֹמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s296">And I took up my parable and said:</ab>
+<ab xml:id="s297" xml:lang="he">כָּל־יַעֲלוֹת מִן הָרְקָק נִבְרָאוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s297">All the does were created from the mire [b. Ḥullin 27b],</ab>
+<ab xml:id="s298" xml:lang="he">בֵּין הַשְּׁמָשׁוֹת, עַל יְדֵי הַדַּחַק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s298">at twilight [m. Avot 5:6], and under pressure;</ab>
+<ab xml:id="s299" xml:lang="he">עַל־כֵּן, כְּמוֹ מַר מִדְּלִי וּכְשַׁחַק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s299">so, like a drop from a bucket and like fine dust [Isa 40:15],</ab>
+<ab xml:id="s300" xml:lang="he">הֵמָּה בְּמַחְתֶּרֶת זְמַן נִמְצָאוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s300">they were found, as thieves are, breaking in upon Time [Exod 22:1].</ab>
+<ab xml:id="s301" xml:lang="he">אַךְ מַעֲשֵׂי עָפְרָה, אֱמֶת, יָצָאוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s301">But the making of my fawn, in truth, came forth</ab>
+<ab xml:id="s302" xml:lang="he">עִם כָּל־צְבָא מָרוֹם וְאֵילֵי שַׁחַק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s302">with all the host on high and the mighty ones of the sky.</ab>
+<ab xml:id="s303" xml:lang="he">מִכְתַּב אֱלֹהִים הִיא וְלֹא עַל מַחַק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s303">She is the writing of God [Exod 32:16], and not upon an erasure [m. Avot 4:20];</ab>
+<ab xml:id="s304" xml:lang="he">עַל כֵּן פְּלִיאוֹת יַעֲלָה נִפְלָאוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s304">so the wonders of the doe are wonders indeed.</ab>
+<ab xml:id="s305" xml:lang="he">לֹא אֶקְרְאָה עַצְמוּת צְבִיָּה חֹמֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s305">I will not call the substance of the gazelle &quot;matter,&quot;</ab>
+<ab xml:id="s306" xml:lang="he">כִּי לֹא כְחֹמֶר יַעֲלוֹת הָאָרֶץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s306">for not like the matter of the does of the earth</ab>
+<ab xml:id="s307" xml:lang="he">הוּא, אַךְ שְׁמוֹ: נוֹשֵא לְצוּרָה רָמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s307">is it; its name is &quot;the bearer of a lofty form.&quot;</ab>
+<ab xml:id="s308" xml:lang="he">אָשִׁיר בְּשִׁיר חָדָשׁ וְאֶגְזַר אֹמֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s308">I will sing a new song, and decree a saying [Job 22:28],</ab>
+<ab xml:id="s309" xml:lang="he">כִּי בַגְּבוּלִים פָּרְצָה הִיא פָרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s309">that she has breached a breach in all bounds,</ab>
+<ab xml:id="s310" xml:lang="he">כִּי מַעֲלָתָה מֵאֱנוֹשׁ נֶעְלָמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s310">for her rank is hidden from man.</ab>
+<ab xml:id="s311" xml:lang="he">וַיְהִי אַחֲרֵי אָמְרִי הַשִּׁירָה עַד תֻּמָּהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s311">After I had said the song to its end,</ab>
+<ab xml:id="s312" xml:lang="he">וַיֹּאמֶר הַשָּׂר: נָתַתָּ בְלִבִּי נֶחָמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s312">the Prince said: &quot;You have put comfort in my heart.</ab>
+<ab xml:id="s313" xml:lang="he">חַי אָנִי כִּי שִׁירְךָ בָא לְיָדִי וְהִנְאָנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s313">As I live, your song has come into my hand and given me pleasure [b. Avodah Zarah 16b].</ab>
+<ab xml:id="s314" xml:lang="he">אֲחַוֶּה דֵעִי אַף אָנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s314">I also will declare my opinion.&quot; [Job 32:10]</ab>
+<ab xml:id="s315" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s315">And he took up his parable and said:</ab>
+<ab xml:id="s316" xml:lang="he">רְאוּ שִׁפְחָה שְׂרֻפַת אֵשׁ, כְּסוּחָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s316">See a slave woman, burned with fire and cut down [Ps 80:17],</ab>
+<ab xml:id="s317" xml:lang="he">בְּתַכְרִיךְ בּוּץ וְעַל רֹאשָׁהּ עֲטָרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s317">in a wrap of fine linen, with a crown upon her head [Esth 8:15],</ab>
+<ab xml:id="s318" xml:lang="he">אֲשֶׁר יָצְאָה כְהַיּוֹם לִי לְשָטָן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s318">who has come out this day to be my adversary [Num 22:32].</ab>
+<ab xml:id="s319" xml:lang="he">אֲרוּרָה הָאֲדָמָה בַּעֲבוּרָה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s319">Cursed is the ground for her sake!</ab>
+<ab xml:id="s320" xml:lang="he">וַיְהִי הוּא טֶרֶם כִּלָּה לְדַבֵּר הַשִּׁירָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s320">He had not yet finished speaking the song [Gen 24:15]</ab>
+<ab xml:id="s321" xml:lang="he">זָכַר חֶרְפַּת הָאֲרוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s321">when he remembered the disgrace of the accursed woman,</ab>
+<ab xml:id="s322" xml:lang="he">וְאֵת אֲשֶׁר שַׁדַּי לָהּ הֵמַר</ab>
+<ab type="translation" xml:lang="en" corresp="#s322">and how the Almighty had dealt bitterly with her [Ruth 1:20],</ab>
+<ab xml:id="s323" xml:lang="he">וְעוֹרָהּ אֲשֶׁר כַּתַּנוּר נִכְמָר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s323">and her skin that was scorched like an oven [Lam 5:10].</ab>
+<ab xml:id="s324" xml:lang="he">וַיָּקָם מִתּוֹךְ הָעֵדָה וּבַחֲמַת רוּחַ הִתְמַרְמַר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s324">He rose from the midst of the congregation [Num 25:7], and in the heat of his spirit he grew bitter [Ezek 3:14],</ab>
+<ab xml:id="s325" xml:lang="he">וַיִּשָּׂא אֶת קוֹלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s325">and he lifted up his voice and said:</ab>
+<ab xml:id="s326" xml:lang="he">שֵׂכֶל מְצַיֵּר! יוֹם אֲשֶׁר צִיַּרְתָּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s326">Forming Intellect! On the day that you formed</ab>
+<ab xml:id="s327" xml:lang="he">בַּת־גֵּרְשֹׁם – כָּל הַיְקוּם הִכְלַמְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s327">the daughter of Gershom, you put all that exists to shame,</ab>
+<ab xml:id="s328" xml:lang="he">יַעַן בְּגִשְׁמָהּ כָּל גְּנוּת הִשְׁלַמְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s328">because in her body you made every disgrace complete;</ab>
+<ab xml:id="s329" xml:lang="he">כִּי בָּא חֲלוֹם הַבּוּז וְאַתְּ פָּתָרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s329">the dream of contempt came, and you interpreted it.</ab>
+<ab xml:id="s330" xml:lang="he">אוּלַי לְקַבֵּץ כָּל גְּנוּת נָדַרְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s330">Did you perhaps vow to gather every disgrace,</ab>
+<ab xml:id="s331" xml:lang="he">אוֹ לַעֲשׂוֹת יַנְשׁוֹף וְקוֹף יָזָמְתָּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s331">or did you plan to make an owl and an ape?</ab>
+<ab xml:id="s332" xml:lang="he">מָה הַחֲלוֹם הַזֶּה אֲשֶׁר חָלָמְתָּ?!</ab>
+<ab type="translation" xml:lang="en" corresp="#s332">What is this dream that you have dreamed? [Gen 37:10]</ab>
+<ab xml:id="s333" xml:lang="he">אִם רוּחֲךָ סָרָה וְאִם שָׁכָרְתָּ?!</ab>
+<ab type="translation" xml:lang="en" corresp="#s333">Has your spirit left you [1 Sam 16:14], or were you drunk?</ab>
+<ab xml:id="s334" xml:lang="he">הַגֵּד, כְּרוּב מִמְשַׁח! הֲאִם הַשֶּׂרֶד</ab>
+<ab type="translation" xml:lang="en" corresp="#s334">Tell me, anointed cherub [Ezek 28:14]! Was the stylus</ab>
+<ab xml:id="s335" xml:lang="he">אוֹ הַמְּחוּגָה מִמְּךָ גֻנָּבוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s335">or the compass stolen from you [Isa 44:13],</ab>
+<ab xml:id="s336" xml:lang="he">וַתַּעֲשֶׂה בַּת־גֵּרְשֹׁם בָּרָחַת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s336">so that you made the daughter of Gershom with a shovel [Isa 30:24]?</ab>
+<ab xml:id="s337" xml:lang="he">אוֹ פָעֲלוּ בָהּ כּוֹכְבֵי רוֹם מֶרֶד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s337">Or did the stars on high work rebellion in her:</ab>
+<ab xml:id="s338" xml:lang="he">סַרְטָן וְעַקְרָב אִם אֲזַי נִצָּבוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s338">did the Crab and the Scorpion stand at that hour</ab>
+<ab xml:id="s339" xml:lang="he">בִּזְנַב תְּלִי בַּמַּעֲלָה צוֹמָחַת?</ab>
+<ab type="translation" xml:lang="en" corresp="#s339">at the Dragon&#x27;s Tail, in the rising degree?</ab>
+<ab xml:id="s340" xml:lang="he">וַיְּהִי כִשְׁמוֹעַ הַשָּׂרִים הַשִׁירִים וְאוֹדוֹתֵיהֶם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s340">When the princes heard the songs and what they told,</ab>
+<ab xml:id="s341" xml:lang="he">נִמְלָא שְׂחוֹק פִּיהֶם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s341">their mouth was filled with laughter,</ab>
+<ab xml:id="s342" xml:lang="he">וְיֶתֶר הָעָם אֲשֶׁר בְּרַגְלֵיהֶם</ab>
+<ab type="translation" xml:lang="en" corresp="#s342">and the rest of the people who were at their feet [Exod 11:8]</ab>
+<ab xml:id="s343" xml:lang="he">כָּרְעוּ עַל בִּרְכֵּיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s343">went down upon their knees;</ab>
+<ab xml:id="s344" xml:lang="he">וַיָּרֹנּוּ וַיִּפְּלוּ עַל פְּנֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s344">they shouted and fell on their faces [Lev 9:24].</ab>
+<ab xml:id="s345" xml:lang="he">וְאַחֲרֵי כֵן נִפְרְדוּ הַקְּהִלּוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s345">After this the assemblies parted,</ab>
+<ab xml:id="s346" xml:lang="he">וְכָל הָעָם מְסַפְּרִים מִמֶּנּוּ תְהִלּוֹת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s346">and all the people were telling our praises,</ab>
+<ab xml:id="s347" xml:lang="he">וּמְדַבְּרִים רַק מֵאוֹדוֹתֵינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s347">and speaking only of us,</ab>
+<ab xml:id="s348" xml:lang="he">וְעוֹנְדִים עַל גַּרְגְּרוֹתָם טוּרֵי לְשָׁמֵינוּ וּפִטְדוֹתֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s348">and tying upon their necks the rows of our jacinths and our topazes [Exod 28:17-19].</ab>
+<ab xml:id="s349" xml:lang="he">וַיְהַלְלוּ הָאֱלֹהִים אֲשֶׁר כָּל חָכְמָה וּבִינָה מֵאִתּוֹ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s349">They praised God, from whom all wisdom and understanding come,</ab>
+<ab xml:id="s350" xml:lang="he">וְכָל הָעָם שָׁב לְבֵיתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s350">and all the people went back, each to his house.</ab>
+</div>
+</body></text>
+</TEI>

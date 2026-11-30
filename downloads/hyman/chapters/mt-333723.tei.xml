@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Elazar ben Dordia</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333723.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333723.html"><head>Elazar ben Dordia</head>
+<ab xml:id="s1" xml:lang="he">עליו יסופר מעשה נורא בע&quot;ז יז. שלא הניח זונה שלא עבר עמה עבירה, ושמע שיש זונה אחת ששכרה כיס מלא דינרין וכשבא אצלה, בתוך שיחתן אמרה לו שלא יועיל לו שום תשובה, ודבריה שדברה שלא במתכון נכנסו בלבו בארס והלך ממנה וגעה בבכיה כ&quot;כ עד שיצתה נשמתו, ויצאה ב&quot;ק ואמרה ר&#x27; אלעזר בן דורדיא מזומן לחיי הע&quot;הב - בכה רבי ואמר יש קונה עולמו בשעה אחת - ולא עוד אלא שקורין אותן &quot;רבי&quot;, ואין ראיה מזה שהיה בזמן רבי יען שמצינו שרבי בכה על קטיעה ב&quot;ש שהיה בזמן ר&quot;ע כע&quot;ז י:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Concerning him, an awesome story is told in Avodah Zarah 17a: that he did not leave a single harlot with whom he had not committed a transgression, and he heard that there was one harlot whose hire was a purse full of dinars, and when he came to her, in the midst of their conversation she said to him that no repentance would avail him. And her words, which she spoke unintentionally, entered his heart like venom, and he went away from her and wept so bitterly until his soul departed. &quot;And a heavenly voice went forth and said: R&#x27; Elazar ben Dordia is destined for the life of the World to Come! — R&#x27; Yehuda HaNasi wept and said: There is one who acquires his world in a single hour — and not only that, but they call them &#x27;Rabbi.&#x27;&quot; And there is no proof from this that he lived in the time of R&#x27; Yehuda HaNasi, because we find that R&#x27; Yehuda HaNasi wept over Keti&#x27;ah bar Shalom, who lived in the time of R&#x27; Akiva, as in Avodah Zarah 10b.</ab>
+</div>
+</body></text>
+</TEI>

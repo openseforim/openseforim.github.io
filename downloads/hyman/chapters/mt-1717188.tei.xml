@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥana bar Rav Katina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717188.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717188.html"><head>Rav Ḥana bar Rav Katina</head>
+<ab xml:id="s1" xml:lang="he">ביוחסין מביא שהיה תלמיד ר&quot;ה, ובסה&quot;ד כתב לא מצאתי, ובאמת כן הוא בפסחים קו. לגרסת דק&quot;ס בעי מיניה רב חנא בר רב קטינא מר&quot;ה טעם מהו שיבדיל, וגרסא שלנו רב חנא בר חיננא. וביבמות עט. מתיב על דברי ר&quot;ה, וביומא נד: אמר רב קטינא – מתיב רב חסדא – אמר רב נחמן – מתיב רב חסדא – אמר רב נחמן – מתיב רב חנא בר רב קטינא – א&quot;ל נתגרשה קאמרת וכו&#x27;, וקאי על רב נחמן או שמתיב לרב קטינא אביו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sefer Yuhasin it brings that he was a disciple of Rav Huna, and in Seder HaDorot he wrote: &quot;I have not found [it].&quot; And in truth, so it is in Pesaḥim 106a according to the reading of Dikdukei Soferim: &quot;Rav Ḥana bar Rav Katina inquired of Rav Huna: If he tasted, what is the law as to whether he may recite Havdalah?&quot; whereas our reading is &quot;Rav Ḥana bar Ḥinena.&quot; And in Yevamot 79a he raises an objection against the words of Rav Huna. And in Yoma 54b: &quot;Rav Katina said... Rav Ḥisda raised an objection... Rav Naḥman said... Rav Ḥisda raised an objection... Rav Naḥman said... Rav Ḥana bar Rav Katina raised an objection... He said to him: You speak of where she was divorced, etc.,&quot; and this refers to Rav Naḥman, or that he is raising an objection to Rav Katina his father.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר תענית יג., קידושין עז:, בכורות לז:, וכן בנדרים סה: הקשה ר&quot;ה בר רב קטינא לרבה, וגרסת פסקי הרא&quot;ש רב חנא. וכן חולין יז: ר&quot;ה בר רב קטינא ארשב&quot;ל גרסת דק&quot;ס רב חנא, ובזבחים קטו. ר&quot;ה בר&quot;ק יתיב קמיה דרב חסדא גרסת שיטה מקובצת ורב&quot;ח רב חנא בר&quot;ק, ובחולין יט. א&quot;ל רב חנן בר רב קטינא לר&quot;נ כמאן – א&quot;ל אנא לא חילק ידענא ולא בילק ידענא וכו&#x27;, וגרסת דק&quot;ס רב חנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned in Ta&#x27;anit 13a, Kiddushin 77b, Bekhorot 37b, and likewise in Nedarim 65b Rav Huna bar Rav Katina raised a difficulty to Rabbah, and the reading of Piskei HaRosh is &quot;Rav Ḥana.&quot; And likewise in Ḥullin 17b: &quot;Rav Huna bar Rav Katina said in the name of Resh Lakish,&quot; the reading of Dikdukei Soferim is &quot;Rav Ḥana.&quot; And in Zevaḥim 115a: &quot;Rav Huna bar Rav Katina was sitting before Rav Ḥisda,&quot; the reading of Shitah Mekubetzet and Rabbenu Ḥananel is &quot;Rav Ḥana bar Rav Katina.&quot; And in Ḥullin 19a: &quot;Rav Ḥanan bar Rav Katina said to Rav Naḥman: In accordance with whom... He said to him: I know neither Ḥilak nor Bilak, etc.,&quot; and the reading of Dikdukei Soferim is &quot;Rav Ḥana.&quot;</ab>
+</div>
+</body></text>
+</TEI>

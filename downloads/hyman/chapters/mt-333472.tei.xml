@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa Arikha</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333472.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333472.html"><head>Rav Aḥa Arikha</head>
+<ab xml:id="s1" xml:lang="he">דהוה רב אחא בר פפא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Who was Rav Aḥa bar Papa.</ab>
+<ab xml:id="s2" xml:lang="he">נראה שהיה בבלי וקיבל מר&quot;ה כמנחות לה: רב אחא אריכא אר&quot;ה, וברכות לג. תני ר&#x27; אחא אריכא קמיה דרב חיננא ובדק&quot;ס גורס קמיה דר&quot;ה, וכן הוא בכל כ&quot;י וזה היה גרסת היוחסין (ובסה&quot;ד כתב לא מצאתי), ועלה אח&quot;כ לא&quot;י וקיבל מכל גדולי תלמידי דר&#x27; יוחנן כשבת קיא. רמי ליה רב אחא אריכא דהוא רב אחא בר פפא לר&#x27; אבהו, ושם קיג. אותיב לר&#x27; אבא, ומע&quot;ש ספ&quot;ה בעי קומי ר&quot;ז, ובר&quot;ה פ&quot;ד ה&quot;ח אמר קומי ר&quot;ז, וביבמות פ&quot;ח ה&quot;ב ר&#x27; אחא בר פפי קומי ר&quot;ז, נראה שהוא ר&quot;א בר פפא, ובכתובות פ&quot;ו ה&quot;ג בעי קומי ר&#x27; אימי, ובנדרים פ&quot;י ה&quot;י סליק למישרי נדרא דר&#x27; אימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">It appears that he was a Babylonian and received [traditions] from Rav Huna, as in Menaḥot 35b: Rav Aḥa Arikha said [in the name of] Rav Huna; and in Berakhot 33a: R&#x27; Aḥa Arikha taught a baraita before Rav Ḥinana, and in Dikdukei Soferim the reading is &quot;before Rav Huna,&quot; and so it is in all manuscripts, and this was the reading of the Yuḥasin (and in Seder HaDorot he wrote, &quot;I did not find it&quot;). Afterwards he went up to Eretz Yisrael and received [traditions] from all the great disciples of R&#x27; Yoḥanan, as in Shabbat 111a: Rav Aḥa Arikha, who is Rav Aḥa bar Papa, pointed out a contradiction to R&#x27; Abbahu; and there, 113a, he raised an objection to R&#x27; Abba; and in Yerushalmi Ma&#x27;aser Sheni, end of chapter 5, he inquired before R&#x27; Zeira; and in Yerushalmi Rosh Hashanah 4:8 he stated [a teaching] before R&#x27; Zeira; and in Yerushalmi Yevamot 8:2, R&#x27; Aḥa bar Papi before R&#x27; Zeira, [where] it appears that he is R&#x27; Aḥa bar Papa; and in Yerushalmi Ketubot 6:3 he inquired before R&#x27; Imi; and in Yerushalmi Nedarim 10:10 he went up to release the vow of R&#x27; Imi.</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;ק פ. אמר משום ר&#x27; חנינא בר פפא, או משום ר&#x27; אבא בר פפא, או שר&#x27; חייא בר פפא אמר בשמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bava Kamma 80a he stated [a teaching] in the name of R&#x27; Ḥanina bar Papa, or in the name of R&#x27; Abba bar Papa, or R&#x27; Ḥiyya bar Papa stated [it] in his name.</ab>
+<ab xml:id="s4" xml:lang="he">ובסנהדרין פ&quot;ד נזכר ג&#x27; פעמים ושם לד: נתנו סימן להלכותיו &quot;משפט, מענה, מטה&quot; היינו שם לד: דיני ממונות דנין ביום מה&quot;מ א&quot;ר אחא (כצ&quot;ל ובגמרא א&quot;ר אבא), ושם לו. בדין לא תענה, ושם לו: בדין לא תטה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Sanhedrin chapter 4 he is mentioned three times, and there on 34b they gave a mnemonic for his halakhot: &quot;Mishpat [judgment], Ma&#x27;aneh [testimony], Matteh [perverting]&quot;—that is, there on 34b: &quot;Monetary cases are judged by day—from where are these matters derived? R&#x27; Aḥa said&quot; (so one must read, whereas in the Gemara [it reads] R&#x27; Abba said); and there on 36a regarding the law of &quot;You shall not bear [false witness]&quot;; and there on 36b regarding the law of &quot;You shall not pervert [judgment].&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וכן נזכר שבועות פ&quot;א ה&quot;ד, ובש&quot;השר פ&quot;ח פסוק ו&#x27; ר&#x27; אחא בר אבין בר בנימין בשם ר&#x27; אחא בריה דרב פפי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And likewise he is mentioned in Yerushalmi Shevuot 1:4, and in Shir HaShirim Rabbah chapter 8, verse 6: R&#x27; Aḥa bar Avin bar Binyamin in the name of R&#x27; Aḥa the son of Rav Papi.</ab>
+</div>
+</body></text>
+</TEI>

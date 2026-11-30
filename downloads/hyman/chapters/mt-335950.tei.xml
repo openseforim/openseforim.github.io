@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Koves [The Launderer]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335950.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335950.html"><head>Koves [The Launderer]</head>
+<ab xml:id="s1" xml:lang="he">שם זה מצינו כמה פעמים עם חכמי ישראל בזמן התנאים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">We find this name several times alongside the Sages of Israel in the time of the Tannaim.</ab>
+<ab xml:id="s2" xml:lang="he">בברכות כח. כשהתפייס ר&quot;ג לר&#x27; יהשוע אמרו מאן ניזיל ולימא להו לרבנן א&quot;ל ההוא כובס אנא אזלינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In Berakhot 28a, when Rabban Gamliel reconciled with R&#x27; Yehoshua, they said: &quot;Who will go and tell the Rabbis?&quot; A certain launderer said to them: &quot;I will go.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובסנהדרין לח: כששאל הצדוקי לר&#x27; ישמעאל בר&quot;י כתיב וה&#x27; המטיר - מאת ה&#x27;. מאתו מיבעי ליה, א&quot;ל ההוא כובס שבקיה אנא מהדרנא ליה דכתיב וכו&#x27; א&quot;ל מנ&quot;ל הא א&quot;ל מפירקיה דר&quot;מ שמיע לי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Sanhedrin 38b, when a Sadducee asked R&#x27; Yishmael ben R&#x27; Yosi: &quot;It is written: &#x27;Then the Lord caused to rain... from the Lord&#x27; [Genesis 19:24] — it should have said &#x27;from Him&#x27;!&quot; A certain launderer said to him: &quot;Leave him be, I will answer him, for it is written, etc.&quot; He [R&#x27; Yishmael] said to him: &quot;From where do you know this?&quot; He said to him: &quot;I heard it from the lecture of R&#x27; Meir.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובנדרים מא. כי היה גמיר רבי יג&#x27; אפי הלכתא אגמריה לר&quot;ח שבע מנהון לסוף חלש רבי אהדר ר&#x27; חייא קמיה הנהו ז&#x27; אפיה דאגמריה, שיתא אזדו, הוה ההוא קצרא (כובס, רש&quot;י) הוה שמיע לרבי כדהוה גריס להו, אזל ר&quot;ח וגמר יתהון קמי קצרא - א&quot;ל רבי אתה עשית אותי ואת חייא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Nedarim 41a: &quot;When R&#x27; Yehuda HaNasi had learned thirteen facets of halakhah, he taught R&#x27; Ḥiyya seven of them. Eventually R&#x27; Yehuda HaNasi fell ill [and forgot his learning]. R&#x27; Ḥiyya reviewed before him those seven facets that he had taught him, [but] six were lost. There was a certain fuller (launderer, Rashi) who had heard R&#x27; Yehuda HaNasi when he was studying them. R&#x27; Ḥiyya went and learned them before the fuller [and then reviewed them before R&#x27; Yehuda HaNasi]. R&#x27; Yehuda HaNasi said to him [the fuller]: &#x27;You have made me and Ḥiyya.&#x27;&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובכתובות קג: יסופר שההוא יומא דאשכבתיה דרבי נפקא ב&quot;ק ואמרה כל דהוה באשכבתיה דרבי מזומן לחיי הע&quot;הב, ההוא כובד כל יומא הוה אתי קמיה, ההוא יומא לא אתא כיון דשמע הכי סליק לאיגרא ונפל לארעא ומית, יצתה ב&quot;ק ואמרה אף ההוא כובד מזומן לחיי הע&quot;הב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Ketubot 103b it is recounted that on that day when R&#x27; Yehuda HaNasi died, a heavenly voice went forth and said: &quot;Whoever was present at the death of R&#x27; Yehuda HaNasi is destined for the life of the World to Come.&quot; A certain launderer [reading כובס for כובד] used to come before him every day, [but] on that day he did not come. As soon as he heard this, he went up to the roof, fell to the ground, and died. A heavenly voice went forth and said: &quot;Even that launderer is destined for the life of the World to Come.&quot;</ab>
+</div>
+</body></text>
+</TEI>

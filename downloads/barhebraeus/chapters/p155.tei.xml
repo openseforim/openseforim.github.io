@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 155</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p155.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p155.html"><head>Page 155</head>
+<ab xml:id="s1" xml:lang="syr">ܐ ܙܢ ܕܥܲܡܪܵܐ ܢܹܐܤܪܘܼܢ ܒܪܹ̈ܫܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">...a woollen girdle {OCR?} they should bind around their heads;</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܒܸܠܥܵܕ݂ ܙܘܼܢܵܪܹ̈ܐ ܘܟ݂ܘܼܤܬܝܼ̈ܓܹܐ ܠܵܐ ܐ̄ܢܵܫ ܡܸܢܗܘܿܢ ܢܸܬ݂ܚܙܸܐ ܠܒܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and without girdles and zunnars, not one of them should be seen outside.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܥܲܒ݂ܕܵܐ ܐܸܢ ܢܸܗ̄ܘܸܐ ܠܐ̄ܢܵܫ ܡܸܢܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And if any of them had a slave,</ab>
+<ab xml:id="s4" xml:lang="syr">ܬܪܹܝܢ ܪ̈ܘܼܩܥܹܐ ܫܫܲܚܠܦܲܝ̈ ܓܵܘ̈ܢܹܐ ܢܚܘܼܛ ܥܲܠ ܟܘܿܬܲܝܼܢܹܗ ܡ̣ܢ ܩܘܼܕ݂ܡܵܐ ܘܡ̣ܢ ܒܸܤܬ݁ܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">he should sew two patches of different colours on his tunic, in front and behind;</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܕܢܸܤܬ݁ܬ݁ܪ̈ܵܢ ܥܹܕܵܬ݂ܗ̈ܘܿܢ ܚܲܕ̈ܲܬ݂ܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and that their new churches should be demolished;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܢ ܬܸܗܘܸܐ ܠܗܘܿܢ ܥܹܕܬܵܐ ܪܘܝܼܚܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and if they had a spacious church,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܵܦܸܢ ܥܲܬܝܼܩܬܵܐ ܬܗܸܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">even if it were old,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܡܢܵܬ݂ܵܐ ܡܸܢܵܗ̇ ܡܲܤܓ݁ܕܵܐ ܢܸܬ݂ܥܒܸܕ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">a portion of it should be made into a mosque;</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܕ݂ܠܵܐ ܢܪܝܼܡܘܼܢ ܲܠܝܼ̈ܒܹܐ ܒܐܘܿܫܲܥܢܲܝ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and that they should not raise crosses {OCR: ܨܠܝ̈ܒܐ} on their Palm Sundays.</ab>
+<ab xml:id="s10" xml:lang="syr">ܗܵܠܹܝܢ ܘܤܘܿܓܵܐ ܕܐܲܝܟ݂ ܗܵܠܹܝܢ ܦܘܼܩܕܵܢܹܐ ܛܪ̈ܘܼܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">These and many tyrannical commands like these</ab>
+<ab xml:id="s11" xml:lang="syr">ܗܵܟܲܢܵܐ ܐܵܦ ܥܲܠ ܝܗ̄ܘܼ̈ܕܵܝܹܐ ܤܵܡ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">he likewise imposed upon the Jews.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܠܩܲܒ݂ܪܵܐ ܬܘܼܒ݂ ܕܚܘܼܤܲܝܢ ܒܲܪ ܥܵܠܝܼ ܕܡ̣ܢ ܒܲܪ̄ܬ݂ ܢܒ݂ܝܼܵܐ ܕܝܼܠܗܘܿܢ ܡܸܬ݂ܝܲܒܲܠ ܬܘܼܒ݂ ܤܚܲܦ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And furthermore, he demolished the tomb of Husayn, the son of Ali, who was descended from the daughter of their prophet;</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܗܓܲܡ ܐܵܦ ܒܵܬܹ̈ܐ ܐ̄ܚܪ̈ܵܢܹܐ ܚܕ݂ܵܪ̈ܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and he also tore down the other houses around it;</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܕ݂ܒܲܪ ܒܦܲܕܵܢܵܐ ܘܲܙܪܲܥ̣ ܒܵܗ̇ ܒܕ݂ܘܼܟ݁ܬ݂ܵܐ ܗܵܝ̇ ܙܲܪ̈ܥܹܐ ܙܲܪܥܵܐ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he ploughed with a team of oxen and sowed crops in that place,</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܬܸܬ݂ܠܚܸܐ ܠܲܡ ܕܘܼܟܲܬ݂ ܩܲܒ݂ܪܵܐ ܟܠܵܢܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">so that the site of the tomb would be completely obliterated.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܬܹܗ̇ ܐܸܬ݂ܚܵܘܝܲ ܓܲܒ݂ܪܵܐ ܐ̄ܢܵܫ ܒܢܝܼܤܵܐܒ݂ܘܿܪ ܕܐܵܡܲܪ ܗ̄ܘ̣ܵܐ ܥܲܠ ܢܲܦ̮ܫܹܗ ܕܲܢܒ݂ܝܼܵܐ ܗ̄ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And in his days there appeared a certain man in Nishapur who said of himself that he was a prophet,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܥܲܒܲܕ ܠܓܹܗ ܟܬ݂ܵܒ݂ܵܐ ܕܡܸܠܹ̈ܐ ܠܲܡ ܕܡܲܠܸܠܓ ܥܲܡܹܗ ܓܲܒ݂ܪܝܼܠ ܡܲܠܲܐܟ݂ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and he made for himself a book containing, as he claimed, the words which the angel Gabriel had spoken with him;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܢܩܸܦ݂ܘ ܠܹܗ ܤܲܓ݁ܝ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and many followed him.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݁ܬ݁ܚܸܕ݂ ܘܐܸܬ݂ܢܲܓܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And when he was seized and scourged,</ab>
+<ab xml:id="s20" xml:lang="syr">ܐܵܘܕܝܼ ܒܕܓܵܠܘܼܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">he confessed his imposture.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ ܕܝܼܠܹܗ ܐܲܫ̣ܠܸܛ ܬܠܵܬ݂ܐ ܒܢܵܘ̈ܗܝ ܥܲܠ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in his third year, he set his three sons over the lands:</ab>
+<ab xml:id="s22" xml:lang="syr">ܠܡܘܼܢܬܲܨܪ ܡ̇ܢ ܥܲܠ ܐܲܦܪܝܼܩܝܼ ܘܡܸܨܪܹܝܢ ܘܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ ܘܐܵܬ݂ܘܿܪ ܘܚܲܒ݁ܘܼܪܵܐ ܘܩܲܪܩܝܼܤ݂ܵܘܿܢ ܘܬܲܓܪܝܼܬ ܘܬܲܝܡܢܵܐ ܘܐܲܬ݂ܪܵܐ ܕܲܫܒ݂ܵܐ ܘܲܕ݂ܤܵܒ݂ܵܐ ܥܕܲܡܵܐ ܠܲܬ݂ܚܘܼܡܵܐ ܕܗܸܢܕ݂ܘܿ ܘܫܲܗܵܪܙܘܼܪ ܘܐܸܨܦܵܗܵܐܢ ܘܩܘܼܡ ܘܩܵܐܫܵܐܢ ܘܩܲܙܘܝܼܢ ܘܟ݂ܠܗܘܿܢ ܛܘܼܪ̈ܲܝ ܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">al-Muntasir over Africa, Egypt, Mesopotamia, Assyria, the Khabur, Circesium, Tagrit, the South, and the land of Sheba and Seba as far as the border of India, and Shahrazur, Isfahan, Qom, Kashan, Qazvin, and all the mountains of Persia;</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܠܡܘܼܥܬܵܙ ܒܪܹܗ ܬܪ̈ܝܵܢܵܐ ܐܲܫ݂ܠܸܛ ܥܲܠ ܟ݂ܘܿܪܵܐܤܵܐܢ ܘܛܲܒܵܪܸܤܬܵܐܢ ܘܪܲܝ ܘܐܲܪܡܵܢܝܼܵܐ ܘܐܵܕ݂ܘܿܪܒܹܝܓ̰ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and over al-Mu&#x27;tazz, his second son, he gave authority over Khorasan, Tabaristan, Rayy, Armenia, and Azerbaijan,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܕܗ݀ܘ ܢܸܤܲܒ݂ ܚܘܼܫܒܵܢܵܐ ܕܡܲܥܲܠܬܵܐ ܕܟ݂ܠܹܗ ܐܘܼܚܕܵܢܵܐ ܕܛܲܝܵܝܹ̈ܐ ܓܵܘܵܢܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and that he should receive the revenue account of the entire dominion of the Arabs in general;</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܠܡܘܼܵܝܼܵܕ ܒܪܹܗ ܬܠܝܼܬܵܝܵܐ ܐܲܫ̣ܠܸܛ ܥܲܠ ܕܲܪܡܤܘܿܩ ܘܚܸܡܨ ܘܐܲܪܥܵܐ ܕܝܘܿܪܕܢܵܢ ܘܦܵܠܸܤܛܝܼܢܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and over al-Mu&#x27;ayyad, his third son, he gave authority over Damascus, Homs, the land of the Jordan, and Palestine.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܪܠܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And in the year 237 [of the Arabs] [A.D. 851/2],</ab>
+<ab xml:id="s27" xml:lang="syr">(7ܪ2 ܕܛܲܝ̈ܝܹ̈ܐ؟ ܒܲܟܪܵܐܛ ܒܲܪ ܐܵܫܘܼܛ ܦܲܛܪܝܼܩܝܘܿܣ ܕܐܲܪܡܵܢܝܵܐ ܟܲܕ݂ ܐܸܬܵܐ ܠܘܵܬ݂ ܝܘܼܤܸܦܵ ܒܲܪ ܡܵܚܲܡܵܕ ܪܲܫܚܲܝܠܵܐ ܕܛܲܝܵܝܹ̈ܐ ܡܸܛܠ ܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">(237 of the Arabs?) Bagrat, son of Ashot, the patrician of Armenia, when he came to Yusuf, son of Muhammad, the general of the Arabs, for the sake of peace,</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܲܚ̣ܕܹܗ ܘܫܲܕܪܹܗ ܒܐܲܤܘܼܪܹ̈ܐ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">he seized him and sent him in chains to Baghdad.</ab>
+<ab xml:id="s29" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܸܬ݂ܟܲܢܲܫܼܘ ܚܲܝ̈ܠܵܘܵܬ݂ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܘܕܲܐܪ̈ܡܢܵܝܹܐ ܥܲܠ ܛܵܐܪܘܿܢ ܡܕܝܼܢ̄ܬܵܐ ܕܒ݂ܵܗ̇ ܗ̄ܘ̣ܵܐ ܝܘܼܤܸܦܵ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Then the armies of the Romans and of the Armenians gathered against the city of Taron, in which Yusuf was.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܟܲܕ݂ ܢܦܲܩ̣ ܠܘܵܬ݂ܗܘܿܢ ܠܡܲܩܪܵܒ݂ܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And when he went out against them to fight,</ab>
+<ab xml:id="s31" xml:lang="syr">ܐܸܬ݂ܩ̣ܛܸܠ ܗ݀ܘ ܘܟ݂ܠܗܘܿܢ ܡܲܩܪ̈ܒ݂ܵܢܹܐ ܕܥܲܡܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">he and all the warriors who were with him were killed.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܠܫܲܪܟܵܐ ܕܥܲܡܵܐ ܕܛܲܝܹ̈ܐ ܕܠܵܐ ܐܝܼܬܲܝܗܘܿܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And as for the rest of the Arab people who were not...</ab>
+<ab xml:id="s33" xml:lang="syr">21 ܕܛܲܝܵܝܹ̈ܐ. ܗܵܢܵܐ ܤܵܢܹ̈ܐ ܟܪܸ̈ܤܛܝܵܢܹܐ ܗܘ݀ܵܐ: ܘܐܲܠܸܨ. ܐܸܢܘܿܢ ܕܦܘܼܩܝܼܪܹ̈ܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">[Footnote] of the Arabs. This man was a hater of Christians, and oppressed them so that poor...</ab>
+</div>
+</body></text>
+</TEI>

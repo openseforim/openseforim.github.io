@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Avin the Father of R&#x27; Avin ha-Levi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333293.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333293.html"><head>R&#x27; Avin the Father of R&#x27; Avin ha-Levi</head>
+<ab xml:id="s1" xml:lang="he">בתנחומא הישן תזריע א&quot;ר אבין אביו בשם ר&#x27; אבא בר כהנא אין הקב&quot;ה מודד בבת אחת וכו&#x27;, ובתנחומא בובר גרס ר&#x27; אבין הלוי, ומביא שם מכ&quot;י רומי ורח&quot;ם שצ&quot;ל ר&#x27; אבין אבין של ר&#x27; אבין הלוי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In the old Tanḥuma, Tazria: R&#x27; Avin his father said in the name of R&#x27; Abba bar Kahana: &quot;The Holy One, Blessed be He, does not mete out [punishment] all at once, etc.&quot; And in Tanḥuma Buber it reads &quot;R&#x27; Avin ha-Levi&quot;, and he cites there from a Rome manuscript and Reḥovot ha-Nahar [?] that one must read: &quot;R&#x27; Avin the father of R&#x27; Avin ha-Levi&quot;.</ab>
+</div>
+</body></text>
+</TEI>

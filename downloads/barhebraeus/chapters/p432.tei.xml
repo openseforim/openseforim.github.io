@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 432</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p432.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p432.html"><head>Page 432</head>
+<ab xml:id="s1" xml:lang="syr">430 ܡ̣ܢ ܡܸܟ݂ܬܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒ݂ܲܪ ܥܸܒ݂ܪ̈ܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">430. From the Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܠܹܐܘܿܢ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">King Leon.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܠܵܘ ܒܲܠܚܘܿܕ݂ ܡ̣ܢ ܦܪ̈ܲܢܓܵܝܹܐ ܕܢܵܦܵ ܡܲܥܲܪܒ݂ܵܐ ܢܸܦ݂ܠܲܬ݂ ܕܸܚܸܠܬ݂ܵܐ ܥܲܠ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in this year, not only from the Franks of the region of the West did fear fall upon the Arabs,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܸܠܵܐ ܘܡ̣ܢ ܬܵܬܵܪ̈ܵܝܹܐ ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܕܓܲܚܘ ܘܲܢܦܲܩܼܘ ܡ̣ܢ ܡܲܕ݂ܢ̱ܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">but also and especially from the Tatars, who burst forth and came out from the East,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܡܛ̣ܘ ܥܕܲܡܵܐ ܠܗܲܡܵܕܵܐܢ ܘܐܵܕ݂ܘܿܪܒܹ݁ܝܓ̰ܵܐܢ ܘܐܲܪܪܵܐܢ ܘܐܲܪܙܵܢ؟ ܘܓ݂ܘܼܢܚܹ̈ܐ ܡܲܪܝܼܪܹ̈ܐ ܤ̣ܥܲܪܘ ܒܟ݂ܠܵܗ̇ ܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and reached as far as Hamadan, Azerbaijan, Arran, and Arzan {OCR?}, and wrought bitter disasters throughout all Persia.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ .ܟܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in this same year 617 [1220/1221],</ab>
+<ab xml:id="s7" xml:lang="syr">ܒܝܲܪܚܵܐ ܬܠܝܼܬܵܝܵܐ ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">in the third Arab month,</ab>
+<ab xml:id="s8" xml:lang="syr">ܡܝܼܬ݂ ܡܵܠܹܟ̇ ܩܵܐܗܹܪ ܥܹܙ ܐܲܠ̄ܕܝܼܢ ܡܲܤܥܘܼܕ ܒܲܪ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܡܵܪܵܐ ܕܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">died al-Malik al-Qahir &#x27;Izz al-Din Mas&#x27;ud, son of Nur al-Din, the lord of Mosul,</ab>
+<ab xml:id="s9" xml:lang="syr">ܒܵܬܲܪ ܕܐܲܡ̣ܠܸܟ݂ ܫܢܲܝ̈ܵܐ ܫܒܲܥ ܘܝܲܪ̈ܚܹܐ ܬܸܫܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">after reigning seven years and nine months.</ab>
+<ab xml:id="s10" xml:lang="syr">ܗܵܢܵܐ ܓܹܝܪ ܒܐܲܡܝܼܢܘܼ ܕܵܚܹ̈ܠ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܡܵܘܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">For this man continually feared death,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܡܸܬ݂ܚܲܦܲܛ ܗ̄ܘ̣ܵܐ ܠܡܸܬ݂ܦܲܪܦܵܥܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and hastened to indulge himself,</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܲܝܟ݂ ܗܵܘ̇ ܕܡܸܚܛܲܦ ܚܵܛܹ̇ܦ ܗ̄ܘ̣̣ܵܐ ܪ̈ܓ݂ܝܼܓ݂ܵܬܹܗ ܡ̣ܢ ܐܝܼܕܲܝ̈ ܡܵܘܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">as one who was snatching his pleasures from the hands of death.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܒܕ݂ܘܼܟ݁ܬܹܗ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܐܲܪܤܠܵܐܢ ܫܵܐܗ ܒܪܹܗ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in his place reigned Nur al-Din Arslan Shah, his eldest son,</ab>
+<ab xml:id="s14" xml:lang="syr">ܛܲܠܝܵܐ ܒܲܪ ܥܤܲܪ (ܥܸܤܪܝܼܢ) ܫܢܝ̈ܢ ܕܐܸܬ݂ܩ̣ܪܝܼ ܗ̄ܘ̣ܵܐ ܒܫܸܡ ܩܲܫܝܼܫܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">a youth of ten (twenty) years, who had been named after his elder brother.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܟܲܕ݂ ܡܝܼܬ݂ ܡܵܠܹܸܟ݁ ܩܵܐܗܹܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And when al-Malik al-Qahir died,</ab>
+<ab xml:id="s16" xml:lang="syr">ܠܹܗ ܠܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܠܘܼܠܘܼ ܐܲܩܝܼܡ ܡܕܲܒ݁ܪܵܢܵܐ ܕܲܒ݂ܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">he appointed Badr al-Din Lu&#x27;lu&#x27; as guardian of his son,</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܲܟ݂ܡܵܐ ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܡܕܲܒ݁ܪܵܢܹܗ ܕܝܼܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">just as he had been his own administrator.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܩܵܡ̣ ܫܲܦܝܼܪ ܗ݀ܘ ܒܲܕܪ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And that Badr al-Din acted admirably,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܫܲܕܲܪ ܠܘܵܬ݂ ܟܲܠܝܼܦܵܗ ܢܵܐܨܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and sent to the caliph al-Nasir,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܼ ܤܝܼܓܝܼܠܝܼܘܿܢ ܕܡܲܠܟ݁ܘܼܬ݂ܵܐ ܠܹܗ ܠܛܲܠܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and brought a royal diploma (sigillion) for the youth.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܗܵܟ݂ܘܵܬ݂ ܫܲܕܲܪ ܠܘܵܬ݂ ܡܲܠܵܟܹ̈ܐ ܕܫܲܪܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And likewise he sent to the rest of the kings,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܫܲܪܲܪ ܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and confirmed the peace.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܲܚ̣ܕܵܗ̇ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܡܵܘܨܠ ܕܠܵܐ ܙܘܼܥܙܵܥ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And he took possession of the kingdom of Mosul without disturbance,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܵܦܸܢ ܤܲܓ݁ܝܼܐܝܼܢ ܗ̄ܘ̣ܵܘ ܗܵܢ̄ܘܿܢ ܕܒ݂ܵܥܹ̇ܝܢ ܢܲܦ̮ܫܹܗ ܕܛܲܠܝܵܐ ܘܡܸܬ݂ܝܲܐܝܼܒ݂ܝܼܢ ܠܡܲܡܠܵܟ݂ܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">even though there were many who sought the youth&#x27;s life and were eager to reign:</ab>
+<ab xml:id="s25" xml:lang="syr">ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܕܵܕܹܗ ܡܵܪܵܐ ܕܥܲܩܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">&#x27;Imad al-Din, his uncle, the lord of &#x27;Aqr,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܕܵܕܵܘ̈ܗܝ ܕܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and his father&#x27;s uncles.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܙܓܲܪ ܒܲܕܪ ܐܲܠܕܝܼܢ ܒܕ݂ܘܼܒܵܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And Badr al-Din restrained them all by his conduct.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܲܤܓ݁ܝܼ ܛܵܒ݂ܲܬ݂ܵܐ ܠܪܵܘܼܪ̈ܒ݂ܵܢܹܐ ܘܲܠܪܹ̈ܫܵܢܹܐ ܒܢܲܝ̈ ܡܕܝܼܢ̄ܬܵܐ ܘܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And he multiplied benefits to the magnates and the leaders among the sons of the city and the territory,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܲܚ̣ܒ݂ܘܼܗܝ ܟܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and they all loved him.</ab>
+<ab xml:id="s30" xml:lang="syr">ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܕܹܝܢ ܡܵܪܵܐ ܕܥܲܩܪ ܕܵܕܹܗ ܕܛܲܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Now &#x27;Imad al-Din, the lord of &#x27;Aqr, the uncle of the youth,</ab>
+<ab xml:id="s31" xml:lang="syr">ܫܲܕܲܪ ܠܘܵܬ݂ ܡܘܼܛܲܦܵܪ ܐܲܠܕܝܼܢ ܩܘܼܟܒܘܼܪܝܼ ܒܲܪ ܙܲܝܢ ܐܲܠܕܝܼܢ ܡܵܪܵܐ ܕܐܲܪܒܹ݁ܝܠ ܘܐܸܡܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">sent to Muzaffar al-Din Gökböri, son of Zayn al-Din, the lord of Erbil, and said to him:</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܠܲܡ ܨܵܒܹܐ ܠܡܸܬܸܢܟ݂ܵܠܘܼ ܥܲܠ ܒܲܝܬܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">&quot;Badr al-Din intends to act deceitfully against our house,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܕܢܸܤܲܒ݂ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܠܢܲܦ̮ܫܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and to take the kingdom for himself.&quot;</ab>
+<ab xml:id="s34" xml:lang="syr">ܗܵܝܕܲܝܢ ܥܲܕܪܹܗ ܡܘܼܛܲܦܵܪ ܐܲܠܕܝܼܢ ܠܡܵܪܵܐ ܕܥܲܩܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Then Muzaffar al-Din helped the lord of &#x27;Aqr,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܸܙܲܠ̣ ܢ̣ܤܲܒ݂ ܠܚܸܤܢܵܐ ܕܥܸܡܵܐܕܝܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and went and took the fortress of &#x27;Imadiyya.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܟܲܢܸܫ̣ ܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܘܐܸܙܲܠ̣ ܥܲܠ ܥܸܡܵܐܕܝܼܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And Badr al-Din gathered forces and went against &#x27;Imadiyya</ab>
+<ab xml:id="s37" xml:lang="syr">ܕܢܲܩܪܸܒ݂ ܥܠܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">to wage war against it</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܢܹܐܚܕܝܼܘܗܝ ܠܥܸܡܵܐܕ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and capture &#x27;Imad al-Din.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܡܸܛܠ ܕܙܲܒ݂ܢܵܐ ܗ̄ܘ̣ܵܐ ܕܤܲܬ݂ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And because it was wintertime,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܬܲܠܓܵܐ ܤܲܓ݁ܝܵܐ ܒܛܘܼܪܹ̈ܐ ܗܵܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and there was much snow in those mountains,</ab>
+<ab xml:id="s41" xml:lang="syr">ܫ̣ܒܲܩ ܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܘܲܗ̣ܦܲܟ݂ ܠܡܵܘܨܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Badr al-Din left off and returned to Mosul.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܥܸܡܵܐܕ ܐܲܠ̄ܕܝܼܢ ܐܸܬ݂ܚܲܝܲܠ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And &#x27;Imad al-Din was strengthened,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܫܲܕܲܪ ܠܫܲܪܟܵܐ ܕܚܸܤ̈ܢܹܐ ܕܗܲܟܵܐܪ̈ܵܝܹܐ ܘܙܵܘܙܵܐܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and sent to the rest of the fortresses of the Hakkari and Zawzan regions,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ ܥܠܲܝܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and gained dominion over them.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And in this same year,</ab>
+<ab xml:id="s46" xml:lang="syr">ܐܸܬ݂ܪܲܓ݂ܪܲܓ݂ ܤܘܼܠܛܵܐܢ ܥܹܙ ܐܲܠܕܝܼܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">Sultan &#x27;Izz al-Din coveted</ab>
+</div>
+</body></text>
+</TEI>

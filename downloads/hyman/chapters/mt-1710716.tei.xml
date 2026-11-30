@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥaviva bar Surmaki</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710716.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710716.html"><head>Rav Ḥaviva bar Surmaki</head>
+<ab xml:id="s1" xml:lang="he">ביומא י. כי סליק רב חביבא בר סורמקי אמרה (לאתקפתא דרבה בר עולא) קמיה דההוא מרבנן א&quot;ל מאן דלא ידע פרושי קראי מותיב וכו&#x27;. אך גרסת ע&quot;י כי סליק ר&#x27; אבא, וב&quot;מ פה: אמר רב חביבא אשתעי לי רב חביבא בר סורמקי חוי ליה ההוא מרבנן דהוה שכיח אליהו גביה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yoma 10a: &quot;When Rav Ḥaviva bar Surmaki went up [to Eretz Yisrael], he stated it (the objection of Rabbah bar Ulla) before one of the rabbis. He said to him: &#x27;One who does not know how to explain verses raises objections,&#x27; etc.&quot; However, the reading of Ein Yaakov is: &quot;When R&#x27; Abba went up.&quot; And [in] Bava Metzia 85b: &quot;Rav Ḥaviva said: Rav Ḥaviva bar Surmaki told me: I saw one of the rabbis whom Elijah used to frequent, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובירושלמי פאה פ&quot;א רה&quot;א, ר&#x27; הונא אמר למצות ער שליש – רב חביבא בשם רבנן דתמן מה שליש לדמים. ונראה שהוא רב חביבא בר סורמקי שעלה לא&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Peah 1:1 (start of the halakhah): &quot;R&#x27; Huna said: For commandments, up to a third – Rav Ḥaviva in the name of the rabbis from there [Babylonia]: What is a third? In value.&quot; And it appears that he is Rav Ḥaviva bar Surmaki who went up to Eretz Yisrael.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Daromai [Southerners]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710517.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710517.html"><head>Daromai [Southerners]</head>
+<ab xml:id="s1" xml:lang="he">נזכרו ב&quot;ב צו. מתני משמיה דרי&quot;בל, ובפסחים פ&quot;ז ה&quot;ז מתיב ר&quot;ל לדרומאי, ובזבחים כב: אמרו זקני דרום - אמר עולא תקע להו ר&quot;ל לדרומאי, ובתרומות פ&quot;ב ה&quot;ד, פסחים פ&quot;ה ה&quot;ג דרומאי אמרין, וב&quot;ר פ&quot;סג-ח, פ&quot;עא-ז רבנן דרומאי מתני בשם ר&#x27; אלכסנרי, וב&quot;ר פע&quot;א-ז אמרי בשם ר&#x27; יוחנן, והם היו קבוצת חכמים שהיו דרים בדרום בעיר לוד במקום רי&quot;בל וב&quot;ק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">They are mentioned in Bava Batra 96a teaching in the name of R&#x27; Yehoshua b. Levi, and in Yerushalmi Pesaḥim 7:7 Resh Lakish objects to the Daromai, and in Zevaḥim 22b: &quot;The elders of the South said — Ulla said: Resh Lakish stuck it to the Daromai,&quot; and in Yerushalmi Terumot 2:4 [and] Yerushalmi Pesaḥim 5:3: &quot;The Daromai say,&quot; and in Bereshit Rabbah 63:8 [and] 71:7: &quot;The Southern Rabbis teach in the name of R&#x27; Alexandri,&quot; and in Bereshit Rabbah 71:7 they say in the name of R&#x27; Yoḥanan. And they were a group of sages who dwelt in the South, in the city of Lod, in the place of R&#x27; Yehoshua b. Levi and Bar Kappara.</ab>
+</div>
+</body></text>
+</TEI>

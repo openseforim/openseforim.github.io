@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Shizbi 1).</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709425.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709425.html"><head>Rav Shizbi 1).</head>
+<ab xml:id="s1" xml:lang="he">בשבת כג: יסופר שרב חסדא הוה רגיל דהוה חליף ותני אפיתחא דבי נשא דרב שיזבי (ופירש&quot;י דבי נשא אביו, וא&quot;ד חמיו) חזא דהוה רגיל בשרגי טובא (להדליק לכבוד שבת) אמר גברא רבה נפיק מהכא, נפק מינייהו רב שיזבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Shabbat 23b it is recounted that Rav Ḥisda &quot;was accustomed to pass repeatedly by the door of the house of Rav Shizbi&#x27;s father&quot; (and Rashi explained: &quot;the house of his father,&quot; and there are those who say: his father-in-law). &quot;He saw that he was accustomed to [lighting] many lamps&quot; (to light in honor of the Sabbath). &quot;He said: &#x27;A great man will come forth from here.&#x27; Rav Shizbi came forth from them.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וביוחסין כותב שהוא רב שיזבי בר יימר ולא מצינו בשום מקום שם כזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yuḥasin he writes that he is Rav Shizbi bar Yeimar, and we have not found such a name anywhere.</ab>
+<ab xml:id="s3" xml:lang="he">הוא היה תלמיד דרב חסדא כדמצינו רב שיזבי אר&quot;ח בשבת קלו:, עירובין פ:, יבמות פג:, ובשבת קכ. אמר רבא אטעיה רב שיזבא לרב חסדא (שדרש לפניו והודה לו רב חסדא, רש&quot;י).</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He was a disciple of Rav Ḥisda, as we find &quot;Rav Shizbi said that Rav Ḥisda said&quot; in Shabbat 136b, Eruvin 80b, Yevamot 83b; and in Shabbat 120a Rava said: &quot;Rav Shizva misled Rav Ḥisda&quot; (who expounded before him and Rav Ḥisda conceded to him—Rashi).</ab>
+<ab xml:id="s4" xml:lang="he">וכן מצינו רב שיזבי אר&quot;ה כבכורות יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise we find &quot;Rav Shizbi said that Rav Huna said,&quot; as in Bekhorot 11a.</ab>
+<ab xml:id="s5" xml:lang="he">רב שיזבי אר&quot;נ כעירובין עז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">&quot;Rav Shizbi said that Rav Naḥman said,&quot; as in Eruvin 77b.</ab>
+<ab xml:id="s6" xml:lang="he">בעא מרבה כב&quot;ק נא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">He inquired of Rabbah, as in Bava Kamma 51b.</ab>
+<ab xml:id="s7" xml:lang="he">וכפי הנראה עלה לא&quot;י לזמן קצר וקבל מר&#x27; יוחנן כדמשמע ב&quot;ב קלה: שיתיב רבה בר&quot;ה וקא אמר משמיה דר&quot;י — רב שיזבי אמר, ר&quot;א אמרה ואמר לו ר&#x27; יוחנן וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And as it appears, he went up to Eretz Yisrael for a short time and received [traditions] from R&#x27; Yoḥanan, as is implied in Bava Batra 135b, where Rabbah bar Rav Huna sat and said in the name of R&#x27; Yoḥanan — &quot;Rav Shizbi said: R&#x27; Elazar said it, and R&#x27; Yoḥanan said to him, etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">וכן יומא פא. רב שיזבי אר&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And likewise in Yoma 81a: &quot;Rav Shizbi said that R&#x27; Yoḥanan said.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ובהיותו שם קבל מרבותיו שמועות מר&#x27; אלעזר בן עזריה כעירובין נד:, פסחים קיח. אמר רב שיזבי משום ראב&quot;ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And while he was there, he received from his teachers traditions from R&#x27; Elazar ben Azaryah, as in Eruvin 54b, Pesaḥim 118a: &quot;Rav Shizbi said in the name of R&#x27; Elazar ben Azaryah.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">ובימי אביי ורבא היה כבר מגדולי הדור כחגיגה כד. שאביי אותיביה, ובגיטין נה: כשאחיכו על דבריו אמר רבא גברא רבה אמר מלתא לא תחיכו עליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in the days of Abaye and Rava he was already among the great men of the generation, as in Ḥagigah 24a where Abaye raised an objection against him; and in Gittin 55b, when they laughed at his words, Rava said: &quot;A great man has said a matter; do not laugh at him.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ונזכר עירובין פח. מתקיף על דברי רבה בר&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And he is mentioned in Eruvin 88a demurring at the words of Rabbah bar Rav Huna.</ab>
+<ab xml:id="s12" xml:lang="he">ובכורות לו. מתיב על דברי רב יהודה אמר שמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Bekhorot 36a he raises an objection against the words of Rav Yehudah said [in the name of] Shmuel.</ab>
+<ab xml:id="s13" xml:lang="he">וב&quot;ק לג: אמר. לא נצרכא אלא לפחת שחיטה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Bava Kamma 33b he said: &quot;It is necessary only for the depreciation caused by slaughter.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובחולין קב. אמר (על דברי רב גידל אמר רב) אף אנן נמי תנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Ḥullin 102a he said (regarding the words of Rav Giddal said [in the name of] Rav): &quot;We have also learned [thus in a Mishnah].&quot;</ab>
+<ab xml:id="s15" xml:lang="he">ומצינו רב יימר בריה דרב שיזבי ברכות נג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And we find Rav Yeimar the son of Rav Shizbi in Berakhot 53b.</ab>
+</div>
+</body></text>
+</TEI>

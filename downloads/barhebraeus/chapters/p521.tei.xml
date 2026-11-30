@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 521</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p521.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p521.html"><head>Page 521</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܐ ܙܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Page 521.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܗܘ̈ܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Hunnic {Mongol} Kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܤܝܼ̈ܡܵܬ݂ܵܐ ܕܒܲܕܪ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">the treasures of Badr al-Din,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܨܵܒܹܐ ܕܢܸܤܲܒ݂ ܘܢܸܥܪܘܿܩ ܠܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and he wanted to take [them] and flee to Egypt.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܠܝܼ ܠܲܡ ܕܐܲܪܓ̇ܫܲܬ݂ ܒܐ̄ܪܵܙܹܗ ܐܲܫܩܝܲܢܝ ܤܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And because I perceived his secret, he gave me poison to drink,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܨܒ݂ܵܐ ܠܡܸܩܛܠܲܢܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and wanted to kill me.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܸܠܘܼܠܵܐ ܗܵܢܵܐ ܐܵܤܝܵܐ ܟܪܸܤܛܝܵܢܵܐ ܕܲܫܡܹܗ ܡܘܼܵܦܲܩ ܡ̣ܢ ܒ̈ܢܲܝ ܢܨܝܼܒ݂ܝܼܢ ܕܤܵܘܤܝܲܢܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And if it had not been for this Christian physician named Muwaffaq, from the people of Nisibis, who treated me,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܠܵܐ ܡܸܢܟܲܕܘܼ ܡܝܼܬܹܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">otherwise I would have been dead already.&#x27;</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܪܓܸ݂ܙ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And the King of Kings was enraged,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܕܲܢܢܲܓ݁ܕ݂ܘܼܢܵܝܗܝ ܠܒܲܪ ܝܘܼܢܸܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and commanded that they should scourge Bar Yunis.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܟܲܕ݂ ܡܲܬ݂ܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And while they were stretching him,</ab>
+<ab xml:id="s12" xml:lang="syr">ܢܸܦ݂ܠܲܬ݀ ܤܲܩܪܵܐ ܚܕ݂ܵܐ ܡ̣ܢ ܥܘܼܒܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">a document {amulet/scroll} fell from his bosom.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܦܲܬ݂ܚ̣ܘܼܗ̇ ܘܲܩ̣ܪܵܐܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And they opened it and read it,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܗܵܐ ܟܬ݂ܝܼܒ݂ ܒܵܗ̇ ܡܸܠܹ̈ܐ ܡ̣ܢ ܩܘܼܪܵܐܢ ܕܝܼܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and behold, words from their Quran were written in it:</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܢܸܗܘܸܐ ܠܲܡ ܐܲܤܝܼܪ ܠܸܫܵܢܗܘܿܢ ܒܦܘܼܡܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">&#x27;Let their tongue be bound in their mouth,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܤܘܼܛܡܹ̈ܐ ܒܪܸ̈ܓ݂ܠܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and fetters on their feet,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܩܘܼܠܵܪܹ̈ܐ ܒܨܵܘܪ̈ܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and collars on their necks,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܚܢܲܢ ܢܸܚܕܹܐ ܘܢܸܪܘܲܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and let us rejoice and exult.&#x27;</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܟܲܕ݂ ܫܲܐܸܠ̣ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And when the King of Kings asked,</ab>
+<ab xml:id="s20" xml:lang="syr">ܕܡܵܢܵܐ ܐܸܢܹܝܢ ܡܸܠܹ̈ܐ ܗܵܠܹܝܢ؟ ܦܲܢܼܝܼܘ ܒܥܸܠܕܒ݂ܵܒܹ̈ܐ ܕܒܲܪ ܝܘܼܢܸܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">&#x27;What are these words?&#x27;, the enemies of Bar Yunis answered:</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܚܲܪܵܫܘܼܬܵܐ ܐܸܢܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">&#x27;They are sorceries,</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܲܥܒ݂ܝܼ̈ܕܵܢ ܠܹܗ ܡܸܛܠܵܬ݂ܟ݂ܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">which have been made against you.&#x27;</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܘܐܸܬ݂ܩܲܛܸܠ ܗ݀ܘ ܒܲܪ ܝܘܼܢܸܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And he commanded, and that Bar Yunis was put to death;</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܒܕ݂ܘܼܟ݁ܬܹܗ ܙܵܟ݁ܝܼ ܐܲܪܒ݁ܠܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and he set up Zaki of Arbela as ruler in his place.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܪܝܼ ܒܲܫܡܵܐ ܝܲܬܝܼܪܵܐ ܐܵܟܹ̇ܠܩܲܪܨܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And he was called by the additional name of &#x27;the Accuser {Slanderer}&#x27;,</ab>
+<ab xml:id="s26" xml:lang="syr">ܡܸܛܠ ܕܐܸܟܲܠ ܩܲܪ̈ܨܵܘܗ̇ܝ ܕܒܲܪ ܝܘܼܢܸܣ ܘܩܲܛ̣ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">because he had slandered Bar Yunis and killed him.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܢܥܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And in the year one thousand five hundred and seventy-six {1576 AG},</ab>
+<ab xml:id="s28" xml:lang="syr">ܥܵܠܡܵܐ ܗܵܢܵܐ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ ܗܘܼܠܵܐܟܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">[departed this] world {OCR?} the King of Kings, Hulagu.</ab>
+<ab xml:id="s29" xml:lang="syr">ܠܚܸܟ݂ܡܬܹܗ ܓܹܝܪ ܕܗܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">For to his wisdom,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܠܪܲܒ݁ܘܼܬ݂ ܢܲܦ̮ܫܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and to the greatness of his soul,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܠܕ݂ܘܼܒܵܪ̈ܵܘܗܝ ܬܗܝܼܪܹ̈ܐ ܠܲܝܬ݁ ܗ̄ܘ̣ܵܐ ܦܸܚܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and to his wondrous deeds, there was no equal.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܬ݂ܵܐ ܕܩܲܝܛܵܐ ܐܵܦ ܛܘܿܩܘܼܙ ܟܵܐܬܘܿܢ ܡܲܠܟ݁ܬ݂ܵܐ ܡܗܲܝܡܲܢܬܵܐ ܫܲܢܝܲܬ݀.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And in the days of summer, Doquz Khatun, the believing queen, also departed.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܗܘܵܐ ܠܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܕܲܒ݂ܟ݂ܠܹܗ ܥܵܠܡܵܐ ܐܸܒ݂ܠܵܐ ܪܲܒܵܐ ܥܲܠ ܫܘܼܢܵܝܵܐ ܕܲܬ݂ܪ̈ܲܝܗܘܿܢ ܗܵܠܹܝܢ ܐܲܗܝܼܪܹ̈ܐ ܪܵܘܼܪ̈ܒܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And there was great mourning for the Christians in all the world over the departure of these two great luminaries</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܡܢܲܨ̈ܚܵܢܹܐ ܕܬ݂ܵܘܕܝܼܬܵܐ ܡܫܝܼܚܵܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and champions of the Christian faith.</ab>
+<ab xml:id="s35" xml:lang="syr">ܒܵܬܲܪ ܗܘܼܠܵܐܟܘܼ ܐ؟ ܡܲܠܟܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">After Hulagu, [Abaqa, King of] Kings {OCR?}.</ab>
+<ab xml:id="s36" xml:lang="syr">ܒܗܘܿܢ ܒܝܵܘ̈ܡܵܬ݂ܵܐ ܕܫܲܢ̣ܝܼ ܗܘܼܠܵܐܟܘܼ ܐܝܼܠܟ݂ܵܐܢ ܡ̣ܢ ܚܲܝܹ̈ܐ ܕܙܲܒ݂ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">In those days when Hulagu Ilkhan departed from the life of time,</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܸܬ݂ܵܐܘܼܝܼܘ ܒ̈ܢܲܝ ܡܲܠܟܹ̈ܐ ܘܪܵܘܼܪ̈ܒ݂ܵܢܹܐ ܕܡܘ̈ܓ݂ܠܵܝܹܐ ܐܲܟ݂ܚ̄ܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">the sons of the kings and the Mongol grandees agreed together</ab>
+<ab xml:id="s38" xml:lang="syr">ܕܲܒ݂ܪܹܗ ܪܲܒܵܐ ܒܵܐܩܵܐ ܢܸܬܲܒ݂ ܥܲܠ ܟܘܼܪܤܲܝ ܐܲܒ݂ܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">that his eldest son, Abaqa, should sit upon the throne of his father,</ab>
+<ab xml:id="s39" xml:lang="syr">ܡܸܛܠ ܕܲܚ̣ܙܵܐܘܼܗܝ ܕܨܲܒ݁ܬܹܗ ܐܲܠܵܗܵܐ ܒܗܵܘܢܵܐ ܘܚܸܟ݂ܡܬ݂ܵܐ ܘܨܒ݂ܝܵܢܵܐ ܛܵܒ݂ܵܐ ܘܲܡܪܲܚܡܵܢܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">because they saw that God had adorned him with reason, wisdom, good will, and mercy.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܟܲܕ݂ ܬܸܩ̣ܢܲܬ݀ ܠܹܗ ܡܲܠܟ݁ܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And when the kingdom was established for him,</ab>
+<ab xml:id="s41" xml:lang="syr">ܢܲܨܝܼܚܵܐ ܐܸܬ݂ܚ̣ܙܝܼ ܒܟ݂ܠܗܘܿܢ ܩܪ̈ܵܒ݂ܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">he showed himself victorious in all his wars,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܙܲܟܵܝܵܐ ܠܟ݂ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and triumphant over all</ab>
+<ab xml:id="s43" xml:lang="syr">ܒܥܸܠܕܒ݂ܵܒ݂ܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">his enemies,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܬ݂ܪܚܸܡ ܡ̣ܢ ܟܠܗܘܿܢ ܥܲܡ̈ܡܹܐ ܕܲܬ݂ܚܹܝܬ݂ ܐܘܼܚܕܵܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and he was beloved by all the nations under his rule.</ab>
+<ab xml:id="s45" xml:lang="syr">ܬ݂ܵܐ ܐܸܦ̮ܬܝܼܡܝܘܿܣ ܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܕܫܲܒ݂ܥܝܼܢ ܘܫܸܬ݂ ܝܘܬܝܼܡܝܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">[patriarch] Euthymius. In this very year seventy-six, Euthymius {OCR?}.</ab>
+<ab xml:id="s46" xml:lang="syr">ܥ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">[Footnote marker]</ab>
+<ab xml:id="s47" xml:lang="syr">1576 ܕܝܵܘ̈ܢܵܝܹܐ: 1265 ܕܡܵܪܲܢ؟ ܒܝܵܘ̈ܡܵܬܵܐ ܕܡܲܥܠܲܝ ܨܵܘܡܵܐ: ܫܲܢ̣ܝܼ ܡ̣ܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">1576 of the Greeks, 1265 of our Lord. In the days of the entrance of the Fast, he departed from</ab>
+</div>
+</body></text>
+</TEI>

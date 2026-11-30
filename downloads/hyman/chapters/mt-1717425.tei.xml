@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanina (Tanna of a Baraita)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717425.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717425.html"><head>R&#x27; Ḥanina (Tanna of a Baraita)</head>
+<ab xml:id="s1" xml:lang="he">בנזיר כז: מעשה בר&#x27; חנינא שהדירו אביו בנזיר והביאו לפני ר&quot;ג (דיבנה) והיה ר&quot;ג בודקו לידע אם הביא ב&#x27; שערות, ר&#x27; יוסי אומר לידע אם הגיע לעונת נדרים, א&quot;ל לא תצטער לבודקני – עמד ר&quot;ג ונשקו על ראשו אמר מובטחני בזה שמורה הוראות בישראל, אמרו לא היו ימים מועטין עד שהורה, ובירושלמי נזיר ספ&quot;ד ותוספתא נדה פ&quot;ה ה&quot;ו מובא המעשה, מעשה בר&#x27; חנינא בר חנינא שהדירו אביו בנזיר – אר&quot;א בר&#x27; צדוק אני ראיתיו יושב ודורש ביבנה, ובתוספתא שם אני ראיתי שהיה מורה הוראות בישראל ותחת ר&#x27; יוסי איתא ר&#x27; יוסי בר&#x27; יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Nazir 29b: &quot;It happened with R&#x27; Ḥanina that his father vowed him to be a nazirite, and brought him before Rabban Gamliel (of Yavneh), and Rabban Gamliel was examining him to know whether he had produced 2 hairs; R&#x27; Yosi says: to know whether he had reached the age of vows. He said to him: Do not trouble yourself to examine me [etc.] — Rabban Gamliel stood and kissed him upon his head, [and] said: I am confident regarding this one that he will issue halakhic rulings in Israel. They said: Not many days passed before he issued halakhic rulings.&quot; And in Yerushalmi Nazir, end of chapter 4, and Tosefta Niddah 5:6, the incident is brought: &quot;It happened with R&#x27; Ḥanina b. Ḥanina that his father vowed him to be a nazirite [etc.] — R&#x27; Elazar b. R&#x27; Tzadok said: I saw him sitting and expounding in Yavneh,&quot; and in the Tosefta there: &quot;I saw that he was issuing halakhic rulings in Israel,&quot; and instead of R&#x27; Yosi it states R&#x27; Yosi b. R&#x27; Yehudah.</ab>
+<ab xml:id="s2" xml:lang="he">ובבכורות ה: א&quot;ר חנינא שאלתי את ר&#x27; אליעזר (כצ&quot;ל ולא ר&#x27; אלעזר) בבית מותבא רבא מה נשתנו פטרי חמורים – ועוד שאלתיו מאי לשון רפידים ואמר לי וכו&#x27;, אפשר שהוא ר&quot;ח בר&#x27; חנינא, ומובא במלכתא פ&#x27; עמלק פ&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bekhorot 5b: R&#x27; Ḥanina said, &quot;I asked R&#x27; Eliezer (so one must read, and not R&#x27; Elazar) in the Great Session [Academy]: How are the firstborn of donkeys different — and I also asked him what is the meaning of [the name] Rephidim, and he said to me, etc.&quot; It is possible that he is R&#x27; Ḥanina bar R&#x27; Ḥanina, and it is brought in Mekhilta, Parashat Amalek, chapter 1.</ab>
+<ab xml:id="s3" xml:lang="he">וברכות ב: נזכר ר&#x27; חנינא אחר ר&quot;מ ור&#x27; יהודה שאמר משעה שהעני נכנס לאכול פתו במלח, ובשבת קי: והתניא מנין לסירוס באדם שהיא אסורה ת&quot;ל – דברי ר&#x27; חנינא, וכן נזכר תוספתא סוף זבים, ובילקוט חקת רמז תסא א&quot;ל ר&#x27; חנינא לר&#x27; יונתן בן המשולם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Berakhot 2b R&#x27; Ḥanina is mentioned after R&#x27; Meir and R&#x27; Yehuda, where he said: &quot;From the time that the poor man enters to eat his bread with salt.&quot; And in Shabbat 110b: &quot;Was it not taught in a baraita: &#x27;From where [do we know] regarding castration in a man that it is forbidden? The Torah states... — the words of R&#x27; Ḥanina.&#x27;&quot; And similarly he is mentioned in the Tosefta, end of Zavim, and in Yalkut [Shimoni], Ḥukkat, section 461 [perhaps 761]: R&#x27; Ḥanina said to R&#x27; Yonatan b. ha-Meshullam.</ab>
+</div>
+</body></text>
+</TEI>

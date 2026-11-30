@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aivu (or Ayyvu) bar Nagri</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333583.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333583.html"><head>R&#x27; Aivu (or Ayyvu) bar Nagri</head>
+<ab xml:id="s1" xml:lang="he">הוא זכה עוד לראות את ר&#x27; יוחנן כר&quot;ה כא. ר&#x27; אייבו בר נגרי ור&#x27; חייא איקלעו לההוא אתרא (ובדק&quot;ס איקלעו לבבל) ועבדי חד יומא - שמע ר&#x27; יוחנן ואיקפיד א&quot;ל לאו אמרי לכו וכו&#x27; ופרש&quot;י תלמידי דר&quot;י היו ושמעו מפיו לכך הקפיד, ואין כוונת רש&quot;י שהיה תלמידו דר&#x27; יוחנן כי באמת היה תלמיד לתלמידו דר&quot;י אבל כידוע שר&quot;י האריך ימים עד שגם ר&#x27; ירמיה וכל דור הרביעי זכו לראות אותו, אבל בעיקר הדבר היה תלמידו דר&#x27; חייא בר אבא כסוטה י. סנהדרין סז: מגילה פ&quot;א ה&quot;א-ב. שאמר בשמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He still merited to see R&#x27; Yoḥanan, as in Rosh Hashanah 21a: &quot;R&#x27; Ayyvu bar Nagri and R&#x27; Ḥiyya happened to come to a certain place (and in Dikdukei Soferim: happened to come to Babylonia) and observed one day [of Yom Tov] — R&#x27; Yoḥanan heard and was displeased, and he said to them: &#x27;Did I not tell you, etc.&#x27;&quot; And Rashi explained: &quot;They were disciples of R&#x27; Yoḥanan and had heard [this] from his mouth, therefore he was displeased.&quot; And Rashi&#x27;s intention is not that he was a disciple of R&#x27; Yoḥanan, for in truth he was a disciple of a disciple of R&#x27; Yoḥanan; however, as is known, R&#x27; Yoḥanan lived a long life, until even R&#x27; Yirmeyah and all of the fourth generation merited to see him. But fundamentally he was a disciple of R&#x27; Ḥiyya bar Abba, as in Sotah 10a, Sanhedrin 67b, and Yerushalmi Megillah 1:1–2, where he reported in his name.</ab>
+<ab xml:id="s2" xml:lang="he">וכן ישב קמיה ר&#x27; אילא כפאה פ&quot;ז ה&quot;ה, מע&quot;ש פ&quot;ה ה&quot;ב, שקלים ספ&quot;ד, וכן מצינו ר&#x27; איבו בר נגרי ר&#x27; קרסיפי בשם רשב&quot;ל כיבמות רפ&quot;א. וכן אמר בשם ר&#x27; חונה כסוכה פ&quot;ד ה&quot;ג, בשם ר&#x27; תנחום בר עילאי, בשם ר&#x27; נחום בר סימאי כמעשרות פ&quot;א ה&quot;ב. וכן התרועע עם ר&#x27; יודן בן פזי כתרומות פ&quot;ה ה&quot;ד, ועם ר&#x27; ירמיה כחגיגה רפ&quot;א, וכן מצינו שחולק עם ר&#x27; אביתר ור&#x27; יהודה בר&#x27; סימון כבמדבר רבה פ&quot;ז-ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he sat before R&#x27; Ila, as in Yerushalmi Peah 7:5, Yerushalmi Maaser Sheni 5:2, and Yerushalmi Shekalim at the end of chapter 4. And likewise we find: &quot;R&#x27; Aivu bar Nagri, R&#x27; Karsipi in the name of Resh Lakish,&quot; as in Yerushalmi Yevamot at the start of chapter 1. And likewise he reported in the name of R&#x27; Ḥunah, as in Yerushalmi Sukkah 4:3; in the name of R&#x27; Tanḥum bar Ilai, in the name of R&#x27; Naḥum bar Simai, as in Yerushalmi Maasrot 1:2. And likewise he associated with R&#x27; Yudan ben Pazi, as in Yerushalmi Terumot 5:4, and with R&#x27; Yirmeyah, as in Yerushalmi Ḥagigah at the start of chapter 1. And likewise we find that he disputes with R&#x27; Evyatar and R&#x27; Yehudah bar R&#x27; Simon, as in Bemidbar Rabbah 7:4.</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר פאה פ&quot;ה ה&quot;ד [ושם ר&#x27; אבהו בטעות], פסחים ספ&quot;ב, יומא פ&quot;ג סה&quot;ב, סוטה פ&quot;ז ה&quot;ז, מר&#x27; שמואל רפכ&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in Yerushalmi Peah 5:4 [and there it is &quot;R&#x27; Abbahu&quot; in error], Yerushalmi Pesaḥim at the end of chapter 2, Yerushalmi Yoma 3 at the end of halakhah 2, Yerushalmi Sotah 7:7, and Midrash Shmuel at the start of chapter 27.</ab>
+<ab xml:id="s4" xml:lang="he">מקום מושבו נראה שהיה בטבריא כדמוכח קצת סוטה פ&quot;א ה&quot;ח שאמר כהדא בת מעון שיורדין בה מפלטתה ועולין בה בטבריה, והמאמר נשנה ב&quot;ר פפ&quot;ה-ו ושם ר&#x27; אייבו בר אגרי וצ&quot;ל בר נגרי כבירושלמי שם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">His place of residence appears to have been in Tiberias, as is somewhat proven from Yerushalmi Sotah 1:8, where he said: &quot;Like this Bet Maon, where one goes down from its plaza and goes up to Tiberias.&quot; And the statement is repeated in Bereshit Rabbah 85:6, and there it is &quot;R&#x27; Ayyvu bar Agri,&quot; and one must read &quot;bar Nagri&quot; as in the Yerushalmi there.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Adda I)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716879.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716879.html"><head>R&#x27; Ḥiyya bar Adda I)</head>
+<ab xml:id="s1" xml:lang="he">היה בר אחתיה דבר קפרא והיה לו קול ערב א&quot;ל בר קפרא בני, פרוס על שמע ועבר לפני התיבה ע&quot;ש כבד את ה&#x27; מהונך ממה שחננך (ומזה מובא ברש&quot;י מגלי ג&#x27; א&quot;ת מהונך אלא מגרונך), כדמובא בפס&#x27; רבתי פ&quot;כג ותנחומא ראה־ט, וכן מובא בספר האורה שזה היה מעשרה מילי דחסידותא דרב שהיה קולו ערב וירד לפני התיבה ונהג ר&quot;ח בר אדא אחריו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the son of Bar Kappara&#x27;s sister, and he had a pleasant voice. Bar Kappara said to him: &quot;My son, recite the blessings before the Shema and pass before the ark, in fulfillment of [the verse], &#x27;Honor the Lord with your wealth [me-honekha]&#x27;—from that with which He has graced you [she-ḥananekha]&quot; (and from this is cited in Rashi on Megillah 3a: &quot;Do not read &#x27;with your wealth [me-honekha],&#x27; rather &#x27;with your throat [mi-geronekha]&#x27;&quot;), as is brought in Pesikta Rabbati chapter 23 and Tanḥuma Re&#x27;eh 9. And similarly it is brought in Sefer HaOrah that this was one of the ten pious practices of Rav, that his voice was pleasant and he went down before the ark, and R&#x27; Ḥiyya bar Adda followed his practice.</ab>
+<ab xml:id="s2" xml:lang="he">והיה תלמידו דר&#x27; יוחנן כדמצינו ריש מעשרות שבעי מר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he was a disciple of R&#x27; Yoḥanan, as we find at the beginning of [Yerushalmi] Ma&#x27;aserot that he inquired of R&#x27; Yoḥanan.</ab>
+<ab xml:id="s3" xml:lang="he">וכן אמר בשם ר&quot;ל כפאה פ&quot;ב ה&quot;ב, סוכה פ&quot;ג ה&quot;ב, והיה מקרי דרדקי דר&quot;ל ככתובות קיא:, ופ&quot;א איפגר תלתא יומא ולא אתא, וכשבא א&quot;ל ר&quot;ל למה לא באת א&quot;ל דלית אחת הניח לי אבא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly he reported in the name of Resh Lakish, as in Yerushalmi Pe&#x27;ah 2:2, Yerushalmi Sukkah 3:2. And he was the teacher of young children for Resh Lakish, as in Ketubot 111b; and once he took off for three days and did not come, and when he came Resh Lakish said to him, &quot;Why did you not come?&quot; He said to him, &quot;My father left me one grapevine, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ופטירתו יסופר ברכות פ&quot;ב ה&quot;ח כשמת ר&quot;ח בר אבא בר אחתיה דב&quot;ק קיבל ר&quot;ל עליו תנחומין שהיה ר&quot;ל רבו וחביב עליו כבן והספידו. ובמבוא הירושלמי יאמר שמת בנערותו, ואיני יודע מנ&quot;ל אם מפני שמת בחיי ר&quot;ל רבו זה אפשר יען שר&quot;ל האריך ימים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And his passing is recounted in Yerushalmi Berakhot 2:8: When R&#x27; Ḥiyya bar Abba [read: Adda], the son of Bar Kappara&#x27;s sister, died, Resh Lakish accepted condolences for him, because Resh Lakish was his teacher and he was as dear to him as a son, and he eulogized him. And in Mevo HaYerushalmi he says that he died in his youth, and I do not know from where he derives this; if it is because he died in the lifetime of Resh Lakish his teacher, this is possible because Resh Lakish lived a long life.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 216</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p216.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p216.html"><head>Page 216</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܕ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܒܲܠܚܘܿܕ݂ ܡ̣ܢ ܕܲܦܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">only from hunger,</ab>
+<ab xml:id="s3" xml:lang="syr">ܐܸܠܵܐ ܘܡ̣ܢ ܨܵܗܝܵܐ ܬܘܼܒ݂ ܐܸܬ݂ܐܠܸܨܘܼ ܒܝܲܕ݂ ܚܲܤܝܼܪܘܼܬ݂ ܡܸܛܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">but from thirst also they were hard pressed through the lack of rain;</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܫ̣ܪܵܘ ܥܲܠ ܢܲܗܪ̈ܵܘܵܬ݂ܵܐ ܒܩܘܼܪܒܵܐ ܕܲܡܕܝܼ̈ܢܵܬ݂ܵܐ ܘܩܘܼܪ̈ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and they came and encamped along the rivers in the vicinity of cities and villages.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܗܘܵܐ ܡܵܘܬܵܢܵܐ ܒܗܸܢܕܘܿ ܘܲܒ݂ܟ݂ܠܵܗ̇ ܦܵܪܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And there was a pestilence in India and in the whole of Persia;</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܲܪܒ݁ܥܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܥܲܪ̈ܤܵܬ݂ܵܐ ܕܡܝܼ̈ܬܹܐ ܐܬ݁ܬܲܦܲܩ ܡ̣ܢ ܐܸܨܦܵܗܵܐܢ ܒܲܚܕܵܐ ܫܲܒ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">forty thousand biers of the dead were brought out from Isfahan in a single week.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܒ݂ܒܲܓ݂ܕܵܐܕ ܬܘܼܒ݂ ܠܵܐ ܦܵܫ̣ ܒܲܝܬܵܐ ܕܠܵܐ ܗܘ݀ܵܬ݂ ܒܹܗ ܐܝܼܠܲܠܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Baghdad, moreover, not a house was left in which there was no wailing.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܒ݂ܡܵܘܨܠ ܐܲܪܒ݁ܥܵܐ ܐܲܠܦܲܝ̈ܐ ܫܲܒ݂ܪܹ̈ܐ ܡܝܼܬ݂ܘ ܒܚܲܫܵܐ ܕܚܲܪܨܵܢܝܼܬ݂ܵܐ (ܕܚܲܨܪܵܢܝܼܬ݂ܵܐ) (ܕܚܲܪܤܵܢ̄ܝܼܬ݂ܵܐ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Mosul four thousand children died of the disease of croup {OCR?}.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܟܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in the year 425</ab>
+<ab xml:id="s10" xml:lang="syr">425 ܕܛܲܝܹܵ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">425 of the Arabs [= 1033/1034 AD],</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܗܹܝ ܫܐܲܬ݂ .ܐܫܡܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">which is the year 1345</ab>
+<ab xml:id="s12" xml:lang="syr">1345 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">1345 of the Greeks [= 1033/1034 AD]:</ab>
+<ab xml:id="s13" xml:lang="syr">ܢܸܫܒܲܬ݀ ܪܘܼܚܵܐ ܥܲܙܝܼܙܬܵܐ ܐܘܼܪܵܡܬܵܐ ܒܟ݂ܵܢܘܿܢ ܝܲܪܚܵܐ ܒܲܢܨܝܼܒ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">a violent and vehement wind blew in the month of Kanun in Nisibis,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܥܸܩܪܲܬ݀ ܤܘܿܓܵܐܐ ܕܐܝܼܠܵܢܹ̈ܐ ܕܙܲܝ̈ܬܹܐ ܘܬ݂ܘܼ̈ܬܹܐ ܘܙܘܼ̈ܙܸܦܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and it uprooted the majority of the olive, mulberry, and jujube trees,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܤܸܚܦܲܬ݀ ܐܵܦ ܒܸܢ̈ܝܵܢܹܐ ܕܟܹ̈ܐܦܹܐ ܘܟܸܠܫܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and it overturned even buildings of stone and lime.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܒܵܬ݂ܪܵܗ̇ ܡܸܛܪܵܐ ܬܲܩܝܼܦܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And after it came a heavy rain,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܢܚܸܬ݂ ܒܲܪܕܵܐ ܤܲܓ݁ܝܼܵܐܐ ܕܡܘܼܬ݂ ܟܲܦܹ̈ܐ ܘܲܟ݂ܢ̈ܘܼܢܝܵܬ݂ܵܐ ܘܨܒܲܥܵܬ݂ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and much hail fell resembling hands, braziers, and fingers.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܗܘܵܐ ܪܸܥܠܵܐ ܒܡܸܨܪܹܝܢ ܘܲܒ݂ܦܵܠܸܤܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And there was an earthquake in Egypt and in Palestine;</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܒܢܲܝ̈ܢܵܫܵܐ ܡ̣ܢ ܒܵܬܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and people went out from the houses</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܦܵܫܼܘ ܬܚܘܿܬ݂ ܫܡܲܝܵܐ ܬܡܵܢܝܵܐ ܝܵܘ̈ܡܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and remained under the open sky for eight days.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܢܙܦܲܠ ܦܸܠܓܵܗ̇ ܕܒܵܠܵܫ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And half of the city of Balash fell.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܒܸܠܥܲܬ݂ ܐܲܪܥܵܐ ܩܘܼܪ̈ܝܵܐ ܤܲܓ݁ܝܼ̈ܐܬ݂ܵܐ ܒܤܘܼܪܝܵܐ ܒܐ̄ܢܵܫܘܼܬ݂ܗܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And the earth swallowed up many villages in Syria with their inhabitants.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܢ̣ܦܲܠ ܡ̈ܢܵܘܵܬ݂ܵܐ ܡ̣ܢ ܸܤܹ̈ܐ ܕܗܲܝܪ݁ܠܵܐ ܕܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And parts of the capitals {OCR?} of the Temple of Jerusalem fell down,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܡܢܵܪܬܵܐ ܕܛܲܝܵܝܹ̈ܐ ܕܒܲܐܫܩܵܠܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and the minaret of the Arabs in Ashkelon,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܪܹܫ ܡܢܵܪܬܵܐ ܕܓܵܙܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and the top of the minaret of Gaza,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܦܸܠܓܵܗ̇ ܕܥܲܟܘܿ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and half of Acre.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܬ݂ܵܒ݂ ܝܲܡܵܐ ܐܲܝܟ݂ ܬܠܵܬ݂ܐ ܦܲܪ̈ܤܚܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And the sea retreated about three parasangs,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܥܲܠܼܘܿ ܒܢܲܝ̈ܢܵܫܵܐ ܠܡܸܩܦܵܐ (ܡܡܸܩܦܵܐ) ܢܘܼ̈ܢܹܐ ܘܲܚܠܝ̈ܙܘܼܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and people entered to collect fish and snails;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܡܛܵܘ ܡܲܝ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and the waters returned</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܛܲܒܲܥܼܘ ܠܐ̄ܢܵܫ̈ܝܼܢ ܡܸܢܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and drowned some of them.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒܲܫܒ݂ܵܛ ܝܲܪܚܵܐ ܐܸܬ݂ܚܲܙܝܲܬ݂ ܕܡܘܼܬ݂ ܥܲܡܘܼܕܵܐ ܕܢܘܼܗܪܵܐ ܒܙܘܿܕܝܼܘܿܢ ܕܫܸܒ݁ܠܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in the month of Shebat there was seen the likeness of a pillar of light in the zodiac sign of the Ear of Corn (Virgo),</ab>
+<ab xml:id="s32" xml:lang="syr">ܡ̣ܢ ܪܲܡܫܵܐ ܠܨܲܦܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">from evening until morning,</ab>
+<ab xml:id="s33" xml:lang="syr">ܝܵܘ̈ܡܵܬܵܐ ܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">for many days,</ab>
+<ab xml:id="s34" xml:lang="syr">ܡ̣ܢ ܤܘܼܢܢܵܕܘܿܣ ܥܕܲܡܵܐ ܠܦܲܢܤܸܠܝܼܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">from the synod (conjunction/new moon) until the full moon.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܝܵܘ̈ܡܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And after [some] days,</ab>
+<ab xml:id="s36" xml:lang="syr">ܢܦܲܠ̣ ܪܵܘܟ݁ܒ݂ܵܐ ܐܲܝܟ݂ ܒܲܪܩܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">a shooting star fell like a great flash of lightning,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܸܬ݂ܡܲܠ̱ܝܲܬ݀ ܟܠܵܗ̇ ܐܲܪܥܵܐ ܕܤܸܢܥܵܪ ܡ̣ܢ ܢܘܼܗܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and the whole land of Sen&#x27;ar was filled with its light.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܤܲܓ݁ܝܹ̈ܐܹܐ ܡ̣ܢ ܦܫܝܼ̈ܛܹܐ ܡܲܪܲܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And many of the simple people thought</ab>
+<ab xml:id="s39" xml:lang="syr">ܕܐܸܨܛܲܪܝܲܬ݀ ܠܵܗ̇ ܫܡܲܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">that the sky was torn apart.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܡܵܘܬܵܢܵܐ ܒܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And there was a pestilence in Baghdad,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܲܝܟ݂ ܫܲܒ݂ܥܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܒܢܲܝ̈ܢܵܫܵܐ ܡܝܼܬ݂ܘ ܒܟܹܐܒ݂ܵܐ ܕܚܵܢܘܿܩܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and about seventy thousand people died of the disease of choking (quinsy).</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And after a year,</ab>
+<ab xml:id="s43" xml:lang="syr">ܢ̣ܫܲܒ݂ ܪ̈ܘܼܚܹܐ ܥܲܙܝܼ̈ܙܵܬ݂ܵܐ ܒܝܲܡܵܐ ܕܦܵܪܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">violent winds blew upon the Persian Sea (the Gulf),</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܛܒܲܥ ܝܲܬ݁ܝܲܪ ܡ̣ܢ ܚܲܡܫܝܼܢ ܐܸܠܦܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and more than fifty ships were sunk,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܸܬ݂ܚܲܢܲܩܼܘ ܙܪܹܝܢ ܐܲܠܦܲܝ̈ܵܐ ܘܚܲܡܸܫܡܵܐܐ ܒܢܲܝ̈ܢܵܫܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and two thousand and five hundred people were drowned.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܫ̣ܦܲܥ ܝܲܡܵܐ ܘܙܲܗܪ̈ܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And the sea and the rivers overflowed,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܢܵܤ̈ܟܹܐ ܕܲܫܡܲܝܵܐ ܐܸܬ݁ܬ݁ܪܲܥ̣ܘܿ ܒܡܸܛܪܵܐ ܤܲܓ݁ܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and the floodgates of heaven were opened with abundant rain,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܠܤܘܿܓ݂݂ܵܐܐ ܕܩܘܼܪ̈ܝܵܐ ܚܲܦܲܝܼܘ ܡܲܝ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and the waters covered most of the villages.</ab>
+<ab xml:id="s49" xml:lang="syr">ܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">It is said</ab>
+<ab xml:id="s50" xml:lang="syr">ܕܐ̄ܢܵܫ̈ܝܼܢ ܟܲܕ݂ ܥܲܠ ܕܲܦܹ̈ܐ ܘܓܲܫܪܹ̈ܐ ܕܐܸܠܦܹ̈ܐ ܐܸܬ݂ܦܲܨܝܼܘ ܡ̣ܢ ܛܘܼܒܵܥܵܐ ܕܝܲܡܵܐ ܘܲܢܲܦܲܩܘ ܠܝܲܒ݂ܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">that some people, after having escaped on planks and decks of ships from the drowning of the sea and reached the dry land,</ab>
+<ab xml:id="s51" xml:lang="syr">ܦܓܲܥ̣ ܒܗܘܿܢ ܡܸܠܐܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">a flood met them</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܐܲܗ̣ܦܸܟ݂ ܐܸܢܘܿܢ ܡܸܢܕܪܹܫ</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and turned them back again</ab>
+</div>
+</body></text>
+</TEI>

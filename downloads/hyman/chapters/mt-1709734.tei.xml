@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709734.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709734.html"><head>Rava</head>
+<ab xml:id="s1" xml:lang="he">רב אחא בריה דרבא עירובין צג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Rav Aḥa the son of Rava, Eruvin 93b.</ab>
+<ab xml:id="s2" xml:lang="he">רב הונא בריה דרבא ב&quot;ק עב..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Rav Huna the son of Rava, Bava Kamma 72a.</ab>
+<ab xml:id="s3" xml:lang="he">רב חביבא בריה דרבא ע&quot;ז לד..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Rav Ḥaviva the son of Rava, Avodah Zarah 34a.</ab>
+<ab xml:id="s4" xml:lang="he">רב חנן בר רב רבא ברכות נח..</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Rav Ḥanan bar Rav Rava, Berakhot 58a.</ab>
+<ab xml:id="s5" xml:lang="he">רב יוסף בריה דרבא (סתם) ברכות יג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Rav Yosef the son of Rava (unspecified), Berakhot 13b.</ab>
+<ab xml:id="s6" xml:lang="he">רב מנשיא בריה דרבא ביצה ל:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Menashya the son of Rava, Beitzah 30b.</ab>
+<ab xml:id="s7" xml:lang="he">רב משרשיא בריה דרבא (סתם) חולין נ..</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Rav Mesharshya the son of Rava (unspecified), Ḥullin 50a.</ab>
+<ab xml:id="s8" xml:lang="he">רב נחמן בר רבא שבת כה:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Naḥman bar Rava, Shabbat 25b.</ab>
+<ab xml:id="s9" xml:lang="he">רב סמא בריה דרבא ב&quot;מ מב:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Rav Sama the son of Rava, Bava Metzia 42b.</ab>
+<ab xml:id="s10" xml:lang="he">רבה בריה דרבא עירובין צג..</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Rabbah the son of Rava, Eruvin 93a.</ab>
+</div>
+</body></text>
+</TEI>

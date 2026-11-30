@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 143</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p143.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p143.html"><head>Page 143</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܵܐ .ܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The tenth dynasty.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܪ̈ܒ݂ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܗܸܢܕܘܿ ܘܨܝܼܢ ܘܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">India, China, and Persia.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܟܲܕ݂ ܡܲܢܲܥܼܘ ܠܐܲܬ݂ܪܵܐ ܕܒܲܚܪܲܝܢ ܢܦܲܓܼܘ ܒܥܘܼܡܩܵܐ ܕܝܲܡܵܐ (ܕܡܲܝ̈ܐ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And when they reached the land of Bahrain, they were stranded in the deep of the sea (of the water),</ab>
+<ab xml:id="s5" xml:lang="syr">ܒܲܕ݂ܠܵܐ ܝܵܕ݂ܥ̇ܝܼܢ ܗ̄ܘ̣ܵܘ ܠܡܲܥܠܵܢܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">because they did not know the entrances.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܢ̱ܦܲܩܘ ܥܠܲܝܗܘܿܢ ܒܢܲܝ̈ ܒܲܚܪܲܝܢ ܒܩܲܪ̈ܩܘܼܪܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And the people of Bahrain came out against them in boats,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܒܵܨܪ̈ܵܝܹܐ ܛܲܒܲܥܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and they drowned all the Basrans.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܚܒܲܫ ܡܵܐܡܘܿܢ ܐܲܪܒ݁ܥܵܐ ܪܹ̈ܫܵܢܹܐ ܩܘܼܪ̈ܝܫܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And at that time, al-Ma&#x27;mun imprisoned four Qurayshite leaders,</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܡܸܬ݂ܗܲܓܹܝܢ ܗ̄ܘ̣ܵܘ ܥܠܵܘܗܝ ܡܵܪܘܿܕܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">who were plotting rebellion against him.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܗܸܢ̣ܘܿܢ ܩ̣ܛܲܪܘ ܐ̄ܪܵܙܵܐ ܥܲܡ ܐ̄ܢܵܫ̈ܝܼܢ ܕܢܲܪܡܘܿܢ ܢܘܼܪܵܐ ܒܫܘܼܩܵܐ ܕܟܲܪܟ݂ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And they made a secret pact with some people to throw fire into the market of the fortress,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܟܲܕ݂ ܢܸܦܘܿܩ ܡܲܠܟܵܐ ܠܕܘܼܟ݂ ܢܘܼܪܵܐ ܢܸܩܛܠܘܼܢܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and when the king came out to extinguish the fire, they would kill him.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܟܲܕ݂ ܐܲܪܓ݁ܲܫ ܡܵܐܡܘܿܢ ܒܐܵܦܲܪܤܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And when al-Ma&#x27;mun perceived the plot,</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܲܕܲܪ ܩܲܛܸܠ̣ ܒܠܸܠܝܵܐ ܠܩܘܼܪ̈ܲܝܫܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">he sent and had the Qurayshites killed at night,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܒ݂ܨܲܦܪܵܐ ܬܠܵܐ ܫܠܲܕܲܝ̈ܗܘܿܢ ܥܲܠ ܩܲܝ̈ܤܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and in the morning he hanged their corpses on trees.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܸܚܲܕ݂ ܐܵܦ ܠܐܸܒ݁ܪܵܗܝܼܡ ܕܵܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And he also seized Ibrahim, his uncle;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܚ̣ܙܵܐ ܕܲܤ̣ܐܸܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and when he saw that he had grown old,</ab>
+<ab xml:id="s17" xml:lang="syr">ܫܲܒ݂ܩܹܗ ܒܚܲܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he spared his life.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܢܵܐ ܝܼܠܸܦ݂ ܗ̄ܘ̣ܵܐ ܩܝܼܬ݂ܵܪܘܿܕܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">This man had learned the art of cithara-playing,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܙܵܒܹ̇ܢ ܗ̄ܘ̣ܵܐ ܛܠܵܝܹ̈ܐ ܘܛܲܓ̈ܝܵܬܵܐ ܘܲܡܙܲܒܲܢ ܘܚܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and he used to buy young boys and girls, and sell them, and make a living.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܐܵܦ ܠܡܸܨܪܹܝܢ ܐܲܚܕܘܼܗ̇ ܬܪܹܝܢ ܡܵܪ̈ܘܿܕܹܐ ܤܵܐܪܝܼ ܘܓܵܐܘܪܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And at that time, two rebels, Sari and Jawri, also seized Egypt,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܢܸܫܘ ܕܲܗܒ݂ܵܐ ܐܲܝܟ݂ ܟܹ̈ܐܦܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and they gathered gold like stones.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܟܲܕ݂ ܡܝܼܬ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And when they died,</ab>
+<ab xml:id="s23" xml:lang="syr">ܒܢܲܝ̈ܗܘܿܢ ܗܘ݀ܵܘ ܥܘܼܒܲܝܕ ܒܲܪ ܤܵܐܪܝܼ ܥܲܠ ܦܵܘܿܤܛܵܐܛ ܘܓܲܒܵܐ ܬܲܝܡܢܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">their sons succeeded them: Ubayd son of Sari over Fustat and the southern side,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܲܚܡܵܕ ܒܲܪ ܓܵܐܘܪܝܼ ܥܲܠ ܦܢܝܼܬ݂ܵܐ ܓܲܪܒ݁ܝܵܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and Ahmad son of Jawri over the northern district.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܩܠܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in the year one thousand one hundred and thirty-seven [826 AD],</ab>
+<ab xml:id="s26" xml:lang="syr">ܡܛ̣ܵܐ ܒܲܪ ܛܵܐܗܹܪ ܠܥܲܪܝܼܫ (ܠܥܲܪܫ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Ibn Tahir reached al-Arish;</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܢܦܲܩ̣ ܠܘܵܬܹܗ ܐܲܚܡܵܕ ܘܲܢ̣ܤܲܒ݂ ܡܸܠܬ݂ܵܐ ܥܲܠ ܩܲܢܝܘܼܬܹܗ ܕܐܲܒ݂ܘܼܗܝ ܓܵܐܘܪܝܼ ܗܵܘ̇ ܕܟܲܕ݂ ܡܵܐܲܬ݂ ܗ̄ܘ̣ܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and Ahmad went out to him and received an assurance of safety regarding the property of his father Jawri—who, when he was dying, said:</ab>
+<ab xml:id="s28" xml:lang="syr">ܡܸܬ݂ܟܲܚܲܕ݂ ܐ̄ܢܵܐ ܡ̣ܢ ܐܲܪܥܵܐ ܟܡܵܐ ܕܲܗܒ݂ܵܐ ܡܲܓ݂ܥܸܠ ܐ̄ܢܵܐ ܠܵܗ̇ܐ ܥܘܼܒܲܝܕ ܕܹܝܢ ܥܨܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">&quot;I am ashamed before the earth, for how much gold I am committing to it!&quot; But Ubayd resisted,</ab>
+<ab xml:id="s29" xml:lang="syr">ܡܸܛܠ ܕܲܬ݂ܡܵܢܐܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܗ̄ܘ̣ܵܐ ܡܸܢܝܵܢ ܚܲܝ̈ܠܵܘܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">because the number of his troops was eighty thousand.</ab>
+<ab xml:id="s30" xml:lang="syr">ܒܲܪ ܛܵܐܗܹܪ ܕܹܝܢ ܒܢܝܼܤܵܢ ܫܲܪܵܐ ܥܲܠ ܦܵܘܿܤܛܵܐܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Then in Nisan, Ibn Tahir encamped against Fustat,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܟ݂ܠܵܐ ܠܐܘܼܪ̈ܚܵܬ݂ܵܐ ܕܡܲܥ̈ܠܵܢ ܬܘܼܪܤܵܝܵܐ ܒܝܲܡܵܐ ܘܲܒ݂ܝܲܒ݂ܫܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and blocked the roads providing provisions by sea and by land.</ab>
+<ab xml:id="s32" xml:lang="syr">ܗܵܝܕܲܝܢ ܥܘܼܒܲܝܕ ܒܥܵܐ ܡܸܠܬ݂ܵܐ ܥܲܠ ܚܲܝܵܘ̈ܗܝ ܘܩܲܢܝܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Then Ubayd sought an assurance of safety for his life and his property,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܢ̣ܦܲܩ ܠܘܵܬ݂ ܒܲܪ ܛܵܐܗܹܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and he went out to Ibn Tahir,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܸܫ̣ܬܲܝܲܢܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and they made peace,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܸܟܲܓܘ ܘܐܸܫ̣ܬ݁ܝܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and ate and drank.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܩܠܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And in the year one thousand one hundred and thirty-eight [827 AD],</ab>
+<ab xml:id="s37" xml:lang="syr">1138.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">1138,</ab>
+<ab xml:id="s38" xml:lang="syr">ܫ̣ܪܵܐ ܒܲܪ ܛܵܐܵܗܹܪ ܥܲܠ ܐܵܠܹܟ݂ܤܲܢܕܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">Ibn Tahir encamped against Alexandria,</ab>
+<ab xml:id="s39" xml:lang="syr">ܡܸܛܠ ܕܲܒ݂̈ܢܲܝ ܐܲܢܕܵܠܘܿܣ ܐܲܚ̣ܕ̄ܘܼܗ̇ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">because the people of Andalusia had seized it,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܦܸܩܼܘ ܗ̄ܘ̣ܵܘ ܠܲܟ݂ܪܸܤܛܝܵܢܹܐ ܘܲܝܗܘܼ̈ܕܵܝܹܐ ܘܝܼܬܸܒ݂ܘ ܒܒ݂ܵܬܲܝ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and had expelled the Christians and Jews, and settled in their houses.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܸܫܥܵܐ ܝܲܪ̈ܚܝܼܢ ܕܐܲܠܸܨ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And after nine months of pressing</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܸܢܘܿܢ ܒܲܪ ܓܵܐܗܹܪ ܒܲܩܪܵܒ݂ܵܐ ܘܟܲܦܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">them, Ibn Tahir {OCR?}, with war and famine,</ab>
+<ab xml:id="s43" xml:lang="syr">ܫܲܥ̣ܒܸ݁ܕ݂ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">he subdued them.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܠܚܲܡܫܝܼܢ (ܘܲܠܚܲܡܫܵܐ) ܡܸܢܗܘܿܢ ܐ̄ܢܵܫܘܼܬ݂ܗܘܿܢ ܫܲܕܲܪ ܠܩܵܠܘܿܢܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And he sent fifty (and five) of them, their families, to Callinicus,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܕ݂ܫܲܪܟܵܐ ܐܸܙܲܠܼܘ ܠܐܲܬ݂ܪܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and the rest went to their country.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܫܲܥܒܸܕ݂ ܐܵܦ ܠܐܲܦܪܝܼܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And he also subdued Africa,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܤܵܡ̣ ܠܗܘܿܢ ܬܪܹܝܢ ܪܹ̈ܫܹܐ ܡ̣ܢ ܟܹ̈ܐܢܹܐ ܕܲܒ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and appointed over them two chiefs from among the upright men who were among them.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܩܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And in the year one thousand one hundred and forty [829 AD]</ab>
+<ab xml:id="s49" xml:lang="syr">(1140 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">(1140 of the Greeks,</ab>
+<ab xml:id="s50" xml:lang="syr">829 ܠܡܵܪܲܢ؟ ܡܝܼܬ݂ ܡܝܼܟ݂ܵܐܹܝܠ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">829 of our Lord), Michael, king of the Romans, died,</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܬܹܐܘܿܦܝܼܠܘܿܣ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">and Theophilus his son reigned.</ab>
+<ab xml:id="s52" xml:lang="syr">ܐܵܦ ܓܹܝܪ ܘܲܩܕܵܡ ܕܲܢܡܘܼܬ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">For even before he died</ab>
+</div>
+</body></text>
+</TEI>

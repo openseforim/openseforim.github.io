@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥana bar Aḥa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717180.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717180.html"><head>Rav Ḥana bar Aḥa</head>
+<ab xml:id="s1" xml:lang="he">נזכר סוכה נב: אמר, אמרי בי רב ארבעה מתחרט עליהן הקב&quot;ה שבראן, ואלו הן גלות, כשדים, וישמעאלים ויצה&quot;ר. וגרסת דק&quot;ס ר&quot;ח בר אדא, ובע&quot;י הגרסא רבין בר רב אחא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Sukkah 52b: He said, &quot;They say in the school of Rav: There are four [things] that the Holy One, blessed be He, regrets having created, and these are they: exile, the Chaldeans, the Ishmaelites, and the evil inclination.&quot; And the reading of Dikdukei Soferim is Rav Ḥana bar Ada, and in Ein Yaakov the reading is Ravin bar Rav Aḥa.</ab>
+</div>
+</body></text>
+</TEI>

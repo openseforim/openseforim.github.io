@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Taḥlifa (a Jerusalemite Amora)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334430.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334430.html"><head>R&#x27; Taḥlifa (a Jerusalemite Amora)</head>
+<ab xml:id="s1" xml:lang="he">בברכות פ&quot;ז ה&quot;ב אמר ר&#x27; נסא זמנין אכלית אם ר&#x27; תחליפא אבא ועם אנינייא בר סיסי חביבי, ותיבת אבא הוא ט&quot;ס כי בסוף תרומות א&quot;ר נסא אנא לא חכים לאבא, אימא הוה אמרה לי אביך הוה אמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Berakhot 7:2: R&#x27; Nasa said: &quot;At times I ate with R&#x27; Taḥlifa my father, and with Aninya bar Sisi my uncle.&quot; And the word &quot;my father&quot; is a scribal error, because at the end of Yerushalmi Terumot R&#x27; Nasa said: &quot;I did not know my father; my mother used to tell me: &#x27;Your father used to say,&#x27; etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">והמאמר דברכות מובא בב&quot;ר פצ&quot;א-ג ושם א&quot;ר אסא (צ&quot;ל נסא) זמנין סגיאין אכלית עם ר&#x27; תחליפא, וזמנין סגיאין אכלית עם ר&#x27; חנינא (צ&quot;ל איניינא) בר סיסי חביבי. ואולי הוא רב תחליפא תלמיד רב הונא ורב חסדא ועלה לא&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And the statement of Berakhot is brought in Bereshit Rabbah 91:3, and there: R&#x27; Asa (one must read: Nasa) said: &quot;Many times I ate with R&#x27; Taḥlifa, and many times I ate with R&#x27; Ḥanina (one must read: Inyaina) bar Sisi my uncle.&quot; And perhaps he is Rav Taḥlifa, the student of Rav Huna and Rav Ḥisda, who went up to Eretz Yisrael.</ab>
+</div>
+</body></text>
+</TEI>

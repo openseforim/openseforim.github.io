@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Binyamin bar Giddel</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380573.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380573.html"><head>R&#x27; Binyamin bar Giddel</head>
+<ab xml:id="s1" xml:lang="he">בחולין קכה. אמר בשם ר&#x27; יוחנן, וביבמות רפ&quot;א הוא ור&#x27; אחא הוו יתבין וחלקין בדברי ר&#x27; יוסי בר&#x27; חנינא, ובמעשרות פ&quot;א ה&quot;ו-ד. ר&#x27; אילא בשם ר&#x27; יסא - התיב ר&#x27; בנימין בר גידל, וכן נזכר תרומות רפ&quot;ט, ומזה שהיה בדור ד&#x27; לאמוראי א&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Ḥullin 125a he transmits in the name of R&#x27; Yoḥanan, and in Yerushalmi Yevamot, start of chapter 1, he and R&#x27; Aḥa were sitting and disagreeing regarding the words of R&#x27; Yose bar R&#x27; Ḥanina, and in Yerushalmi Ma&#x27;aserot 1:6 (4a) [it is stated]: &quot;R&#x27; Ila in the name of R&#x27; Yasa — R&#x27; Binyamin bar Giddel objected,&quot; and he is likewise mentioned in Yerushalmi Terumot, start of chapter 9; and from this [it is evident] that he was in the fourth generation of the Amoraim of Eretz Yisrael.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 412</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p412.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p412.html"><head>Page 412</head>
+<ab xml:id="s1" xml:lang="syr">4 ܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Page 412. Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܕܡܘ̈ܓ݂ܠܵܝܹܐ ܡ̣ܢ ܩܸܢܝܵܢܲܝ̈ܗܘܿܢ ܘܢܸܟ݂ܤܲܝ̈ܗܘܿܢ ܒܟ݂ܠ ܫܢܵܐ ܢܥܲܕܪܘܼܢ ܠܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">that the Mongols, from their possessions and wealth, should aid the king every year,</ab>
+<ab xml:id="s3" xml:lang="syr">ܡ̣ܢ ܪ̈ܲܟ݂ܫܵܐ ܘܥܵܢܵܐ ܘܚܲܠܒ݂ܵܐ ܘܲܥܕܲܡܵܐ ܠܥܲܡܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">from horses and sheep and milk, and down to wool.</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܫܲܒ݂ܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Seventh:</ab>
+<ab xml:id="s5" xml:lang="syr">ܠܵܐ ܐ̄ܢܵܫ ܡ̣ܢ ܐܲܠܦܵܐ ܡܸܕܲܡ ܐܵܘ ܡܵܐܐ ܐܵܘ ܥܸܤܪܵܐ ܕܒܹܗ ܐܸܬ݂ܡܢ̣ܝܼ ܠܕ݂ܘܼܟ݁ܬ݂ܵܐ ܐ̄ܚܪܹܬ݂ܵܐ ܢܫܲܢܸܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">no man from a thousand, or a hundred, or a ten to which he was numbered, shall move to another place;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܠܵܐ ܢܸܬ݂ܩܛܸܠ ܗ݀ܘ ܘܗܵܘ̇ ܪܹܫܵܐ ܕܩܲܒ݁ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">otherwise, he shall be killed, as well as the leader who received him.</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܲܬ݂ܡܵܢܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Eighth:</ab>
+<ab xml:id="s8" xml:lang="syr">ܡ̣ܢ ܟܠ ܬܲܪܬܹܝܢ ܪܸܒ݁ܘܿܵܢ ܪܲܟ݂ܫܵܐ ܢܸܬ݁ܛܲܟ݁ܤܘܼܢ ܥܲܠ ܝܲܕ݂ ܐܘܼܪܚܵܐ ܡܸܛܠ ܪܟ݂ܘܿܒ݂ܵܐ ܕܐܝ̈ܙܓܲܕܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">from every two ten thousands (tumens), horses shall be set in order along the road for the riding of envoys.</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܬܸܫܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Ninth:</ab>
+<ab xml:id="s10" xml:lang="syr">ܡ̣ܢ ܡܝܼܬܵܐ ܕܠܲܝܬ݁ ܠܹܗ ܝܵܪܬܵܐ ܠܵܐ ܢܸܬ݂ܢܤܸܒ݂ ܡܸܕܲܡ ܠܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">from a dead person who has no heir, nothing shall be taken for the king;</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܸܠܵܐ ܠܗܵܘ̇ ܕܲܡܫܲܡܸܫ ܗ̄ܘ̣ܵܐ ܠܹܗ ܢܸܬ݂ܝܲܗܒܘܼܢ ܢܸܟ݂ܤܵܘ̈ܗܝ ܐܵܦ ܐܲܢ̄ܬ݁ܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">rather, to the one who used to serve him his possessions shall be given, and even his wife.</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܝܼܬ݂ ܠܗܘܿܢ ܓܹܝܪ ܢܵܡ̈ܘܿܤܹܐ ܐ̄ܚܪ̈ܵܢܹܐ ܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">For they have many other laws,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܡܸܛܠ ܕܠܵܐ ܢܵܘܪܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and so as not to be tedious,</ab>
+<ab xml:id="s14" xml:lang="syr">ܡܢܵܬ݂ܵܐ ܡ̣ܢ ܘܠܵܐ ܐܲܕ݂ܟܲܪܢܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">a portion of {OCR?} them we have not mentioned.</ab>
+<ab xml:id="s15" xml:lang="syr">ܡܸܛܠܗܵܝ ܕܐܲܝܟܲܢܵܐ ܠܤܸܓ݂ܕܲܬ݂ ܨܲܠܡܹ̈ܐ ܢܩܸܦܘ؟ ܠܡܘܼ̈ܓ݂ܠܵܝܹܐ ܡ̇ܢ ܠܵܐ ܤܸܦ݂ܪܵܐ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܡܸܢܩܕܝܼܡ ܐܵܦܠܵܐ ܬܵܘܕܝܼܬ݂ܵܐ ܕܝܼܠܵܢܵܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Concerning how they adhered to the worship of idols: for the Mongols, indeed, previously had neither a script nor a distinct religion,</ab>
+<ab xml:id="s16" xml:lang="syr">ܐܸܠܵܐ ܚܲܕ݂ ܐܲܠܵܗܵܐ ܒܵܪܘܿܝܵܐ ܕܟ݂ܠ ܝܵܕ݂ܥ̇ܝܼܢ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">but they only knew one God, the Creator of all,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐ̄ܢܵܫ̈ܝܼܢ ܡܸܢܗܘܿܢ ܠܲܫܡܲܝܵܐ ܐܲܠܵܗܵܐ ܡܵܘ̇ܿܕܹܝܼܢ ܗ̄ܘ̣ܵܘ ܘܩܵܪܹܝ̇ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and some of them confessed and called upon the God of heaven,</ab>
+<ab xml:id="s18" xml:lang="syr">ܥܕܲܡܵܐ ܕܐܸܫ̣ܬܲܠܲܛܘ ܥܲܠ ܥܲܡܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܝܛ݂ܘܼܪܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">until they gained dominion over the people of the mountain Turks,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܐܸܫܟܲܚܼܘ ܕܐܝܼܬ݂ ܒܗܘܿܢ ܚܲܪ̈ܵܫܹܐ ܐ̄ܢܵܫܝ̈ܢ ܗܵܢ̇ܘܿܢ ܕܡܸܬ݂ܩܪܹܝܢ ܩܲܐܡܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and they found that there were sorcerers among them, those who are called Qams (shamans).</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܠܤܲܓ݁ܝܹ̈ܐܹܐ ܫܡܲܥ̣ܢܲܢ ܕܤܵܗ̇ܕܝܼܢ ܠܗܘܿܢ ܘܐܵܡ̇ܪܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And we have heard many who testify about them and say:</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܲܚܢܲܢ ܫܡܲܥ̣ܢܲܢ ܩܵܠ ܫܹ̈ܐܕܹܐ ܕܲܡܲ̇ܡܲܠܠܝܼܢ ܥܲܡܗܘܿܢ ܡ̣ܢ ܟܵܘܲܝ̈ ܝܵܪ̈ܝܼܥܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">&quot;We have heard the voice of demons speaking with them from the corners of the tent curtains.&quot;</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܗ݀ܝ ܡܸܬ݂ܐܲܪܙܵܢܘܼܬ݂ܗܘܿܢ ܕܡ̣ܢ ܕܲܝ̈ܘܹܐ ܠܵܐ ܡܸܫܬܲܡܠ̱ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And this initiation of theirs from the demons is not accomplished</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܸܠܵܐ ܒܵܬܲܪ ܕܡܸܬ݁ܛܲܢܦܝܼܢ ܡ̣ܢ ܓܲܒ݂ܪܹ̈ܐ ܐ̄ܚܪ̈ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">except after they are defiled by other men,</ab>
+<ab xml:id="s24" xml:lang="syr">ܒܗܵܝ̇ ܕܤܘܿܓ݂ܐܗܘܿܢ ܓܒܲܪ ܢܸܫܵܝ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">because most of them are effeminate men (catamites).</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܗܵܢܵܐ ܟܠܹܗ ܢܕܝܼܕܹܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And all of this is abominable,</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܟܲܕ݂ ܨܵܒܹܝܢ ܠܡܸܤܥܲܪ ܡܸܕܲܡ ܡ̣ܢ ܚܲܪܵܫܘܼܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">for when they wish to perform something of their sorcery,</ab>
+<ab xml:id="s27" xml:lang="syr">ܠܟ݂ܠܡ̇ܢ ܕܦܵܓܲܥ ܒܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">whomever they meet,</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܵܚ̇ܕܝܼܢ ܒܲܩܛܝܼܪܵܐ ܕܲܢܛܲܢܸܦ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">they seize by force to defile them.</ab>
+<ab xml:id="s29" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܟܲܕ݂ ܚܲܙܵܘ ܐܸܢܘܿܢ ܡܘ̈ܓ݂ܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Therefore, when the Mongols saw them,</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܵܦ ܗܸܢ̣ܘܿܢ ܨܛ̣ܠܝܼܘ ܒܵܬܲܪܗܘܿܢ ܒܲܦܫܝܼܛܘܼܬ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">they too inclined after them in their simplicity.</ab>
+<ab xml:id="s31" xml:lang="syr">ܒܵܬܲܪܟܸ݁ܢ ܫܡܲܥ̣ ܟ̰ܲܢܓܸܙ ܟܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Afterwards, Genghis Khan heard</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܲܠܨܝܼܢܵܝܹ̈ܐ ܕܗܸܢ̣ܘܿܢ ܟ݂ܵܬ݂ܵܝܹ̈ܐ ܨܲܠܡܹ̈ܐ ܐܝܼܬ݂ ܘܟ݂ܘܼܡܪܹ̈ܐ ܡܵܪ̈ܲܝ ܚܸܟ݂ܡܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">that the Chinese, who are the Cathayans, have idols and priests possessing wisdom.</ab>
+<ab xml:id="s33" xml:lang="syr">ܫܲܕܲܪ ܠܘܵܬ݂ܗܘܿܢ ܐ̄ܝ̈ܙܓܲܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">He sent envoys to them,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܬ݂ܒܲܥ̣ ܡܸܢܗܘܿܢ ܟܘܼܡܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and demanded priests from them,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܸܫ̣ܬܵܘܕܝܼ ܕܒ݂ܐܝܼܩܵܪܵܐ ܢܹܐܚܘܿܕ݂ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and promised that he would hold them in honor.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܵܘ ܟܘܼܡܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And when the priests came,</ab>
+<ab xml:id="s37" xml:lang="syr">ܦ݂ܩܲܕ݂ ܟܲܢܓܸܙ ܟ݂ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Genghis Khan commanded</ab>
+<ab xml:id="s38" xml:lang="syr">ܕܢܸܥܒ݁ܕ݂ܘܼܢ ܕܪܵܫܵܐ ܘܥܘܼܩܵܒ݂ܵܐ ܕܥܲܠ ܬܵܘܕܝܼܬ݂ܵܐ ܟܘܼܡܪܹ̈ܐ ܥܲܡ ܩܲܐܡܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">that the priests make a debate and examination concerning religion with the Qams.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܟܲܕ݂ ܡܲܠܸܠܼܘ ܟܘܼܡܪܹ̈ܐ ܘܲܩ̣ܪܵܘ ܡܸܕܲܡ ܡ̣ܢ ܟܬ݂ܵܒ݂ܵܐ ܕܝܼܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And when the priests spoke and read something from their book,</ab>
+<ab xml:id="s40" xml:lang="syr">ܕܢܵܘܡ ܩܵܪܹܝ̇ܢ ܠܹܗ ܒܠܸܫܵܢܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">which they call &quot;Nom&quot; in their language,</ab>
+<ab xml:id="s41" xml:lang="syr">ܚܲܒ݂ܘܿ ܘܐܸܙܕܟ݂ܝܼܘܼ ܩܲܐܡܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">the Qams were defeated and vanquished,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܠܵܐ ܐܸܫܟܲܚ̣ܘ ܠܡܸܪܬܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and they were not able to utter a word,</ab>
+<ab xml:id="s43" xml:lang="syr">ܡܸܛܠ ܕܲܓ݂ܠܝܼ̈ܙܲܝ ܡ̣ܢ ܝܼܕܲܥܬ݂ܵܐ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">because they were destitute of knowledge.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܝܼܪܸܒ݂ ܕܪܲܓ݂ ܟܘܼܡܪܹ̈ܐ ܨܝܕ݂ ܡܘܼ̈ܓ݂ܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And from here the rank of the priests increased among the Mongols,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܸܬ݂ܦܲܩܲܕ݂ܘ</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and they were ordered</ab>
+</div>
+</body></text>
+</TEI>

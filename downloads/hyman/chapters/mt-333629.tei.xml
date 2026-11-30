@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ilai bar Berekhiah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333629.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333629.html"><head>R&#x27; Ilai bar Berekhiah</head>
+<ab xml:id="s1" xml:lang="he">נזכר תענית י:, ובסוטה מט: ר&#x27; אילעה בן יברכיה ד&quot;פ, ובסנהדרין צד: לגרסת דק&quot;ס ר&#x27; אילעה בן יברכיה וגרסא שלנו ר&#x27; אלעזר בר ברכיה, ובסנהדרין קד: לגרסת דק&quot;ס א&quot;ר אלעא בן ברכיה א&quot;ר יוחנן ובע&quot;י הגרסא ר&#x27; אלעאי בר ברכיה אר&quot;י כל המציק לישראל אינו עיף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Ta&#x27;anit 10b; and in Sotah 49b [as] R&#x27; Il&#x27;ah ben Yevarekhiah four times; and in Sanhedrin 94b according to the reading of Dikdukei Soferim [as] R&#x27; Il&#x27;ah ben Yevarekhiah, while our reading is R&#x27; Elazar bar Berekhiah; and in Sanhedrin 104b according to the reading of Dikdukei Soferim: R&#x27; Il&#x27;a ben Berekhiah said in the name of R&#x27; Yoḥanan, while in Ein Yaakov the reading is: R&#x27; Ilai bar Berekhiah said in the name of R&#x27; Yoḥanan, &quot;Anyone who oppresses Israel does not grow weary.&quot;</ab>
+</div>
+</body></text>
+</TEI>

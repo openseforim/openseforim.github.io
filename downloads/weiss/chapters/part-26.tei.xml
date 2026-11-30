@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>I. H. Weiss, Dor Dor ve-Dorshav: Corrections of some printing errors in the first part</title>
+<author>Isaac Hirsch Weiss</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/weiss/part-26.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Daat scan of a printing after 1891 (first edition Vienna 1871–91) <ref target="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/weiss/part-26.html"><head>Corrections of some printing errors in the first part</head>
+<ab xml:id="s1" xml:lang="he">תיקוני איזה טעותי הדפוס מחלק הראשון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Corrections of some printing errors in the first part.</ab>
+<ab xml:id="s2" xml:lang="he">צד 5 שורה 7 מתחת ת&#x27; תורה, צ&quot;ל לתורה. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">p. 5, line 7 from the bottom: instead of תורה, read לתורה.</ab>
+<ab xml:id="s3" xml:lang="he">צד 13 שו&#x27; 13 מתחת ת&#x27; משפט, צ&quot;ל מפשט. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">p. 13, line 13 from the bottom: instead of משפט, read מפשט.</ab>
+<ab xml:id="s4" xml:lang="he">צד 18 שו&#x27; א&#x27; מת&#x27; צ&quot;ל לפעמים „איך&quot; הובן. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">p. 18, last line: read לפעמים „איך&quot; הובן.</ab>
+<ab xml:id="s5" xml:lang="he">צד 28 שו&#x27; 4 ת&#x27; ק&quot;ו, צ&quot;ל ט&quot;ו. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">p. 28, line 4: instead of ק&quot;ו, read ט&quot;ו.</ab>
+<ab xml:id="s6" xml:lang="he">שם שו&#x27; 7 צ&quot;ל לא „היה&quot; מלפניו. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Ibid., line 7: read לא „היה&quot; מלפניו.</ab>
+<ab xml:id="s7" xml:lang="he">צד 31 שו&#x27; 7 צ&quot;ל בארץ „בעת&quot; מלאת. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">p. 31, line 7: read בארץ „בעת&quot; מלאת.</ab>
+<ab xml:id="s8" xml:lang="he">צד 34 שו&#x27; 8 ת&#x27; האסריים, צ&quot;ל האסיריים. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">p. 34, line 8: instead of האסריים, read האסיריים.</ab>
+<ab xml:id="s9" xml:lang="he">צד 37 שו&#x27; א&#x27; מת&#x27; צ&quot;ל אך „ירמיה&quot; ידבר. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">p. 37, last line: read אך „ירמיה&quot; ידבר.</ab>
+<ab xml:id="s10" xml:lang="he">צד 39 בהערה שו&#x27; 4 צ&quot;ל אבל „הכונה&quot; היא. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">p. 39, in the note, line 4: read אבל „הכונה&quot; היא.</ab>
+<ab xml:id="s11" xml:lang="he">צד 40 שו&#x27; 19 ת&#x27; יאבדה, צ&quot;ל ואבדה. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">p. 40, line 19: instead of יאבדה, read ואבדה.</ab>
+<ab xml:id="s12" xml:lang="he">שם בהערה 3 שו&#x27; 13 ת&#x27; הכותב, צ&quot;ל הכתוב. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Ibid., in note 3, line 13: instead of הכותב, read הכתוב.</ab>
+<ab xml:id="s13" xml:lang="he">צד 42 שו&#x27; 14 צ&quot;ל שבהרבה „דברים&quot; אשר. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">p. 42, line 14: read שבהרבה „דברים&quot; אשר.</ab>
+<ab xml:id="s14" xml:lang="he">צד 60 בהערה 4 שו&#x27; 3 צ&quot;ל גדול „כמו&quot; לכל. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">p. 60, in note 4, line 3: read גדול „כמו&quot; לכל.</ab>
+<ab xml:id="s15" xml:lang="he">צד 61 בהערה 2 שו&#x27; 2 ת&#x27; מכוונת, צ&quot;ל מכוונות. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">p. 61, in note 2, line 2: instead of מכוונת, read מכוונות.</ab>
+<ab xml:id="s16" xml:lang="he">צד 89 בהערה 1 שו&#x27; 3 מת&#x27; צ&quot;ל בענין „הוה&quot; בח&quot;ג. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">p. 89, in note 1, line 3 from the bottom: read בענין „הוה&quot; בח&quot;ג.</ab>
+<ab xml:id="s17" xml:lang="he">צד 95 שו&#x27; 15 מת&#x27; ת&#x27; ע&quot;מ שלא, צ&quot;ל שלא ע&quot;מ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">p. 95, line 15 from the bottom: instead of ע&quot;מ שלא, read שלא ע&quot;מ.</ab>
+<ab xml:id="s18" xml:lang="he">צד 98 שו&#x27; 2 נקשרו יחד והתאמצו להשיג התכלית הזאת כצ&quot;ל. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">p. 98, line 2: read נקשרו יחד והתאמצו להשיג התכלית הזאת.</ab>
+<ab xml:id="s19" xml:lang="he">צד 100 שו&#x27; 14 ת&#x27; נפלאות, צ&quot;ל מיוחדות במינן באשר. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">p. 100, line 14: instead of נפלאות, read מיוחדות במינן באשר.</ab>
+<ab xml:id="s20" xml:lang="he">צד 156 בהערה 1 שו&#x27; 2 ת&#x27; והרב&quot;ד, צ&quot;ל והראב&quot;ד. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">p. 156, in note 1, line 2: instead of והרב&quot;ד, read והראב&quot;ד.</ab>
+<ab xml:id="s21" xml:lang="he">צד 158 בהערה שו&#x27; 3 ת&#x27; שהראתם, צ&quot;ל שהוראתם. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">p. 158, in the note, line 3: instead of שהראתם, read שהוראתם.</ab>
+<ab xml:id="s22" xml:lang="he">צד 159 שורה 4 ת&#x27; כהנה, צ&quot;ל כהנא. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">p. 159, line 4: instead of כהנה, read כהנא.</ab>
+<ab xml:id="s23" xml:lang="he">שם שו&#x27; 8 ת&#x27; בעלמה, צ&quot;ל בעלמא. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Ibid., line 8: instead of בעלמה, read בעלמא.</ab>
+<ab xml:id="s24" xml:lang="he">צד 170 שו&#x27; 10 ת&#x27; איש, צ&quot;ל את אשתו. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">p. 170, line 10: instead of איש, read את אשתו.</ab>
+<ab xml:id="s25" xml:lang="he">צד 171 שו&#x27; 20 ת&#x27; קבוע, צ&quot;ל קבועה. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">p. 171, line 20: instead of קבוע, read קבועה.</ab>
+<ab xml:id="s26" xml:lang="he">צד 185 שו&#x27; 15 צ&quot;ל אין די „בשלשה&quot; לדין. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">p. 185, line 15: read אין די „בשלשה&quot; לדין.</ab>
+<ab xml:id="s27" xml:lang="he">צד 187 הערה 1 שו&#x27; 1 פה „מן המערערים&quot; הוא, כצ&quot;ל. —</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">p. 187, note 1, line 1: read פה „מן המערערים&quot; הוא.</ab>
+</div>
+</body></text>
+</TEI>

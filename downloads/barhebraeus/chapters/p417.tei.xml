@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 417</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p417.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p417.html"><head>Page 417</head>
+<ab xml:id="s1" xml:lang="syr">ܘܒܠܐ ܝܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Page 417.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡ̣ܠܟܹܐ ܐܪܒܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Arab Kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܠܲܢܨܝܼܒ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">to Nisibis,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܠܒ݂ܵܠܵܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and came to Balad.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܕܲܫܒܲܩ ܡܘܼܛܲܦܵܪ̈ ܐܲܠܕܝܼܢ ܘܐܸܙܲܠ̣ ܓܐܲܪܒ݁ܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And when he heard that Muzaffar al-Din had left and gone to Erbil,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܸܙܲܠ̣ ܗ݀ܘ ܠܬܸܠܥܦܲܪ ܘܢܲܤ̣ܒܵܗ̇ ܒܲܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">he went to Tell Afar and took it by battle.</ab>
+<ab xml:id="s7" xml:lang="syr">ܗܵܝܕܲܝܢ ܡܵܠܹܟ̇ ܐܲܫܪܵܦ̇ ܒܲܪ ܥܵܐܕܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Then al-Malik al-Ashraf son of al-Adil,</ab>
+<ab xml:id="s8" xml:lang="syr">ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܗܵܝܕ݂ܲܝܟ݁ ܒܚܵܪܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">who was at that time in Harran,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܸܬ݂ܵܐ ܠܪܹܫܥܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">came to Resh&#x27;ayna (Ra&#x27;s al-&#x27;Ayn).</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܸܬ݂ܐܵܘܝܼ ܥܲܡ ܡܘܼܛܲܦܵܪ ܐܲܠܕܝܼܢ ܡܵܪܵܐ ܕܐܲܪܒܹ݁ܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he made an agreement with Muzaffar al-Din, the lord of Erbil,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܥܲܡ ܡܵܪܵܐ ܕܐܵܡܹܕ݂ ܘܲܕܚܸܤܢܵܐ ܕܟܹܐܦܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and with the lord of Amid and of Hisn Kifa,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܥܲܡ ܡܵܪܵܐ ܕܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and with the lord of Jazira,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܥܲܡ ܡܵܪܵܐ ܕܕܲܐܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and with the lord of Dara,</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܠܵܐ ܢܸܫܒ݁ܩܘܼܢ ܠܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܕܢܸܤܲܒ݂ ܡܸܕܲܡ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܡܵܪܵܐ ܕܫܝܼܓ݂ܵܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">that they should not permit Nur al-Din to take anything from the territory of the lord of Sinjar.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܟܠܗܘܿܢ ܠܲܢܨܝܼܒ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And they all came to Nisibis,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܬ݂ܵܘ ܠܒܹܝܬ݂ ܥܲܪ̈ܒ݂ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and from there they came to Beth &#x27;Arbaye.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܢܘܼܪ ܐܲܠܕܝܼܢ ܐܸܙܲܠ̣ ܠܲܟ݂ܦܲܪ ܙܲܡܵܐܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And Nur al-Din went to Kafar Zammar,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܓܒ݂ܘܼܫܲܙܙܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and from there to Bawashzaha.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܟܲܕ݂ ܫ̣ܪܵܘ ܕܢܸܬ݁ܬ݁ܢܝܼܚܘܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And when they camped to rest,</ab>
+<ab xml:id="s20" xml:lang="syr">ܡܸܛܠ ܕܫܲܦܵܠܹܐ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">because they were exhausted,</ab>
+<ab xml:id="s21" xml:lang="syr">ܪܟܸܒ݂ܘ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܐܲܫܪܵܦ̇ ܘܗܵܢܘܿܢ ܕܥܲܡܹܗ ܘܲܦܓܲܥܼܘ ܒܢܘܼܪ ܐܲܠ̄ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">the armies of al-Ashraf and those who were with him mounted and encountered Nur al-Din,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܒܲܪ ܓܲܒܵܐ ܕܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܬܒ݂ܵܪܬ݂ܵܐ ܒܝܼܫܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and the party of Nur al-Din was broken with a terrible defeat.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܥ̣ܪܲܩ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܘܒܲܐܪܒܲܥ ܢܲܦ̮ܫ̈ܢ ܐܲܬ݂ܦܲܠܲܛ̣ ܠܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And Nur al-Din fled, and with four persons escaped to Mosul.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܥܲܠܼܘ ܕܒܹܝܬ݂ ܐܲܫܪܵܦ̇ ܠܐܲܬ݂ܪܵܐ ܕܡܵܘܨܸܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And the men of the house of al-Ashraf entered the territory of Mosul,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܫܒ݂ܵܘ ܘܐܵܘܼܩܸܕ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and took captives and burned;</ab>
+<ab xml:id="s26" xml:lang="syr">ܡܵܠܝܼܤܛܵܐ ܒܒ݂ܵܠܵܕ ܡܕܝܼܢ̄ܬܵܐ ܚܒ݂ܵܠܵܐ ܪܲܒܵܐ ܥ̣ܒܲܕ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">especially in the city of Balad they caused great destruction.</ab>
+<ab xml:id="s27" xml:lang="syr">ܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">It is told</ab>
+<ab xml:id="s28" xml:lang="syr">ܕܐܲܢ̄ܬ݁ܬ݂ܵܐ ܚܕܵܐ ܡܒܲܫܠܵܐ ܗ̄ܘ̣ܵܬ݂ ܒܘܼܫܵܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">that a woman was cooking a meal,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܟܲܕ݂ ܫܸܡ̣ܥܲܬ݀ ܠܫܸܒ݂ܝܵܐ ܐܲܦ݂ܩܲܬ݀ ܬܪܹܝܢ ܩܘ̈ܠܒܹܐ ܡ̣ܢ ܟܢܘܼܢܬܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and when she heard of the pillagers, she took two bracelets off her wrist,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܛܸܡ̣ܪܲܬ݀ ܒܢܘܼܪܵܐ ܘܥܸܪܩܲܬ݀.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and hid them in the fire, and fled.</ab>
+<ab xml:id="s31" xml:lang="syr">ܗܵܝܕܲܝܢ ܥܲܠ̣ ܚܲܕ݂ ܡ̣ܢ ܦܲܪܵܫܹܐ ܒܹܗ ܒܒܲܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Then one of the horsemen entered into that same house,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒ݂ܵܥܹܐ ܗ̄ܘ̣ܵܐ ܡܸܕܲܡ ܠܡܹܐܟܲܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">seeking something to eat.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܠܵܐ ܐܸܫܟܲܚ̣ ܒܹܗ ܒܒܲܝܬܵܐ ܐܸܠܵܐ ܒܝܼܥܬܵܐ ܚܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And he found nothing in that house except a single egg;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܢܲܤܼܒܵܗ̇ ܘܐܸܬ݂ܵܐ ܠܘܵܬ݂ ܢܘܼܪܵܐ ܠܲܡܛܵܘܵܝܘܼܬ݂ܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and he took it and came to the fire to roast it.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܟܲܕ݂ ܒܵܚܹ̇ܫ ܠܢܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And as he was raking the fire,</ab>
+<ab xml:id="s36" xml:lang="syr">ܐܸܫܟܲܚ̣ ܒܵܗ̇ ܠܩܘܼ̈ܠܒܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">he found the bracelets in it.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܗܵܢܵܐ ܟܘܼܝܵܢܵܐ ܗܼ̄ܘ ܬܡܝܼܗܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And this was a wondrous chance.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܦܵܫܼܘ ܝܵܘ̈ܡܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܹܐ ܟܲܕ݂ ܡܲܚܪܒܹܝܼܢ ܠܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And they remained for many days devastating the country,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܝ̈ܙܓܲܕܹܐ ܕܐܵܙ̇ܠܝܼܢ ܘܐܵܬܹܝܢ ܒܲܡܨ̇ܥܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">with envoys going and coming between them.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܗܦܸܟ݂ ܢܘܼܪ ܐܲܠܕܝܼܢ ܬܸܠܥܦܲܪ ܠܒܲܪ ܕܵܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And Nur al-Din restored Tell Afar to his cousin,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and peace was made;</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒ݂ܵܬܲܪܟܸܢ ܐܸܬ݂ܦܲܠ݂ܗܲܕ݂ܘ ܚܲܝ̈ܠܵܘܵܬ݂ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and afterward the armies dispersed.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܟܲܕ݂ ܢܲܤ̣ܒ݁ܘܼܗ̇ ܦܪ̈ܲܢܓܵܝܹܐ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And in that same year, when the Franks had taken Constantinople,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܸܬ݂ܚܲܝܲܠܼܘ ܤܲܓ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">they grew very bold,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܠܐܲܬ݂ܪܵܐ ܕܦܹܘܢܝܼܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and went out to the land of Phoenicia,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܘ ܥܕܲܡܵܐ ܠܝܘܿܪܕܲܢܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and took captives as far as the Jordan,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܩܸܛܠܵܐ ܪܲܒܵܐ ܥ̣ܒܲܕ݂ܘ ܒܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and wrought a great slaughter among the Arabs.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܥܲܠ ܚܡܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And they came against Hama,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܲܢܦܲܩ̣ ܦܓܲܥ̣ ܒܗܘܿܢ ܡܵܪܵܗ̇ ܢܵܐܨܹܪ ܐܲܠ̄ܕܝܼܢ ܒܲܪ ܬܵܩܝܼ ܐܲܠܕܝܼܢ ܒܲܪ ܫܵܐܗܹܢܫܵܐܗ ܒܲܪ ܐܲܝܘܼܒ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and its lord, Nasir al-Din son of Taqi al-Din son of Shahanshah son of Ayyub, went out and met them,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܒܲܪ ܒܝܼܫܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and he was badly defeated,</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܲܥ̣ܪܲܩ ܥܲܠ̣ ܠܲܚܡܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">and he fled and entered Hama.</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܛܲܝܵܝܹ̈ܐ ܒܢܲܝ̈ ܡܕܝܼܢ̄ܬܵܐ ܕܢܲܩ̣ܪܒ݂ܘܼܢ ܥܲܡ ܦܪ̈ܲܢܓܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">And the Arab citizens of the town went out to fight with the Franks,</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܐܸܬ݂ܩܲܛܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">and they were all killed.</ab>
+<ab xml:id="s54" xml:lang="syr">ܗܵܝܕܹܝܢ ܫܲܕܲܪ ܡܵܠܹܟ̇ ܥܵܐܕܹܠ ܠܘܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">Then al-Malik al-Adil sent to them,</ab>
+<ab xml:id="s55" xml:lang="syr">ܘܝܲܗ̄ܒ݂ ܠܗܘܿܢ ܢܵܨܪܲܬ݂ ܘܟ݂ܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܥܲܠ ܦܸܠܓ݂ܵܐ ܡܸܬ݂ܦܲܠܓ݂ܲܢ̈ ܗܘܲܝ̈ ܥܲܠ̈ܠܵܬ݂ܗܘܿܢ ܒܹܝܬ݂ ܦܪ̈ܲܢܓ̰ܵܝܹܐ ܠܛܲܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">and gave them Nazareth and all the districts whose revenues used to be divided by half between the Franks and the Arabs;</ab>
+<ab xml:id="s56" xml:lang="syr">ܘܲܗܘ݀ܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">and there was</ab>
+</div>
+</body></text>
+</TEI>

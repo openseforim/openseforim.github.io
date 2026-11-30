@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ben Bati&#x27;aḥ</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380494.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380494.html"><head>Ben Bati&#x27;aḥ</head>
+<ab xml:id="s1" xml:lang="he">הוא היה בר אחתיה דרבן יוחנן בן זכאי והיה הריש בריונא דירושלים כגיטין נו., אך שם נקרא בשם אבא סיקרא (וזה בל&quot;ס יען שהיה ריש הסקריקין), אבל באיכ&quot;ר פ&quot;א-לא נקרא בשם בן בטיח, ואמרו שם שהיה ממונה בשעת החורבן על האוצרות, והוא שרף אותם. והיה איש גדל הקומה, וזה שנזכר במשנה כלים פ&quot;יז מ&quot;ב מלא אגרוף גדול והוא אגרופו של בן בטיח, ובברכות לז: בן אבטיח ופי&#x27; ר&quot;ג שהוא בן אחותו דרי&quot;בז שהיה איש גדול ביותר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the son of Rabban Yoḥanan ben Zakkai&#x27;s sister, and he was the head of the zealots [biryonei] of Jerusalem, as in Gittin 56a, though there he is called by the name Abba Sikra (and this is without doubt because he was the head of the Sicarii). However, in Eichah Rabbah 1:31 he is called by the name Ben Bati&#x27;aḥ, and they said there that at the time of the Destruction he was appointed over the storehouses, and he burned them. And he was a man of large stature, and this is what is mentioned in the Mishnah, Kelim 17:12, &quot;the size of a large fist, which is the fist of Ben Bati&#x27;aḥ,&quot; and in Berakhot 37b, &quot;Ben Avati&#x27;aḥ,&quot; and Rabbenu Gershom explained that he was the son of Rabban Yoḥanan ben Zakkai&#x27;s sister, who was an exceedingly large man.</ab>
+</div>
+</body></text>
+</TEI>

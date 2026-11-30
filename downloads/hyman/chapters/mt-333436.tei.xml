@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Avya Sava of Pumbedita</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333436.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333436.html"><head>Rav Avya Sava of Pumbedita</head>
+<ab xml:id="s1" xml:lang="he">גדול הדור בזמן רב הונא כביצה כא. שבעי מרב הונא וא&quot;ל ר&quot;ה עורבא פרח (השיאו לדבר אחר, רש&quot;י) כי נפיק א&quot;ל רבה בריה לאי היינו רב אויא סבא דמשתכח ליה מר בנויה דגברא רבה הוא? א&quot;ל ומאי אעביד אני היום סמכיני באשישות - ובעא מינאי מלתא דבעיא טעמא, ובחולין קכד: מובא שבעי מרבה בר ר&quot;ה ורבא בריה שאלו לאו היינו רב אויא סבא מפומבדיתא, וזה כוונת היוחסין בערך רב אויא וז&quot;ל רב אויא סבא דגברא רבה הוא, וכן רבה בר רב הונא לרבא בריה, וכונתו לב&#x27; הגמרות לביצה כא. שכן אמר עליו רבה לר&quot;ה אביו, ולחולין קכד: ושם רבה בר&quot;ה ורבא בריה. ומה שמביא ביוחסין בערך רבא, רבא בריה דרב אויא סבא לרב אשי כמנחות, בל&quot;ס היה לו כן הגרסא ולא זהו בנו של רב אויא סבא שהיה בזמן ר&quot;ה וכאשר בארתי בערכו ובחנם תפשו בסה&quot;ד בערך רבא בריה דר&quot;א סבא ופלפל הרבה עלי חנם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great sage of the generation in the time of Rav Huna, as in Beitzah 21a, where he inquired of Rav Huna, and Rav Huna said to him, &quot;A raven flies!&quot; (he diverted him to another matter, Rashi). When he went out, Rabbah his son said to him, &quot;Is this not Rav Avya Sava, whom the master praises, that he is a great man?&quot; He said to him, &quot;And what could I do? Today I am &#x27;sustain me with raisin cakes&#x27; — and he asked me a matter that requires reasoning.&quot; And in Ḥullin 124b it is brought that he inquired of Rabbah bar Rav Huna, and Rava his son asked him, &quot;Is this not Rav Avya Sava of Pumbedita?&quot; And this is the intention of the Yuḥasin in the entry Rav Avya, and these are his words: &quot;Rav Avya Sava, that he is a great man, and similarly Rabbah bar Rav Huna to Rava his son.&quot; And his intention is to the two Gemaras: to Beitzah 21a, for so Rabbah said about him to Rav Huna his father, and to Ḥullin 124b, and there it is Rabbah bar Rav Huna and Rava his son. And as for what he brings in the Yuḥasin in the entry Rava: &quot;Rava the son of Rav Avya Sava to Rav Ashi, as in Menaḥot,&quot; without doubt he had such a reading, and this is not the son of the Rav Avya Sava who was in the time of Rav Huna, as I explained in his entry; and in vain did the Seder HaDorot seize upon him in the entry Rava the son of Rav Avya Sava and engage in much casuistry over it for nothing.</ab>
+<ab xml:id="s2" xml:lang="he">אבל האמת ששני טעותים נפלו בגמרות</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">However, the truth is that two errors fell into the Gemaras:</ab>
+<ab xml:id="s3" xml:lang="he">• שבחולין צ&quot;ל כמו בביצה שם שבא לפני ר&quot;ה ולא לפני רבה בר&quot;ה וכמו שמובא הגרסא בדק&quot;ס חולין קכד:, וכן מצינו אותו עם רבה בר&quot;ה כפסחים נא. כי אתא רבב&quot;ח עול לגביה רב אויא סבא (כן הוא גרסת הרי&quot;ף ובגמרא שלנו עוירא סבא) ורבה בר&quot;ה - אתו וא&quot;ל לאבוה (הוא ר&quot;ה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">• That in Ḥullin one must read as in Beitzah there, that he came before Rav Huna and not before Rabbah bar Rav Huna, and as the reading is brought in Dikdukei Soferim, Ḥullin 124b. And similarly we find him with Rabbah bar Rav Huna, as in Pesaḥim 51a: &quot;When Rabbah bar Bar Ḥanah came, Rav Avya Sava (so is the reading of the Rif, and in our Gemara: Avira Sava) and Rabbah bar Rav Huna went in to visit him — they came and told his father&quot; (who is Rav Huna).</ab>
+<ab xml:id="s4" xml:lang="he">• שבשני המקומות צ&quot;ל רב ייבא סבא ולא רב אויא סבא כי רב ייבא סבא היה באמת מתלמידיו דרב, והגרסא הזאת מובא בדק&quot;ס שם, אבל רב אויא סבא היה מאוחר הרבה ששקיל וטרי עם רב פפא כמו&quot;ק כד: אדבריה רב פפא לרב אויא סבא ודדרש ובסנהדרין נז: הקשה לר&quot;פ, וזה ברור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">• That in both places one must read Rav Yeiva Sava and not Rav Avya Sava, for Rav Yeiva Sava was in truth among the disciples of Rav, and this reading is brought in Dikdukei Soferim there; whereas Rav Avya Sava was much later, for he engaged in give-and-take with Rav Papa, as in Moed Katan 24b: &quot;Rav Papa appointed Rav Avya Sava as spokesperson and he expounded,&quot; and in Sanhedrin 57b he raised a difficulty to Rav Papa, and this is clear.</ab>
+</div>
+</body></text>
+</TEI>

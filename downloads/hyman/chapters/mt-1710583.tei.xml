@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zevid I)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710583.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710583.html"><head>Rav Zevid I)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב נחמן כב&quot;מ יז. שחולק עם רב יוסף בר מניומי איך אמר רב נחמן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav Naḥman, as in Bava Metzia 17a, where he disagrees with Rav Yosef bar Minyomi over how Rav Naḥman stated [a ruling].</ab>
+<ab xml:id="s2" xml:lang="he">וב&quot;ב כג. הקשה אביי לרב יוסף ולאו איתמר עלה רב מרי אמר בקוטרא ורב זביד אמר בבה&quot;כ, וע&quot;ז יד. א&quot;ר יונה א&quot;ר זירא אמר רב זביד, ונזכר בירושלמי שבת פ&quot;א ה&quot;ג ר&#x27; יוסי בר&#x27; בון בשם רב זביד אחת לשבע שנים הקב&quot;ה מחליף את עולמו, וקרוב מאוד לומר שעלה לא&quot;י ושם נקרא ר&#x27; זבידא עיין ערכו ודלא כמבוא הירושלמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bava Batra 23a, Abaye raised a difficulty to Rav Yosef: &quot;And was it not stated regarding it: Rav Mari said: Concerning smoke, and Rav Zevid said: Concerning a privy?&quot; And in Avodah Zarah 14a: &quot;R&#x27; Yonah said in the name of R&#x27; Zeira who said in the name of Rav Zevid.&quot; And he is mentioned in Yerushalmi Shabbat 1:3: &quot;R&#x27; Yose bar R&#x27; Bun in the name of Rav Zevid: Once every seven years the Holy One, blessed be He, changes His world.&quot; And it is very plausible to say that he went up to Eretz Yisrael and there was called R&#x27; Zevida, see his entry, and not like the Mevo HaYerushalmi.</ab>
+</div>
+</body></text>
+</TEI>

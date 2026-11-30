@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya Arikha (of Difta)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716874.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716874.html"><head>R&#x27; Ḥiyya Arikha (of Difta)</head>
+<ab xml:id="s1" xml:lang="he">בכתובות קד: יסופר שחמותו היתה אשת אחיו ומת אחיו בלא בנים ותבעתיה לדינא קמיה דרבה בר שילא – כתב לה אדרכתא אנכסיה, אתא לקמיה דרבא א&quot;ל ר&quot;ח אריכא חזי מר היכי דנן, א&quot;ל שפיר דנך, וגרסת הרי&quot;ף והרא&quot;ש ר&quot;ח אריכא מדיפתא, ובנדרים ח: א&quot;ר שמעון בר זביד א&quot;ר יצחק בר טבלא א&quot;ר חייא אריכא, והיטב תמה בסה&quot;ד שר&quot;י בר טבלא היה קודם הרבה והאמת כן כי גם ר&#x27; שמעון בר זביד היה בימי ר&quot;ז, אך בל&quot;ס שם נשתבשו השמות, וקרוב לומר שהכונה על ר&#x27; חייא שהיה ארוך בדורו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Ketubot 104b it is related that his mother-in-law was his brother&#x27;s wife, and his brother died without children, and &quot;she summoned him to judgment before Rabbah bar Sheila — he wrote a warrant of seizure for her upon his property. He came before Rava. R&#x27; Ḥiyya Arikha said to him: &#x27;Does the Master see how he judged me?&#x27; He said to him: &#x27;He judged you well.&#x27;&quot; And the version of the Rif and the Rosh is &quot;R&#x27; Ḥiyya Arikha of Difta.&quot; And in Nedarim 8b: &quot;R&#x27; Shimon bar Zevid said in the name of R&#x27; Yitzḥak bar Tavla in the name of R&#x27; Ḥiyya Arikha.&quot; And the author of *Seder HaDorot* rightly wondered at this, since R&#x27; Yitzḥak bar Tavla lived much earlier; and the truth is so, for R&#x27; Shimon bar Zevid was also in the days of R&#x27; Zeira. However, without doubt the names there were corrupted, and it is likely to say that the intention is to R&#x27; Ḥiyya, who was the tallest in his generation.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zakkai of Alexandria</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710645.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710645.html"><head>R&#x27; Zakkai of Alexandria</head>
+<ab xml:id="s1" xml:lang="he">נזכר בירושלמי ע&quot;ז פ&quot;ב ה&quot;ח שהיה יודע איך למתק את הים הגדול ור&#x27; יוסי בר&#x27; בון אמר אילו בעית ילפתה מיניה, וביבמות פ&quot;ז ה&quot;ה ר&#x27; זכאי ר&#x27; אלכסנדריאה (צ&quot;ל דאלכסנדריאה ומן הד&#x27; נעשה ר&#x27; ואח&quot;כ נתפרד) משלח שאל (ונראה שצ&quot;ל מישאל שאל והוא כמו בעי בבבלי) בת גר עמוני – ר&#x27; יוסה (בר&#x27; בון) לא שמיע לההוא דאמר ר&#x27; ירמיה בשם רבנן ור&#x27; בא, ובכתובות פ&quot;ד ה&quot;ו ר&quot;ז דאלכסנדריאה מישאל שאל מציאה וכו&#x27;, ומזה אנו רואין שהיה בדור החמישי דאמוראי א&quot;י בזמן ר&quot;י בר&#x27; בון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Avodah Zarah 2:8 as knowing how to sweeten the Great Sea, and R&#x27; Yosi bar R&#x27; Bun said, &quot;Had I wanted, I could have learned it from him.&quot; And in [Yerushalmi] Yevamot 7:5: &quot;R&#x27; Zakkai, R&#x27; Alexandria&quot; (one must read &quot;of Alexandria,&quot; and from the [letter] dalet a resh was made and afterward separated) &quot;sent and asked&quot; (and it appears that one must read &quot;asked a question&quot; [mish&#x27;al sha&#x27;al], which is like ba&#x27;i in the Bavli): &quot;The daughter of an Ammonite convert – R&#x27; Yosah&quot; (bar R&#x27; Bun) &quot;had not heard that which R&#x27; Yirmeyah said in the name of the Rabbis and R&#x27; Ba.&quot; And in [Yerushalmi] Ketubot 4:6: &quot;R&#x27; Zakkai of Alexandria asked a question: A found object, etc.&quot; And from this we see that he was in the fifth generation of the Amoraim of Eretz Yisrael, in the time of R&#x27; Yosi bar R&#x27; Bun.</ab>
+</div>
+</body></text>
+</TEI>

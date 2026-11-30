@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Rabbis of Caesarea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709915.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709915.html"><head>The Rabbis of Caesarea</head>
+<ab xml:id="s1" xml:lang="he">נזכרו הרבה פעמים בירושלמי וגם בבבלי, ונראה שאף שהיה בקיסרין קיבוץ חכמים גם קודם ר&#x27; אבהו וכדמצינו גם שר&#x27; אליעזר שבת בסוכתו של ר&#x27; יוחנן בר&#x27; אלעי בקסרי ואמרי לה בקסרין כסוכה כז:, ור&quot;ע נהרג שם כשמחות פ&quot;י, ור&#x27; יוסי בן קיסמא היה שם כסנהדרין צח., ור&#x27; הושעיא רבה ישב שם כחלה פ&quot;א ה&quot;ד, ר&#x27; שמלאי דקסרין כויק&quot;ר פ&quot;לא, אבל מזמן ר&#x27; אבהו שהיה מקורב למלכות ומקומו הקבוע היה בקיסרין כר&quot;ה לד. התקבצו אליו כל חכמי הדור וכולן היו חוסין בצלו וגם ר&#x27; אמי וישיבתו הלכו מטבריא לקיסרין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">They are mentioned many times in the Yerushalmi and also in the Bavli. It appears that although there was a gathering of sages in Caesarea even prior to R&#x27; Abbahu—as we also find that R&#x27; Eliezer spent Shabbat in the sukkah of R&#x27; Yoḥanan son of R&#x27; Ilai in Caesarea, and some say in Kaisarin, in Sukkah 27b; and R&#x27; Akiva was killed there, in Semakhot chapter 10; and R&#x27; Yosi ben Kisma was there, in Sanhedrin 98a; and R&#x27; Hoshaya Rabbah sat there, in Yerushalmi Ḥallah 1:4; [and] R&#x27; Simlai of Caesarea, in Vayikra Rabbah chapter 31—nevertheless, from the time of R&#x27; Abbahu, who was close to the government and whose permanent place was in Caesarea, in Rosh Hashanah 34a, all the sages of the generation gathered to him, and they all took shelter in his shadow, and R&#x27; Ammi and his academy also went from Tiberias to Caesarea.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו כמה חכמים שם כמו ר&#x27; אבא דמן קסרי תענית טו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find several sages there, such as R&#x27; Abba from Caesarea, Taanit 15b.</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; אדא דמן קסרי כמו&quot;ק כ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">R&#x27; Adda from Caesarea, in Moed Katan 20b.</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; אסי דקיסרין כאיכ&quot;ר פ&quot;ד־יח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Assi of Caesarea, in Eikhah Rabbah 4:18.</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; חלפתא קיסריאה כאס&quot;ר ר&quot;פד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Ḥalafta of Caesarea, in Esther Rabbah, start of chapter 4.</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; חזקיה היה שם כפסחים פ&quot;ב ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Ḥizkiyah was there, in Yerushalmi Pesaḥim 2:4.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; יוסי דן מקסרי סנהדרין קח..</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Yosi of Caesarea expounded, Sanhedrin 108a.</ab>
+<ab xml:id="s8" xml:lang="he">ר&#x27; יעקב דקסרין ב&quot;ר פ&quot;נג־יד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">R&#x27; Yaakov of Caesarea, Bereishit Rabbah 53:14.</ab>
+<ab xml:id="s9" xml:lang="he">ר&#x27; ניסא דקסרי אס&quot;ר פ&quot;ב פסוק חור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">R&#x27; Nissa of Caesarea, Esther Rabbah chapter 2, on the verse &quot;Ḥur&quot; [Esther 1:6].</ab>
+<ab xml:id="s10" xml:lang="he">ר&#x27; עולא דקסרין פסחים פ&quot;ג ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">R&#x27; Ulla of Caesarea, Yerushalmi Pesaḥim 3:2.</ab>
+<ab xml:id="s11" xml:lang="he">ר&#x27; תחליפא דקסרין תענית פ&quot;ב ה&quot;א ועוד כמה וכמה חכמים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">R&#x27; Taḥlifa of Caesarea, Yerushalmi Taanit 2:1, and many other sages.</ab>
+<ab xml:id="s12" xml:lang="he">וע&quot;פ רוב נזכרו בשם רבנן דקסרין כמע&quot;ש פ&quot;ד ה&quot;ג, כלאים פ&quot;ט ה&quot;ב, שבת פ&quot;ז ה&quot;ב־כח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">For the most part, they are mentioned by the name &quot;the Rabbis of Caesarea,&quot; as in Yerushalmi Maaser Sheni 4:3, Yerushalmi Kilayim 9:2, Yerushalmi Shabbat 7:2 [and] Shabbat 28a.</ab>
+<ab xml:id="s13" xml:lang="he">רבנן דקסרין אמרין כפסחים פ&quot;ג ה&quot;ז, רפ&quot;ו, פ&quot;ח ה&quot;ח, יומא ספ&quot;ב פ&quot;ה ה&quot;ב, פ&quot;ח ה&quot;ג, סוכה פ&quot;ג סה&quot;יא, פ&quot;ד סה&quot;א, חגיגה פ&quot;א ה&quot;ח, מו&quot;ק רפ&quot;ב, שם ה&quot;ב, פ&quot;ג ה&quot;ב, יבמות פ&quot;י ה&quot;ז ספ&quot;יא, סוטה פ&quot;ה ה&quot;ב פ&quot;ח ה&quot;ה, כתובות פ&quot;ג ה&quot;א, נדרים רפ&quot;ו, גיטין רפ&quot;ז, נזיר פ&quot;ג ה&quot;ג, קידושין פ&quot;א ה&quot;ב, הוריות פ&quot;ג ה&quot;ב, שבועות פ&quot;ג ה&quot;ב, סנהדרין פ&quot;ב ה&quot;ג, פ&quot;ג ה&quot;ה, פ&quot;ז ה&quot;ב, ע&quot;ז פ&quot;ח ה&quot;ב, ב&quot;ר פ&quot;כ־ײ, פ&quot;לו־ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&quot;The Rabbis of Caesarea say&quot;: in Yerushalmi Pesaḥim 3:7, start of chapter 6, 8:8; Yerushalmi Yoma, end of chapter 2, 5:2, 8:3; Yerushalmi Sukkah 3:11 (end), 4:1 (end); Yerushalmi Ḥagigah 1:8; Yerushalmi Moed Katan, start of chapter 2, ibid. halakhah 2, 3:2; Yerushalmi Yevamot 10:7, end of chapter 11; Yerushalmi Sotah 5:2, 8:5; Yerushalmi Ketubot 3:1; Yerushalmi Nedarim, start of chapter 6; Yerushalmi Gittin, start of chapter 7; Yerushalmi Nazir 3:3; Yerushalmi Kiddushin 1:2; Yerushalmi Horayot 3:2; Yerushalmi Shevuot 3:2; Yerushalmi Sanhedrin 2:3, 3:5, 7:2; Yerushalmi Avodah Zarah 8:2 [?]; Bereishit Rabbah 20:10, 36:8.</ab>
+<ab xml:id="s14" xml:lang="he">רבנן דקסרין בעין מע&quot;ש פ&quot;ב סה&quot;א, פסחים פ&quot;ג ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">&quot;The Rabbis of Caesarea inquired&quot;: Yerushalmi Maaser Sheni 2:1 (end), Yerushalmi Pesaḥim 3:3.</ab>
+<ab xml:id="s15" xml:lang="he">רבנן דקסרין פשטין ברכות פ&quot;ו סה&quot;ה, פתרין פסחים פ&quot;ז ה&quot;ז, שמעון טעמא סוכה רפ&quot;א־ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">&quot;The Rabbis of Caesarea resolved&quot;: Yerushalmi Berakhot 6:5 (end); &quot;explained&quot;: Yerushalmi Pesaḥim 7:7; &quot;heard the reason&quot;: Yerushalmi Sukkah, start of chapter 1 [and] 3a.</ab>
+<ab xml:id="s16" xml:lang="he">רבנן דקסרין אמרין איתפלגין רב ור&#x27; יוחנן ברכות פ&quot;ד ה&quot;א־כז:, תענית פ&quot;ד ה&quot;א־טז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">&quot;The Rabbis of Caesarea say: Rav and R&#x27; Yoḥanan disagreed&quot;: Yerushalmi Berakhot 4:1 [and] 27b; Yerushalmi Taanit 4:1 [and] 16b.</ab>
+<ab xml:id="s17" xml:lang="he">אמרין איתפלגין ר&#x27; יוחנן ור&#x27; יוסי בר&#x27; חנינא שבת פ&quot;א ה&quot;ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">&quot;They say: R&#x27; Yoḥanan and R&#x27; Yosi bar Ḥanina disagreed&quot;: Yerushalmi Shabbat 1:9.</ab>
+<ab xml:id="s18" xml:lang="he">האומרים בשמם מצינו ר&#x27; חזקיה ע&quot;ז פ&quot;ב ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Of those who speak in their name, we find R&#x27; Ḥizkiyah, Yerushalmi Avodah Zarah 2:2.</ab>
+<ab xml:id="s19" xml:lang="he">ר&#x27; כהן כתובות פ&quot;ז ה&quot;ז, קידושין פ&quot;ב סה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">R&#x27; Kohen, Yerushalmi Ketubot 7:7, Yerushalmi Kiddushin 2:4 (end).</ab>
+<ab xml:id="s20" xml:lang="he">ר&#x27; מישא ירושלמי סוף דמאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">R&#x27; Misha, Yerushalmi, end of Demai.</ab>
+<ab xml:id="s21" xml:lang="he">ר&#x27; יצחק ב&quot;א בשם זוגא דקיסרין דמאי פ&quot;ב ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">R&#x27; Yitzḥak bar Elazar in the name of the pair of Caesarea, Yerushalmi Demai 2:1.</ab>
+<ab xml:id="s22" xml:lang="he">והם אמרו בשם ר&#x27; אבהו פסחים פ&quot;א ה&quot;ג, פ&quot;ב ה&quot;ד־יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And they said in the name of R&#x27; Abbahu: Yerushalmi Pesaḥim 1:3, 2:4 [and] 11a.</ab>
+<ab xml:id="s23" xml:lang="he">בשם ר&#x27; אבינא ר&quot;ה פ&quot;א ה&quot;א‏־ד:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">In the name of R&#x27; Avina: Yerushalmi Rosh Hashanah 1:1 [and] 4b.</ab>
+<ab xml:id="s24" xml:lang="he">בשם ר&#x27; אחא כתובות פ&quot;ה ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">In the name of R&#x27; Aḥa: Yerushalmi Ketubot 5:4.</ab>
+<ab xml:id="s25" xml:lang="he">בשם ר&#x27; אלעזר בשם ר&#x27; חנינא שבת פ&quot;ב ה&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">In the name of R&#x27; Elazar in the name of R&#x27; Ḥanina: Yerushalmi Shabbat 2:5.</ab>
+<ab xml:id="s26" xml:lang="he">בשם ר&quot;ה בשם רב שבת פ&quot;ג סה&quot;ג. בשם ר&#x27; הילא יבמות רפ&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">In the name of Rav Huna in the name of Rav: Yerushalmi Shabbat 3:3 (end). In the name of R&#x27; Hila: Yerushalmi Yevamot, start of chapter 10.</ab>
+<ab xml:id="s27" xml:lang="he">בשם ר&#x27; הושעיא עם ר&#x27; יצחק ב&quot;נ סוכה פ&quot;א סה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">In the name of R&#x27; Hoshaya, together with R&#x27; Yitzḥak bar Naḥman: Yerushalmi Sukkah 1:1 (end).</ab>
+<ab xml:id="s28" xml:lang="he">בשם ר&#x27; חייא פסחים פ&quot;ז ה&quot;יא, עירובין פ&quot;א ה&quot;א־ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">In the name of R&#x27; Ḥiyya: Yerushalmi Pesaḥim 7:11, Yerushalmi Eruvin 1:1 [and] 4a.</ab>
+<ab xml:id="s29" xml:lang="he">בשם ר&#x27; חייא בר ווא יבמות פ&quot;ד סה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">In the name of R&#x27; Ḥiyya bar Va: Yerushalmi Yevamot 4:1 (end).</ab>
+<ab xml:id="s30" xml:lang="he">בשם ר&#x27; חייא בר טיטוס תרומות פ&quot;ח ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">In the name of R&#x27; Ḥiyya bar Titos: Yerushalmi Terumot 8:3.</ab>
+<ab xml:id="s31" xml:lang="he">בשם ר&#x27; חייא בר יוסף יומא פ&quot;א סה&quot;א, הוריות פ&quot;ג סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">In the name of R&#x27; Ḥiyya bar Yosef: Yerushalmi Yoma 1:1 (end), Yerushalmi Horayot 3:2 (end).</ab>
+<ab xml:id="s32" xml:lang="he">בשם ר&#x27; חנינא חלה רפ&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">In the name of R&#x27; Ḥanina: Yerushalmi Ḥallah, start of chapter 2.</ab>
+<ab xml:id="s33" xml:lang="he">בשם ר&#x27; חסדא קידושין פ&quot;ד ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">In the name of Rav Ḥisda: Yerushalmi Kiddushin 4:2.</ab>
+<ab xml:id="s34" xml:lang="he">בשם ר&#x27; יהודה בר טיטוס ע&quot;ז פ&quot;ב ה&quot;ג, גיטין פ&quot;ה ה&quot;י, שביעית ספ&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">In the name of R&#x27; Yehudah bar Titos: Yerushalmi Avodah Zarah 2:3, Yerushalmi Gittin 5:10, Yerushalmi Sheviit, end of chapter 5.</ab>
+<ab xml:id="s35" xml:lang="he">בשם ר&#x27; יוחנן סוכה רפ&quot;ג, חגיגה רפ&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">In the name of R&#x27; Yoḥanan: Yerushalmi Sukkah, start of chapter 3, Yerushalmi Ḥagigah, start of chapter 3.</ab>
+<ab xml:id="s36" xml:lang="he">בשם ר&#x27; יוסי בר&#x27; בון עירובין פ&quot;ט סה&quot;א, פסחים פ&quot;י סה&quot;א, שבת פ&quot;ח ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">In the name of R&#x27; Yosi bar Bun: Yerushalmi Eruvin 9:1 (end), Yerushalmi Pesaḥim 10:1 (end), Yerushalmi Shabbat 8:1.</ab>
+<ab xml:id="s37" xml:lang="he">בשם ר&#x27; יוסי ב&quot;ר חנינא שבת פ&quot;ב ה&quot;ה, פ&quot;ו ה&quot;ב, נזיר ספ&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">In the name of R&#x27; Yosi bar Ḥanina: Yerushalmi Shabbat 2:5, 6:2, Yerushalmi Nazir, end of chapter 4.</ab>
+<ab xml:id="s38" xml:lang="he">בשם ר&#x27; יעקב בר אחא שבת פ&quot;א ה&quot;ה־ו, סוכה פ&quot;ה ה&quot;ו, ע&quot;ז פ&quot;ב ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">In the name of R&#x27; Yaakov bar Aḥa: Yerushalmi Shabbat 1:5–6, Yerushalmi Sukkah 5:6, Yerushalmi Avodah Zarah 2:8.</ab>
+<ab xml:id="s39" xml:lang="he">בשם ר&#x27; ירמיה כלאים פ&quot;ד ה&quot;ב, קידושין פ&quot;ב ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">In the name of R&#x27; Yirmeyah: Yerushalmi Kilayim 4:2, Yerushalmi Kiddushin 2:8.</ab>
+<ab xml:id="s40" xml:lang="he">בשם ר&#x27; לא מו&quot;ק פ&quot;ב ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">In the name of R&#x27; La: Yerushalmi Moed Katan 2:3.</ab>
+<ab xml:id="s41" xml:lang="he">בשם ר&#x27; גיסא או גסא פסחים פ&quot;ב סה&quot;ב, נזיר פ&quot;ו ה&quot;א־כה:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">In the name of R&#x27; Gisa or Gasa [Nissa]: Yerushalmi Pesaḥim 2:2 (end), Yerushalmi Nazir 6:1 [and] 25b.</ab>
+<ab xml:id="s42" xml:lang="he">בשם ר&#x27; שילה שבת פ&quot;כ ה&quot;ה, מכות פ&quot;ב ה&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">In the name of R&#x27; Shilah: Yerushalmi Shabbat 20:5, Yerushalmi Makkot 2:6.</ab>
+<ab xml:id="s43" xml:lang="he">בשם שמואל עם ר&#x27; אסי בר ביבי שקלים פ&quot;ג ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">In the name of Shmuel, together with R&#x27; Assi bar Bibi: Yerushalmi Shekalim 3:2.</ab>
+<ab xml:id="s44" xml:lang="he">בשם ר&#x27; שמי בשם ר&#x27; אחא שבת רפ&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">In the name of R&#x27; Shammi in the name of R&#x27; Aḥa: Yerushalmi Shabbat, start of chapter 1.</ab>
+<ab xml:id="s45" xml:lang="he">בשם רש&quot;בל שבת פ&quot;ז סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">In the name of Resh Lakish: Yerushalmi Shabbat 7:2 (end).</ab>
+<ab xml:id="s46" xml:lang="he">וכן נזכרו רבנן דקסרין בעירובין עו:, סוכה ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And likewise the Rabbis of Caesarea are mentioned in Eruvin 76b, Sukkah 8a.</ab>
+<ab xml:id="s47" xml:lang="he">משמיה דר&#x27; אבא מגילה ד..</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">In the name of R&#x27; Abba: Megillah 4a.</ab>
+<ab xml:id="s48" xml:lang="he">משמיה דר&#x27; אחא סוכה נה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">In the name of R&#x27; Aḥa: Sukkah 55a.</ab>
+</div>
+</body></text>
+</TEI>

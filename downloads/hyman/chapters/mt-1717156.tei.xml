@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥama bar Gurya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717156.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717156.html"><head>Rav Ḥama bar Gurya</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו הגדול דרב כדמצינו תמיד רב חמא ב&quot;ג אמר רב כשבת ט. י: יא: לז. קלט:, עירובין ט. מו: מז. ס., מגילה יח: יט., תענית יב: כז., מו&quot;ק יב., יבמות מה:, גיטין פו:, קידושין עו:, ב&quot;ק קיג:, ע&quot;ז טז:, מנחות לב: עח., חולין מה., שבת פ&quot;ט הי&quot;א, וביבמות פ&quot;ד הט&quot;ו חד בר נש אתא לקמיה דרב וסיפא לו שהוא נולד מן עכ&quot;ום א&quot;ל כשר, א&quot;ל רב חמא בר גוריא הן דעיימך רגליך (לך מהר מכאן) עד דלא יבוא שמואל ויפסלינך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a great disciple of Rav, as we constantly find: &quot;Rav Ḥama bar Gurya said in the name of Rav,&quot; as in Shabbat 9a, 10b, 11b, 37a, 139b; Eruvin 9a, 46b, 47a, 60a; Megillah 18b, 19a; Ta&#x27;anit 12b, 27a; Moed Katan 12a; Yevamot 45b; Gittin 86b; Kiddushin 76b; Bava Kamma 113b; Avodah Zarah 16b; Menaḥot 32b, 78a; Ḥullin 45a; Yerushalmi Shabbat 9:11. And in Yerushalmi Yevamot 4:15: &quot;A certain man came before Rav&quot; and told him that he was born from a gentile, and he said to him: &quot;Fit [to enter the congregation].&quot; Rav Ḥama bar Gurya said to him: &quot;Carry your feet away [?]&quot; (go quickly from here) &quot;before Shmuel comes and disqualifies you.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ואח&quot;כ למד לפני שמואל כב&quot;ק צט: שאותיב לשמואל א&quot;ל שמואל לעכר מוחך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And afterward he studied before Shmuel, as in Bava Kamma 99b, where he raised an objection to Shmuel, and Shmuel said to him: &quot;Your brain is muddled.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכל גדולי הדור קבלו ממנו כדמצינו אבין בר הונא אר&quot;ח בר גוריא כשבת סו: (וגרסת אלפסי ר&quot;ה ארחב&quot;ג) וזבחים סב:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And all the great sages of the generation received [traditions] from him, as we find: Avin bar Huna said in the name of Rav Ḥama bar Gurya, as in Shabbat 66b (and the reading of the Alfasi is: Rav Huna said in the name of Rav Ḥama bar Gurya) and Zevaḥim 62b.</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; חלבו ארחב&quot;ג כשבת לז., מגילה יח:, חולין מה., ובירושלמי מגילה פ&quot;ב ה&quot;ד ר&#x27; חלבו רב חמא בר גוריא בשם רב חמא בר עוקבא בשם ר&#x27; יוסי בר&quot;ח, וצ&quot;ל ר&#x27; חלבו בשם רב חמא ב&quot;ג, רב חמא בר עוקבא בשם ריב&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Ḥelbo said in the name of Rav Ḥama bar Gurya, as in Shabbat 37a; Megillah 18b; Ḥullin 45a. And in Yerushalmi Megillah 2:4: &quot;R&#x27; Ḥelbo, Rav Ḥama bar Gurya in the name of Rav Ḥama bar Ukva in the name of R&#x27; Yose bar Ḥanina,&quot; and one must read: &quot;R&#x27; Ḥelbo in the name of Rav Ḥama bar Gurya, Rav Ḥama bar Ukva in the name of R&#x27; Yose bar Ḥanina.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">רב חסדא ארחב&quot;ג מנחות עח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Rav Ḥisda said in the name of Rav Ḥama bar Gurya: Menaḥot 78a.</ab>
+<ab xml:id="s6" xml:lang="he">רב מניומי בר חלקיה ארחב&quot;ג מנחות לב:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Minyomi bar Ḥilkiyah said in the name of Rav Ḥama bar Gurya: Menaḥot 32b.</ab>
+<ab xml:id="s7" xml:lang="he">רבה בר ר&quot;ה קראו רבותינו הבקיאין בדבר הלכה (לחד לישנא) כגיטין פו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Rabbah bar Rav Huna called him [and Rav Idi bar Avin]: &quot;Our masters who are experts in the matter of halakhah&quot; (according to one version), as in Gittin 86b.</ab>
+<ab xml:id="s8" xml:lang="he">רבה בר מחסיא ארחב&quot;ג תענית יב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rabbah bar Maḥseya said in the name of Rav Ḥama bar Gurya: Ta&#x27;anit 12a.</ab>
+<ab xml:id="s9" xml:lang="he">וכן נזכר שבת פב:, פסחים פו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And likewise he is mentioned in Shabbat 82b; Pesaḥim 86a.</ab>
+</div>
+</body></text>
+</TEI>

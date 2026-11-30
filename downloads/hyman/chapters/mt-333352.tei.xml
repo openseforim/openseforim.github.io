@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: King Agrippa I</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333352.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333352.html"><head>King Agrippa I</head>
+<ab xml:id="s1" xml:lang="he">הוא היה בן אריסטובלוס בן הורדוס אשר ילדה לו מרים נכדת הורכנוס בן ינאי המלך, כמבואר באריכות ביוסיפון במלחמת היהודים פ&quot;יז, והוא היה מלך כשר ומלך שש שנים ועשה טובות הרבה לישראל והוא התחיל לבנות חומה נשגבה סביב ירושלים, וזה אגריפוס נזכר פסחים קיז: שהיה רגיל לאכול בתשע שעות ופי&#x27; רש&quot;בם שהיה ממלכי חשמונאי ובתוס&#x27; שם ד&quot;ה אפילו, חולקין עליו כי בסוטה מא. במשנה אמרו כשהגיע למקרב אחיך תשים עליך מלך זלגו עיניו דמעות א&quot;ל אל תתירא אחינו אתא ופרש&quot;י מלך ישראל היה מזרעו של הורדוס, אבל הצדק עם הרש&quot;בם יען שמצד אמו היה מזרע החשמונאים, ומצד אביו מזרע הורדוס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the son of Aristobulus, son of Herod, whom Mariamne, granddaughter of Hyrcanus son of King Yannai, bore to him, as is explained at length in Yosippon, in the Wars of the Jews, chapter 17. And he was a worthy king, and reigned six years, and did many good things for Israel, and he began to build a lofty wall around Jerusalem. And this Agrippa is mentioned in Pesaḥim 117b [perhaps 107b], that he was accustomed to eat at the ninth hour; and Rashbam explained that he was of the Hasmonean kings. And in Tosafot there, s.v. &quot;afilu,&quot; they disagree with him, because in Sotah 41a in the Mishnah they said: &quot;When he reached &#x27;from among your brothers you shall set a king over you,&#x27; his eyes flowed with tears; they said to him, &#x27;Do not fear, you are our brother,&#x27;&quot; and Rashi explained that he was a king of Israel from the seed of Herod. However, Rashbam is right, because on his mother&#x27;s side he was from the seed of the Hasmoneans, and on his father&#x27;s side from the seed of Herod.</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר במשנה בכורים פ&quot;ג ה&quot;ד שאמרו אפילו אגריפוס המלך נוטל הסל על כתיפו, ופסחים סד: יסופר שפ&quot;א רצה לידע מנין ישראל וצוה לכה&quot;ג למנות הפסחים, ובכתובות יז. אמרו עליו שהיה עובר מלפני הכלה ושבחוהו חכמים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he is mentioned in the Mishnah, Bikkurim 3:4, where they said: &quot;Even King Agrippa takes the basket upon his shoulder.&quot; And in Pesaḥim 64b it is recounted that once he wanted to know the number of Israel and commanded the High Priest to count the Paschal offerings. And in Ketubot 17a they said about him that he used to give way before a bride, and the Sages praised him.</ab>
+<ab xml:id="s3" xml:lang="he">ובויק&quot;ר פ&quot;ג-ה יסופר שפ&quot;א רצה אגריפס להקריב אלף עולות וצוה לכה&quot;ג שלא יקריב לשום אדם היום זולתו, ובא עני אחד עם שני תורים והקריבן, והמלך א&quot;ל שיפה עשה, ובע&quot;ז נה. שאל אגריפס שר צבא [ובדק&quot;ס אגריפא שר צבא] של אגריפוס את רבן גמליאל [הזקן] ופר&quot;שי שהיה נכרי וממונה על החיילים בימי אגריפוס המלך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Vayikra Rabbah 3:5 it is recounted that once Agrippa wanted to offer a thousand burnt-offerings and commanded the High Priest not to offer for any person that day besides him, and a certain poor man came with two turtledoves and he offered them, and the king said to him that he had done well. And in Avodah Zarah 55a: &quot;Agrippas the commander of the army [and in Dikdukei Soferim: Agrippa the commander of the army] of Agrippa asked Rabban Gamliel&quot; [the Elder], and Rashi explained that he was a gentile and appointed over the soldiers in the days of King Agrippa.</ab>
+<ab xml:id="s4" xml:lang="he">ומפורש ביוסיפון שהניח אחריו ג&#x27; בנות ובן קטן אחד ג&quot;כ בשם אגריפוס ויען שהיה עוד צעיר לימים לכן לא מלך תחתיו ונספחה ארץ יהודה למדינת רומי תחת פחה והגמון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And it is explicitly stated in Yosippon that he left behind three daughters and one young son also named Agrippa, and because he was still young in years, therefore he did not reign in his stead, and the land of Judea was annexed to the province of Rome under a governor and a procurator.</ab>
+<ab xml:id="s5" xml:lang="he">ואח&quot;כ קודם החורבן מלך אגריפוס בנו אבל אך צל של מלך היה לו. ונראה שזה אגריפוס הוא הנזכר סוכה כז. שאל אפוטרופוס של אגריפוס המלך את ר&#x27; אליעזר, וידוע שר&quot;א היה קודם החורבן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And afterward, before the Destruction, his son Agrippa reigned, but he had only the shadow of a king. And it appears that this Agrippa is the one mentioned in Sukkah 27a: &quot;The steward of King Agrippa asked R&#x27; Eliezer,&quot; and it is known that R&#x27; Eliezer was before the Destruction.</ab>
+</div>
+</body></text>
+</TEI>

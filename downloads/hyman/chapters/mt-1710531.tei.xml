@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Manoaḥ</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710531.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710531.html"><head>Rav Huna bar Manoaḥ</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבא ואח&quot;כ בא לפני ר&quot;פ כתענית ט. ר&quot;ה בר מנוח ורב שמואל בר אידי ורב חייא מווסתניא הוו שכיחי קמיה דרבא כי נח נפשיה דרבא אתו לקמיה דר&quot;פ, כל אימת דהוה אמר להו שמעתא ולא הוה מסתברא להו הוו מרמזי אהדדי, חלש דעתיה, אקרויה בחלמיה ואכחיד את שלשת הרועים. למחר כי הוו מיפטרי מיניה אמר להו ליזלו רבנן לשלמא, (כן הוא בע&quot;י).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Rava, and afterward he came before Rav Papa, as in Ta&#x27;anit 9a: &quot;Rav Huna bar Manoaḥ, Rav Shmuel bar Idi, and Rav Ḥiyya of Vastanya used to frequent [the study hall] before Rava. When Rava passed away, they came before Rav Papa. Whenever he would say a legal teaching to them that did not seem reasonable to them, they would gesture to one another. His mind was distressed. In his dream, he was made to recite, &#x27;And I cut off the three shepherds&#x27; [Zechariah 11:8]. The next day, when they were taking leave of him, he said to them, &#x27;Let the rabbis go in peace&#x27;&quot; (so it is in Ein Yaakov).</ab>
+<ab xml:id="s2" xml:lang="he">וכן אמר בשם רב אחא בריה דרב איקא כמגילה כה:, גיטין כד. סד:, ב&quot;ק נח., ב&quot;מ עא:, סנהדרין מב., בכורות כח:, מה:, וביבמות מג. אמר משמיה דרב אידי בריה דרב איקא וצ&quot;ל רב אחא, וב&quot;ק כב. אמר משמיה דרב איקא צ&quot;ל משמיה דרב אחא בריה דרב איקא כגרסת דק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he spoke in the name of Rav Aḥa the son of Rav Ika, as in Megillah 25b, Gittin 24a, 64b, Bava Kamma 58a, Bava Metzia 71b, Sanhedrin 42a, Bekhorot 28b, 45b; and in Yevamot 43a he spoke in the name of Rav Idi the son of Rav Ika, and one must read: Rav Aḥa; and in Bava Kamma 22a he spoke in the name of Rav Ika, [where] one must read: in the name of Rav Aḥa the son of Rav Ika, according to the reading of Dikdukei Soferim.</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר נזיר נא. בעי ר&quot;ה בר מנוח ובגיטין נא. מנחות קא. מתיב, וב&quot;ק יט: אמרו קשרו משום מאי מחייב אר&quot;ה בר מנוח משום בורו המתגלגל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in Nazir 51a: &quot;Rav Huna bar Manoaḥ inquired&quot;; and in Gittin 51a [and] Menaḥot 101a he raised an objection; and in Bava Kamma 19b they said: &quot;[If] he tied it up, on account of what is he liable? Rav Huna bar Manoaḥ said: On account of his rolling pit.&quot;</ab>
+</div>
+</body></text>
+</TEI>

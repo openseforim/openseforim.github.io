@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ami or Rav Ami</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333808.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333808.html"><head>Ami or Rav Ami</head>
+<ab xml:id="s1" xml:lang="he">(בני פכרת הצביים בני אמי, עזרא פ&quot;ב-נז).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(&quot;The children of Pokheret HaTzeva&#x27;im, the children of Ami&quot;, Ezra 2:57).</ab>
+<ab xml:id="s2" xml:lang="he">כל שמות האמוראים ששם אביהם אמי או רב אמי</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">All the names of the Amoraim whose father&#x27;s name was Ami or Rav Ami</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; אבא בר אמי ב&quot;ר רפ&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">R&#x27; Abba bar Ami, Bereshit Rabbah start of chapter 5.</ab>
+<ab xml:id="s4" xml:lang="he">רב אחא בריה דרב אמי יומא פד..</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Rav Aḥa the son of Rav Ami, Yoma 84a.</ab>
+<ab xml:id="s5" xml:lang="he">רב אחדבוי בר אמי שבת פג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Rav Aḥadvoi bar Ami, Shabbat 83b.</ab>
+<ab xml:id="s6" xml:lang="he">רב איקא בר אמי ב&quot;ק יב..</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Ika bar Ami, Bava Kamma 12a.</ab>
+<ab xml:id="s7" xml:lang="he">רב ביבי בריה דרב אמי ב&quot;ר פ&quot;כו-ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Rav Bivi the son of Rav Ami, Bereshit Rabbah 26:6.</ab>
+<ab xml:id="s8" xml:lang="he">רב הונא בר אמי ברכות נה:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Huna bar Ami, Berakhot 55b.</ab>
+<ab xml:id="s9" xml:lang="he">רב חייא בר אמי ברכות ח..</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Rav Ḥiyya bar Ami, Berakhot 8a.</ab>
+<ab xml:id="s10" xml:lang="he">רב חנן בר אמי שבת יג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Rav Ḥanan bar Ami, Shabbat 13b.</ab>
+<ab xml:id="s11" xml:lang="he">רב יהודה בר אמי עירובין ל:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Rav Yehuda bar Ami, Eruvin 30b.</ab>
+<ab xml:id="s12" xml:lang="he">רב יוסף בר אמי קידושין סג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Rav Yosef bar Ami, Kiddushin 63b.</ab>
+<ab xml:id="s13" xml:lang="he">ר&#x27; יצחק בר אמי תענית טז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">R&#x27; Yitzḥak bar Ami, Ta&#x27;anit 16b.</ab>
+<ab xml:id="s14" xml:lang="he">ר&#x27; יצחק בריה דרב אמי ברכות ס..</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">R&#x27; Yitzḥak the son of Rav Ami, Berakhot 60a.</ab>
+<ab xml:id="s15" xml:lang="he">ינאי בריה דר&#x27; אמי חולין קיא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Yannai the son of R&#x27; Ami, Ḥullin 111a.</ab>
+<ab xml:id="s16" xml:lang="he">רב משרשיא בריה דר&#x27; אמי קידושין ס..</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Rav Mesharshiya the son of R&#x27; Ami, Kiddushin 60a.</ab>
+<ab xml:id="s17" xml:lang="he">רב נחמן בר אמי עירובין סז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Rav Naḥman bar Ami, Eruvin 67a.</ab>
+<ab xml:id="s18" xml:lang="he">רב נתן בר אמי שבת קנ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Rav Natan bar Ami, Shabbat 150b.</ab>
+<ab xml:id="s19" xml:lang="he">רב פנחס בריה דרב אמי פסחים סא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Rav Pinḥas the son of Rav Ami, Pesaḥim 61a.</ab>
+<ab xml:id="s20" xml:lang="he">רמי בר אמי ביצה כה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Rami bar Ami, Beitzah 25a.</ab>
+<ab xml:id="s21" xml:lang="he">רב שמואל בר אמי פסחים טז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Rav Shmuel bar Ami, Pesaḥim 16b.</ab>
+<ab xml:id="s22" xml:lang="he">ר&#x27; תנחום בריה דר&#x27; אמי סנהדרין ה:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">R&#x27; Tanḥum the son of R&#x27; Ami, Sanhedrin 5b.</ab>
+</div>
+</body></text>
+</TEI>

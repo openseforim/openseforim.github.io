@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333290.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333290.html"><head>Avin</head>
+<ab xml:id="s1" xml:lang="he">אביי בר אבין ברכות כט:, רב אדא בר אבין כריתות כא., רב אחדבוי בר אבין ע&quot;ז לד: לגרסת דק&quot;ס, רב אידי ב&quot;א ברכות יד., רב איקא כריתות כ., ובשבת כ: גרס רמי בא אבין, רב אשי בר אבין שבת סו:, רב הונא ב&quot;א ר&quot;ה כא., ר&#x27; הונא הכהן ב&quot;א מד&#x27; תהלים פ&quot;קי-ג, רב חייא ב&quot;א ברכות כז:, ר&#x27; חנינא ב&quot;א ברכות כט:, ר&#x27; יהושע ב&quot;א רו&quot;ר פ&quot;נ-ו, ר&#x27; יוסי בר אבין ברכות יג., ר&#x27; יעקב ב&quot;א ויק&quot;ר פ&quot;כ-יא, ר&#x27; יצחק ב&quot;א ר&quot;ה יט., מריון בריה דרבין מו&quot;ק יא:, רב נתן ב&quot;א חולין מה:, רב בר אבין פסחים מ..</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Abaye bar Avin, Berakhot 29b; Rav Ada bar Avin, Keritot 21a; Rav Aḥadvoi bar Avin, Avodah Zarah 34b according to the reading of Dikdukei Soferim; Rav Idi bar Avin, Berakhot 14a; Rav Ika [bar Avin], Keritot 20a, and in Shabbat 20b the reading is Rami bar Avin; Rav Ashi bar Avin, Shabbat 66b; Rav Huna bar Avin, Rosh Hashanah 21a; R&#x27; Huna HaKohen bar Avin, Midrash Tehillim 110:3; Rav Ḥiyya bar Avin, Berakhot 27b; R&#x27; Ḥanina bar Avin, Berakhot 29b; R&#x27; Yehoshua bar Avin, Ruth Rabbah 3:6; R&#x27; Yosi bar Avin, Berakhot 13a; R&#x27; Yaakov bar Avin, Vayikra Rabbah 20:11; R&#x27; Yitzḥak bar Avin, Rosh Hashanah 19a; Maryon the son of Ravin, Moed Katan 11b; Rav Natan bar Avin, Ḥullin 45b; Rav bar Avin, Pesaḥim 40a.</ab>
+</div>
+</body></text>
+</TEI>

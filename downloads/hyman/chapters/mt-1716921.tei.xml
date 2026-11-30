@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥiyya bar Rav of Difti</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716921.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716921.html"><head>Rav Ḥiyya bar Rav of Difti</head>
+<ab xml:id="s1" xml:lang="he">ע&quot;פ רוב מצינו אותו שהוא שונה ברייתות כשבת י. שתנא לרב חסדא ולרבה בר&quot;ה כל דיין שדן דין אמת לאמיתו אפילו שעה אחת וכו&#x27;, וברכות ח: תני ליה לרב ביבי בר אביי וכי בתשעה מתענין וכו&#x27;, ובשבת קמב: וכן תנא חייא ב&quot;ר מדיפתא, וביבמות עד. ת&quot;ש מדתני ר&#x27; חייא בר רב מדפתי ערל אסור וכו&#x27;, ובכתובות סח. א&quot;ר חנינא – ותני ר&quot;ח בר רב מדפתי, ולא שהיה בזמן ר&#x27; חנינא אך הוא מסתמא דגמרא, וגם ר&#x27; חנינא זה אינו ר&quot;ח הראשון אך ר&#x27; חנינא חברון דרבנן או חבירו דר&#x27; מני כי אמר שם דאמר ר&#x27; אלעזר, וכן הוא באמת כי המאמר הזה אמר לרב פפא בב&quot;ב י. שמא עני בא לידך ולא פרנסתו דתניא רי&quot;בק אומר כל המעלים עניו מן הצדקה כאלו עובד ע&quot;ז וכו&#x27;, ולא לפלא מה שהיה בזמן רב חסדא וחי עוד בזמן ר&quot;פ, יען כשהיה לפני ר&quot;ח היה זה כשמלך ר&quot;ח והיה זה בסוף ימיו ורב חייא בר רב היה אז עול ימים ובזמן ר&quot;פ היה כבר זקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">For the most part we find him reciting baraitot, as in Shabbat 10a, where he recited to Rav Ḥisda and to Rabbah bar Rav Huna: &quot;Every judge who judges a true judgment to its truth, even for a single hour, etc.&quot;; and in Berakhot 8b he recited to Rav Bibi bar Abaye: &quot;Do they then fast on the ninth? etc.&quot;; and in Shabbat 142b: &quot;And so taught Ḥiyya bar Rav of Difti&quot;; and in Yevamot 74a: &quot;Come and hear from what R&#x27; Ḥiyya bar Rav of Difti taught: An uncircumcised man is forbidden, etc.&quot;; and in Ketubot 68a: &quot;R&#x27; Ḥanina said... and R&#x27; Ḥiyya bar Rav of Difti taught&quot;—not that he lived in the time of R&#x27; Ḥanina, rather it is from the anonymous layer of the Gemara; and furthermore, this R&#x27; Ḥanina is not the first R&#x27; Ḥanina, rather R&#x27; Ḥanina the colleague of the Rabbis or the colleague of R&#x27; Mani, for he says there, &quot;For R&#x27; Elazar said.&quot; And so it is in truth, for he said this statement to Rav Papa in Bava Batra 10a: &quot;Perhaps a poor man came to your hand and you did not support him, for it was taught in a baraita: R&#x27; Yehoshua ben Korḥah says: Whoever hides his eyes from charity is as though he worships idols, etc.&quot; And it is no wonder that he lived in the time of Rav Ḥisda and was still alive in the time of Rav Papa, because when he was before Rav Ḥisda, this was when Rav Ḥisda ruled [as head of the academy], which was at the end of his days, and Rav Ḥiyya bar Rav was then young in years, and in the time of Rav Papa he was already an old man.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya of Kefar Ḥanun</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716926.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716926.html"><head>R&#x27; Ḥiyya of Kefar Ḥanun</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ר פ&quot;ו־ה ר&#x27; יהושע בריה דר&#x27; תנחומא ב&quot;ר חייא דכפר חנון הוה באסיא וכו&#x27;, אבל המאמר הזה בירושלמי שבת פ&quot;ב ה&quot;ו ושם ר&#x27; יוסי בריה דר&#x27; תנחום דכפר אגין, ובקה&quot;ר פ&quot;ג־ב גרס ר&#x27; יהושע בריה דר&quot;ת דכפר אגון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bereishit Rabbah 6:5: &quot;R&#x27; Yehoshua son of R&#x27; Tanḥuma son of R&#x27; Ḥiyya of Kefar Ḥanun was in Asia, etc.&quot; However, this statement [appears] in Yerushalmi Shabbat 2:6, and there [it reads]: &quot;R&#x27; Yose son of R&#x27; Tanḥum of Kefar Agin,&quot; and in Kohelet Rabbah 3:2 it reads: &quot;R&#x27; Yehoshua son of R&#x27; Tanḥuma of Kefar Agon.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Seḥorah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344856.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344856.html"><head>Rav Seḥorah</head>
+<ab xml:id="s1" xml:lang="he">בנדרים כב: משתבח ליה רבא לר&quot;נ ברב סחורה דאדם גדול הוא ובקשו ר&quot;נ כשיבא אצלו יביאהו לפניו. וקרה שהיה לו נדר להתיר ובא לפני ר&quot;נ ולא יכול למצוא פתח חרטה ואיקפד ר&quot;נ וא&quot;ל זיל לקילעך, נפק רב סחורה ופתח פתחא לנפשיה איזהו דרך ישרה שיבור לו האדם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Nedarim 22b, Rava praised Rav Seḥorah to Rav Naḥman, saying that he was a great man, and Rav Naḥman asked him that when he came to him, he should bring him before him. And it happened that he had a vow to annul and came before Rav Naḥman, and he could not find an opening of regret. Rav Naḥman grew angry and said to him, &quot;Go to your chamber.&quot; Rav Seḥorah went out and found an opening for himself: &quot;Which is the right path that a person should choose for himself, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">והיה תלמידו דר&quot;ה כדמצינו תמיד רבא אמר רב סחורה אר&quot;ה כברכות ה. כו., שבת כד., עירובין נד., יבמות קו., ב&quot;ק כא., סנהדרין מט:, מנחות מ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a disciple of Rav Huna, as we always find: &quot;Rava said in the name of Rav Seḥorah, who said in the name of Rav Huna,&quot; as in Berakhot 5a, 26a; Shabbat 24a; Eruvin 54a; Yevamot 106a; Bava Kamma 21a; Sanhedrin 49b; Menaḥot 40b.</ab>
+<ab xml:id="s3" xml:lang="he">ובב&quot;מ לג. שנחלקו איזהו רבו שחייב בכבודו יותר מאביו וא&quot;ר יוסי אפילו לא האיר עיניו אלא במשנה אחת זה הוא רבו, ואמר רבא ע&quot;ז כגון רב סחורה דאסברן (פירוש המשנה של) זוהמא ליסטרון [מה היא] וכבר האריכו התוס&#x27; ביבמות קו. וע&quot;ז יט. ובסה&quot;ד מקשה איך יאמר רבא שאסבריה אך המשנה הזאת הלא מצינו שהיה רבו מובהק כי אמר משמו כמה הלכות, אך העיקר כמו שאמרו התוס&#x27; סנהדרין מט: שכל מה שאמר רבא בשמו המה אך הלכות ר&quot;ה, ומה שקבל ממנו בעצמו הוא אך פירוש המשנה, ואין להאריך יותר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bava Metzia 33a, where they disagreed over who is considered one&#x27;s teacher whom one is obligated to honor more than one&#x27;s father, and R&#x27; Yosi said: &quot;Even if he enlightened his eyes in only a single Mishnah, this is his teacher,&quot; Rava said regarding this: &quot;Such as Rav Seḥorah, who explained to me (the meaning of the Mishnah of) *zuhama listron* [a soup ladle; what it is].&quot; And the Tosafot have already elaborated on this in Yevamot 106a and Avodah Zarah 19a. And in Seder HaDorot he raises the difficulty: how could Rava say that he explained to him only this Mishnah, when we find that he was his primary teacher, for he stated several halakhot in his name? However, the main point is as the Tosafot said in Sanhedrin 49b, that everything Rava said in his name are only the halakhot of Rav Huna, and what he received from him himself is only the explanation of the Mishnah; and there is no need to elaborate further.</ab>
+<ab xml:id="s4" xml:lang="he">ומצינו ר&#x27; אבינא בר סחורה פסחים פ&quot;י ה&quot;ה, ר&quot;ה בר סחורה חולין קז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And we find R&#x27; Avina bar Seḥorah in Yerushalmi Pesaḥim 10:5, and Rav Huna bar Seḥorah in Ḥullin 107a.</ab>
+</div>
+</body></text>
+</TEI>

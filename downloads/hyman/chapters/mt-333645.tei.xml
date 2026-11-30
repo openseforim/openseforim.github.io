@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Imma Shalom</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333645.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333645.html"><head>Imma Shalom</head>
+<ab xml:id="s1" xml:lang="he">אשת ר&#x27; אליעזר בן הורקנוס. היא היתה בת רשב&quot;ג הנהרג ואחות ר&quot;ג דיבנה, נזכרה שבת קטז. שיסופר שם שהיא ואחיה ר&quot;ג הראו שקרנות דשופט עכו&quot;ם לוקח שוחד, ובנדרים כ: שאלוה מ&quot;מ בנך יפיפין ביותר והשיבה איך שבעלה ר&quot;א מתנהג עמה בצניעות ביותר, וב&quot;מ נט: במחלוקת דתנור של עכנאי שנחלק ר&quot;א וחכמים והבדילוהו מהן, ומהיום ההוא והלאה לא שבקתיה לר&quot;א למיפל על אפיה, ופ&quot;א בר&quot;ח שסברה שהוא ר&quot;ח ובאמת היה ער&quot;ח ולא נזהרה לשמרו ומצאה אותו נפל על אפיה אז אמרה לו קום דקטלית את אחי, ושאלה מנא ידעת א&quot;ל כך מקובלני מבית אבי אבא כל השערים ננעלין חוץ משער אונאה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The wife of R&#x27; Eliezer ben Hyrcanus. She was the daughter of Rabban Shimon ben Gamliel who was killed [in the Roman persecutions], and the sister of Rabban Gamliel of Yavneh. She is mentioned in Shabbat 116a, where it is recounted that she and her brother Rabban Gamliel exposed the falsehood of a gentile judge who took bribes. And in Nedarim 20b they asked her, &quot;Why are your children exceedingly beautiful?&quot; and she replied how her husband R&#x27; Eliezer conducted himself with her with extreme modesty. And in Bava Metzia 59b, in the dispute over the oven of Akhnai where R&#x27; Eliezer and the Sages disagreed and they separated him from themselves, from that day onward &quot;she did not permit R&#x27; Eliezer to fall upon his face [in the Tachanun prayer].&quot; Once, on Rosh Chodesh—when she thought it was Rosh Chodesh, though in truth it was the eve of Rosh Chodesh—she was not careful to watch him, and she found him fallen upon his face. Then she said to him, &quot;Arise, for you have killed my brother.&quot; And he asked her, &quot;From where do you know this?&quot; She said to him, &quot;Thus have I received a tradition from the house of my father&#x27;s father: All the gates [of heaven] are locked, except for the gate of [verbal] wronging.&quot;</ab>
+</div>
+</body></text>
+</TEI>

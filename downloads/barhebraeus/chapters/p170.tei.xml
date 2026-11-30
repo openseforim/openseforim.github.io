@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 170</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p170.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p170.html"><head>Page 170</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܬܸܒ݂ܪܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܲܨܠܝܼ̈ܒܹܐ ܘܨܒ̈ܘܵܬ݂݂ܵܐ ܕܗܲܝ̈ܟ݁ܠܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and crosses and vessels of temples.</ab>
+<ab xml:id="s3" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܐܸܬ݂ܟܲܢܲܫܼܘ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Then the Romans assembled,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܚܲܝܠܵ؟ ܤܲܓ݁ܝܼܐܐ ܒܝܲܡܵܐ ܘܲܒ݂ܝܲܒ݂ܫܵܐ ܘܲܡܛܵܘ ܥܕܲܡܵܐ ܠܟ݂ܝܼܫܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and set forth with a great force {OCR?} by sea and by land, and reached as far as Kaysum;</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܓܲܠܼܘܝܼܘ ܝܲܬ݁ܝܼܪ ܡ̣ܢ ܚܲܡܸܫܬܲܥܤܲܪ ܐܲܠܦܲܝ̈ܐ ܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ ܘܲܛܠܵܝܹ̈ܐ ܡ̣ܢ ܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and they carried into captivity more than fifteen thousand men, women, and children of the Arabs {Tayyaye}.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܤܘܿܓܵܐܐ ܕܥܲܡܵܐ ܡ̣ܢ ܟܪܸ̈ܤܛܝܵܢܹܐ ܒܐܝܼܕܵܐ ܩܛܝܼܪܵܝܬܵܐ ܕܒܲܪܘ ܥܲܡܗܘܿܢ ܠܐܲܬ݂ܪܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And a multitude of the Christian people they took with them by force to the land of the Romans,</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܠܵܐ ܠܲܡ ܢܹܐܬ݂ܘܿܢ ܛܲܝܵܝܹ̈ܐ ܘܢܸܩܛܠܘܼܢ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">lest, they said, the Arabs come and kill them.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܪܦܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in the year 289</ab>
+<ab xml:id="s9" xml:lang="syr">.289 ܕܛܲܢܵܝܹ̈ܐ ܡܝܼܬ݂ ܡܘܼܥܬܲܨܲܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">289 of the Arabs, al-Mu&#x27;tadid died.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܫܲܕܲܪܘ ܪ̈ܵܘܪܒ݂ܵܢܹܐ ܒܵܬܲܪ ܒܪܹܗ ܡܘܼܟܬܲܦܵܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And the magnates sent for his son al-Muktafi,</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܒܲܡܕܝܼܢ̄ܬܵܐ ܩܵܠܘܿܢܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">who was in the city of Callinicus (Raqqa);</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܘܼܗܝ.ܒܵ ܫܘܼܟܬܲܦ݁ܝܼ ܒܪܹܗ ܫ̈ܢܲܝܵܐ ܫܸܬ݂ ܘܝܲܪ̈ܚܹܐ ܬܸܫܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and they brought him. Al-Muktafi {OCR?} his son reigned six years and nine months.</ab>
+<ab xml:id="s13" xml:lang="syr">ܗܵܢܵܐ ܡܸܚܕܵܐ ܕܲܡܛ̣ܵܐ ܘܐܲܡ̣ܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">He, as soon as he arrived and reigned,</ab>
+<ab xml:id="s14" xml:lang="syr">ܛܲܡܸܡ̣ܘ (ܛܲܡܸܡ؟) ܠܓ݂ܘܼ̈ܒܹܐ ܕܲܚ̣ܦܲܪ ܗ̄ܘ̣ܵܐ ܐܲܒ݂ܘܼܗܝ ܒܐܲܪܥܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">filled up the pits which his father had dug in the ground,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܒ݂ܗܘܿܢ ܚܵܒܹܫ ܗ̄ܘ̣ܵܐ ܠܡܲܤ̈ܟ݁ܠܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and in which he used to imprison offenders.</ab>
+<ab xml:id="s16" xml:lang="syr">ܠܗܵܢܵܐ ܟ݂ܲܠܝܼܦܵܗ ܡܘܼܟܬܲܦ݁ܝܼ ܗܘ݀ܵܐ ܠܹܗ ܒܪܵܐ ܕܲܫܡܹܗ ܓ̰ܲܥܦܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">This Caliph al-Muktafi had a son whose name was Ja&#x27;far;</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܗܵܢܵܐ ܟܠܹܗ ܐܸܬ݂ܝܲܬܲܪ ܒܐܲܤܛܪܘܿܠܘܿܓ݂ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and he excelled completely in astrology,</ab>
+<ab xml:id="s18" xml:lang="syr">ܕܲܥ̣ܒܲܪ ܠܟ݂ܠܗܘܿܢ ܩܲܕ݂ܡܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">so that he surpassed all the ancients.</ab>
+<ab xml:id="s19" xml:lang="syr">ܒܚܲܕ݂ ܡ̣ܢ ܝܵܘ̈ܡܵܬ݂ܵܐ ܩ̣ܪܸܒ݂ ܠܘܵܬܹܗ ܚܲܕ݂ ܡ̣ܢ ܐܹܘܢܘܿܟ݂ܤܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">On one of the days, one of the eunuchs approached him,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܥܲܡܹܗ ܐܲܤܛܪܘܿܠܘܿܡܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">having an astrolabe with him,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܡܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and said to him:</ab>
+<ab xml:id="s22" xml:lang="syr">ܚ̣ܙܝܼ ܕܸܢܚܵܐ ܕܗܵܢܵܐ ܝܲܠܕܵܐ ܕܗܵܫܵܐ ܐܸܬ݂ܝܼܠܸܕ݂ ܒܕܵܪܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">&quot;Look at the horoscope {rising/nativity} of this child who has just now been born in the court.&quot;</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܟܲܕ ܐܸܬ݂ܒܲܩ̣ܝܼ ܒܹܗ ܒܕܸܢܚܵܐ ܐܸܡܲܪܲ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And when he examined the horoscope, he said:</ab>
+<ab xml:id="s24" xml:lang="syr">ܕܝܲܠܕܵܐ ܗܵܢܵܐ ܕܠܵܐ ܗܵܘܢܵܐ ܘ̄ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">&quot;This child has no reason,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܐܲܪܒ݁ܥܝܼܢ ܘܲܬ݂ܠܵܬ݂ܐ ܝܵܘ̈ܡܝܼܢ ܒܐܝܼܕܹܗ ܢܵܤܹ̇ܒ݂ ܬܘܼܪܤܵܝܹܗ ܘܐܵܟ̇ܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and after forty-three days he will take his food with his own hand and eat.&quot;</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܡܲܪ ܠܝܼ ܒܲܫܪܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And he said, &quot;Tell me the truth,</ab>
+<ab xml:id="s27" xml:lang="syr">ܡܵܢܵܐ ܐܝܼܬ݂ܵܘܗܝ؟ ܘܐܹܘܢܘܿܟ݂ܤܵܐ ܐܸܡܲܪܲ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">what is it?&quot; And the eunuch said:</ab>
+<ab xml:id="s28" xml:lang="syr">ܒܲܫܪܵܪܵܐ ܕܸܢܚܵܐ ܕܝܲܠܕܵܐ ܕܩܲܛܘܼ ܐܲܝ̇ܵܬܝܼܬ݂ ܠܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">&quot;In truth, it is the horoscope of the kitten that I brought to you.&quot;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And in this same year,</ab>
+<ab xml:id="s30" xml:lang="syr">ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ ܝܐܪܝܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">which was the year 1213 {OCR?},</ab>
+<ab xml:id="s31" xml:lang="syr">ܝܚܸܡܨ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">in Homs {OCR: in Homs the city},</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܩܘܼܪܵܐ ܥܲܙܝܼܙܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">there was severe cold,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܲܓ݂ܠܸܕ݂ܘ ܡܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and the waters froze,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܠܒܸܫܘ ܒܢܲܝ̈ܢܵܫܵܐ ܦܪܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and people wore fur {farrwa?},</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܫܲܪܝܼܘ ܕܢܸܫܚܢܘܼܢ ܒܢܘܼܪ̈ܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and began to warm themselves by fires,</ab>
+<ab xml:id="s36" xml:lang="syr">ܤܘܼܥܪܵܢܵܐ ܝܲܬ݁ܝܼܪ ܕܡܝܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">a most wondrous matter.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܪܚܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And in the year 1218,</ab>
+<ab xml:id="s38" xml:lang="syr">1218 ܕܝܵܘܢܵܝܹ̈ܐ (907 ܕܡܵܪܲܢ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">1218 of the Greeks (907 of our Lord),</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܸܫܬܲܕܲܪ ܒܵܐܤܹܝܠ ܐܹܘܢܘܿܟ݂ܤܵܐ ܐܝܼܙܓܲܕܵܐ ܠܘܵܬ݂ ܡܘܼܟܬܲܦܝܼ ܡܲܠܟܵܐ ܕܛܲܝ̈ܝܹ̈ܐ ܡܸܛܠ ܚܘܼܠܵܦܵܐ ܕܐܲܤܝܼܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Basil the eunuch was sent as an ambassador to al-Muktafi, king of the Arabs, concerning an exchange of prisoners;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܼ ܥܲܡܹܗ ܥܸܤܪܵܐ ܩܢܘܿܡܹ̈ܐ ܡ̣ܢ ܐܲܤܝܼܪܹ̈ܐ ܕܛܲܝܵܝܹ̈ܐ ܕܲܫ̈ܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and he brought with him ten persons of the Arab prisoners as gifts,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܸܬ݂ܩܲܒܲܠ ܒܐܝܼܩܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and he was received with honor.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒܵܬܲܪ ܫܲܢ̄ܬܵܐ ܐܸܫܬܲܡ̣ܠܝܼ (ܐܸܬ݂ܡ̣ܠܝܼ) ܚܘܼܠܵܦܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And after a year the exchange was completed,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܐܸܬ݂ܚܲܠܲܦ݂ܘ ܬܠܵܬ݂ܵܐ ܐܲܠܦܲܝ̈ܵܐ ܛܲܝܵܝܹ̈ܐ ܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and three thousand Arab men and women were exchanged,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܫ̣ܬܵܘܙܲܒ݂ܘ ܡ̣ܢ ܐܲܤܘܼܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and were delivered from bonds.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܒܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ .ܪܦܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And in that year, which is the year 289 {OCR?: 295},</ab>
+<ab xml:id="s46" xml:lang="syr">289 ܕܛܲܝܵܝܹ̈ܐ ܡܝܼܬ݂ ܡܘܼܟܬܲܦܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">289 of the Arabs, al-Muktafi died,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܐܲܚܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and his brother reigned,</ab>
+<ab xml:id="s48" xml:lang="syr">ܢܬ݂ܕܪ ܐܲܚܘܼܗܝ ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܲܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">[al-Muqtadir] his brother, for twenty-seven years,</ab>
+<ab xml:id="s49" xml:lang="syr">ܒܲܪ ܬܠܵܬܲܥܸܤܪܹ̈ܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">thirteen years old.</ab>
+<ab xml:id="s50" xml:lang="syr">1215 ܕܝܵܘ̈ܢܵܝܹܐ (902 ܕܡܵܪܲܢ؟: ܒܡܸܨܥܲܬ݂ ܩܲܝܛܵܐ ܢܫܲܒܹܝ̈ܢ ܪ̈ܘܼܚܹܐ ܓܲܪ̈ܒ݁ܚܵܬ݂ܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">1215 of the Greeks (902 of our Lord): In the middle of summer cold north winds blew</ab>
+</div>
+</body></text>
+</TEI>

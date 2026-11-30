@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Idi bar Avin the Second</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333591.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333591.html"><head>Rav Idi bar Avin the Second</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב פפא כחולין קלא. שאותיב לרב פפא, והיה חבר לרב אשי כדמובא בספר הקבלה להראב&quot;ד. וזה שמצינו חולין קמא: א&quot;ל רב אידי לרב אשי ואפשר שצ&quot;ל רב אידי בר אבין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Rav Papa, as in Ḥullin 131a where he raised an objection to Rav Papa, and he was a colleague of Rav Ashi, as is brought in Sefer ha-Kabbalah of the Raavad. And this is what we find in Ḥullin 141b: &quot;Rav Idi said to Rav Ashi,&quot; and it is possible that one must read Rav Idi bar Avin.</ab>
+<ab xml:id="s2" xml:lang="he">והוא זכה לישב על כסא רב אשי כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ד שרב אשי נפטר תשלח, ואחריו מרימר תשמג, ואחריו רב אידי בר אבין ונפטר תשס&quot;ג היינו שמלך בסורה עשרים שנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he merited to sit upon the chair of Rav Ashi, as is brought in the Epistle of Rav Sherira Gaon Part 3 Chapter 4, that Rav Ashi passed away in 738 [Seleucid era], and after him Mareimar in 743, and after him Rav Idi bar Avin, and he passed away in 763—that is, he reigned in Sura for twenty years.</ab>
+<ab xml:id="s3" xml:lang="he">ומזה נוכל לידע שהאריך ימים יען שר&quot;פ נפטר תרפ&quot;ז, וגם אם היה אז אך לערך עשרים שנה א&quot;כ חי צו שנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And from this we can know that he lived a long life, because Rav Papa passed away in 687 [Seleucid era], and even if he was then only about twenty years old, if so he lived ninety-six years.</ab>
+<ab xml:id="s4" xml:lang="he">וזה שמצינו נדה סז: איתקין רב אידי [ובהלכות גדולות ה&#x27; נדה מפרש רב אידי בר אבין] בנרש למטבל ביומא דתמניא, וזה יען שהיה ריש מתיבתא בסורא ונרש היא עיר סמוכה לסורא כמבואר באגרת דרש&quot;ג ח&quot;ג פ&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And this is what we find in Niddah 67b: &quot;Rav Idi [and in Halakhot Gedolot, Laws of Niddah, it specifies Rav Idi bar Avin] instituted in Naresh to immerse on the eighth day,&quot; and this is because he was the head of the academy in Sura, and Naresh is a city adjacent to Sura, as is explained in the Epistle of Rav Sherira Gaon Part 3 Chapter 3.</ab>
+</div>
+</body></text>
+</TEI>

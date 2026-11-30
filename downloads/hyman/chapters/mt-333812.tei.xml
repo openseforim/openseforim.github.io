@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ammi Assia [the Physician]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333812.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333812.html"><head>R&#x27; Ammi Assia [the Physician]</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי ברכות פ&quot;ב ה&quot;ג יג: ר&#x27; יונה בעי - א&quot;ר אמי אסיא הורה בה ר&#x27; ירמיה, ובסה&quot;ד מפרש שאמר ר&#x27; אמי (שר&#x27;) אסי הורה ומה הורה שר&#x27; ירמיה אמר. וזה ללא אמת כי ר&#x27; ירמיה היה תלמידו דר&quot;ז וגם ר&quot;ז היה קטן מר&#x27; אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Berakhot 2:3 (13b): &quot;R&#x27; Yonah inquired — R&#x27; Ammi Assia [the Physician] said: R&#x27; Yirmeyah ruled regarding it.&quot; And in Seder HaDorot he explains that R&#x27; Ammi said (that R&#x27;) Assi ruled, and what did he rule? That which R&#x27; Yirmeyah said. And this is not true, because R&#x27; Yirmeyah was the disciple of R&#x27; Zeira, and R&#x27; Zeira was also younger than R&#x27; Ammi.</ab>
+<ab xml:id="s2" xml:lang="he">ולי נראה שצ&quot;ל ר&#x27; אמי חתנו, והוא ר&#x27; אמי ב) שהיה חתנו דר&#x27; יונה. וכן מצינו בירושלמי סוף ע&quot;ז שר&#x27; אמי שאל לר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And to me it appears that one must read &quot;R&#x27; Ammi his son-in-law,&quot; and he is R&#x27; Ammi II), who was the son-in-law of R&#x27; Yonah. And similarly we find in the Yerushalmi at the end of Avodah Zarah that R&#x27; Ammi asked R&#x27; Yirmeyah.</ab>
+</div>
+</body></text>
+</TEI>

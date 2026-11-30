@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya the son of Rav Yitzḥak Atoshaya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716906.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716906.html"><head>R&#x27; Ḥiyya the son of Rav Yitzḥak Atoshaya</head>
+<ab xml:id="s1" xml:lang="he">אביו היה תלמידו דר&quot;ז כפאה פ&quot;ח סה&quot;ד, והוא היה בזמן ר&#x27; ירמיה כמו&quot;ק פ&quot;ג ה&quot;א בימי ר&#x27; ירמיה אתת עקא על טיברייאי שלח בעי מנורה של כסף מר&#x27; יעקב בר בון – ורצה לנדות לר&#x27; ירמיה ולא הניחו ר&#x27; חייא בדר&quot;י עטושיא, ובמו&quot;ק פ&quot;ג רה&quot;ה, נזיר פ&quot;ג ה&quot;א הורה ר&#x27; ירמיה לר&#x27; יצחק עטושיא, ובתרומות פ&quot;י ה&quot;ו ר&quot;ז ב) סלק למבקריה לר&quot;ח בדר&quot;י עטושיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His father was a disciple of R&#x27; Zeira, as in Yerushalmi Peah 8, end of halakhah 4, and he was in the time of R&#x27; Yirmeyah, as in Yerushalmi Moed Katan 3:1: &quot;In the days of R&#x27; Yirmeyah, a distress came upon the Tiberians; he sent to request a silver lampstand from R&#x27; Yaakov bar Bun&quot; – and he wanted to excommunicate R&#x27; Yirmeyah, and R&#x27; Ḥiyya the son of R&#x27; Yitzḥak Atoshaya did not let him. And in Yerushalmi Moed Katan 3, beginning of halakhah 5, [and] Yerushalmi Nazir 3:1, R&#x27; Yirmeyah ruled for R&#x27; Yitzḥak Atoshaya. And in Yerushalmi Terumot 10:6: &quot;R&#x27; Zeira II) went up to visit R&#x27; Ḥiyya the son of R&#x27; Yitzḥak Atoshaya.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וביוחסין ערבבו עם רב חייא בריה דרב יצחק</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in the Yuḥasin they confused him with Rav Ḥiyya the son of Rav Yitzḥak.</ab>
+</div>
+</body></text>
+</TEI>

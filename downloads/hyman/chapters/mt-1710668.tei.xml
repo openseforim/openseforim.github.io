@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zeira bar Ḥanina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710668.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710668.html"><head>R&#x27; Zeira bar Ḥanina</head>
+<ab xml:id="s1" xml:lang="he">נזכר נדה ג: מתרץ קושיית הגמרא, ונראה שהוא הנקרא בירושלמי בשם זעור או זעיר בר חיננא ונזכר ברכות פ&quot;ה ה&quot;א זעור בר חיננא אמר המקיז דם בקדשים מעל, ובשבת פ&quot;ז ה&quot;ב־ל. שם סה&quot;ד, סנהדרין רפ&quot;ד אמר בשם ר&#x27; חנינא, ובע&quot;ז פ&quot;ד ה&quot;ה בשם ר&#x27; חנניה (והוא ר&quot;ח חברון דרבנן).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Niddah 3b resolving a difficulty of the Gemara, and it appears that he is the one called in the Yerushalmi by the name Zeor or Zeir bar Ḥinena. He is mentioned in Yerushalmi Berakhot 5:1: Zeor bar Ḥinena said, &quot;One who lets blood from consecrated animals has committed sacrilege,&quot; and in Yerushalmi Shabbat 7:2 (folio 30a) [and] there at the end of halakhah 4, [and in] Yerushalmi Sanhedrin at the beginning of chapter 4 he spoke in the name of R&#x27; Ḥanina, and in Yerushalmi Avodah Zarah 4:5 in the name of R&#x27; Ḥananiah (and this is R&#x27; Ḥanina, colleague of the Rabbis).</ab>
+<ab xml:id="s2" xml:lang="he">ובתרומות ספ&quot;ח יסופר שפ&quot;א נשבה בידי גזלנין והלכו ר&#x27; אמי ור&#x27; שמואל אצל זנביה מלכותא להשתדל עבורו וע&quot;פ נס ניצל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Terumot at the end of chapter 8 it is recounted that once he was captured by bandits, and R&#x27; Ami and R&#x27; Shmuel went to Queen Zenobia to intercede on his behalf, and by way of a miracle he was saved.</ab>
+</div>
+</body></text>
+</TEI>

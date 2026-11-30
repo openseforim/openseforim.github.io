@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zeira bar Ḥama</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710667.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710667.html"><head>Zeira bar Ḥama</head>
+<ab xml:id="s1" xml:lang="he">היה אושפזיכנא דר&#x27; אמי ור&#x27; אסי ורי&quot;בל וכולהו רבנן דקיסרי, ואמר לרב יוסף בריה דרי&quot;בל &quot;בר אריה&quot; תא אימא לך מלתא מעלייתא דהוה עביד אבוך יומא עח., ובירושלמי יומא רפ&quot;ח ר&#x27; זעירא בר חמא ר&#x27; יוסי בר&#x27; חנינא בשם רי&quot;בל, ובתענית פ&quot;א ה&quot;ו גרס המאמר זעירה בר חמא יוסה בריה דרי&quot;בל בשם רי&quot;בל, וחסר תיבת דר&#x27; חנינא בשם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the host of R&#x27; Ami, R&#x27; Assi, R&#x27; Yehoshua ben Levi, and all the rabbis of Caesarea, and he said to Rav Yosef the son of R&#x27; Yehoshua ben Levi: &quot;Son of a lion, come, let me tell you a fine thing that your father used to do&quot; [Yoma 78a]. And in Yerushalmi Yoma, start of chapter 8: &quot;R&#x27; Zeira bar Ḥama, R&#x27; Yosi bar Ḥanina in the name of R&#x27; Yehoshua ben Levi&quot;; and in [Yerushalmi] Taanit 1:6, the version of the statement reads: &quot;Zeirah bar Ḥama, Yoseh the son of R&#x27; Yehoshua ben Levi in the name of R&#x27; Yehoshua ben Levi,&quot; and the words &quot;of R&#x27; Ḥanina in the name of&quot; are missing.</ab>
+<ab xml:id="s2" xml:lang="he">וביצה פ&quot;ג ה&quot;ח ר&#x27; לעזר אמר לר&#x27; זעירא בר חמא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in [Yerushalmi] Beitzah 3:8: R&#x27; Lazar said to R&#x27; Zeira bar Ḥama.</ab>
+</div>
+</body></text>
+</TEI>

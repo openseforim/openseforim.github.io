@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Ḥabu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380634.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380634.html"><head>Bar Ḥabu</head>
+<ab xml:id="s1" xml:lang="he">היה סופר כותר תפלין ומזוזות בזמן אביו כמגילה יח: אביי שרא לדבי בר חבו למכתב תפלין ומזוזות שלא מן הכתב, וב&quot;מ כט: אמר אביי תפלין בי בר חבו משכח שכיחי, וברכות נג: אביי הוה מברך במוצ&quot;ש אאור דבר חבו (ובגמרא איתא בר אבוה אך גרסת דק&quot;ס בר חבו).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a scribe who wrote tefillin and mezuzot in the time of Abaye, as in Megillah 18b: &quot;Abaye permitted the household of Bar Ḥabu to write tefillin and mezuzot without [copying] from a written text&quot;; and Bava Metzia 29b: &quot;Abaye said: Tefillin at the house of Bar Ḥabu are commonly found&quot;; and Berakhot 53b: &quot;Abaye would recite the blessing at the conclusion of Shabbat over the light of Bar Ḥabu&quot; (and in the Gemara it states &quot;Bar Avuha,&quot; however the version of Dikdukei Soferim is &quot;Bar Ḥabu&quot;).</ab>
+<ab xml:id="s2" xml:lang="he">ובעירובין טו. ההוא ברקא דהוה בי בר חבו דהוו פליגי בה אביי ורבא רולי שנייהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Eruvin 15a: &quot;That single row of stones [or: palm-tree fence] that was at the house of Bar Ḥabu, regarding which Abaye and Rava disputed all their years.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו אדא בר חבו חולין עה: בזמן רב אשי, רב יוסף בר חבו יומא פז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find Adda bar Ḥabu [in] Ḥullin 75b in the time of Rav Ashi, [and] Rav Yosef bar Ḥabu [in] Yoma 87a.</ab>
+</div>
+</body></text>
+</TEI>

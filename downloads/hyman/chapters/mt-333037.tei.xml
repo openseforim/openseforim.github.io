@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Bira&#x27;ah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333037.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333037.html"><head>Abba Bira&#x27;ah</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך פ&quot;א במנחות צג: דתניא אבא ביראה ברבי אליעזר בן יעקב אומר וכו&#x27;. ובסה&quot;ד ערך ביראה מסופק אם הוא בנו של ראב&quot;י או אמר משמו. והאמת שט&quot;ס קטן נפל בספרים וצ&quot;ל כמו בדק&quot;ס &quot;דתני אבא ביראה&quot;. וידוע שראב&quot;י סידר ג&quot;כ ברייתות כדמובא באגרת דרש&quot;ג ח&quot;א פ&quot;ו. וזה אבא ביראה הביא ברייתא אחת מן ברייתות של ראב&quot;י, וביראה הוא שם עיר כמגילה ד. עולא ביראה ופרש&quot;י מן בירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only once, in Menaḥot 93b: &quot;For it was taught: Abba Bira&#x27;ah, the son of R&#x27; Eliezer ben Yaakov, says, etc.&quot; And in Seder HaDorot, under the entry Bira&#x27;ah, he is in doubt whether he was the son of R&#x27; Eliezer ben Yaakov or spoke in his name. The truth is that a small scribal error fell into the printed books, and one must read, as in Dikdukei Soferim, &quot;For Abba Bira&#x27;ah taught [in the collection of R&#x27; Eliezer ben Yaakov].&quot; And it is known that R&#x27; Eliezer ben Yaakov also arranged baraitot, as is brought in the Epistle of Rav Sherira Gaon, Part 1, Chapter 6. And this Abba Bira&#x27;ah cited one baraita from the baraitot of R&#x27; Eliezer ben Yaakov. And Bira&#x27;ah is the name of a town, as in Megillah 4a, &quot;Ulla Bira&#x27;ah,&quot; which Rashi explained: from Biri.</ab>
+</div>
+</body></text>
+</TEI>

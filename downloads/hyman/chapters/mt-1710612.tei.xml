@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zutra bar Tuvyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710612.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710612.html"><head>Rav Zutra bar Tuvyah</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד רב כדמצינו אר&quot;ז בר טוביה אמר רב ברכות ז. מג:, שבת עה., פסחים פז., יומא לט:, תענית טז:, חגיגה יב. יג:, נדרים מא:, ב&quot;מ נט., ב&quot;ב צז., סנהדרין קו., ע&quot;ז כד:, מכות ו: יב., זבחים סד:, מנחות יא., ואח&quot;כ ישב לפני רב יהודה כמו&quot;ק טז: שקפסיק סידרא קמיה דרב יהודה, ושאלו ולא השיבו ושאלו פעם שנית א&quot;ל רב יהודה אטו דלא ידע פירושא דהאי קרא לאו גברא רבה הוא? ידע דנקט מילתא בדעתיה (שרב יהודה כעס עליו) ונהג רב זוטרא ב&quot;ט נזיפותיה יום אחד, וכן מצינו ר&quot;ז בר טוביה אר&quot;נ כיומא פו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav, as we find: Rav Zutra bar Tuvyah said in the name of Rav: Berakhot 7a, 43b; Shabbat 75a; Pesaḥim 87a; Yoma 39b; Ta&#x27;anit 16b; Ḥagigah 12a, 13b; Nedarim 41b; Bava Metzia 59a; Bava Batra 97a; Sanhedrin 106a; Avodah Zarah 24b; Makkot 6b, 12a; Zevaḥim 64b; Menaḥot 11a. Afterwards, he sat before Rav Yehudah, as in Mo&#x27;ed Katan 16b, where he was reciting the Scriptural portion before Rav Yehudah and asked him [a question], and he did not answer him. He asked him a second time. Rav Yehudah said to him: &quot;Is one who does not know the explanation of this verse not a great man?&quot; He knew that he held the matter in his mind (that Rav Yehudah was angry with him), and Rav Zutra bar Tuvyah conducted himself under a rebuke for one day. Similarly, we find: Rav Zutra bar Tuvyah said in the name of Rav Naḥman, as in Yoma 86b.</ab>
+<ab xml:id="s2" xml:lang="he">הלכותיו מצינו יבמות מד. שאמר שאינו חולץ לתרוייהו דאמר קרא בית חלוץ הנעל, ובגיטין פו: מתיב על דברי רב, ובמנחות יא. מתקיף על דברי ר&#x27; אלעזר, וע&quot;פ רוב תמצא שכתוב ר&quot;ז בר טוביה בה&quot;א וזה כדי להבדילו מן ר&quot;ז בר טוביא האחרון שהוא באל&quot;ף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">We find his halakhot in Yevamot 44a, where he said that one does not perform ḥalitzah for both of them, as the verse says: &quot;the house of him that had his shoe loosed&quot;; and in Gittin 86b he raises an objection against the words of Rav; and in Menaḥot 11a he strongly objects to the words of R&#x27; Elazar. For the most part, you will find that Rav Zutra bar Tuvyah is written with a heh [at the end of Tuvyah], and this is in order to distinguish him from the later Rav Zutra bar Tuvya, which is [written] with an alef.</ab>
+</div>
+</body></text>
+</TEI>

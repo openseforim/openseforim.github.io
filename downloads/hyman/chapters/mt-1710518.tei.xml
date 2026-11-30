@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Derosa - Derosai - Dostai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710518.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710518.html"><head>R&#x27; Derosa - Derosai - Dostai</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי ומדרשים כשבת פ&quot;א רה&quot;ב אמר ר&#x27; דרוסא כך הוה, ר&#x27; לעזר בי ר&#x27; יוסי אמר (והוא האמורא) שליח מנוי הוה, ובכלאים פ&quot;ט רה&quot;ג א&quot;ר דרוסא (מה שצוה רבי אל תזוז אלמנותי מביתי) דלא ימרי לה ביתא דנישיות ההוא משועבד הוא לנשיותא א&quot;ר לעזר ב&quot;ר יוסי כהדא דתני וכו&#x27;, ובכתובות פ&quot;יב גרס ר&#x27; דוסא, וכן תענית פ&quot;ד ה&quot;ב א&quot;ר דרוס&#x27; בגין דצווחין עלויי - א&quot;ר לעזר בי ר&#x27; יוסי על שהושיבו טעם ברבים, ומזה אנו רואין שהיה כחבר לר&quot;א בר&#x27; יוסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi and Midrashim, as in Yerushalmi Shabbat 1, beginning of halakhah 2: R&#x27; Derosa said, &quot;So it was&quot;; R&#x27; Lazar bar R&#x27; Yosi said (and he is the Amora), &quot;He was an appointed agent.&quot; And in Yerushalmi Kilayim 9, beginning of halakhah 3: R&#x27; Derosa said (concerning what R&#x27; Yehuda HaNasi commanded, &quot;Let my widow not be moved from my house&quot;), &quot;So that they should not say to her, &#x27;The house of the Patriarchate belongs to the Patriarchate&#x27; [and not to the estate]&quot;; R&#x27; Lazar bar R&#x27; Yosi said, &quot;Like that which was taught, etc.&quot; And in Yerushalmi Ketubot chapter 12 [in the parallel passage] it reads &quot;R&#x27; Dosa.&quot; And similarly in Yerushalmi Ta&#x27;anit 4:2: R&#x27; Derosa said, &quot;Because they cried out against him&quot; — R&#x27; Lazar bar R&#x27; Yosi said, &quot;Because they gave him a refutation in public.&quot; From this we see that he was like a colleague to R&#x27; Elazar bar R&#x27; Yosi.</ab>
+<ab xml:id="s2" xml:lang="he">ובסנהדרין ספ&quot;ז א&quot;ר דרוסא תשע מאות פרשיות היו וכו&#x27;, ובשמות רבה פ&quot;מג-ד א&quot;ר דרוסאי קתדרא עשה לו וכו&#x27;, ובשהש&quot;ר פ&quot;ד-יא ר&#x27; דרוסא ור&#x27; ירמיה בשם ר&#x27; שמואל בר יצחק אמרו ס&#x27; רבוא נביאים עמדו לישראל בימי אליהו, ובמ&#x27; שמואל פ&quot;כח-ד גרס ר&#x27; דאוסתאי ור&#x27; ירמיה בשם רש&quot;בי, וצ&quot;ל כמו בשהש&quot;ר וכן נראה שצ&quot;ל ר&#x27; ירמיה בלי וי&quot;ו, וביומא פ&quot;ד ה&quot;ד מצינו ר&#x27; פטורוקי אחוה דר&#x27; דרוסא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Sanhedrin, end of chapter 7: R&#x27; Derosa said, &quot;There were nine hundred sections, etc.&quot; And in Shemot Rabbah 43:4: R&#x27; Derosai said, &quot;He made a cathedra for himself, etc.&quot; And in Shir HaShirim Rabbah 4:11: R&#x27; Derosa and R&#x27; Yirmeyah in the name of R&#x27; Shmuel bar Yitzḥak said, &quot;Sixty myriads of prophets arose for Israel in the days of Elijah.&quot; And in Midrash Shmuel 28:4 it reads &quot;R&#x27; Daostai and R&#x27; Yirmeyah in the name of R&#x27; Shimon bar Yoḥai,&quot; and one must read as in Shir HaShirim Rabbah [namely, in the name of R&#x27; Shmuel bar Yitzḥak]; and similarly it appears that one must read &quot;R&#x27; Yirmeyah&quot; without a vav [that is, R&#x27; Derosa, R&#x27; Yirmeyah in the name of...]. And in Yerushalmi Yoma 4:4 we find &quot;R&#x27; Patroki the brother of R&#x27; Derosa.&quot;</ab>
+</div>
+</body></text>
+</TEI>

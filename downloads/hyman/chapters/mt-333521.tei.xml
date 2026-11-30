@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aḥa bar (Rav) Ulla or Ila-Ila</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333521.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333521.html"><head>R&#x27; Aḥa bar (Rav) Ulla or Ila-Ila</head>
+<ab xml:id="s1" xml:lang="he">כל אלו השמות של אמורא אחד הוא, וראיה לזה כי בעירובין פ&quot;ג סה&quot;א איתא ר&#x27; אחא בי ר&#x27; עילה אמר שכל הדברים קרויין מזון, והמאמר הזה בנדרים רפ&quot;ו ר&#x27; אחא בר עולא, ובב&quot;ר פצ&quot;ד-ד מעתק ר&#x27; אחא בר אילא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">All of these names are of one Amora, and proof for this is that in Yerushalmi Eruvin, chapter 3, end of halakhah 1, it is found: R&#x27; Aḥa the son of R&#x27; Ilah said that all things are called food, and this statement in Yerushalmi Nedarim, start of chapter 6, [has] R&#x27; Aḥa bar Ulla, and in Bereishit Rabbah 94:4 it is copied [as] R&#x27; Aḥa bar Ila.</ab>
+<ab xml:id="s2" xml:lang="he">ובבבל היה תלמידו דרב חסדא כשבת נד: יתיב קמיה דרב חסדא ויתיב וקאמר - א&quot;ל ר&quot;ח א&quot;כ עשית מר עוקבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Babylonia he was a disciple of Rav Ḥisda, as in Shabbat 54b: &quot;He sat before Rav Ḥisda and sat and said - Rav Ḥisda said to him: &#x27;If so, you have made Mar Ukva...&#x27;&quot;</ab>
+<ab xml:id="s3" xml:lang="he">והלך אח&quot;כ לא&quot;י וכדמצינו אותו עם ר&#x27; זעירא כעירובין פ&quot;א סה&quot;א שהקשה לר&quot;ז ולמה לא, ומע&quot;ש פ&quot;ה ה&quot;ג ר&#x27; יונה יהיב מעשר לר&#x27; אחא בר עולא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he went afterwards to Eretz Yisrael, as we find him with R&#x27; Zeira, as in Yerushalmi Eruvin, chapter 1, end of halakhah 1, where he raised a difficulty to R&#x27; Zeira: &quot;And why not?&quot;, and in Yerushalmi Maaser Sheni 5:3: &quot;R&#x27; Yonah gave tithe to R&#x27; Aḥa bar Ulla.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר תנחומא ראה-יב ששאל וכי יש תורה בבני מעיים, ובעירובין כא: אמר רב פפא בריה דרב איא בר אדא בשמו מנין שכל המלעיג על דברי חכמים נידון בצואה רותחת, ובשבת סו. נזכר בשם רב אחא בר רב עולא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned in Tanḥuma Re&#x27;eh 12, that he asked: &quot;Is there then Torah in the intestines?&quot;, and in Eruvin 21b Rav Pappa the son of Rav Iya bar Adda said in his name: &quot;From where [do we know] that whoever mocks the words of the Sages is judged in boiling excrement?&quot;, and in Shabbat 66a he is mentioned by the name Rav Aḥa bar Rav Ulla.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rami bar Abba (2)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710105.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710105.html"><head>Rami bar Abba (2)</head>
+<ab xml:id="s1" xml:lang="he">כמגילה כו: שהוה קא בני בי כנישתא – אתא לקמיה דרב פפא ואסר ליה, לקמיה דרב הונא [בריה דרב יהושע כצ&quot;ל] ואמר ליה, וגרסת דק&quot;ס ויוחסין אתא לקמיה דרב פפי ודר&quot;ה בר תחליפא, ולכל הגרסאות היה אחרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">As in Megillah 26b, that he &quot;was building a synagogue... he came before Rav Papa, and he forbade it to him; before Rav Huna [son of Rav Yehoshua, so one must read], and he forbade it to him.&quot; And the reading of Dikdukei Soferim and Yuḥasin is: &quot;he came before Rav Papi and before Rav Huna bar Taḥlifa.&quot; And according to all the readings, he was a later [sage].</ab>
+<ab xml:id="s2" xml:lang="he">ואפשר שהוא היה חמיו דרב אשי כחולין קיא. רב אשי איקלע לבי רמי בר אבא חמוה חזיה לבריה דקא שפיד כבדא וכו&#x27;, וכבר בארנו בערך רב אשי שצ&quot;ל רמי בר חמא. אבל אפשר לומר שהיו לו ב&#x27; נשים, וכן הוא גרסת השאלתות אמור עב. שרמי בר אבא היה חמיו דרב אשי מביצה כט: וגרסא שלנו שם רמי בר חמא, ועיין ערך ר&#x27; אמי בר אבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it is possible that he was the father-in-law of Rav Ashi, as in Ḥullin 111a: &quot;Rav Ashi happened to come to the house of Rami bar Abba, his father-in-law; he saw his son spitting a liver, etc.&quot; And we have already explained in the entry for Rav Ashi that one must read Rami bar Ḥama. However, it is possible to say that he had two wives, and such is the reading of the Sheiltot, Emor 72a, that Rami bar Abba was the father-in-law of Rav Ashi, from Beitzah 29b, whereas our reading there is Rami bar Ḥama. And see the entry for R&#x27; Ami bar Abba.</ab>
+</div>
+</body></text>
+</TEI>

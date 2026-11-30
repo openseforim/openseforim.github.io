@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abaye (an early Amora in Eretz Yisrael in the second generation)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333269.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333269.html"><head>Abaye (an early Amora in Eretz Yisrael in the second generation)</head>
+<ab xml:id="s1" xml:lang="he">בר&quot;ה פ&quot;א ה&quot;ה רשב&quot;ל בעי - התיב אביי ולא קיבלה (רשב&quot;ל) ממנו, ובמגילה ספ&quot;ב מובא המאמר ושם נקרא ר&#x27; אביי, ובסוכה פ&quot;ב ה&quot;ח ר&#x27; חונה בשם רב אבייא, ובתרומות פ&quot;ה ה&quot;ד ר&#x27; יונה בשם ר&#x27; אביי, ובר&quot;ש הגרסא ר&#x27; ירמיה בשם ר&#x27; אימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Rosh Hashanah 1:5: &quot;Resh Lakish asked — Abaye objected, and he (Resh Lakish) did not accept it from him.&quot; And in Yerushalmi Megillah at the end of chapter 2 the statement is brought and there he is called R&#x27; Abaye, and in Yerushalmi Sukkah 2:8: &quot;R&#x27; Ḥunah in the name of Rav Abayya,&quot; and in Yerushalmi Terumot 5:4: &quot;R&#x27; Yonah in the name of R&#x27; Abaye,&quot; and in Rabbenu Shimshon [of Sens] the version is &quot;R&#x27; Yirmeyah in the name of R&#x27; Imi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

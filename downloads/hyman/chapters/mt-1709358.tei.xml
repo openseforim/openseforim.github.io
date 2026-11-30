@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Shibḥat</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709358.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709358.html"><head>Shibḥat</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ק צא :א&quot;ר חנינא לא שכיב שיבחת ברי אלא דקץ תאינא בלא זמנה, ובדק&quot;ס הגרסא שכחת ברי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Kamma 91b: R&#x27; Ḥanina said, &quot;My son Shibḥat did not die except because he cut down a fig tree before its time.&quot; And in Dikdukei Soferim the reading is &quot;My son Shikḥat.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וב&quot;ב כו. פירש&quot;י שבחת ברי כך שמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bava Batra 26a, Rashi explained: &quot;Shibḥat Beri&quot; — such was his name.</ab>
+<ab xml:id="s3" xml:lang="he">ושם קכו :ההוא דאתא לקמיה דר&#x27; חנינא א&quot;ל מוחזקני בזה (שבא להעיד על אחד) שהוא בכור א&quot;ל מנא ידעת א&quot;ל דכי הוו אתו לגבי אבוה א&quot;ל זילו לגבי שבחת ברי דבוכרא הוא ומסי דוקיה ופי&#x27; רשב&quot;ם שבחת ברי שם הבכור ולאו היינו בריה דר&#x27; חנינא הנזכר ב&quot;ב כו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there, 126b: &quot;A certain man came before R&#x27; Ḥanina. He said to him: I am certain concerning this one&quot; (who came to testify about someone) &quot;that he is a firstborn. He said to him: How do you know? He said to him: Because when people would come to his father, he would say to them: Go to my son Shibḥat, for he is a firstborn and his saliva heals.&quot; And Rashbam explained: &quot;Shibḥat Beri&quot; is the name of the firstborn, and this is not the son of R&#x27; Ḥanina mentioned in Bava Batra 26a.</ab>
+<ab xml:id="s4" xml:lang="he">וכבר האריך בסה&quot;ד אם היה כך שמו &quot;שבחת ברי&quot; או ששמו היה שבחת ע&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And [the author of] Seder HaDorot has already discussed at length whether his name was thus, &quot;Shibḥat Beri,&quot; or whether his name was Shibḥat; see there.</ab>
+</div>
+</body></text>
+</TEI>

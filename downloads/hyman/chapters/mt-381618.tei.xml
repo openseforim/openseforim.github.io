@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Gamliel bar Ininua or Anya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381618.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381618.html"><head>R&#x27; Gamliel bar Ininua or Anya</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי והיה חבירו דר&#x27; אבא בר כהנא כפאה רפ&quot;א ר&quot;ג בר אינינוא ור&quot;א בר כהנא חד אמר - וחרגא אמר וכו&#x27;. והיה תלמידו דר&#x27; מנא א) כפאה רפ&quot;א שבעי קומי ר&#x27; מנא. ובכתובות פ&quot;ד ה&quot;ח גרס בר אניא, וכן יומא פ&quot;א סה&quot;א ר&quot;נ ב ראינאני בעי קומי ר&#x27; מנא, ובפסחים פ&quot;א רה&quot;א תני רבן (צ&quot;ל רבי) גמליאל ברבי איניונא קומי ר&#x27; מנא, ובנדה ספ&quot;ג דבי (צ&quot;ל רבי) גמליאל בי רבי ליאני בעי קומי ר&#x27; מנא וצ&quot;ל ברבי אינינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi, and he was the colleague of R&#x27; Abba bar Kahana, as in Yerushalmi Peah, start of chapter 1: &quot;R&#x27; Gamliel bar Ininua and R&#x27; Abba bar Kahana, one said—and the other said, etc.&quot; And he was the disciple of R&#x27; Mana I, as in Yerushalmi Peah, start of chapter 1, where he asked [a question] before R&#x27; Mana. And in Yerushalmi Ketubot 4:8, the reading is &quot;bar Anya&quot;; and likewise in Yerushalmi Yoma 1, end of halakhah 1: &quot;R&#x27; Gamliel bar Inani asked before R&#x27; Mana&quot;; and in Yerushalmi Pesaḥim 1, start of halakhah 1: &quot;Rabban (one must read: Rabbi) Gamliel birbi Inyona taught [a baraita] before R&#x27; Mana&quot;; and in Yerushalmi Niddah, end of chapter 3: &quot;Those of the house of (one must read: Rabbi) Gamliel bi Rabbi Liani asked before R&#x27; Mana,&quot; and one must read: &quot;birbi Inina.&quot;</ab>
+</div>
+</body></text>
+</TEI>

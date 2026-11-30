@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Saba [Elder]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344834.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344834.html"><head>Saba [Elder]</head>
+<ab xml:id="s1" xml:lang="he">כבר ידוע מה שכתבו התוס&#x27; בחולין ו. ד&quot;ה אשכחיה שיש מפרשים דכ&quot;מ שמזכיר ההוא סבא הוא אליהו, אבל התוס&#x27; דחו זה משבת לד., ואנחנו לרגל מלאכתנו נביא כ&quot;מ שנזכר ההוא סבא בש&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It is already known what the Tosafot wrote in Ḥullin 6a, s.v. &quot;ashkeḥeih&quot;, that there are commentators who explain that everywhere it mentions &quot;that elder&quot; [ha-hu saba], it is Elijah; however, the Tosafot rejected this from Shabbat 34a. And we, in the course of our work, will bring every place in the Talmud where &quot;that elder&quot; is mentioned.</ab>
+<ab xml:id="s2" xml:lang="he">ברכות ה: תני ליה (לר&#x27; יוחנן) ההוא סבא משום רש&quot;בי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Berakhot 5b: &quot;That elder taught him (R&#x27; Yoḥanan) a baraita in the name of R&#x27; Shimon b. Yoḥai.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ושם ח: א&quot;ל (לרב ביבי בר אביי) ההוא סבא ובלבד שלא יקדים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there 8b: &quot;That elder said to him (to Rav Bibi bar Abaye): &#x27;Provided that he does not precede [the congregation].&#x27;&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ושם מג. כי נח נפשיה דרב - עד דאתא ההוא סבא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And there 43a: &quot;When Rav passed away — until that elder came, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ושבת כג: אמר לה (לאשתו דרב יוסף) ההוא סבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And Shabbat 23b: &quot;That elder said to her (to the wife of Rav Yosef).&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ושם לד. א&quot;ל (לרש&quot;בי) ההוא סבא כאן קיצץ בן זכאי - אמר ההוא סבא בן יוחי טיהר ביה&quot;ק - יהיב ביה עיניו ונעשה גל של עצמות ושם צה: בעי מיניה ההוא סבא מר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And there 34a: &quot;That elder said to him (to R&#x27; Shimon b. Yoḥai): &#x27;Here Ben Zakkai cut [lupines]&#x27; — That elder said: &#x27;Ben Yoḥai has purified a cemetery!&#x27; — He set his eyes upon him and he became a heap of bones.&quot; And there 95b: &quot;That elder asked of R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ושם קיט. א,ל ההוא סבא (ליוסף מוקיר שבא) דיזיף שבתא פרע שבתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And there 119a: &quot;That elder said to him (to Yosef Who Honors Shabbat): &#x27;He who borrows for Shabbat, Shabbat repays him.&#x27;&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ושם קמא: א&quot;ל ההוא סבא לר&#x27; אבהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And there 141b: &quot;That elder said to R&#x27; Abbahu.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ופסחים טו: א&quot;ל ההוא סבא לר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And Pesaḥim 15b: &quot;That elder said to R&#x27; Yirmeyah.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">ושם נ. א&quot;ל ההוא סבא לרבא לעלם כתוב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And there 50a: &quot;That elder said to Rava: &#x27;It is written le-allem [to conceal].&#x27;&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ושם נג: א&quot;ל ההוא סבא לרב יהודה יישר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And there 53b: &quot;That elder said to Rav Yehudah: &#x27;Well spoken!&#x27;&quot;</ab>
+<ab xml:id="s12" xml:lang="he">וסוכה נג. תני ליה ההוא סבא לאביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And Sukkah 53a: &quot;That elder taught Abaye a baraita.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">ותענית כא. אתא ההוא סבא תני ליה לאילפא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And Ta&#x27;anit 21a: &quot;That elder came [and] taught Ilfa a baraita.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">וחגיגה כה: א&quot;ל ההוא סבא לרבה בר עולא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Ḥagigah 25b: &quot;That elder said to Rabbah bar Ulla.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">וכתובות סב: שר&quot;ע שמע לההוא סבא דקאמר לה (לאשתו) עד כמה קא מדברת אלמנות חיים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And Ketubot 62b: That R&#x27; Akiva heard &quot;that elder who was saying to her (to his wife): &#x27;For how long will you lead a life of living widowhood, etc.&#x27;&quot;</ab>
+<ab xml:id="s16" xml:lang="he">וגיטין עו: א&quot;ל ר&#x27; אלעזר לההוא סבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And Gittin 76b: &quot;R&#x27; Elazar said to that elder.&quot;</ab>
+<ab xml:id="s17" xml:lang="he">וקידושין יב. א&quot;ל ההוא סבא לרב יוסף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And Kiddushin 12a: &quot;That elder said to Rav Yosef.&quot;</ab>
+<ab xml:id="s18" xml:lang="he">ושם עא. אמר שמואל משמיה דסבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And there 71a: &quot;Shmuel said in the name of the elder [saba].&quot;</ab>
+<ab xml:id="s19" xml:lang="he">וב&quot;ב עה: אמר רבא אמר לההוא סבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And Bava Batra 75b: &quot;Rava said: That elder said [to me].&quot;</ab>
+<ab xml:id="s20" xml:lang="he">ומכות יא: אמר ההוא סבא מפירקיה דרבא שמיע לי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And Makkot 11b: &quot;That elder said: &#x27;I heard it from the lecture of Rava.&#x27;&quot;</ab>
+<ab xml:id="s21" xml:lang="he">ושם יט: תנא להו ההוא סבא (לר&#x27; חנינא ור&#x27; הושעיא) בדר&#x27; שמעון ב&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And there 19b: &quot;That elder taught them (R&#x27; Ḥanina and R&#x27; Hoshaya) a baraita in [accordance with] R&#x27; Shimon b. Yoḥai.&quot;</ab>
+<ab xml:id="s22" xml:lang="he">וזבחים יב: א&quot;ל ההוא סבא לר&#x27; ירמיה כי פתח ר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And Zevaḥim 12b: &quot;That elder said to R&#x27; Yirmeyah: &#x27;When R&#x27; Yoḥanan began...&#x27;&quot;</ab>
+<ab xml:id="s23" xml:lang="he">ומנחות כח: אמר שמואל משמיה דסבא (ופרש&quot;י משום זקן אחד).</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And Menaḥot 28b: &quot;Shmuel said in the name of the elder&quot; (and Rashi explained: in the name of a certain elder).</ab>
+<ab xml:id="s24" xml:lang="he">ושם לז. אתא ההוא סבא תנא ליה לרבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And there 37a: &quot;That elder came [and] taught R&#x27; Yehuda HaNasi a baraita.&quot;</ab>
+<ab xml:id="s25" xml:lang="he">ושם מג. א&quot;ל ההוא סבא לר&#x27; מני הכי עבדי קמאי דקמך ואצלח עיסקייהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And there 43a: &quot;That elder said to R&#x27; Mani: &#x27;Thus did the earlier ones who preceded you act, and their business succeeded.&#x27;&quot;</ab>
+<ab xml:id="s26" xml:lang="he">וחולין ו. אשכחיה ההוא סבא לר&quot;ש בן אלעזר - לר&#x27; יצחק בר יוסף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And Ḥullin 6a: &quot;That elder found R&#x27; Shimon b. Elazar — R&#x27; Yitzḥak bar Yosef.&quot;</ab>
+<ab xml:id="s27" xml:lang="he">ושם כח: א&quot;ל ההוא סבא לר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And there 28b: &quot;That elder said to R&#x27; Yirmeyah.&quot;</ab>
+<ab xml:id="s28" xml:lang="he">ושם קכא: א&quot;ל ההוא סבא לר&quot;א הכי א&quot;ר יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And there 121b: &quot;That elder said to R&#x27; Elazar: &#x27;Thus said R&#x27; Yoḥanan.&#x27;&quot;</ab>
+<ab xml:id="s29" xml:lang="he">ונדה ח: א&quot;ל ההוא סבא לר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And Niddah 8b: &quot;That elder said to R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s30" xml:lang="he">ושם ט: בעא מיניה ההוא סבא מר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And there 9b: &quot;That elder asked of R&#x27; Yoḥanan.&quot;</ab>
+<ab xml:id="s31" xml:lang="he">ושם כז: א&quot;ל ההוא סבא לר&#x27; אמי אסברא לך טעמיה דר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And there 27b: &quot;That elder said to R&#x27; Ammi: &#x27;I will explain to you the reason of R&#x27; Yoḥanan.&#x27;&quot;</ab>
+<ab xml:id="s32" xml:lang="he">ומע&quot;ש פ&quot;ג סה&quot;ג חד סבא אמר לר&#x27; חנינא ולרי&quot;בל אבובון לא הוו עבידון כן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And Yerushalmi Ma&#x27;aser Sheni 3, end of halakhah 3: &quot;A certain elder said to R&#x27; Ḥanina and to R&#x27; Yehoshua b. Levi: &#x27;Your fathers did not act thus.&#x27;&quot;</ab>
+<ab xml:id="s33" xml:lang="he">ובכורים פ&quot;ב ה&quot;ב חד סב שאל לר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And Yerushalmi Bikkurim 2:2: &quot;A certain elder asked R&#x27; Yoḥanan.&quot;</ab>
+<ab xml:id="s34" xml:lang="he">ושם פ&quot;ג ה&quot;ד תניח חד סב קמיה דר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And there 3:4: &quot;A certain elder taught [a baraita] before R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s35" xml:lang="he">וחולין ירושלמי (הנדפס כעת) נד: חד סב שאל לר&#x27; יוחנן - א&quot;ל ניכר אותו האיש שין לו מח בקדקדו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And Yerushalmi Ḥullin (which is now printed) 54b: &quot;A certain elder asked R&#x27; Yoḥanan — He said to him: &#x27;It is evident that that man has no brain in his skull.&#x27;&quot;</ab>
+<ab xml:id="s36" xml:lang="he">ומכמה מקומות אנו רואין בבירור כדעת התוס&#x27; שאין זה אליהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And from several places we see clearly, in accordance with the view of the Tosafot, that this is not Elijah.</ab>
+</div>
+</body></text>
+</TEI>

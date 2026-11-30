@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399625.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399625.html"><head>Rav Huna bar Avin</head>
+<ab xml:id="s1" xml:lang="he">האמורא הזה היה בא&quot;י ונזכר תמיד בשם רב הונא ולא נזכר בשום מקום בירושלמי וזה אות שהיה בבלי, וכל דבריו שלח מא&quot;י לבבל כר&quot;ה כא. ששלח לרבא כד חזית דמשכה תקופת טבת וכו&#x27; וב&quot;ב נא. שלח ר&quot;ה בר אבין המוכר שדה לאשתו קנתה - ברם ר&#x27; אבא ור&#x27; אבהו וכל גדולי הדור אמרו וכו&#x27; ושם נה: שלח ישראל שלקח שדה מעכ&quot;ום - וכן היה ר&#x27; אבין ור&#x27; אילעא וכל רבותינו שוין בדבר וכו&#x27; (כל זה שלח ר&quot;ה בר אבין), ובנדרים עז: א&quot;ל רבא לר&quot;נ חזי מר האי מרבנן דאתא ממערבא ואמר איזדקיקו ליה רבנן לבריה דר&quot;ה בר אבין ושרו ליה נדריה, ומזה אנו רואין שסתם ר&#x27; אבין לא היה אביו ושהיה דר בא&quot;י והיה בזמן רבא, ומב&quot;ב נא. ששלח ברם ר&#x27; אבא ור&#x27; אבהו ולא הזכיר את שם ר&#x27; אמי ור&#x27; אסי אות היא שזה היה לאחר פטירתם, ולכן מה שאמרו קידושין ח: בני ר&quot;ה בר אבין זבון אמתא בפריטי — אתו לקמיה דר&#x27; אמי הוא ר&#x27; אמי השני הנקרא ר&#x27; אמי בבלאי וכמבואר בערכו, ובסה&quot;ד העתיק שבאו לפני רב אשי ושגגה יצאה מלפניו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">This Amora was in Eretz Yisrael and is always mentioned by the name Rav Huna, and he is not mentioned anywhere in the Yerushalmi, which is a sign that he was a Babylonian. And he sent all of his statements from Eretz Yisrael to Babylonia, as in Rosh Hashanah 21a, where he sent to Rava: &quot;When you see that the season of Tevet is prolonged, etc.,&quot; and Bava Batra 51a: Rav Huna bar Avin sent: &quot;One who sells a field to his wife, she has acquired it — however, R&#x27; Abba and R&#x27; Abbahu and all the great men of the generation said, etc.,&quot; and there 55b he sent: &quot;An Israelite who purchased a field from a gentile — and so R&#x27; Avin and R&#x27; Il&#x27;a and all our masters were in agreement on the matter, etc.&quot; (all this Rav Huna bar Avin sent). And in Nedarim 77b, Rava said to Rav Naḥman: &quot;Did the master see this one of the rabbis who came from the West [Eretz Yisrael] and said: &#x27;The rabbis attended to the son of Rav Huna bar Avin and released his vow for him&#x27;?&quot; From this we see that the unspecified R&#x27; Avin was not his father, and that he lived in Eretz Yisrael and was in the time of Rava. And from Bava Batra 51a, where he sent &quot;however, R&#x27; Abba and R&#x27; Abbahu&quot; and did not mention the names of R&#x27; Ammi and R&#x27; Assi, it is a sign that this was after their passing. Therefore, regarding what they said in Kiddushin 8b: &quot;The sons of Rav Huna bar Avin bought a maidservant for copper coins — they came before R&#x27; Ammi,&quot; this is R&#x27; Ammi the second, who is called R&#x27; Ammi Bavlai [the Babylonian], as is explained in his entry; and in Seder HaDorot he copied that they came before Rav Ashi, and an error went forth from before him.</ab>
+<ab xml:id="s2" xml:lang="he">ואפשר שהוא הנזכר כמדרשים בשם ר&quot;ה הכהן בר אבין עיין ערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it is possible that he is the one mentioned in the midrashim by the name R&#x27; Huna the Priest bar Avin; see his entry.</ab>
+</div>
+</body></text>
+</TEI>

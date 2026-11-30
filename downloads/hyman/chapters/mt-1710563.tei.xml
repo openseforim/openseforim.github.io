@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna Safra de-Sidra [the Scribe of the Order]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710563.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710563.html"><head>Rav Huna Safra de-Sidra [the Scribe of the Order]</head>
+<ab xml:id="s1" xml:lang="he">(שהיה בקי במליאות וחסירות).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(for he was an expert in plene and defective spellings).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר ירושלמי כלאים פ&quot;ג רה&quot;א, ובשבת פ&quot;ט ה&quot;ב קראו ר&#x27; חונה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Yerushalmi Kilayim 3, start of halakhah 1, and in [Yerushalmi] Shabbat 9:2 he is called R&#x27; Ḥuna.</ab>
+</div>
+</body></text>
+</TEI>

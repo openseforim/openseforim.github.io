@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rafram</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710118.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710118.html"><head>Rafram</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד רב אשי ככתובות צה: אזל רפרם אמר לשמעתיה קמיה דרב אשי, ובגיטין מב. הקשה לרב אשי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav Ashi, as in Ketubot 95b: &quot;Rafram went and stated the teaching before Rav Ashi&quot;; and in Gittin 42a he raised a difficulty to Rav Ashi.</ab>
+<ab xml:id="s2" xml:lang="he">והיה חבירו דרבינא האחרון כיומא עח. ריש גלותא איקלע להגרוניא לבי רב נתן, רפרם וכולהו רבנן אתו לפירקא, רבינא לא אתא. למחר בעי רפרם להפיס דעתיה דריש גלותא (שלא יכעוס על רבינא שלא בא) ושאלו מ&quot;ט לא אתי מר לפירקא, א&quot;ל שהיה לי כאב בכרעי – א&quot;ל רבינא לא סבר לה מר להא דרב אשי. וכל הלשון הזה מבורר שהיה אחר פטירת רב אשי כי בחיי רב אשי לא היו מתקבצין לבי ריש גלותא אך למקום רב אשי כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ג, ורבינא נפטר עוד קודם רב אשי, אך הוא רבינא בר&quot;ה האחרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a colleague of the later Ravina, as in Yoma 78a: &quot;The Exilarch happened to come to Hagronia to the house of Rav Natan. Rafram and all the rabbis came to the lecture; Ravina did not come. On the morrow Rafram wished to appease the mind of the Exilarch (so that he should not be angry at Ravina for not having come), and he asked him: &#x27;What is the reason the master did not come to the lecture?&#x27; He said to him: &#x27;Because my feet were hurting me&#x27;&quot; – [Down to] &quot;Ravina said to him: &#x27;Does the master not hold in accordance with that [teaching] of Rav Ashi?&#x27;&quot; All this phrasing makes it clear that it was after the passing of Rav Ashi, for during the lifetime of Rav Ashi they would not gather at the house of the Exilarch, but rather at the place of Rav Ashi, as is brought in the Epistle of Rav Sherira Gaon, Part 3, Chapter 3; and [the earlier] Ravina had passed away even before Rav Ashi, so this is the later Ravina bar Rav Huna.</ab>
+<ab xml:id="s3" xml:lang="he">וכן גיטין יא. רבינא סבר לאכשורי בכנופיאתה דארמאי א&quot;ל רפרם ערכאות תנן. ופליג עם רב אחא (והוא רב אחא בר רב).</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Similarly, Gittin 11a: &quot;Ravina thought to validate [documents signed] in an assembly of Arameans. Rafram said to him: &#x27;We learned: Courts.&#x27;&quot; And he disputes with Rav Aḥa (and he is Rav Aḥa bar Rav).</ab>
+<ab xml:id="s4" xml:lang="he">וכן נזכר כתובות לו. וכריתות י. אמר רפרם זאת אומרת – ואמרו הא דרפרם בדותא היא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">He is likewise mentioned in Ketubot 36a and Keritot 10a: &quot;Rafram said: This implies&quot; – and they said: &quot;That [statement] of Rafram is a fiction.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וזכה להיות ריש מתיבתא בפומבדיתא אחר רב גביהה מבי כתיל משנת תשמד עד תשנד כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ד בנוסח ב&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">He merited to be head of the academy in Pumbedita after Rav Geviha of Be Katil, from the year 744 [of the Seleucid era] until 754, as is brought in the Epistle of Rav Sherira Gaon, Part 3, Chapter 4, in the version of Beer הגולה [B. G.].</ab>
+<ab xml:id="s6" xml:lang="he">וכן מפורש בבכורות לו: שאמרו, רפרם בפומבדיתא הו&quot;ל בוכרא ויהביה ליה לכהן בלא מומא אזל שדא ביה מומא (הכהן), יומא חד חלש (רפרם) בעיניה אייתיה לקמיה, א&quot;ל בכור זה נתן לי ישראל במומו ארפסיניה לעיניה (פתח עיניו בחזקה) חזייה בשקריה א&quot;ל לאו אנא דיהביתיה לך? ומזה אנו רואין שהוא היה הריש בפומבדיתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And so it is explicit in Bekhorot 36b, where they said: &quot;Rafram in Pumbedita had a firstborn animal, and he gave it to a priest without a blemish. He (the priest) went and inflicted a blemish upon it. One day he (Rafram) was weak in his eyes. He brought it before him and said to him: &#x27;An Israelite gave me this firstborn with its blemish.&#x27; He forced open his eyes (he opened his eyes with force), saw him in his falsehood, and said to him: &#x27;Was it not I who gave it to you?&#x27;&quot; From this we see that he was the head in Pumbedita.</ab>
+<ab xml:id="s7" xml:lang="he">ור&#x27; אבהו האחרון היה מרישי כלה בישיבתו כחולין מט. שאמר רב שמואל בריה דר&#x27; אבהו (הוא היה מרבנן סבוראי שנפטר תתיח כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ד בנוסח ב&quot;ג) אבא מרישי כלה דרפרם הוה. ואחריו מלך רב רחומאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And the later R&#x27; Abbahu was among the heads of the Kallah in his academy, as in Ḥullin 49a, where Rav Shmuel the son of R&#x27; Abbahu (he was one of the Savoraic rabbis who passed away in 818 [of the Seleucid era], as is brought in the Epistle of Rav Sherira Gaon, Part 3, Chapter 4, in the version of B. G.) said: &quot;Father was among the heads of the Kallah of Rafram.&quot; And after him Rav Reḥumi reigned [as head of the academy].</ab>
+</div>
+</body></text>
+</TEI>

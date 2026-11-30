@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Avuha bar Ihi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333246.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333246.html"><head>Avuha bar Ihi</head>
+<ab xml:id="s1" xml:lang="he">אדם גדול בזמן שמואל, כנזיר כד: שא&quot;ל שמואל לא תיתוב אכרעיך עד דאמרת לי הדא מתלא, וב&quot;מ יד. אבוה בר איהי זבין עליתא מאחתיה אתא בע&quot;ח מרפא מיניה, אתא לקמיה דמר שמואל א&quot;ל כתבה לך אחריות א&quot;ל לא, א&quot;ל א&quot;כ זיל לשלמא, א&quot;ל והא מר הוא דאמר וכו&#x27;, וב&quot;מ עה. א&quot;ל שמואל הלוני מאה פלפלין במאה ועשרים ואריך, ובעירובין עד. ההוא דהוה דייר בו איבות (צ&quot;ל אבוה, דק&quot;ס) בר איהי עבד ליה לחייא ושרא ליה מר שמואל, אתא רב ענן (לאחר פטירת שמואל) שדיה וכו&#x27;, והוא ואחיו מנימן היו חסידים גדולים כמגילה כח. אבוה בר איהי ומנימן בר איהי חד אמר תיתי לי דלא אסתכלי בכותי, וח&quot;א תיתי לי דלא עבדי שותפות בהדי כותי, ובכתובות סא. יסופר עלייהו כשד ספי (לה שמש) מכל מין וחד ספי מחד מינא, מר משתעי אליהו בהדיה ומר לא משתעי אליהו בהדיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great man in the time of Shmuel, as in Nazir 24b, where Shmuel said to him, &quot;Do not sit down upon your legs until you explain this proverb to me.&quot; And in Bava Metzia 14a: &quot;Avuha bar Ihi bought an upper chamber from his sister; a creditor came and seized it from him. He came before Mar Shmuel. He said to him, &#x27;Did she write you a guarantee?&#x27; He said to him, &#x27;No.&#x27; He said to him, &#x27;If so, go in peace.&#x27; He said to him, &#x27;Was it not the Master who said, etc.&#x27;&quot; And in Bava Metzia 75a: Shmuel said to him, &quot;Lend me a hundred peppers for a hundred and twenty, and it is permitted.&quot; And in Eruvin 74a: &quot;That [alleyway] in which Eivot (one must read Avuha, Dikdukei Soferim) bar Ihi lived, he made a side-post for it and Mar Shmuel permitted it for him; Rav Anan came (after the passing of Shmuel) and threw it down, etc.&quot; And he and his brother Minyamin were great pious men, as in Megillah 28a: &quot;Avuha bar Ihi and Minyamin bar Ihi—one said, &#x27;May [reward] come to me for I have never looked at a Cuthean [gentile],&#x27; and the other said, &#x27;May [reward] come to me for I have never made a partnership with a Cuthean.&#x27;&quot; And in Ketubot 61a it is recounted about them that &quot;one fed (the attendant) from every kind [of food] and one fed [him] from one kind; with the one, Elijah conversed, and with the other, Elijah did not converse.&quot;</ab>
+</div>
+</body></text>
+</TEI>

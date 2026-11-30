@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa bar Huna or bar Rav Huna</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333492.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333492.html"><head>Rav Aḥa bar Huna or bar Rav Huna</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב ששת כב&quot;ב ע., סנהדרין מג. שבעי מרב ששת, אמר רב ששת כברכות כג. לב., עירובין כ: סח:, ב&quot;מ לג., סנהדרין פב:, וכן היה תלמידו דרבה כשבועות לו:, רב אחא בר הונא ורב שמואל בריה דרב&quot;בח ורב יצחק בריה דרב יהודה תנו שבועות בי רבה, פגע בהו רב כהנא ושאל מהם - א&quot;ל רבא בר ניתאי וכו&#x27;. ובמנחות פד: אותיב רב אחא בר אבא (צ&quot;ל בר הונא, דק&quot;ס) לרבה, והוא היה השליח בין רב חסדא לרבה להביא הלכות מזה לזה כפסחים מז., יבמות פט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Rav Sheshet, as in Bava Batra 70a [and] Sanhedrin 43a, where he inquired of Rav Sheshet; [he states] &quot;Rav Sheshet said,&quot; as in Berakhot 23a [and] 32a, Eruvin 20b [and] 68b, Bava Metzia 33a, [and] Sanhedrin 82b. Likewise, he was a student of Rabbah, as in Shevuot 36b: &quot;Rav Aḥa bar Huna, Rav Shmuel the son of Rabbah bar bar Ḥanah, and Rav Yitzḥak the son of Rav Yehudah studied [Tractate] Shevuot at the academy of Rabbah. Rav Kahana met them and asked them [a question] — Rava bar Nitai said to him, etc.&quot; And in Menaḥot 84b, &quot;Rav Aḥa bar Abba (one must read: bar Huna, Dikdukei Soferim) raised an objection to Rabbah.&quot; And he was the emissary between Rav Ḥisda and Rabbah to bring halakhot from one to the other, as in Pesaḥim 47a [and] Yevamot 89b.</ab>
+<ab xml:id="s2" xml:lang="he">וכן הקשה לר&quot;נ כחולין עו:, ובנדרים צ. שאחד נדר שלא ישא אשה עד דתני הלכתא ולא יכול ורצה להתיר נדרו, אתא רב אחא ברב הונא והטעהו והשיאו אשה ואח&quot;כ הביאו לפני רב חסדא שיתיר לו נדרו, ואמר רבא מאן חכים למיעבד כי הא מלתא אי לאו רב אחא בר&quot;ה דגברא רבה הוא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Likewise, he raised a difficulty to Rav Naḥman, as in Ḥullin 76b. And in Nedarim 90a, where someone made a vow that he would not marry a woman &quot;until he had learned halakhah,&quot; and he was unable to and wanted to have his vow annulled, &quot;Rav Aḥa bar Rav Huna came and misled him and had him marry a woman,&quot; and afterward brought him before Rav Ḥisda so that he would annul his vow; &quot;and Rava said: Who is wise enough to do such a thing if not Rav Aḥa bar Rav Huna, who is a great man?&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכפי הנראה היה דיין בעירו כדמשמע קידושין יב: שאחד קידש אשה בשוטיתא דאסא בשוקא שלחה רב אחא בר הונא לקמיה דרב יוסף כה&quot;ג מאי שלח ליה נגדיה כרב וכו&#x27;. והתרועע עם כל גדולי הדור עם אביי ורבא, כשבת קכד., ב&quot;ב קטז: שישב עם רב ספרא ור&quot;ה בר חנינא ואביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And as it appears, he was a judge in his city, as is implied in Kiddushin 12b, where someone betrothed a woman &quot;with a myrtle branch in the marketplace; Rav Aḥa bar Huna sent [the inquiry] before Rav Yosef: In a case like this, what is the law? He sent [back] to him: Flog him in accordance with Rav, etc.&quot; And he associated with all the great men of the generation, with Abaye and Rava, as in Shabbat 124a [and] Bava Batra 116b, where he sat with Rav Safra, Rav Huna bar Ḥanina, and Abaye.</ab>
+<ab xml:id="s4" xml:lang="he">ויותר מכולן שקיל וטרי עם רבא, אותיב לרבא כמנחות טז. עא:, חולין לב:, רמי לרבא שבת קג., בעי מרבא קידושין נו: וכששלחה איפרא הורמיז קרבן לרבא שיקריב עבורה שלח רבא את רב ספרא ורב אחא בר&quot;ה שהם יוציאו הדבר ע&quot;פ הדין, כזבחים קטז: וגם אביי היה שם (א&quot;כ היה זה קודם שמלך רבא), ומה שמצינו שבת סו: שהקשה לרב אשי הוא ט&quot;ס וצ&quot;ל כגרסת דק&quot;ס רב אחא בריה דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And more than with all of them, he engaged in halakhic give-and-take with Rava: he raised an objection to Rava, as in Menaḥot 16a [and] 71b, [and] Ḥullin 32b; he pointed out a contradiction to Rava in Shabbat 103a; he inquired of Rava in Kiddushin 56b. And when Ifra Hormiz sent a sacrifice to Rava so that he would offer it on her behalf, Rava sent Rav Safra and Rav Aḥa bar Rav Huna so that they would carry out the matter in accordance with the law, as in Zevaḥim 116b; and Abaye was also there (if so, this was before Rava became head of the academy). And that which we find in Shabbat 66b, that he raised a difficulty to Rav Ashi, is a scribal error, and one must read in accordance with the version of Dikdukei Soferim: &quot;Rav Aḥa the son of Rava.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">והניח אחריו בן ת&quot;ח בשם רבא כנדה לא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he left behind a son who was a Torah scholar by the name of Rava, as in Niddah 31b.</ab>
+</div>
+</body></text>
+</TEI>

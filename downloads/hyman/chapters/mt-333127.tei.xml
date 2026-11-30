@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba (ha-Kohen) bar Pappa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333127.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333127.html"><head>R&#x27; Abba (ha-Kohen) bar Pappa</head>
+<ab xml:id="s1" xml:lang="he">נזכר במ&quot;ד פט&quot;ו-ז ותנחומא בהעלותך-כ יספר על עצמו כשהיה רואה סיעה של בני אדם היה הולך בדרך אחרת שלה להטריח עליהן לעמוד מפניו, וכשבא לפני ר&#x27; יוסי בר זבידא (הוא חבירו דר&#x27; יונה) א&quot;ל צריך אתה לעבור לפניהם ויעמדו מפניך ואתה תביאם לידי י&quot;ש, ומזה אנו רואים שהיה בדור הרביעי, אבל ר&#x27; אבא בר פפא היה בדור השלישי עם ר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Bamidbar Rabbah 15:7 and Tanḥuma Beha&#x27;alotekha 20, [where] he relates about himself that when he would see a group of people, he would go by another road so as not [Hebrew text has שלה, a typographical error for שלא] to burden them to stand up before him. And when he came before R&#x27; Yose bar Zevida (who was the colleague of R&#x27; Yonah), he said to him: &quot;You must pass before them so that they will stand up before you, and you will bring them to the fear of Heaven.&quot; And from this we see that he was in the fourth generation, whereas R&#x27; Abba bar Pappa was in the third generation with R&#x27; Zeira.</ab>
+</div>
+</body></text>
+</TEI>

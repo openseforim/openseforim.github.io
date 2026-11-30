@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba (a Tanna during the time of the Temple)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/332920.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/332920.html"><head>Abba (a Tanna during the time of the Temple)</head>
+<ab xml:id="s1" xml:lang="he">נזכר פאה פ&quot;ב מ&quot;ו מעשה שזרע רבי שמעון איש המצפה [ובא] לפני רבן גמליאל [הזקן] ועלו ללשכת הגזית ושאלו, אמר נחום הלבלר מקובל אני מר&#x27; מיאשא שקבל &quot;מאבא&quot; שקבל מזוגות, ולפי סדר הזמנים היה אבא זה תלמיד דהלל ושמאי שהיו סוף הזוגות וכן פירש&quot;י ותוס&#x27; בנזיר נו: אך יש גורסין שקבל &quot;מאביו&quot; וכן הוא בפי&#x27; הרא&quot;ש בנזיר נו: וביוחסין מאמר ראשון ערך ר&#x27; ישמעאל מביא מתוספתא ביצה פ&quot;ג וז&quot;ל אמרו עליו על ר&#x27; אבא ור&#x27; אלעזר ב&quot;ר צדוק ועל אבא שאול בן בטנית שהיו חנונים בירושלים, ואם נקים גרסתו (כי בתוספתא שלנו ליתא תיבת ר&#x27; אבא), הוא אבא זה הנזכר בפאה כמו שבארנו בערך ר&quot;א בר צדוק שהיה אביו דר&#x27; צדוק שהיה בחורבן ור&quot;א זה היה בזמן ר&quot;ג הזקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Mishnah Peah 2:6: &quot;It happened that R&#x27; Shimon of Mitzpah sowed [and came] before Rabban Gamliel [the Elder], and they went up to the Chamber of Hewn Stone and inquired. Naḥum the Scribe said: &#x27;I have received a tradition from R&#x27; Meyasha, who received it from Abba, who received it from the Zugot [Pairs].&#x27;&quot; According to the chronological order, this Abba was a disciple of Hillel and Shammai, who were the end of the Zugot, and so Rashi and Tosafot explained in Nazir 56b. However, there are some who read: &quot;who received it from his father [me-aviv],&quot; and so it is in the commentary of the Rosh on Nazir 56b. And in Sefer Yuḥasin, Maamar 1, under the entry &quot;R&#x27; Yishmael,&quot; he cites from Tosefta Beitzah chapter 3, and these are his words: &quot;They said about R&#x27; Abba and R&#x27; Elazar b&#x27;R&#x27; Tzadok and about Abba Shaul ben Batnit that they were shopkeepers in Jerusalem.&quot; And if we uphold his reading (for in our Tosefta the words &quot;R&#x27; Abba&quot; are not present), he is this Abba mentioned in Peah, as we explained under the entry &quot;R&#x27; Elazar bar Tzadok&quot; that he was the father of R&#x27; Tzadok who lived at the time of the Destruction, and this R&#x27; Elazar lived in the time of Rabban Gamliel the Elder.</ab>
+</div>
+</body></text>
+</TEI>

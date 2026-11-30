@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Taḥlifa bar Maarava</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334441.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334441.html"><head>R&#x27; Taḥlifa bar Maarava</head>
+<ab xml:id="s1" xml:lang="he">נראה שקראוהו כן יען שבזמנו היה גם בבבל אמורא בשם רב תחליפא והוא היה מא&quot;י כפירש&quot;י ב&quot;מ ז. ולכן קראוהו בר מערבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It appears that they called him thus because in his time there was also in Babylonia an Amora by the name of Rav Taḥlifa, whereas he was from Eretz Yisrael, as Rashi explained in Bava Metzia 7a, and therefore they called him &quot;bar Maarava&quot; [son of the West].</ab>
+<ab xml:id="s2" xml:lang="he">הוא זכה עוד להיות מהתנאים השונין ברייתות בישיבת ר&#x27; יוחנן כמנחות יד: בעי ר&#x27; יוחנן — תנא ליה רב תחליפא ממערבא (ובדק&quot;ס בר מערבא), אך עיקר ישיבתו היה לפני ר&#x27; אבהו וכדמצינו תמיד תני רב תחליפא בר מערבא קמיה דר&#x27; אבהו כגיטין נב:, סוטה כז., ב&quot;ק לג:, ב&quot;מ ז. (ומחוי ליה ר&#x27; אבהו ובשבועה), ב&quot;ב עז:, סנהדרין עז:, ואמרו ברכות נה. רב תחליפא בר מערבא שמע מר&#x27; יוחנן ואזיל וקא אמר קמיה דר&#x27; אבהו, א&quot;ל אתון מהתם מתניתו לה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He still merited to be among the Tannaim [reciters of traditions] who recite baraitot in the academy of R&#x27; Yoḥanan, as in Menaḥot 14b: &quot;R&#x27; Yoḥanan asked — Rav Taḥlifa from the West (and in Dikdukei Soferim: bar Maarava) recited a baraita to him.&quot; However, his primary sitting [in study] was before R&#x27; Abbahu, as we always find: &quot;Rav Taḥlifa bar Maarava recited a baraita before R&#x27; Abbahu,&quot; as in Gittin 52b, Sotah 27a, Bava Kamma 33b, Bava Metzia 7a (&quot;and R&#x27; Abbahu motioned to him: &#x27;and with an oath&#x27;&quot;), Bava Batra 77b, and Sanhedrin 77b. And they said in Berakhot 55a: &quot;Rav Taḥlifa bar Maarava heard it from R&#x27; Yoḥanan, and went and said it before R&#x27; Abbahu. He said to him: &#x27;You derive it from there,&#x27; etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">והיה רגיל לירד לבבל ככתובות ח. רב תחליפא בר מערבא איקלע לבבל בריך שית אריכתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he was accustomed to go down to Babylonia, as in Ketubot 8a: &quot;Rav Taḥlifa bar Maarava happened to come to Babylonia; he recited six long blessings.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן עירובין נד: אמר רב חסדא אין התורה נקנית אלא בסימנין — שמעה רב תחליפא בר מערבא אזל אמרה קמיה דר&#x27; אבהו א&quot;ל אתון מהתם מתניתו לה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise in Eruvin 54b: &quot;Rav Ḥisda said: The Torah is acquired only through mnemonic signs — Rav Taḥlifa bar Maarava heard it, and went and said it before R&#x27; Abbahu. He said to him: &#x27;You derive it from there,&#x27; etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ומו&quot;ק כז. כי אתא רבין א&quot;ל ההוא מרבנן ורב תחליפא בר מערבא שמיה דהוה שכיח בשוקא דגילדאי, ובנדרים נו. איתא בשוקא דצלעי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Moed Katan 27a: &quot;When Ravin came, a certain one of the rabbis, and Rav Taḥlifa bar Maarava was his name, who used to frequent the leather-market, said to him...&quot; And in Nedarim 56a it is found: &quot;in the leather-market [shuka de-tzalei].&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ויען שלא נסמך לכן נקרא תמיד בשם רב תחליפא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And because he was not ordained, he is therefore always called by the title Rav Taḥlifa.</ab>
+<ab xml:id="s7" xml:lang="he">ומו&quot;ק ט. מצינו תני תחליפא ואפשר שהוא רב תחליפא בר מערבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Moed Katan 9a we find: &quot;Taḥlifa recited a baraita,&quot; and it is possible that he is Rav Taḥlifa bar Maarava.</ab>
+</div>
+</body></text>
+</TEI>

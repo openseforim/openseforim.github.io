@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Tamlon</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381520.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381520.html"><head>Bar Tamlon</head>
+<ab xml:id="s1" xml:lang="he">בפס&#x27; רבתי פ&quot;ב דעשרת הדברות-ו שאחד הפקיד אצל בר תמלון כסף וכיחש בו, ובאו לב&quot;ד והוצרך לישבע, ולקח בר תמלון הכסף ושם בקנה חלולה ובשעת השבועה נתנו שיחזיק בקנה וכו&#x27;, ובנדרים כה. מובא המעשה הידוע בשם קניא דרבא אך שם לא נזכר שמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Pesikta Rabbati, chapter 2 of the Ten Commandments, [section] 6: that someone deposited money with Bar Tamlon and he denied it, and they came to the court and he was required to take an oath, and Bar Tamlon took the money and placed it in a hollow reed, and at the time of the oath he gave it [to the depositor] so that he would hold the reed, etc. And in Nedarim 25a the well-known incident is brought under the name of &quot;the reed of Rava,&quot; but there his name is not mentioned.</ab>
+</div>
+</body></text>
+</TEI>

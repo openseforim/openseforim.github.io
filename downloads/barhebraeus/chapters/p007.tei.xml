@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 7</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p007.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p007.html"><head>Page 7</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܵܐ .ܐ.ܐܲܒ݂̈ܗܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">First Generation: The Patriarchs.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܫܲܒ݂ܥܵܐ ܒܐܝܼܵܪ ܠܗܸܦܟܬܵܐ ܕܫܲܢ̄ܬܵܐ ܢܦܲܩܼܘ ܡ̣ܢ ܩܸܒ݂ܘܿܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And on the seventh of Iyyar, at the turn of the year, they came out of the ark.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܫܲܒ݂ܩܼܘܼܗ̇ ܒܐܲܦܵܡܝܼܐ ܡܝܼܛܪܵܦܘܿܠܝܼܣ ܕܦܝܼܤܝܼܕܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And they left it in Apamea, the metropolis of Pisidia,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܲܝܟ݂ ܕܐܸܡܲܪ ܝܵܘܤܝܼܦܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">as Josephus said.</ab>
+<ab xml:id="s5" xml:lang="syr">ܟܵܢ̈ܫܵܢ ܫܢܲܝ̈ܐ ܡ̣ܢ ܐܕܵܡ ܠܛܵܘܦܵܢܵܐ ܬܪܹܝܢ ܐܲܠܦܝܼ̈ܢ ܘܡܲܐܬܹܝܢ ܘܐܲܪܒ݁ܥܝܼܢ ܘܬܲܪܬܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">The years from Adam to the Flood total two thousand two hundred and forty-two.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܟܸܢ ܦܲܠܸܓ݂ ܢܘܿܚ ܐܲܪܥܵܐ ܠܲܬ݂ܠܵܬ݂ܵܐ ܒܢܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And then Noah divided the earth among his three sons.</ab>
+<ab xml:id="s7" xml:lang="syr">ܬܚܘܼܡ ܫܹܝܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">The territory of Shem:</ab>
+<ab xml:id="s8" xml:lang="syr">ܦܵܪܹܣ ܘܒ݂ܵܩܘܼܪܛܘܿܣ ܥܕܲܡܵܐ ܠܗܸܢܕܘܿ ܘܪܝܼܢܘܿܩܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Persia and Bactria {OCR?}, as far as India and Rhinocorura.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܢܵܘ̈ܗܝ ܐܵܬ݂ܘܿܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And his sons are the Assyrians,</ab>
+<ab xml:id="s10" xml:lang="syr">ܟܲܠܕܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">the Chaldeans,</ab>
+<ab xml:id="s11" xml:lang="syr">ܠܘܼܕܵܝܹ̈ܐ ܓܠܘܿܪ̈ܵܝܹܐ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">the Lydians (the Illyrians),</ab>
+<ab xml:id="s12" xml:lang="syr">ܤܘܼܪ̈ܝܹܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">the Syrians,</ab>
+<ab xml:id="s13" xml:lang="syr">ܥܸܒ݂ܪܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">the Hebrews,</ab>
+<ab xml:id="s14" xml:lang="syr">ܦܵܪ̈ܤܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">the Persians.</ab>
+<ab xml:id="s15" xml:lang="syr">ܬܚܘܼܡ ܚܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">The territory of Ham:</ab>
+<ab xml:id="s16" xml:lang="syr">ܡ̣ܢ ܪܝܼܢܘܿܩܘܼܪܵܐ ܥܕܲܡܵܐ ܠܓܲܕܝܼܪܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">from Rhinocorura as far as Gadeira.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܒ݂ܢܵܘ̈ܗܝ ܗܸܢܕܘܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And his sons are the Indians,</ab>
+<ab xml:id="s18" xml:lang="syr">ܡܸܨܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">the Egyptians,</ab>
+<ab xml:id="s19" xml:lang="syr">ܐܝܼܓ݂ܘܼܦܛܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">the Aegyptians,</ab>
+<ab xml:id="s20" xml:lang="syr">ܚܹܝ̈ܬ݂ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">the Hittites,</ab>
+<ab xml:id="s21" xml:lang="syr">ܝܲܒ݂ܘܿܤܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">the Jebusites,</ab>
+<ab xml:id="s22" xml:lang="syr">ܚܵܘܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">the Hivites,</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܵܡܘܿܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">the Amorites,</ab>
+<ab xml:id="s24" xml:lang="syr">ܓܲܪ̈ܓ݁ܘܿܤܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">the Girgashites,</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܵܪ̈ܘܿܕܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">the Arvadites.</ab>
+<ab xml:id="s26" xml:lang="syr">ܬܚܘܼܡ ܝܲܦ̮ܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">The territory of Japheth:</ab>
+<ab xml:id="s27" xml:lang="syr">ܡ̣ܢ ܡܵܕܲܝ ܠܓܲܕܝܼܪܘܿܢ ܓܲܒܵܐ ܓܲܪܒ݁ܚ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">from Media to Gadeira, the northern side.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܒ݂ܢܵܘ̈ܗܝ ܡܵܩܹܕ݂ܘܿܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And his sons are the Macedonians,</ab>
+<ab xml:id="s29" xml:lang="syr">ܐܲܪ̈ܡܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">the Armenians,</ab>
+<ab xml:id="s30" xml:lang="syr">ܡܵܕܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">the Medes,</ab>
+<ab xml:id="s31" xml:lang="syr">ܝܵܘܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">the Greeks,</ab>
+<ab xml:id="s32" xml:lang="syr">ܓܵܛܝܼܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">the Gauls (or Latins) {OCR?},</ab>
+<ab xml:id="s33" xml:lang="syr">ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">the Romans,</ab>
+<ab xml:id="s34" xml:lang="syr">ܐܝܼܒ݂ܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">the Iberians.</ab>
+<ab xml:id="s35" xml:lang="syr">ܒܵܬܲܪ ܢܘܿܝ ܫܹܡ ܒܪܹܗ ܒܲܪ ܡܵܐܐ ܘܲܚܕܵܐ ܫܲܢ̄ܬܵܐ ܐܵܘܠܸܕ݂ ܠܐܲܪܦܲܟ݂ܫܵܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">After Noah, Shem his son, at the age of one hundred and one years, begot Arpachshad.</ab>
+<ab xml:id="s36" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܡܲܐܬܹ݁ܝܢ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">All his days were two hundred years {OCR?}.</ab>
+<ab xml:id="s37" xml:lang="syr">ܒܵܬܲܪ ܫܡ ܕܫܵܪ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">After Shem, Arpachshad {OCR?} his son.</ab>
+<ab xml:id="s38" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝܼ̈ܢ ܐܵܘܠܸܕ݂ ܠܩܲܝܢܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">At the age of one hundred and thirty years, he begot Cainan.</ab>
+<ab xml:id="s39" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܘ̈ܗܝ ܐܲܪܒܲܥܡܵܐܐ ܘܸܫܬ݁ܝܼܢ ܘܚܲܡܸܫ ܫܢܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">All his days were four hundred and sixty-five years.</ab>
+<ab xml:id="s40" xml:lang="syr">ܒܵܬܲܪ ܐܲܪܦܲܟ݂ܫܵ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">After Arpachshad:</ab>
+<ab xml:id="s41" xml:lang="syr">ܩܲܝܢܲܢ ܒܪܹܗ ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܫܵܠܵܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Cainan his son, at the age of one hundred and thirty years, begot Shelah.</ab>
+<ab xml:id="s42" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܐܲܪܒܲܥܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">All his days were four hundred and thirty years.</ab>
+<ab xml:id="s43" xml:lang="syr">ܠܗܵܢܵܐ ܩܲܝܢܵܢ ܘܠܲܫܢܵܘ̈ܗܝ ܠܵܐ ܚܵܫܹ̇ܒ݂ ܐܹܘܤܹܒ݁ܝܼܘܿܣ ܡ̇ܢ ܒܝܘܼܒܵܠܵܐ ܕܲܫ̈ܢܲܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">This Cainan and his years Eusebius does not reckon in the succession of years,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܵܦܠܵܐ ܟܬ݂ܵܒ݂ܵܐ ܥܸܒ݂ܪܵܝܵܐ ܘܕܝܼܠܲܢ ܤܘܼܪܝܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">nor does the Hebrew book, nor our Syriac one;</ab>
+<ab xml:id="s45" xml:lang="syr">ܠܘܼܩܵܐ ܕܝܢ ܡܲܕܟܲܪ ܠܹܗ ܒܐܘܲܢܓܲܠܝܼܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Luke, however, mentions him in the Gospel.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܐܲܝܟ݂ ܕܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And as it is said:</ab>
+<ab xml:id="s47" xml:lang="syr">ܗ݀ܘ ܐܸܫܟܲܚ ܟܲܠܕ݂ܵܝܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">He discovered Chaldean astrology {or wisdom},</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܒ݂ܢܵܘ̈ܗܝ ܐܲܝܟ݂ ܕܠܲܐܠܵܗܵܐ ܤܓܸܕ݂ܘ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and his sons worshipped him as a god,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܲܩܝܼܡ̣ܘ ܠܹܗ ܨ̇ܠܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and they set up an image for him;</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܫܲܪܝܲܬ݀ ܡܸܓ݂ܕܲܐ ܨܲܠܡܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and from here began the worship of images.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܗ݀ܘ ܒܢܵܐ ܠܚܵܪܵܢ ܡܕܝܼܢ̄ܬܵܐ ܥܲܠ ܫܸܡ ܗܵܪܵܢ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And he built the city of Harran after the name of Haran, his son.</ab>
+<ab xml:id="s52" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܥܵܒ݂ܵܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">At the age of one hundred and thirty years, he begot Eber.</ab>
+<ab xml:id="s53" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܐܲܪܒܲܥܡܵܐܐ ܘܸܫܬ݁ܝܼܢ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">All his days were four hundred and sixty years.</ab>
+<ab xml:id="s54" xml:lang="syr">ܫܵܬܲܪ ܘܲܬ݂ܠܵܬ݂ ܫܢܝܼ̈ܢ ܐܵܘܠܸܕ݂ ܠܦܵܠܵܓ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">At the age of one hundred and thirty-four years {OCR?}, he begot Peleg.</ab>
+<ab xml:id="s55" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܬܠܵܬ݂ܡܵܐܐ ܘܐܲܪܒ̇ܥܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">All his days were three hundred and forty-three years {OCR?}.</ab>
+<ab xml:id="s56" xml:lang="syr">ܘܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">And it is said:</ab>
+<ab xml:id="s57" xml:lang="syr">ܕܡܸܢܹܗ ܐܸܫ̣ܬܲܡܲܗܘ ܥܸܒ݂ܪ̈ܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">that from him the Hebrews were named.</ab>
+<ab xml:id="s58" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܐܲܪܥܘܿ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">At the age of one hundred and thirty years, he begot Reu.</ab>
+<ab xml:id="s59" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܬܠܵܬ݂ܡܵܐܐ ܘܐܲܪܒ݁ܥܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">All his days were three hundred and forty-three years {OCR?}.</ab>
+<ab xml:id="s60" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܡܵܐܐ ܘܲܚܕ݂ܵܐ ܕܝܼܠܹܗ ܐܲܡ̣ܠܸܟ݂ ܡܲܠܟܵܐ ܩܲܕ݂ܡܵܝܵܐ ܒܡܸܨܪܹܝܢ ܦܵܢܘܿܦܝܼܣ ܫ̈ܢܲܝܵܐ ܫܬ݁ܝܼܢ ܘܲܬ݂ܡܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">And in his one hundred and first year, the first king reigned in Egypt, Panophis, for sixty-eight years.</ab>
+<ab xml:id="s61" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܡܵܐܐ ܘܐܲܪܒ݁ܥܝܼܢ ܕܦܵܠܵܓ݂ ܐܸܬ݂ܦܲܠܓܲܬ̤ ܬܘܼܒ݂ ܐܲܪܥܵܐ ܦܘܼܠܵܓ݂ܐ ܕܲܬ݂ܪܹܝܢ ܒܹܝܬ݂ ܒܢܲܝ̈ ܢܘܿܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">And in the one hundred and fortieth year of Peleg, the earth was divided again, a second division, among the sons of Noah.</ab>
+<ab xml:id="s62" xml:lang="syr">ܘܠܲܒ̈ܲܢܲܝ ܫܹܝܡ 3</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">And to the sons of Shem...</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥinena bar Idi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717406.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717406.html"><head>Rav Ḥinena bar Idi</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב אדא בר אהבה כע&quot;ז מ. שיתיב קמיה ויתיב וקאמר (רב אדא בר אהבה ודלא כסה&quot;ד שקאי על רב חיננא ב&quot;א) א&quot;ל מנ&quot;ל הא, א&quot;ל מג&#x27; קראי שמיע לי מרב ושמואל ור&quot;י. ובפסחים עה. בעי מרב אדא בר אהבה – א&quot;ל הפת מותרת, א&quot;ל והאמר רב חיננא סבא א&quot;ר אסי אר&quot;י. ויותר נראה גרסת דק&quot;ס שגורס והאמר רב חנא סבא אר&quot;י, כי רב חיננא סבא היה תלמיד רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Rav Adda bar Ahavah, as in Avodah Zarah 40a, where he sat before him, and he sat and said (Rav Adda bar Ahavah [said this], and not like Seder HaDorot who refers it to Rav Ḥinena bar Idi), he said to him: &quot;From where do you know this?&quot; He said to him: &quot;I heard it from three verses, from Rav, Shmuel, and R&#x27; Yoḥanan.&quot; And in Pesaḥim 75a he inquired of Rav Adda bar Ahavah — he said to him: &quot;The bread is permitted.&quot; He said to him: &quot;But did not Rav Ḥinena Saba say in the name of R&#x27; Assi in the name of R&#x27; Yoḥanan?&quot; And the reading of Dikdukei Soferim appears more likely, which reads: &quot;But did not Rav Ḥana Saba say in the name of R&#x27; Yoḥanan,&quot; because Rav Ḥinena Saba was a student of Rav.</ab>
+<ab xml:id="s2" xml:lang="he">דבריו מצינו אך באגדה כשבת סג. שאמר כל העושה מצווה כמאמרה אין מבשרין אותו בשורות רעות. וב&quot;מ נט. א&quot;ר חיננא בריה דר&#x27; אידי מאי דכתיב ולא תונו וכו&#x27; – עם שאתך בתורה ובמצות אל תונהו. ואולי הוא ר&#x27; חנינא בר אידי הנזכר תענית ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">We find his words only in aggadah, as in Shabbat 63a, where he said: &quot;Anyone who performs a mitzvah as it is commanded, they do not bring him bad tidings.&quot; And in Bava Metzia 59a: Rav Ḥinena the son of R&#x27; Idi said: &quot;What is [the meaning of] that which is written: &#x27;And you shall not wrong&#x27; etc. — a people that is with you in Torah and in mitzvot, do not wrong him.&quot; And perhaps he is R&#x27; Ḥanina bar Idi who is mentioned in Ta&#x27;anit 7a.</ab>
+</div>
+</body></text>
+</TEI>

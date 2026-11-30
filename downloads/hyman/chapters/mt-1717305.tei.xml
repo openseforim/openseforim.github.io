@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Ḥanan (a Tanna of the baraita)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717305.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717305.html"><head>Abba Ḥanan (a Tanna of the baraita)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; אליעזר ואמר תמיד בשמו כיבמות סד., סוטה יד., ב&quot;ב קיט. קל., סנהדרין יז., מכלתא משפטים פ&quot;ג, ספרי נשא כג. סו, פה, קכח, שלח ה, ח, יא, קרח לט. ובכמה מקומות מצינו שאמר בשם ר&#x27; אלעזר גכיומא ג:, יבמות מח:, צה:, מכלתא בא פ&quot;ז, משפטים פ&quot;כ, ובכולן צ&quot;ל ר&#x27; אליעזר כי היה חבירו דר&#x27; שמעון שזורי (שהיה תלמידו דר&#x27; טרפון) כנזיר מה. שאמר אבא חנן משום ר&#x27; אליעזר – ר&quot;ש שזורי אומר – א&quot;ל אבא חנן לדבריך סוטה תוכיח. וכן מצינו שאמר משום ר&#x27; יהושע כנדה כט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of R&#x27; Eliezer and always transmitted in his name, as in Yevamot 64a, Sotah 14a, Bava Batra 119a, 130a, Sanhedrin 17a, Mekhilta Mishpatim chapter 3, Sifrei Naso 23, 66, 85, 128, Shelaḥ 5, 8, 11, Koraḥ 39. And in several places we find that he transmitted in the name of R&#x27; Elazar, as in Yoma 3b, Yevamot 48b, 95b, Mekhilta Bo chapter 7, Mishpatim chapter 20, and in all of them one must read R&#x27; Eliezer, because he was the colleague of R&#x27; Shimon Shezuri (who was a disciple of R&#x27; Tarfon), as in Nazir 45a, where Abba Ḥanan said in the name of R&#x27; Eliezer — &quot;R&#x27; Shimon Shezuri says — Abba Ḥanan said to him: According to your words, the [case of the] sotah will prove [otherwise].&quot; And likewise we find that he transmitted in the name of R&#x27; Yehoshua, as in Niddah 29a.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו שחולק עם ר&#x27; יונתן כמכלתא משפטים פ&quot;ג, ושם פי&quot;ב עם ר&#x27; יאשיה, וכן מובא ב&quot;ב קיט: ובל&quot;ס שכן סדא מסדרי התלמוד והמכלתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find that he disagrees with R&#x27; Yonatan, as in Mekhilta Mishpatim chapter 3, and there in chapter 12 with R&#x27; Yoshiyah, and likewise it is cited in Bava Batra 119b; and without doubt the redactors of the Talmud and the Mekhilta arranged [their statements] so.</ab>
+<ab xml:id="s3" xml:lang="he">וכן כתב רש&quot;ג באגרתו ח&quot;א פ&quot;ב שהיה בדור ר&#x27; ישמעאל בנו של ר&quot;י בן ברוקא וריב&quot;ק, ולפעמים נקרא אבא חנין כזבחים ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise Rav Sherira Gaon wrote in his Iggeret, part 1, chapter 2, that he was in the generation of R&#x27; Yishmael the son of R&#x27; Yoḥanan ben Beroka and R&#x27; Yehoshua ben Korḥa, and sometimes he is called Abba Ḥanin, as in Zevaḥim 4a.</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר אך פ&quot;א בפ&quot;ע בגיטין נו: שדרש מי כמוך חסין מי כמוך חסין וקשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned only once in his own right, in Gittin 56b, where he expounded: &quot;&#x27;Who is like You, mighty (ḥasin)&#x27; [Psalms 89:9] — who is like You, mighty and hard [in self-restraint, that You hear the blasphemy and reviling of that wicked man and keep silent].&quot;</ab>
+</div>
+</body></text>
+</TEI>

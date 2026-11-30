@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanina (or Ḥananiah) of Ono</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717429.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717429.html"><head>R&#x27; Ḥanina (or Ḥananiah) of Ono</head>
+<ab xml:id="s1" xml:lang="he">נזכר במשנה גיטין ספ&quot;ו, זו הלכה העלה ר&#x27; חנינא איש אונו מבית האסורין (משמו של ר&quot;ע שנחבש בבית האסורין, רש&quot;י). ובגמרא שם סז. א&quot;ר שמעון ברבי לפני רבי מאחר שר&quot;מ וחנינא איש אונו חולקין וכו&#x27;, ובסנהדרין יא: חנניה איש אונו העיד אם עיברוה בגליל שהיא מעוברת, וכן נזכר נדרים פ&quot;ו ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in the Mishnah, Gittin, end of chapter 6: &quot;This halakhah R&#x27; Ḥanina of Ono brought up from the prison&quot; (in the name of R&#x27; Akiva, who was imprisoned in the prison, Rashi). And in the Gemara there, 67a: R&#x27; Shimon b. Rabbi said before R&#x27; Yehuda HaNasi, &quot;Since R&#x27; Meir and Ḥanina of Ono disagree, etc.&quot; And in Sanhedrin 11b: &quot;Ḥananiah of Ono testified that if they intercalated it [the year] in the Galilee, it is intercalated.&quot; And similarly he is mentioned in Yerushalmi Nedarim 6:8.</ab>
+</div>
+</body></text>
+</TEI>

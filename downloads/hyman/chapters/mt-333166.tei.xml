@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Mari the Exilarch</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333166.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333166.html"><head>Abba Mari the Exilarch</head>
+<ab xml:id="s1" xml:lang="he">נזכר נדה סז: שאשתו כעסה עליו ולא רצתה לילך לטבילה ואזל ר&quot;נ בר יצחק לפייסה. ובסע&quot;ז שהיה בן מר עוקבא ריש גלותא ורבא ורבינא חכמים שלו, אך ידוע שכל דבריו מקוטעים ומשובשים וחסרים, ובסה&quot;ד מביא מתשובת מהרש&quot;ל ס&quot;ו שרב נחמן היה חתנו, ובמחילה מעצמותיו הקדושים שחשב שר&quot;נ בר יצחק הוא חתניה דבי נשיאה כדעת רש&quot;י וכבר בארנו בערך ר&quot;נ שגם דעת רש&quot;י שר&quot;נ בר יעקב היה חתניה דבי נשיאה ולא ר&quot;נ בר יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Niddah 67b: that his wife was angry with him and did not want to go for immersion, and Rav Naḥman bar Yitzḥak went to appease her. And in Seder Olam Zuta [it is written] that he was the son of Mar Ukva the Exilarch, and Rava and Ravina were his sages; however, it is known that all its words are fragmented, corrupted, and deficient. And in Seder HaDorot he brings from the Responsa of Maharshal, section 6, that Rav Naḥman was his son-in-law; and begging pardon from his holy bones, for he thought that Rav Naḥman bar Yitzḥak was the son-in-law of the house of the Nasi, in accordance with the opinion of Rashi—and we have already explained in the entry on Rav Naḥman that it is also the opinion of Rashi that Rav Naḥman bar Yaakov was the son-in-law of the house of the Nasi, and not Rav Naḥman bar Yitzḥak.</ab>
+</div>
+</body></text>
+</TEI>

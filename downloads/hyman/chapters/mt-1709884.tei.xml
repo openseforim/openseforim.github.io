@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah bar Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709884.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709884.html"><head>Rabbah bar Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">בחולין מה: אמר רבה בר תחליפא א&quot;ר ירמיה בר אבא אמר רב, ובשבת קכ. אמר משמיה דרב, ולכן הביאו השארית יוסף בתלמידי דרב, ושגג בזה בסה&quot;ד שכותב שצ&quot;ל שאמר בשם רבא, ולא עיין בפנים כחולין מה: שא&quot;ל אביי לר&quot;ז מאי תיבעי לך מי לא תנן – ואמר רבה בר תחליפא וכו&#x27;, הרי אביי מביא ראיה לדבריו מרבה ב&quot;ת ואיך נאמר שאמר בשם רבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Ḥullin 45b, Rabbah bar Taḥlifa said in the name of R&#x27; Yirmeyah bar Abba in the name of Rav, and in Shabbat 120a, he spoke in the name of Rav; and therefore She&#x27;erit Yosef brought him among the disciples of Rav. And the author of Seder HaDorot erred in this, writing that one must read that he spoke in the name of Rava, and he did not look inside the text, as in Ḥullin 45b, where Abaye said to Rav Zevid [or R&#x27; Zeira]: &quot;What is your dilemma? Did we not learn in a Mishnah—and Rabbah bar Taḥlifa said, etc.&quot; Behold, Abaye brings a proof for his words from Rabbah bar Taḥlifa, so how could we say that he spoke in the name of Rava?</ab>
+<ab xml:id="s2" xml:lang="he">ומה שמצינו עירובין מ. שרבא בר תחליפא הקשה לרבינא – אתו לקמיה דרבא, כבר פירשתי שהיה כתוב רב&quot;א והוא ר&quot;ת רב אחא בר תחליפא וכמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And as for what we find in Eruvin 40a, that Rava bar Taḥlifa raised a difficulty to Ravina—&quot;they came before Rava&quot;—I have already explained that it was written &quot;רב&quot;א&quot; [Rava], which is an abbreviation for Rav Aḥa bar Taḥlifa, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

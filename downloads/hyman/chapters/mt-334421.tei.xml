@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Todos of Rome</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334421.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334421.html"><head>Todos of Rome</head>
+<ab xml:id="s1" xml:lang="he">בברכות יט. תני רב יוסף תודוס איש רומי הנהיג את בני רומי לאכול גדיים מקולסין בלילי פסחים (בחו&quot;ל), שלח לו שמעון בן שטח אלמלא תודוס אתה גוזרני עליך נדוי, ובפסחים נג. מובא המאמר ושם לא נזכר מי שלח לו, ובעו שם אם תודוס גברא רבה היה או בעל אגרופין, ואמרו ת&quot;ש עוד זו דרש תודוס איש רומי מה ראו חנניה מישאל ועזריה שמסרו עצמן על קדושת השם וכו&#x27;. ור&#x27; יוסי בר אבין אמר שהיה מטיל מלאי כיס של ת&quot;ח היה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Berakhot 19a, Rav Yosef taught: &quot;Todos of Rome accustomed the people of Rome to eat kids roasted whole with their entrails on the nights of Passover&quot; (outside of Eretz Yisrael). &quot;Shimon ben Shetaḥ sent to him: Were you not Todos, I would decree excommunication upon you.&quot; And in Pesaḥim 53a the statement is brought, and there it is not mentioned who sent to him. And they asked there whether Todos was a great man or a man of fist [force], and they said: &quot;Come and hear: This too Todos of Rome expounded: What did Ḥananiah, Mishael, and Azariah see that they handed themselves over for the sanctification of the Name, etc.&quot; And R&#x27; Yosi bar Avin said that he used to cast merchandise into the pockets of Torah scholars.</ab>
+<ab xml:id="s2" xml:lang="he">וכן הוא בירושלמי פסחים רפ&quot;ז דהוה מסייע לחכמים בפרנסתן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And so it is in Yerushalmi Pesaḥim, start of chapter 7, that he used to assist the Sages in their livelihood.</ab>
+</div>
+</body></text>
+</TEI>

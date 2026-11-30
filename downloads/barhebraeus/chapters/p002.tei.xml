@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 2</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p002.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p002.html"><head>Page 2</head>
+<ab xml:id="s1" xml:lang="syr">8 ܡ̣ܢ ܡܸܬ݂ܚܵܐ ܕܲܬ݂ܡܵܢܐܝܼܢ ܫܢܝܼ̈ܢ ܡ̣ܢ ܐ̄ܢܵܫܲܝ̈ܢ ܢܝܼܫܵܐ ܗܵܢܵܐ ܠܵܐ ܐܸܬ݂ܪܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">[p. 2] For a space of eighty years, this aim has not been contemplated by any of our people,</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܲܠܡܸܤܥܪܹܗ ܐ̄ܢܵܫ ܡ̣ܢ ܕܝܼܠܲܢ ܠܵܐ ܐܸܬ݁ܕܢܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and no one of our sort has ventured to undertake it —</ab>
+<ab xml:id="s3" xml:lang="syr">ܟܹܐܡܲܬ݂ ܡ̣ܢ ܙܲܒ݂ܢܵܐ ܕܛܘܼܒ݂ܬ݂ܵܢܵܐ ܤܵܒ݂ܵܐ ܡܵܪܝ ܡܝܼܟܵܐܹܝܠ ܦܵܛܪܝܼܵܪܟܵܐ ܡܢܵܚܵܐ ܕܲܠܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܗܵܝ̇ ܪܲܒ݁ܬ݂ܵܐ ܬܠܝܼܬ݂ܵܝܲܬ݂ ܦܸܨ̈ܐ ܠܲܚܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">that is to say, since the time of the blessed elder, the late Patriarch Mor Michael, who composed that great three-part chronicle,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܠܡܲܝܬܵܝܘܼܬ݂ ܡ̣ܢ ܡܲܟ݂ܬ݁ܒ݂ܵܢ̈ܘܵܬ݂ܵܐ ܕܲܥܬܸܩ ܗ̣̄ܘܲܝ̈ ܘܲܒ݂ܠܝܼ̈ ܕܐܘܤܒ݁ܝܼܘܿܣܿ ܐܡܲܪ ܐ̄ܢܵܐ ܗܵܘ̇ ܩܸܤܲܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and who brought back to life, in his own work, what had grown old and worn away from the chronicles of Eusebius — I mean the one of Caesarea —</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܕܤܘܿܩܪܵܛܝܼܣ ܤܟܘܿܠܝܼܤܛܝܼܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and of Socrates the Scholastic,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܕܲܙܟܲܪܝܵܐ ܡܠܝܼܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and of Zacharias Rhetor {OCR?},</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܕܝܘܿܚܲܢܵܢ ܕܐܵܤܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and of John of Asia,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܕܲܕܝܘܿܢܹܘܤܝܼܘܿܣ ܬܸܠܡܲܚܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and of Dionysius of Tel Mahre —</ab>
+<ab xml:id="s9" xml:lang="syr">ܒܗܵܝ ܕܝܼܠܹܗ ܢܲܚܸܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">he revived in that work of his.</ab>
+<ab xml:id="s10" xml:lang="syr">ܬܘܼܪܥ̱ܬ݂ܵܐ ܕܡܸܬ݂ܕܲܡܝܵܐ ܘܫܘܼܪܥ̱ܬ݂ܵܐ ܕܡܸܙܕܲܡܢܵܐ ܐܸܬ݂ܚܲܙܝܲܬ݀ ܠܝܼ ܕܗܵܘ̇ܝܵܐ ܒܲܢ ܘܲܒ݂ܥܲܡܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">A breach which resembles [destruction] and a sudden ruin that is invited seemed to me to be happening among us and in our nation,</ab>
+<ab xml:id="s11" xml:lang="syr">ܟܲܕ݂ ܫܲܪ̈ܒܹܐ ܛܒ݂ܝܼ̈ܒܹܐ ܥܵܠܡܵܢܵܝܹ̈ܐ ܟܹܝܬ݂ ܘܥܹܕܬܵܢܵܝܹ̈ܐ ܕܐܸܬ݂ܟܲܝܲܢܘ ܒܡܸܬ݂ܚܵܐ ܕܲܩܕ݂ܵܡܲܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">when notable events — both secular and ecclesiastical — which occurred in the period before us</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܒ݂ܗܘܿܢ ܒܙܲܒ݂̈ܢܲܝܢ ܢܸܬ݁ܛܥܘܿܢ ܘܠܵܐ ܢܸܫܬܲܟ݂ܚܘܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and in these our own times, should be forgotten and not be found,</ab>
+<ab xml:id="s13" xml:lang="syr">ܟܲܕ݂ ܒܵܬܲܪ ܢܘܼܓ݂ܪܵܐ ܤܲܓ݁ܝܼܵܐܐ ܢܸܬ݂ܒܥܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">when after a long lapse of time they might be sought for.</ab>
+<ab xml:id="s14" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܐܲܝܟ݂ ܡܲܝܬܵܝܘܼܬ݂ ܙܲܒ݂ܢܵܐ ܠܒܹܝܬ݂ ܐܲܪ̈ܟܹܐ ܕܡܵܪܵܐܓ݂ܵܐ ܡܕܝܼܢ̄ܬܵܐ ܕܐܵܕ݂ܘܿܪܒܹܝܓ̰ܵܐܢ ܟܲܕ݂ ܥܸܠܲܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Therefore, when the opportunity arose to visit the library of the city of Maragheh in Azerbaijan,</ab>
+<ab xml:id="s15" xml:lang="syr">ܡ̣ܢ ܛܘܼܡܤܹ̈ܐ ܤܲܓ݁ܝ̈ܐܹܐ ܡ̇ܢ ܤܘܼܪ̈ܝܵܝܹܐ ܘܤܲܪ̈ܩܵܝܹܐ ܘܦܵܪ̈ܤܵܝܹܐ ܕܗܵܪ ܬܲܡܵܢ ܬܘܼܢܵܝܹ̈ܐ ܫܵܘܝܲܝ ܠܥܘܼܗܕܵܢܵܐ ܒܲܦܵܪܲܓ݂ܡܵܛܝܼܵܐ ܕܝܼܠܝ ܗܵܕܹܐ ܙܥܘܿܪܬܵܐ ܚܸܡ̇ܠܸܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">I gathered into this small composition of mine, from many volumes — Syriac, Arabic, and Persian — right there, accounts worthy of remembrance.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܠܫܘܼܠܛܵܢܵܐ ܡ̇ܢ ܥܵܠܡܵܢܵܝܵܐ ܡ̣ܢ ܐܲܒ݂ܵܗܵܬ݂ܵܐ ܕܩܲܕ݂ܡܵܝܗܘܿܢ ܐܵܕܵܡ ܝܲܒ݁ܠܹܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And secular rule I brought down from the patriarchs, the first of whom was Adam,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܡܸܢܗܘܿܢ ܠܕܲܝܵܢܹ̈ܐ ܕܥܸܒ݂ܪܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and from them to the judges of the Hebrews,</ab>
+<ab xml:id="s18" xml:lang="syr">ܟܸܢ ܠܡܲܠܟܲܝ̈ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">then to their kings,</ab>
+<ab xml:id="s19" xml:lang="syr">ܟܸܢ ܠܟܲܠܕܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">then to the Chaldeans,</ab>
+<ab xml:id="s20" xml:lang="syr">ܟܸܢ ܠܡܵܕܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">then to the Medes,</ab>
+<ab xml:id="s21" xml:lang="syr">ܟܸܢ ܠܦܵܪ̈ܤܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">then to the Persians,</ab>
+<ab xml:id="s22" xml:lang="syr">ܟܸܢ ܠܝܵܘܢܵܝܹ̈ܐ ܚܲܢ̈ܦܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">then to the pagan Greeks,</ab>
+<ab xml:id="s23" xml:lang="syr">ܟܸܢ ܠܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">then to the Romans,</ab>
+<ab xml:id="s24" xml:lang="syr">ܟܸܢ ܠܝܵܘܢܵܝܹ̈ܐ ܟܪܸ̈ܤܛܝܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">then to the Christian Greeks,</ab>
+<ab xml:id="s25" xml:lang="syr">ܟܸܢ ܠܐܲܪ̈ܒ݂ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">then to the Arabs,</ab>
+<ab xml:id="s26" xml:lang="syr">ܟܸܢ ܠܗܘܼܢܵܝܹ̈ܐ ܕܲܒ݂ܝܵܘ̈ܡܵܬܲܢ ܒܤܸܕ݂ܪܵܐ ܚܲܕ݂ ܒܵܬܲܪ ܚܲܕ݂ ܫܲܠܡܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">then to the Huns of our days, in order, one after another, I completed [it].</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܠܗܵܠܹܝܢ ܡ̇ܢ ܟܲܕ݂ ܒܦܵܠܓ݁ܘܼܬ݂ܵܐ ܩܲܕ݂ܡܵܝܬܵܐ ܕܲܟ݂ܪܘܿܢܘܿܓ݁ܪܵܦܵܝܵܐ ܐܲܫܠ̇ܡܹܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And while I concluded these in the first part of the Chronography,</ab>
+<ab xml:id="s28" xml:lang="syr">ܒܥܹܕ̈ܬܵܢܵܝܵܬ݂ܵܐ ܡ̣ܢ ܐܲܗܪܘܿܢ ܪܲܫ ܟܵܗܢܹ̈ܐ ܩܲܕ݂ܡܵܝܵܐ ܫܲܪܝܲܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">in ecclesiastical matters I began from Aaron, the first high priest,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܒ݂ܗܵܠܹܝܢ ܕܩܵܝܡܝܼܢ ܒܪܹܫܵܐ ܝܵܘܡܵܢܵܐ ܒܦܵܠܓ݁ܘܼܬܵܐ ܗܵܝ̇ ܕܬܲܪܬܹܝܢ ܕܐܸܩܠܹܤܝܲܤܛܝܼܩܝܼ ܫܲܠܡܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and with those who stand at the head today, I completed the second part, which is the Ecclesiastical [History].</ab>
+<ab xml:id="s30" xml:lang="syr">ܗܵܝ̇ ܕܐܵܦ ܠܵܗ̇ ܒܲܬ݂ܪܹܝܢ ܡܹܐܡܪܹ̈ܐ ܚܲܬܡܹ̇ܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">This part I also sealed in two discourses:</ab>
+<ab xml:id="s31" xml:lang="syr">ܡܹܐܡܪܵܐ ܩܲܕ݂ܡܵܝܵܐ ܡܸܛܠ ܪܹܫܘܼܬ݂ ܟܵܗܢܘܼܬ݂ܵܐ ܗܵܝ̇ ܡܲܥܪ̱ܒ݂ܵܝܬܵܐ ܕܐܲܢܛܝܘܿܟ݂ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">the first discourse concerning that Western high priesthood of Antioch,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܡܹܐܡܪܵܐ ܕܲܬ݂ܪܹܝܢ ܡܸܛܠ ܗܵܕܹܐ ܕܝܼܠܲܢ ܡܲܕ݂ܢ̱ܚܵܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and the second discourse concerning this Eastern one of ours.</ab>
+</div>
+</body></text>
+</TEI>

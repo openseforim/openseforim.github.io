@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 244</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p244.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p244.html"><head>Page 244</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܠܲܬ݂ܪܹܝܢ ܒܘܼܪ̈ܓܹܐ ܥܸܠܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">to the two upper towers.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܠܵܬ݂ܝܼܢ ܘܬܲܪܬܹܝܢ ܫܢܝܼ̈ܢ ܐܸܬ݂ܒ݁ܢ̣ܝܼ ܒܘܼܪܓ݂ܵܕ ܚܲܕ݂ܬܵܐ ܒܹܝܬ݂ ܬܪܹܝܢ ܒܘܼܪ̈ܓܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And thirty-two years later, a new tower was built between the two towers.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܬܥܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in the year 1475 [of the Greeks],</ab>
+<ab xml:id="s5" xml:lang="syr">1475 ܒܢ̣ܵܐ ܛܘܼܒ݂ܬ݂ܵܢܵܐ ܡܵܪܝ ܡܝܼܟ݂ܵܐܹܝܠ ܠܒ݂ܘܼܪܓܵܐ ܬܲܝܡܢܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">1475: the blessed Mor Michael built the southern tower.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ؟؟ ܘܲܒ݂ܢܵܐ ܩܲܪܚܵܐ (ܩܲܪܢܵܐ؟ ܠܚܸܤܢܵܐ ܥܸܓܵܝܵܐ ܕܝܼܠܹܗ ܕܥܘܼܡܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in the year ... he built a battlement (a corner tower?) for the upper fortress belonging to the monastery.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܢܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in the year 459,</ab>
+<ab xml:id="s8" xml:lang="syr">459 ܕܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">459 of the Arabs [1066-1067 AD]:</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܸܙܲܠ ܟܸܡܘܼܫܬܲܟܝܼܢ (ܓܘܼܡܘܼܫܬܲܟ݁ܝܼܢ؟) ܪܹܫܚܲܝܠܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܥܲܠ ܐܘܼܪܗܵܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Gümüshtekin (Kümüshtekin), the commander of the Turks, marched against Edessa.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܢܦܲܩ̣ ܦܓܲܥ̣ ܒܹܗ ܕܘܼܩܵܐܣ ܕܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And the Duke of Edessa came out to meet him,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼ ܐܵܦ ܐܸܬ݂ܐ ܤܲܪ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and he was defeated and also captured.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܒ݂ܥܸܤܪܝܼܢ ܐܲܠܦܲܝ̈ܐ ܕܹܝܢܵܪܹ̈ܐ ܦܪܲܩ̣ ܢܲܦ̮ܫܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And for twenty thousand dinars he ransomed himself,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܥܲܠ̣ ܡܸܢܕܪܹܫ ܠܐܘܼܪܗܵܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and entered Edessa again.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܸܫ̣ܬܲܠܲܛ ܟܸܡܘܼܫܬܲܟܝܼܢ ܥܲܠ ܚܵܪܵܢ ܘܲܤܪܘܿܓ݂ ܘܩܵܠܘܿܢܝܼܩܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Gümüshtekin took control of Harran, Sarug, and Callinicus.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܟܲܕ݂ (ܘܟܸܢ) ܗ̣ܦܲܟ݂ ܕܢܹܐܬܸܐ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ ܐܲܠܒ݁̇ ܐܲܪܤܠܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And when (then) he turned back to go to Sultan Alp Arslan,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܡܛ̣ܵܐ ܠܟ݂ܵܠܵܐܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and reached Khilat,</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܸܬ݂ܚܲܡܲܬ݂ ܥܲܠ ܚܲܕ݂ ܡ̣ܢ ܐܲܡܝܼܪܹ̈ܐ ܕܥܲܡܹܗ ܘܩܲܛ̣ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he became enraged against one of the amirs who was with him and killed him.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܠܗܵܢܵܐ ܐܝܼܬ݂ ܗ̄ܘܵܐ ܐܲܚܵܐ ܕܲܫܡܹܗ ܐܲܦܵܫܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Now this man had a brother whose name was Afshin,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܥܲܠ̣ ܥܠܵܘܗܝ ܕܟܸܡܘܼܫܬܲܟܝܼܢ ܟܲܕ݂ ܪܘܸܐ ܘܩܲܛܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and he went in to Gümüshtekin while he was drunk and killed him.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟܲܢܸܫ̣ ܠܹܗ ܚܲܝܠܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And he gathered for himself an army of the Turks,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ ܐܸܙܲܠ̣ ܠܐܲܬ݂ܪܵܐ ܕܐܲܢܛܝܘܿܟ݂ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and turned back and went to the region of Antioch,</ab>
+<ab xml:id="s22" xml:lang="syr">ܟܲܕ݂ ܫܵܒܹ̇ܐ ܘܒ݂ܵܐܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">taking captives and plundering.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܐܸܬ݁ܬܲܝܬ݁ܝܲܬ݂ ܒܲܪ̈̄ܬ݂ ܚܵܬܹܗ ܕܦܲܩܪܵܐܛ ܡܲܠܟܵܐ ܕܐܝܼܒ݂ܪܵܝܹܐ ܕܐܲܒܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And in this year, the niece of Bagrat, king of the Iberians of Abkhazia, was brought</ab>
+<ab xml:id="s24" xml:lang="syr">ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܠܤܘܼܠܛܵܐܢ ܐܲܠܒ̇ ܐܲܪܤܠܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">as a wife for Sultan Alp Arslan;</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܡܸܫܬܘܼܬܵܗ̇ ܒܗܲܡܵܕܵܐܢ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and he celebrated her wedding in the city of Hamadan.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܝܲܗ̣̄ܒ݂ ܠܵܗ̇ ܟܬ݂ܵܒ݂ܵܐ ܕܕ݂ܘܼܠܵܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And after a little while he gave her a letter of divorce,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܡ̣ܟܪܵܗ̇ ܠܚܲܕ݂ ܡ̣ܢ ܪܵܘܪܒ݂ܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and gave her in marriage to one of the nobles.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And in the year 460,</ab>
+<ab xml:id="s29" xml:lang="syr">460 ܕܛܲܝ̈ܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">460 of the Arabs [1067-1068 AD]:</ab>
+<ab xml:id="s30" xml:lang="syr">ܦܲܛܪܝܼܩܝܘܿܣ ܐ̄ܢܵܫ ܐܲܪܡܢܵܝܵܐ ܕܲܫܡܹܗ ܐܲܪܝܼܤܛܵܟܝܼܣ ܟܲܕ݂ ܢܦܲܩ̣ ܡ̣ܢ ܚܸܤܢܵܐ ܡܸܕܲܡ ܠܡܹܐܙܲܠ ܠܲܐ̄ܚܪܹܢܵܐ ܕܚܲܤܝܼܢ ܡܸܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">A certain Armenian patrician whose name was Aristakes, when he came out of a certain fortress to go to another that was stronger than it,</ab>
+<ab xml:id="s31" xml:lang="syr">ܒܝܲܕ݂ ܕܸܚܠܬ݂ܵܐ ܕܡ̣ܢ ܬܘܼܪ̈ܟܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">out of fear of the Turks,</ab>
+<ab xml:id="s32" xml:lang="syr">ܥܲܡ ܡܲܐܬܲܝܢ ܓܲܒ݂ܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">with two hundred men,</ab>
+<ab xml:id="s33" xml:lang="syr">ܢܦܲܠ̣ ܥܠܵܘܗܝ ܐܲܡܝܼܪܵܐ ܐ̄ܢܵܫ ܬܘܼܪܟܵܝܵܐ ܕܲܫܡܹܗ ܫܸܪܘܵܐܢܫܵܐܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">a certain Turkish amir whose name was Shirwanshah fell upon him.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܲܪ̈ܡܢܵܝܹܐ ܡ̣ܢ ܕܸܚܠܲܬ݂ܗܘܿܢ ܐܸܡܲܪܲܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And out of their fear the Armenians said:</ab>
+<ab xml:id="s35" xml:lang="syr">ܕܲܠܘܼܵܬ݂ ܤܘܼܠܛܵܐܢ ܐܵܙ̇ܠ̄ܝܼܢܲܢ (ܐܵܙ̇ܠ̄ܝܼܢ) ܠܡܲܗܓܵܪܘܼ ܥܲܠ ܐܝܼܕ݂ܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">&quot;We are going to the Sultan to convert to Islam at his hands.&quot;</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܒܐܝܼܩܵܪܵܐ ܐܵܘܒܸ݁ܠܼܘ ܐܸܢܘܿܢ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And so with honor they conducted them to the Sultan.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܟܲܕ݂ ܠܵܐ ܨܵܒܹ̇ܝܢ ܐܲܗ̣ܓܲܪܘ ܟܠܗܘܿܢ ܘܐܸܬ݂ܓܲܙܲܪܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And unwillingly, they all converted to Islam and were circumcised.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܤܘܼܠܛܵܐܢ ܠܹܗ ܠܦܲܛܪܝܼܩܝܘܿܣ ܟܠ ܫܲܢ̄ܬܵܐ ܥܸܤܪܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܕܹܝܢܵܪܹ̈ܐ ܐܲܦܤ̈ܘܿܢܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And the Sultan gave to the patrician each year twenty thousand dinars as stipends.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܒ݂ܵܬܲܪܟܸܢ ܥܪܲܩܼܘ ܠܐܲܪܡܵܢܝܼܵܐ ܓܵܘܵܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And afterwards they fled to Inner Armenia,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܥܛܲܦ݂ܼܘ ܠܬ݂ܵܘܕܝܼܬ݂ܗܘܿܢ ܟܪܸܤܛܝܵܢܵܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and returned to their Christian faith.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܟܲܕ݂ ܡܝܼܬ݂ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܕܘܼܩܵܐܣ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And when Constantine Doukas, the emperor of the Romans, died,</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܲܡ̣ܠܸܟ݂ ܪܘܿܡܵܢܘܿܣ ܕܗ݀ܘ ܕܝܘܿܓܹܢܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Romanos, that is Diogenes, was made king.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܫܦ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And in the year 1380,</ab>
+<ab xml:id="s44" xml:lang="syr">1380 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">1380 of the Greeks [1068-1069 AD]:</ab>
+<ab xml:id="s45" xml:lang="syr">ܢܦܲܩ̣ ܠܤܘܼܪܝܼܵܐ ܥܲܡ ܡܲܐܬܲܝܢ ܐܲܠܵܦܲܝ̈ܵܐ ܦܲܪ̈ܵܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">he went out to Syria with two hundred thousand horsemen,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܦ̮ܓܲܥ ܒܚܲܝܠܵܐ ܕܡܲܥܕܵܝ̈ܐ ܩܘܼܢܝܼ̈ܩܘܿ ܐܵܘܟܹܝܬ݂ ܟܲܠܒܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and met the army of the Ma&#x27;addites, Cynics, that is the Kalbites,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܲܙܟ݂ܵܐ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and defeated them,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and took</ab>
+</div>
+</body></text>
+</TEI>

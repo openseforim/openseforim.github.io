@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Forty-First Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-41.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-41.html"><head>The Forty-First Gate</head>
+<ab xml:id="s1" xml:lang="he">נְאֻם הֵימָן הָאֶזְרָחִי: נִתְחַבַּרְתִּי עִם אֲנָשִׁים סוֹחֲרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: I joined company with merchant men,</ab>
+<ab xml:id="s2" xml:lang="he">מֵעִיר אֶל עִיר עוֹבְרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">who passed from town to town,</ab>
+<ab xml:id="s3" xml:lang="he">נוֹשְׂאִים מִינֵי סְחוֹרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">carrying all kinds of wares:</ab>
+<ab xml:id="s4" xml:lang="he">בְּשָׂמִים וְרִקְמָה וַאֲבָנִים יְקָרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">spices, embroidery and precious stones.</ab>
+<ab xml:id="s5" xml:lang="he">וּבְעוֹדֵנוּ הוֹלְכִים בַּדֶּרֶךְ אֶל אַחַת הֶעָרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And while we were going on the road to one of the towns</ab>
+<ab xml:id="s6" xml:lang="he">אֲשֶׁר בַּכְּפָרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">that lie among the villages,</ab>
+<ab xml:id="s7" xml:lang="he">רָאִיתִי אֲנָשִׁים נֶאֱסָפִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">I saw people gathering,</ab>
+<ab xml:id="s8" xml:lang="he">וּמִכָּל גִּבְעָה נִשְׁקָפִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and looking out from every hill.</ab>
+<ab xml:id="s9" xml:lang="he">וּמְשָׁכַתְנִי תַאֲוִתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">My desire drew me</ab>
+<ab xml:id="s10" xml:lang="he">לַעֲזֹב חֶבְרָתִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">to leave my companions,</ab>
+<ab xml:id="s11" xml:lang="he">וְלָרוּץ עִמָּהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and run with them</ab>
+<ab xml:id="s12" xml:lang="he">אֶל מְקוֹם קִבּוּץ הֲמוֹנֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">to the place where their crowds were collecting,</ab>
+<ab xml:id="s13" xml:lang="he">עַד בֹּאֵנוּ אֶל תּוֹךְ רְחָבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">until we came into a square,</ab>
+<ab xml:id="s14" xml:lang="he">וְשָׁם הָמוֹן רַבָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and there was a great crowd.</ab>
+<ab xml:id="s15" xml:lang="he">וְהִנֵּה אִישׁ זָקֵן עוֹרֵךְ מְרִיבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And behold, an old man was waging a quarrel</ab>
+<ab xml:id="s16" xml:lang="he">עִם אִשָּׁה עַזָּה וְקָשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">with a bold and hard woman,</ab>
+<ab xml:id="s17" xml:lang="he">לְבוּשׁ רֶשַׁע לְבוּשָׁהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">whose clothing was the clothing of wickedness,</ab>
+<ab xml:id="s18" xml:lang="he">וּפָנֶיהָ כַנְּחוּשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and whose face was like brass.</ab>
+<ab xml:id="s19" xml:lang="he">וַיֹּאמֶר לָהּ הָאִישׁ: תְּהִלָּה לָאֵל הַמַּגְדִּילֵנוּ בֵּין יְרֵאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">The man said to her: &quot;Praise to God, who has made us great among those who fear Him,</ab>
+<ab xml:id="s20" xml:lang="he">וְהַמַּמְשִׁילֵנוּ עַל בְּרוּאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and made us rulers over His creatures,</ab>
+<ab xml:id="s21" xml:lang="he">וַיְשִׂימֵנוּ רֵאשִׁית קְרוּאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and set us first among those He called,</ab>
+<ab xml:id="s22" xml:lang="he">וְהוֹצִיא מִמֶּנּוּ גֶזַע נְבִיאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and brought forth from us the stock of His prophets.</ab>
+<ab xml:id="s23" xml:lang="he">וְשָׂם יִתְרוֹן עַל הַנָּשִׁים לָאֲנָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">He gave men an advantage over women,</ab>
+<ab xml:id="s24" xml:lang="he">בַּעֲבוּר כִּי הֵם בִּקְדֻשָּׁתוֹ נִקְדָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">because they are sanctified by His holiness.</ab>
+<ab xml:id="s25" xml:lang="he">וּמָנַע מִצְוֹתָיו מִן הַנָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">He withheld His commandments from the women,</ab>
+<ab xml:id="s26" xml:lang="he">וְלֹא חִיֵּב עֲלֵיהֶם תּוֹרָה וּמִצְוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and did not bind them to Torah and commandment,</ab>
+<ab xml:id="s27" xml:lang="he">מִפְּנֵי שֶׁהֵם עֶרְוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">because they are nakedness;</ab>
+<ab xml:id="s28" xml:lang="he">וְצִוָּה עֲלֵיהֶם לְהִסָּתֵר בְּבָתֵּיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and He commanded them to keep hidden in their houses,</ab>
+<ab xml:id="s29" xml:lang="he">לְמַעַן בּשֶׁת פְּנֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">for the shame of their faces.</ab>
+<ab xml:id="s30" xml:lang="he">לְהוֹדִיעַ כִּי הָעוֹלָם וְכֹל אֲשֶׁר בּוֹ לִכְבוֹד הָאִישׁ נִבְרָא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">This is to make known that the world and all that is in it was created for the honor of man,</ab>
+<ab xml:id="s31" xml:lang="he">וְעַל שְׁמוֹ נִקְרָא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and is called by his name.</ab>
+<ab xml:id="s32" xml:lang="he">גַּם הָאִשָּׁה לוּלֵי הָאִישׁ לֹא נִבְרְאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">The woman too, had it not been for the man, would not have been created,</ab>
+<ab xml:id="s33" xml:lang="he">וּבְשֵׁם לֹא נִקְרְאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">nor called by a name [Gen 2:23].&quot;</ab>
+<ab xml:id="s34" xml:lang="he">אָמְרָה הָאִשָּׁה: הוֹי גּוֹי חוֹטֵא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">The woman said: &quot;Ah, sinful nation [Isa 1:4],</ab>
+<ab xml:id="s35" xml:lang="he">כְּמַדְקְרוֹת חֶרֶב בּוֹטֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">babbling like the thrusts of a sword [Prov 12:18],</ab>
+<ab xml:id="s36" xml:lang="he">וְאַחַר הַשֶׁקֶר נוֹטֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and leaning after falsehood!</ab>
+<ab xml:id="s37" xml:lang="he">בְּמַחֲסֵה שָׁוְא נִסְתַּרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">In a refuge of vanity you have hidden,</ab>
+<ab xml:id="s38" xml:lang="he">וּבְמִבְצַר כָּזָב נִבְצַרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and in a fortress of lies you have walled yourself in [Isa 28:15],</ab>
+<ab xml:id="s39" xml:lang="he">וְצֶדֶק לֹא דִבַּרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and you have not spoken what is right.</ab>
+<ab xml:id="s40" xml:lang="he">וְיֵשׁ לְךָ לָדַעַת כִּי לוּלֵי הַנָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">You ought to know that, were it not for women,</ab>
+<ab xml:id="s41" xml:lang="he">לֹא נִבְרְאוּ הָאֲנָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">men would not have been created.</ab>
+<ab xml:id="s42" xml:lang="he">כְּי אֲנַחְנוּ שֹׁרֶשׁ וְאַתָּם עָנָף וְאֵיךְ יִצְמְחוּ עֲנָפִים בְּלִי שָׁרָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">For we are the root and you are the branch; and how can branches grow without roots?</ab>
+<ab xml:id="s43" xml:lang="he">אֲבָל אַתֶּם עַזֵּי מֵצַח וְקָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">But you are brazen of brow and hard [Ezek 3:7],</ab>
+<ab xml:id="s44" xml:lang="he">וְאֵינְכֶם מַכִּירִים הָאֱמֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and you do not know the truth,</ab>
+<ab xml:id="s45" xml:lang="he">וְהַנְּכוֹחָה מִכֶּם נֶעְלֶמֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and what is right is hidden from you.</ab>
+<ab xml:id="s46" xml:lang="he">וְאִלּוּ בְצֶדֶק שְׁפַטְתֶּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">If you judged rightly,</ab>
+<ab xml:id="s47" xml:lang="he">בְּמַעֲלַת הַנָּשִׁים נִזְהַרְתֶּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">you would take care for the high rank of women,</ab>
+<ab xml:id="s48" xml:lang="he">וְאוֹתָם עֲבַדְתֶּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and you would serve them.</ab>
+<ab xml:id="s49" xml:lang="he">וְאִם יֵשׁ לָכֶם עָלֵינוּ יִתְרוֹן גַּם לָנוּ יִתְרוֹן עֲלֵיכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And if you have an advantage over us, we too have an advantage over you,</ab>
+<ab xml:id="s50" xml:lang="he">כִּי צָרְכְּכֶם אֵלֵינוּ כְּצָרְכֵּינוּ אֲלֵיכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">for your need of us is like our need of you.&quot;</ab>
+<ab xml:id="s51" xml:lang="he">אָמַר הָאִישׁ: שִׂימִי יָד לְפֶה בְּזוּיָה וּמְאוּסָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">The man said: &quot;Put your hand to your mouth [Prov 30:32], you despised and loathsome one,</ab>
+<ab xml:id="s52" xml:lang="he">כְּדֹמֶן בְּאַשְׁפָּה רְמוּסָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">trampled like dung on the dunghill,</ab>
+<ab xml:id="s53" xml:lang="he">וּמִכָּל חֶרְפָּה עֲמוּסָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">loaded with every disgrace,</ab>
+<ab xml:id="s54" xml:lang="he">וּמְלֵאָה בוּז וְקַלָּסָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">and full of scorn and derision!</ab>
+<ab xml:id="s55" xml:lang="he">הֲלַזְּכָרִים תַּמְשִׁילִי עַצְמֵךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">Would you liken yourself to males,</ab>
+<ab xml:id="s56" xml:lang="he">וְלֹא תַכִּירִי מוּמֵךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">and not know your own blemish?</ab>
+<ab xml:id="s57" xml:lang="he">כִּי הָאִשָּׁה לֹא נִבְרְאָה רַק לְשָרֵת הָאִישׁ כְּאָמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">For woman was created only to serve man like a handmaid,</ab>
+<ab xml:id="s58" xml:lang="he">וְלִלְחֹךְ עֲפָרוֹ כְּתוֹלֵעָה וְרִמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">and to lick his dust [Isa 49:23] like a maggot and a worm [Job 25:6].</ab>
+<ab xml:id="s59" xml:lang="he">וְלֹא נִגְזְרָה מִצַּלְעוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">And she was cut from his ribs</ab>
+<ab xml:id="s60" xml:lang="he">רַק לְמַעַן תֵּדַע כִּי הִיא עֶצֶם מֵעַצְמוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">only so that you may know that she is bone of his bones [Gen 2:23],</ab>
+<ab xml:id="s61" xml:lang="he">וְאֵבֶר מִתּוֹלְדוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">a limb of what came forth from him,</ab>
+<ab xml:id="s62" xml:lang="he">וְשִׁפְחָה מִשִּׁפְחוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">and a maid among his maidservants.&quot;</ab>
+<ab xml:id="s63" xml:lang="he">אָמְרָה הָאִשָּׁה: הֲלֹא תֵבוֹשׁ כְּסִיל וָבַעַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">The woman said: &quot;Are you not ashamed, you fool and brute [Ps 49:11],</ab>
+<ab xml:id="s64" xml:lang="he">כִּי פִיךָ עָלַי תִּפְעַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">that you open your mouth wide against me [Job 16:10],</ab>
+<ab xml:id="s65" xml:lang="he">וְכֻלְּךָ מָלֵא חֶלְאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">when all of you is full of filth,</ab>
+<ab xml:id="s66" xml:lang="he">וּמְקוֹר הַצּוֹאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">the spring of excrement,</ab>
+<ab xml:id="s67" xml:lang="he">וְשֹׁרֶשׁ הַטֻּמְאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">and the root of uncleanness?</ab>
+<ab xml:id="s68" xml:lang="he">וּבָדְבָרֶיךָ הֶרְאֵיתָ מוֹרְאוֹתֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">With your words you have shown your crop and its filth,</ab>
+<ab xml:id="s69" xml:lang="he">וְגִלִּיתָ רֹעַ מִדּוֹתֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">and laid bare the evil of your ways,</ab>
+<ab xml:id="s70" xml:lang="he">וְהוֹצֵאתָ מִפִּיךָ חֶלְאָתְךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">and brought your filth out of your mouth.</ab>
+<ab xml:id="s71" xml:lang="he">וְעַתָּה שׁוּב וְכִסִּיתָ אֶת צֵאָתֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">Now turn back and cover your excrement [Deut 23:14],</ab>
+<ab xml:id="s72" xml:lang="he">וְהַסְתֵּר דִּבָּתֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">and hide your slander.</ab>
+<ab xml:id="s73" xml:lang="he">הֲלֹא יָדַעְתָּ כִּי אִם אַתֶּם נִכְבָּדִים בָּנוּ כָּל כְבוֹדְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">Do you not know that if you are honored, all your honor is through us,</ab>
+<ab xml:id="s74" xml:lang="he">וַאֲנַחְנוּ מְנוּחַתְכֶם בְּעוֹדְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">and we are your rest as long as you live?</ab>
+<ab xml:id="s75" xml:lang="he">אֲבָל אַתֶּם בְּעֵת צָרְכְּכֶם אֵלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">But you, in the hour of your need of us,</ab>
+<ab xml:id="s76" xml:lang="he">תִּשְׁתַּחֲווּ אֶל כַּפוֹת רַגְלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">bow down to the soles of our feet;</ab>
+<ab xml:id="s77" xml:lang="he">וּבְעֵת תַּשִּׂיגוּ חֶפְצְכֶם תִּתְגָּאוּ עָלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">and when you get what you want, you grow proud over us,</ab>
+<ab xml:id="s78" xml:lang="he">וְתִרְצוּ לְהַשְׁפִּילֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">and want to bring us low.</ab>
+<ab xml:id="s79" xml:lang="he">כֵּן דֶּרֶךְ בְּנֵי בְלִיַּעַל כִּי הֵם מִתְעַדְּנִים בְּטוֹבַת הָאֵל וְלֹא יוֹדוּהוּ עָלֶיהֶ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">Such is the way of worthless men: they delight in the goodness of God [Neh 9:25] and do not thank Him for it,</ab>
+<ab xml:id="s80" xml:lang="he">וְלֹא יָשִׂימוּ לֵב אֵלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">nor pay it any heed.</ab>
+<ab xml:id="s81" xml:lang="he">וּבַמֶּרְחַב יִתְגָּאוּ עַל הָאֵל וְיֹאמְרוּ מִי יַכְנִיעֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">In times of ease they grow proud against God and say, &#x27;Who will humble us?&#x27;</ab>
+<ab xml:id="s82" xml:lang="he">וּבְעֵת רָעָתָם יֹאמְרוּ קוּמָה וְהוֹשִׁיֵענוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">and in their time of trouble they say, &#x27;Arise and save us&#x27; [Jer 2:27].&quot;</ab>
+<ab xml:id="s83" xml:lang="he">אָמַר הָאִישׁ: אִם הָאִשָּׁה יְסוֹד הָאִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">The man said: &quot;If woman is the foundation of man,</ab>
+<ab xml:id="s84" xml:lang="he">הוּא יְסוֹד מַחְפִּיר וּמַבְאִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">she is a foundation that shames and stinks [Prov 13:5].</ab>
+<ab xml:id="s85" xml:lang="he">כֵּן מוֹצָא הַפְּנִינִים הָרָמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">So too the lofty pearls come forth</ab>
+<ab xml:id="s86" xml:lang="he">מִמַּעֲמַקֵּי תְהוֹמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">from the depths of the abyss,</ab>
+<ab xml:id="s87" xml:lang="he">וּמִמְצוּלוֹת הַיֶּמִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">and from the deeps of the seas.</ab>
+<ab xml:id="s88" xml:lang="he">וְכֵן הָאֲדָמָה הִיא יְסוֹד הַנִּבְרָאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">So too the earth is the foundation of all creatures,</ab>
+<ab xml:id="s89" xml:lang="he">וְעַל שְׁמָהּ בְּנֵי אִישׁ נִקְרָאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">and by its name the sons of man are called;</ab>
+<ab xml:id="s90" xml:lang="he">וּמִמֶּנָּהּ יָצְאוּ הַנְּבִיאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">from it the prophets came forth,</ab>
+<ab xml:id="s91" xml:lang="he">וּמֵעֲפָרָהּ נִבְרְאוּ הַצַּדִּיקִים וְהַיְרֵאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">and from its dust the righteous and the God-fearing were created.</ab>
+<ab xml:id="s92" xml:lang="he">וְאֵין רָאוּי לוֹמַר בַּעֲבוּר כִּי הֶעָפָר יְסוֹדָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">Yet it is not right to say, because dust is their foundation,</ab>
+<ab xml:id="s93" xml:lang="he">כִּי הֶעָפָר טוֹב מִן הָאָדָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">that dust is better than man.&quot;</ab>
+<ab xml:id="s94" xml:lang="he">אָמְרָה הָאִשָּׁה: הֲלֹא יָדַעְתָּ כִּי בָנוּ תִשְׁלַם שִׂמְחַתְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">The woman said: &quot;Do you not know that through us your joy is made full,</ab>
+<ab xml:id="s95" xml:lang="he">וְזוּלָתֵנוּ תִּגְדַּל אַנְחַתְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">and without us your sighing grows great?</ab>
+<ab xml:id="s96" xml:lang="he">וּבַמֶּה תִתְנַשְּׂאוּ עָלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">How then do you lift yourselves over us,</ab>
+<ab xml:id="s97" xml:lang="he">וְהַצֹּרֶךְ יַכְנִיעֲכֶם לְרַגְלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">when need bows you down to our feet?</ab>
+<ab xml:id="s98" xml:lang="he">וְאִם עִמָּנוּ תִתְנַהֲגוּ בְגַאֲוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">And if you behave toward us with pride,</ab>
+<ab xml:id="s99" xml:lang="he">תַּכְנִיעֲכֶם אֵלֵינוּ הַתַּאֲוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">desire will bow you down to us.&quot;</ab>
+<ab xml:id="s100" xml:lang="he">אָמַר הָאִישׁ: תַּאֲוַת הָאִישׁ אֶל הָאִשָּׁה הִיא תַאֲוָה רָעָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">The man said: &quot;The desire of a man for a woman is an evil desire,</ab>
+<ab xml:id="s101" xml:lang="he">וְצֹרֶךְ הַשָּׁעָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">and the need of an hour,</ab>
+<ab xml:id="s102" xml:lang="he">כְּתַאֲוַת הַחוֹלֶה אֶל הַבָּשָׂר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">like the craving of a sick man for meat,</ab>
+<ab xml:id="s103" xml:lang="he">אֲשֶׁר בּוֹ חָלְיוֹ יוֹסִיף וְלֹא יֶחְסָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">by which his sickness grows and does not lessen.</ab>
+<ab xml:id="s104" xml:lang="he">וְהַחוֹלֶה יוֹדֵעַ כִּי בַאֲכִילָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">The sick man knows that by eating it</ab>
+<ab xml:id="s105" xml:lang="he">תִּגְדַּל מַחֲלָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">his illness will grow,</ab>
+<ab xml:id="s106" xml:lang="he">וְתִכָּפֵל רָעָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">and his harm will double;</ab>
+<ab xml:id="s107" xml:lang="he">וְלֹא יוּכַל לְהִמָּנַע מִמֶּנּוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">and yet he cannot keep away from it,</ab>
+<ab xml:id="s108" xml:lang="he">כִּי הַתַּאֲוָה אֵלָיו תִּמְשְׁכֶנּוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">for desire draws him to it.</ab>
+<ab xml:id="s109" xml:lang="he">וְכֵן הָאִשָּׁה הִיא סִבָּה לְנֵזֶק הָאִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">So too woman is a cause of harm to man,</ab>
+<ab xml:id="s110" xml:lang="he">וּכְצִפְעוֹנִי תַפְרִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">and like an adder she stings [Prov 23:32];</ab>
+<ab xml:id="s111" xml:lang="he">וְלֹא יוּכַל לְהִמָּנַע מִמֶּנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">and yet he cannot keep away from her,</ab>
+<ab xml:id="s112" xml:lang="he">כִּי הַתַּאֲוָה אֵלָיו תִּמְשְׁכֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">for desire draws him to her,</ab>
+<ab xml:id="s113" xml:lang="he">וְהוּא יַכִּירֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">though he knows her for what she is.</ab>
+<ab xml:id="s114" xml:lang="he">כִּי בְעֵת יִקַּח אִישׁ אִשָּׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">For when a man takes a wife,</ab>
+<ab xml:id="s115" xml:lang="he">נָפַל בִּמְצוּדָה רָעָה וְקָשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">he has fallen into an evil and hard net [Eccl 9:12];</ab>
+<ab xml:id="s116" xml:lang="he">כִּי בִגְלָלָהּ יָבִיא נַפְשׁוֹ בְצָרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">for on her account he brings his soul into troubles,</ab>
+<ab xml:id="s117" xml:lang="he">וְיִשְׂבַּע מְרוֹרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">and has his fill of bitterness,</ab>
+<ab xml:id="s118" xml:lang="he">כְּדֵי לְהַלְבִּישָׁהּ וּלְהַשְׁקוֹתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">to clothe her and give her drink;</ab>
+<ab xml:id="s119" xml:lang="he">וְלֹא יִגְרַע שְׁאֵרָהּ כְּסוּתָהּ וְעוֹנָתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">and he may not lessen her food, her clothing and her conjugal rights [Exod 21:10].</ab>
+<ab xml:id="s120" xml:lang="he">וּמִי הִצְרִיכָנוּ לְזֹאת הַצָּרָה הַמָּרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">Who made us need this bitter trouble,</ab>
+<ab xml:id="s121" xml:lang="he">וְהַתְּלָאָה הַנּוֹרָאָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">and this terrible hardship?</ab>
+<ab xml:id="s122" xml:lang="he">הֲלֹא טוֹב לָאָדָם הַקֶּבֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">Is not the grave better for a man</ab>
+<ab xml:id="s123" xml:lang="he">מִזֶּה הַיָּגוֹן וְהַשֶּׁבֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">than this grief and breaking?</ab>
+<ab xml:id="s124" xml:lang="he">וְטוֹב לָשֶׁבֶת בְּאֶרֶץ מִדְבָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">It is better to dwell in a desert land [Prov 21:19]</ab>
+<ab xml:id="s125" xml:lang="he">מֵאֵשֶׁת מִדְיָנִים וּבֵית חֶבֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">than with a contentious woman in a shared house [Prov 21:9].&quot;</ab>
+<ab xml:id="s126" xml:lang="he">אָמְרָה הָאִשָּׁה: יַכְרַת אֱלֹהִים נוֹרָא עֲלִילוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">The woman said: &quot;May God, terrible in His deeds [Ps 66:5], cut off</ab>
+<ab xml:id="s127" xml:lang="he">לָשׁוֹן מְדַבֶּרֶת גְּדוֹלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">the tongue that speaks great things [Ps 12:4],</ab>
+<ab xml:id="s128" xml:lang="he">וְשָׂפָה מְעוֹלֶלֶת עֲלִילוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">and the lip that contrives wicked deeds!</ab>
+<ab xml:id="s129" xml:lang="he">כִּי לְשׁוֹנְךָ מִנִּי יָם אָרוּךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">For your tongue is longer than the sea [Job 11:9],</ab>
+<ab xml:id="s130" xml:lang="he">כְּחֶרֶב עָרוּךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">set in order like a sword,</ab>
+<ab xml:id="s131" xml:lang="he">לְהַגְבִּיר הַשֶּׁקֶר עַל הָאֱמוּנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">to make falsehood prevail over faith,</ab>
+<ab xml:id="s132" xml:lang="he">וּלְהָרִים יַד הָעָוֶל עַל הַנְּכוֹנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">and to raise the hand of wrong over what is right.</ab>
+<ab xml:id="s133" xml:lang="he">וְאִם הִאיׁש בְּמַחֲזֵה הַנְּבוּאָה יִתְגַּבֵּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">And if the man prides himself on the vision of prophecy,</ab>
+<ab xml:id="s134" xml:lang="he">וְעַל אֲשֶׁר דִּבֶּר הָאֵל עִמּוֹ גְדוֹלוֹת יְדַבֵּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">and speaks great things because God spoke with him,</ab>
+<ab xml:id="s135" xml:lang="he">הֲלֹא גַם בָּנוּ דִבֵּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">has He not spoken with us also [Num 12:2]?</ab>
+<ab xml:id="s136" xml:lang="he">וּמִמֶּנּוּ הָיוּ כַמָּה נְבִיאוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">From among us came many prophetesses,</ab>
+<ab xml:id="s137" xml:lang="he">עוֹמְדוֹת בְּמַרְאוֹת הַצּוֹבְאוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">who stood in visions like the women who served with mirrors [Exod 38:8],</ab>
+<ab xml:id="s138" xml:lang="he">וְצָלְחָה עֲלֵיהֶם רוּחַ נְבוּאוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">and the spirit of prophecy came mightily upon them,</ab>
+<ab xml:id="s139" xml:lang="he">וְהָיוּ אֶל עָל קְרוּאוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">and they were called to the Most High [Hos 11:7].&quot;</ab>
+<ab xml:id="s140" xml:lang="he">אָמַר הָאִישׁ: נְבוּאַת הַנָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">The man said: &quot;The prophecy of women</ab>
+<ab xml:id="s141" xml:lang="he">הִיא לְרֹב עֲוֹנוֹת הָאֲנָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">comes from the many sins of men.</ab>
+<ab xml:id="s142" xml:lang="he">כִּי בִהְיוֹת הָאֲנָשִׁים בַּעֲלֵי חֲסִידוּת וּקְדֻשָּׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">For when men are masters of piety and holiness,</ab>
+<ab xml:id="s143" xml:lang="he">לא צַלְחָה רוּחַ נְבוּאָה עַל אִשָּׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">the spirit of prophecy does not come upon a woman.</ab>
+<ab xml:id="s144" xml:lang="he">רַק בְּעֵת יַרְבּוּ רִשְׁעָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">Only when their wickedness grows great</ab>
+<ab xml:id="s145" xml:lang="he">תִּהְיֶה לְיַד אִשָּׁה תְשׁוּקָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">is their longing put in the hand of a woman,</ab>
+<ab xml:id="s146" xml:lang="he">כְּמוֹ שֶׁהִתְנַבְּאָה דְבוֹרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">as Deborah prophesied</ab>
+<ab xml:id="s147" xml:lang="he">בְּעֵת הֱיוֹת יִשְׂרָאֵל עוֹבְדִים עֲבוֹדָה זָרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">when Israel was worshipping idols,</ab>
+<ab xml:id="s148" xml:lang="he">וּכְמוֹ שֶׁהִתְנַבְּאָה חֻלְדָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">and as Huldah prophesied</ab>
+<ab xml:id="s149" xml:lang="he">כְּשֶׁעָצְמוּ עֲוֹנוֹת יִשְׂרָאֵל בְּלִי מִדָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">when the sins of Israel had grown beyond measure.</ab>
+<ab xml:id="s150" xml:lang="he">וְהָאִשָּׁה אִלוּ נָתְנָה בַשַּׁחַק מְעוֹנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">And a woman, even if she set her dwelling in the skies,</ab>
+<ab xml:id="s151" xml:lang="he">וְהִשְׁתַּחֲווּ אוֹרִים לְפָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">and the lights of heaven bowed down before her,</ab>
+<ab xml:id="s152" xml:lang="he">הָאִישׁ לְשִׁפְחָה יִקְנֶהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">a man would buy her for a maidservant,</ab>
+<ab xml:id="s153" xml:lang="he">וְיִשְׁכַּב אוֹתָהּ וִיעַנֶּהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">and lie with her and humble her [Gen 34:2];</ab>
+<ab xml:id="s154" xml:lang="he">וְהָאִשָּׁה וִילָדֶיהָ תִּהְיֶה לַאדֹנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">and the woman and her children shall be her master&#x27;s [Exod 21:4].&quot;</ab>
+<ab xml:id="s155" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">And he took up his parable and said:</ab>
+<ab xml:id="s156" xml:lang="he">בָּרוּךְ אֲשֶׁר חָלַק לְאִישׁ כָּבוֹד וַיְשָׁו פְּאֵר לְאִישׁ עֲלֵי אִשָּׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">Blessed is He who allotted honor to man, and set glory on man above woman,</ab>
+<ab xml:id="s157" xml:lang="he">וַיִּתְּנֵהוּ רֹאשׁ וְאָדוֹן לָהּ אַךְ הִיא חֲרוּפָה לוֹ וְנִכְבָּשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">and made him head and lord over her, while she is bound to him as a slave and subdued.</ab>
+<ab xml:id="s158" xml:lang="he">נַחְנוּ אֱמֶת זֶרַע קְדוֹשׁ אֵל חַי הַלּוֹקְחִים דָּתוֹ לְמוֹרָשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">We in truth are the holy seed of the living God, who took His Law for an inheritance [Deut 33:4].</ab>
+<ab xml:id="s159" xml:lang="he">גַּם הַנְּבִיאִים נָבְרְאוּ מֶנוּ הַהוֹפְכִים הַיָּם לְיַבָּשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">The prophets too were created from us, who turn the sea into dry land [Ps 66:6].</ab>
+<ab xml:id="s160" xml:lang="he">כִּי אֵין דְּבַר ישֶׁר בְּנָשִׁים רַק שֶׁהֵם לְאִישׁ עֶרְוָה וְגַם בּוּשָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">For there is nothing upright in women, except that they are to man nakedness and shame.</ab>
+<ab xml:id="s161" xml:lang="he">אָמַר הַמַּגִיד: וְכַאֲשֶׁר הִשְׁלִימוּ אֵיבָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">The teller said: And when they had finished their enmity</ab>
+<ab xml:id="s162" xml:lang="he">וּמְרִיבָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">and their quarrel,</ab>
+<ab xml:id="s163" xml:lang="he">שָׂמְתִּי אֶל הָאִישׁ לִבִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">I set my heart upon the man,</ab>
+<ab xml:id="s164" xml:lang="he">וּפָנִיתִי אֵלָיו בְּאִישׁוֹן מַחֲשָׁבִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">and turned to him with the eye of my mind;</ab>
+<ab xml:id="s165" xml:lang="he">וָאֵרֶא וְהִנֵּה הוּא חֶבֶר הַקֵּינִי אֲבִי הַתַּחְבֻּלוֹת הַגְּדוֹלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">and I saw, and behold, it was Ḥever the Kenite, the father of great schemes,</ab>
+<ab xml:id="s166" xml:lang="he">וראשׁ הָעָרְמוֹת וְהַנְּבָלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">and the chief of cunning and villainy.</ab>
+<ab xml:id="s167" xml:lang="he">וְיָדַעְתִּי כִּי כָל דְּבָרָיו עָרְמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">I knew that all his words were craft,</ab>
+<ab xml:id="s168" xml:lang="he">וְכָל מַעֲשָׂיו מִרְמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">and all his deeds deceit.</ab>
+<ab xml:id="s169" xml:lang="he">אַךְ הָיִיתִי נֶחְפָּז לָלֶכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">But I was in haste to go,</ab>
+<ab xml:id="s170" xml:lang="he">וְנַפְשִׁי לַחֲבֵרַי נִמְשֶׁכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">and my soul was drawn to my companions;</ab>
+<ab xml:id="s171" xml:lang="he">וְעַל כֵּן לֹא נוֹדַעְתִּי לוֹ וַעֲזַבְתִּיהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">so I did not make myself known to him, and left him,</ab>
+<ab xml:id="s172" xml:lang="he">וְעַל דְּבַר הָאִשָּׁה לֹא שְׁאִלְתִּיהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">and about the woman I did not ask him.</ab>
+</div>
+</body></text>
+</TEI>

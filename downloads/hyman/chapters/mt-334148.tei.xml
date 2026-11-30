@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Krispa - Krispi, Kruspi, Krispada - Kruspadai - Kartzipa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334148.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334148.html"><head>R&#x27; Krispa - Krispi, Kruspi, Krispada - Kruspadai - Kartzipa</head>
+<ab xml:id="s1" xml:lang="he">כל השמות הללו של אמורא אחד, הוא היה תלמיד ר&#x27; יוחנן כדמצינו ר&#x27; קרוספא בשם ר&quot;י כירושלמי ריש שביעית (ובסה&quot;ד איתא בטעות בתוספתא שבועות), שם פ&quot;ג ה&quot;ה, שבת פ&quot;ו רה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">All of these names belong to a single Amora. He was a disciple of R&#x27; Yoḥanan, as we find: R&#x27; Kruspa in the name of R&#x27; Yoḥanan in the Yerushalmi at the beginning of Sheviit (and in Seder HaDorot it is erroneously cited as Tosefta Shevuot), ibid. 3:5, and Yerushalmi Shabbat 6, beginning of halakhah 2.</ab>
+<ab xml:id="s2" xml:lang="he">ר&#x27; קריספא בשם ר&quot;י כברכות פ&quot;ג ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">R&#x27; Krispa in the name of R&#x27; Yoḥanan in Yerushalmi Berakhot 3:1.</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; קריספא אמר פליגא ר&quot;י ורש&quot;בל כפאה רפ&quot;א-ב, חגיגה פ&quot;א סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">&quot;R&#x27; Krispa said: R&#x27; Yoḥanan and Resh Lakish disagree&quot; in Yerushalmi Peah, beginning of chapter 1, halakhah 2, and Yerushalmi Ḥagigah 1, end of halakhah 2.</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; כרוספדאי אר&quot;י כר&quot;ה טז:, כריתות כד., פסדר&quot;כ נד:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Kruspadai said [that] R&#x27; Yoḥanan [said] in Rosh Hashanah 16b, Keritot 24a, and Pesikta de-Rav Kahana 54b.</ab>
+<ab xml:id="s5" xml:lang="he">ומה שמצינו שבת פ&quot;א סה&quot;ד, ר&quot;ה פ&quot;ב סה&quot;ה, מו&quot;ק פ&quot;ג ה&quot;ה ר&#x27; קריספדא בר יוחנן היא ר&quot;ת בשם ר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And that which we find in Yerushalmi Shabbat 1, end of halakhah 4, Yerushalmi Rosh Hashanah 2, end of halakhah 5, and Yerushalmi Moed Katan 3:5, &quot;R&#x27; Krispada bar Yoḥanan,&quot; is an abbreviation for &quot;in the name of R&#x27; Yoḥanan.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ובקה&quot;ר פ&quot;ד-יז ר&#x27; קרוצפי בשם ר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Kohelet Rabbah 4:17: R&#x27; Krutzpi in the name of R&#x27; Yoḥanan.</ab>
+<ab xml:id="s7" xml:lang="he">ובויק&quot;ר פ&quot;ד-ב ר&#x27; ברכיה ור&#x27; קרציפא בשם ר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Vayikra Rabbah 4:2: R&#x27; Berekhiah and R&#x27; Kartzipa in the name of R&#x27; Yoḥanan.</ab>
+<ab xml:id="s8" xml:lang="he">וכן מצינו ר&#x27; קריספא בשם ר&#x27; חנניה בן גמליאל כשביעית פ&quot;ו ה&quot;ד, נדרים פ&quot;ו ה&quot;ח, סנהדרין פ&quot;ג ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And similarly we find R&#x27; Krispa in the name of R&#x27; Ḥananiah b. Gamliel in Yerushalmi Sheviit 6:4, Yerushalmi Nedarim 6:8, and Yerushalmi Sanhedrin 3:8.</ab>
+<ab xml:id="s9" xml:lang="he">בשם ר&#x27; יוסי בר&quot;ח בשקלים פ&quot;ז ה&quot;ד-ה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">In the name of R&#x27; Yose b. R&#x27; Ḥanina in Yerushalmi Shekalim 7:4-5.</ab>
+<ab xml:id="s10" xml:lang="he">בשם ר&quot;ל כיבמות פ&quot;א ה&quot;א, ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">In the name of Resh Lakish in Yerushalmi Yevamot 1:1, 2.</ab>
+<ab xml:id="s11" xml:lang="he">ומצינו סנהדרין סט. א&quot;ר כרוספדאי א&quot;ר שבתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And we find in Sanhedrin 69a: R&#x27; Kruspadai said [that] R&#x27; Shabtai said.</ab>
+<ab xml:id="s12" xml:lang="he">ובנדה מו. ר&#x27; כרוספדאי בריה דר&#x27; שבתי נראה שהיה כתוב ב&quot;ר שבתי והוא ר&quot;ת בשם ר&#x27; שבתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Niddah 46a, &quot;R&#x27; Kruspadai the son of R&#x27; Shabtai,&quot; it appears that it was written &quot;b. R&#x27; Shabtai,&quot; which is an abbreviation for &quot;in the name of R&#x27; Shabtai.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">ומע&quot;ש ספ&quot;א ר&#x27; זבידא יתיב מתני לבריה - עבר ר&#x27; קריספא א&quot;ל לא תתניי כן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Yerushalmi Maaser Sheni, end of chapter 1: &quot;R&#x27; Zevida was sitting and teaching his son - R&#x27; Krispa passed by [and] said to him: Do not teach him thus.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ונזכר בשם ר&#x27; קריצפי במד&#x27; משלי פ&quot;ד-כז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And he is mentioned by the name R&#x27; Kritzipi in Midrash Mishlei 4:27.</ab>
+<ab xml:id="s15" xml:lang="he">האומרים בשמו מצינו ר&#x27; יונה בשם ר&#x27; קריספא כתובות רפ&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">[Among] those who report in his name we find: R&#x27; Yonah in the name of R&#x27; Krispa in Yerushalmi Ketubot, beginning of chapter 1.</ab>
+<ab xml:id="s16" xml:lang="he">ר&#x27; יוסי בשמו מע&quot;ש פ&quot;ד ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">R&#x27; Yose in his name in Yerushalmi Maaser Sheni 4:3.</ab>
+<ab xml:id="s17" xml:lang="he">ונפטר בחיי ר&#x27; אמי כירושלמי סוף מו&quot;ק אמרו ר&#x27; קרוספי דמך במועד ועשר לו איבריי שלא מדעת ר&#x27; אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And he passed away during the lifetime of R&#x27; Ammi, as in the Yerushalmi at the end of Moed Katan they said: &quot;R&#x27; Kruspi died during the intermediate days of the festival, and the mourning rows [havra&#x27;ah] were held for him without the knowledge of R&#x27; Ammi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

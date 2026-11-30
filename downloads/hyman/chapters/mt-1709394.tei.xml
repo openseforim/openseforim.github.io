@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Shizbi (II).</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709394.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709394.html"><head>Rav Shizbi (II).</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבא כב&quot;מ קיד: תני רב שיזבי קמיה דרבא, ושקיל וטרי שם כתלמיד לפני רבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rava, as in Bava Metzia 114b: &quot;Rav Shizbi taught a baraita before Rava,&quot; and he engages in discussion there like a disciple before his master.</ab>
+<ab xml:id="s2" xml:lang="he">ובזבחים סט: א&quot;ר יוסי בר&#x27; אבין ר&quot;מ קרא אשבח — א&quot;ל רב שיזבי אלא מעתה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Zevaḥim 69b: &quot;R&#x27; Yosi bar R&#x27; Avin said: R&#x27; Meir found a verse&quot; — &quot;Rav Shizbi said to him: But if so...&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובאמת לא היה ר&#x27; יוסי בר אבין בזמן רב שיזבי, כי אם נאמר שהוא רב שיזבי הראשון אז לא היה ר&quot;י בר אבין גדול כ&quot;כ שרב שיזבי יקשה לו או שלא נולד עדיין, ואם נאמר שזה רב שיזבי השני והקשה לר&quot;י בר אבין כשהיה בבבל לזמן קצר ג&quot;כ אי אפשר לומר כי ר&quot;י בר אבין היה בתחלת אביי ורבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in truth, R&#x27; Yosi bar Avin was not in the time of Rav Shizbi; for if we say that it is the first Rav Shizbi, R&#x27; Yosi bar Avin was not yet so great at that time that Rav Shizbi would raise an objection to him, or he was not yet born; and if we say that this is the second Rav Shizbi and he raised an objection to R&#x27; Yosi bar Avin when he was in Babylonia for a short time, it is also impossible to say, because R&#x27; Yosi bar Avin was [there] at the beginning of [the era of] Abaye and Rava.</ab>
+<ab xml:id="s4" xml:lang="he">אך מצאתי בדק&quot;ס גרסא יקרה שכתוב שם א&quot;ל רב שיזבי לרבא, וזה אמת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">However, I found in Dikdukei Soferim a precious variant reading, where it is written: &quot;Rav Shizbi said to Rava,&quot; and this is true.</ab>
+<ab xml:id="s5" xml:lang="he">וזה רב שיזבי נזכר ב&quot;ב קכז. ר&quot;נ בר יצחק אמר — אמימר אמר — רב שיזבי אמר אף אינו נימול לשמונה, שהיו כולם כבחברים ותלמידי דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And this Rav Shizbi is mentioned in Bava Batra 127a: &quot;Rav Naḥman bar Yitzḥak said... Ameimar said... Rav Shizbi said: Even he is not circumcised on the eighth [day],&quot; for all of them were like colleagues and disciples of Rava.</ab>
+<ab xml:id="s6" xml:lang="he">וכן נזכר חולין נו. רב שיזבי בדק בשימשא, רב יימר בדק במיא, אמר רב שיזבי הני אווזי דידן כעוף של מים דמיין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And similarly he is mentioned in Ḥullin 56a: &quot;Rav Shizbi examined [it] in the sun, Rav Yeimar examined [it] in water; Rav Shizbi said: These geese of ours are considered like water-fowl.&quot;</ab>
+</div>
+</body></text>
+</TEI>

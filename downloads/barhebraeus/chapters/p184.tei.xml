@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 184</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p184.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p184.html"><head>Page 184</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܫܡ̣ܛܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">drew it.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܫܡܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in the year 348</ab>
+<ab xml:id="s4" xml:lang="syr">348 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">348 of the Arabs (AH):</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܸܤܲܪܼܘ ܪ̈ܗܘܿܡܵܝܹܐ ܠܡܵܚܲܡܵܕ ܒܲܪ ܢܵܐܨܪ ܐܲܠ̄ܕܵܘܠܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">the Romans captured Muhammad ibn Nasir al-Dawlah,</ab>
+<ab xml:id="s6" xml:lang="syr">ܠܐ̄ܢܵܫ̈ܝܼܢ ܡ̣ܢ ܥܲܒ݂ܕܵܘ̈ܗܝ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܚܵܠܵܒ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and some of his servants from the region of Aleppo,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܵܦ ܠܐܲܒ݁ܘܼ ܐ̄ܠܗܲܝܬܵܡ ܪܹܫܚܲܝܠܵܐ ܘܲܠܥܲܒ݂ܕܵܘ̈ܗܝ ܡ̣ܢ ܟܦܲܪܬܘܼܬܵܐ ܩܪܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and also Abu&#x27;l-Haytham the general and his servants from the village of Kphartutha.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܬܘܼܒ݂ ܠܐܲܬ݂ܪܵܐ ܕܛܲܪܤܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And they came again to the region of Tarsus,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܤܲܓ݁ܝܹ̈ܐܹܐ ܩܛܲܓܼܘ ܘܐܸܤܲܪܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and they killed {OCR?} and captured many.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܟ݂ܒܲܫ̣ (ܘܲܟ݂ܒܲܫܼܘ؟ ܠܚܸܤܢܵܐ ܕܗܵܪܘܿܢܝܼܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And they captured the fortress of Haruniyyah,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܩܛܲܠܼܘ ܠܓܲܒ݂ܪܹ̈ܐ ܕܒ݂ܵܗ̇ (ܕܒܹܗ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and they killed the men who were in it,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܠܢܸܫܹ̈ܐ ܘܲܛܠܵܝܹ̈ܐ ܫܒ݂ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and took the women and children captive,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܠܚܸܤܢܵܐ ܐܲܚ̣ܪܸܒ݂ܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and destroyed the fortress.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in that same year,</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ .ܐܪܥܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">which is the year 1272</ab>
+<ab xml:id="s16" xml:lang="syr">1272 ܕܝܵܘ̈ܢܵܝܹܐ (961 ܕܡܵܪܲܢ؟):</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">1272 of the Greeks (961 of our Lord):</ab>
+<ab xml:id="s17" xml:lang="syr">ܡܝܼܬ݂ ܡܲܠܟܵܐ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Emperor Constantine died,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܒܪܹܗ ܪܘܿܡܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and his son Romanus reigned.</ab>
+<ab xml:id="s19" xml:lang="syr">ܗܵܢܵܐ ܝܲܩܲܪ݂ ܛܵܒ݂ ܠܤܘܼܢܩܠܹܝܛܘܿܣ ܘܲܠܟ݂ܠܗܘܿܢ ܪ̈ܵܘܪܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">He greatly honored the Senate and all the nobles,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܚܵܘܝܼ ܪܲܒ݁ܘܼܬ݂ ܢܲܦ̮ܫܵܐ ܠܘܵܬ݂ ܟܠܢܵܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and showed magnanimity toward everyone.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in that same year,</ab>
+<ab xml:id="s22" xml:lang="syr">ܫܲܕܲܪ ܠܝܼܘܲܢܝܼ ܓܐܝܼܘܲܐܢܢܝܼ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">he sent John,</ab>
+<ab xml:id="s23" xml:lang="syr">ܕܗ݀ܘ ܫܘܼܡܘܼܫܟ݁ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">who is Tzimiskes,</ab>
+<ab xml:id="s24" xml:lang="syr">ܪܹܫܚܲܝܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">the general,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܠܢܝܼܩܝܼܦܘܿܪܘܿܣ ܕܘܿܡܲܤܛܝܼܩܘܿܣ ܠܐܲܬ݂ܪܵܐ ܕܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and Nicephorus the Domesticus to the territory of the Arabs.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܘܲܡܛ̣ܵܘ ܥܕܲܡܵܐ ܠܐܵܡܹܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And they went forth and reached as far as Amid,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܩܲܛܸܠܼܘ ܐܲܝܟ݂ ܡܵܐܐ ܓܲܒ݂ܪܹ̈ܐ ܡܲܩܪ̈ܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and they killed about a hundred fighting men,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܤܲܪܼܘ ܬܠܵܬ݂ܝܼܢ ܢܲܦ̮ܫ̈ܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and captured thirty souls,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܵܘܩܸܕ݂ܘ ܓܠܲܥܠܲܠܬ݂ܵܐ ܘܐܸܙܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and burned the crops {OCR?} and departed.</ab>
+<ab xml:id="s30" xml:lang="syr">ܤܲܝܦ̇ ܐܲܠܕܵܘܠܵܗ ܕܹܝܢ ܐܲܡܝܼܪܵܐ ܕܚܵܠܵܒ݁ ܟܲܢܸܫ̣ ܬܠܵܬ݂ܝܼܢ ܐܲܠܦܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Now Sayf al-Dawlah, the emir of Aleppo, gathered thirty thousand [men],</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܥܲܠ̣ ܘܲܡܛ̣ܐ ܥܕܲܡܵܐ ܠܟܲܪܫܸܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and entered and reached as far as Charsianon,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܫܒ݂ܵܐ ܫܒ݂ܝܼܬ݂ܵܐ ܪܲܒ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and took great spoil.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܟܲܕ݂ ܨܵܒܹܐ ܗ̄ܘ̣ܵܐ ܕܢܸܦܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And when he wished to go out,</ab>
+<ab xml:id="s34" xml:lang="syr">ܐܸܚܲܕ݂ܘ ܥܠܵܘܗܝ ܪ̈ܗܘܿܡܵܝܹܐ ܠܩܲܠܝܼܤܘܼܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">the Romans seized the mountain passes (kleisourai) against him.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܗ݀ܘ ܲܬ݂ܠܵܬ݂ܡܵܐܐ ܢܲܦܫܵܢ ܒܲܠܚܘܿܕ݂ ܡ̣ܢ ܥܲܒ݂ܕܵܘ̈ܗܝ ܐܸܬ݂ܡ̣ܨܝܼ ܠܡܸܦܠܵܛܘܼ ܠܡܸܬ݂ܦܲܠܵܛܘܼ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he, with only three hundred souls of his servants, was able to escape,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܠܲܕ݂ܫܲܪܟܵܐ ܩܲܛܸܠܼܘ ܘܐܸܤܲܪܘ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and the Romans killed and captured the rest,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܲܗܦ݂ܟ݂ܘܼܗ̇ ܠܲܫܒ݂ܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and took back the captives,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܝܲܪܸܬ݂ܘ ܪ̈ܲܟ݂ܫܵܐ ܘܙܲܝܢܵܐ ܘܓܲܙܹ̈ܐ ܡ̣ܢ ܤܲܝܦܵ ܐܲܠ̄ܕܵܘܠܵܗ ܕܗ݀ܘ ܒܲܪ ܚܲܡܕܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and inherited horses, weapons, and treasures from Sayf al-Dawlah, that is Ibn Hamdan.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܙܒܲܢ̄ܬܵܐ ܐܸܬ݂ܩܲܛܲܠܘ ܡ̣ܢ ܡܫܲܡ̈ܗܹܐ ܕܥܲܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And at this time there were killed of the notables who were with him:</ab>
+<ab xml:id="s40" xml:lang="syr">ܚܵܐܡܹܕ ܒܲܪ ܢܵܐܡܘܼܣ (ܢܲܡܣ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Hamid ibn Namus (or Namis);</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܡܘܼܤܵܐ ܤܲܝܵܐ ܟ݂ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and Musa Sayyakhan;</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܩܵܐܨ݁ܝܼ ܐܲܒ݁ܘܼ ܚܘܼܨ̇ܝܢ (ܐܲܒ݁ܘܼ ܝܘܼܤܲܝܢ؟).</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and the Qadi Abu Husayn (or Abu Yosayn).</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܐܸܬ݂ܚ̣ܙܝܼ ܩܲܡܨܵܐ ܤܲܓ݁ܝܼܵܐܐ ܒܐܲܬ݂ܪܵܐ ܕܵܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And in this year, an abundance of locusts appeared in the region of Mosul,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܝܘܼܩܪܵܢܵܐ ܘܟܲܦܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and there was dearness of prices and famine,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܸܙܕܲܒܲܢ ܟܘܿܪ ܚܸܛܹ̈ܐ ܒܲܬ݂ܪܹܝܢ ܐܲܠܦܲܝ̈ܵܐ ܘܡܲܐܬܲܝܢ ܙܘ̈ܙܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and a kor of wheat was sold for two thousand and two hundred zuzē,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܕܲܤܥܵܪܹ̈ܐ ܒܲܬ݂ܡܵܢܹܡܵܐܐ ܙܘ̈ܙܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and of barley for eight hundred zuzē.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܤܲܓ݁ܝ̈ܐܹܐ ܥܪܲܩܼܘ ܠܤܘܼܪܝܵܐ ܘܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And many fled to Syria and Baghdad,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܠܲܡܕ̈ܲܝܼܢܵܬ݂ܵܐ ܕܲܤܦܵܪ ܝܲܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and the Christians to the cities of the seacoast.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܸܬ݂ܒܲܢ̣ܝܲܬ݀ ܥܹܕܬܵܐ ܩܲܕܝܼܫܬܵܐ ܒܲܛܪܝܼܦܘܿܠܝܼܣ ܥܲܠ ܫܸܡ ܢܲܨܝܼܚܵܐ ܡܵܪܝ ܒܹܗܢܵܡ ܤܵܗܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And in that same year, the holy church was built in Tripoli in the name of the illustrious martyr Mar Behnam.</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܘܡܘܫ ܡܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">And in the year...</ab>
+</div>
+</body></text>
+</TEI>

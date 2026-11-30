@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 190</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p190.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p190.html"><head>Page 190</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂ܸܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus:</ab>
+<ab xml:id="s2" xml:lang="syr">ܫܫܲܐܸܠ ܗ̄ܘ̣ܵܐ ܛܸܒܵܐ ܕܲܒ݂ܢܵܘ̈ܗܝ ܘܕܲܒ݂ܪܹܗ ܪܲܒܵܐ ܗܵܘ̇ ܕܚܲܒ݂ܫܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">he was asking news of his sons and of his eldest son, the one who had imprisoned him.</ab>
+<ab xml:id="s3" xml:lang="syr">ܐܵܡ̇ܪܝܼܢ ܗ̄ܘ̣ܵܘ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">They said to him,</ab>
+<ab xml:id="s4" xml:lang="syr">ܒܵܥܹ̇ܝܬ݁ ܕܬܹܐܟ݂ܘܿܠ؟ ܒܵܥܹ̇ܝܬ݁ ܕܬܸܫܬܸܐ؟ ܝܲܬ݁ܝܼܪ ܡ̣ܢ ܗܵܟܲܢ ܠܵܐ ܡܸܕܲܡ ܬܫܲܐܸܠ ܠܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">&quot;Do you want to eat? Do you want to drink? Beyond this, do not ask us anything.&quot;</ab>
+<ab xml:id="s5" xml:lang="syr">ܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">It is said</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܟܲܕ݂ ܡܲܥܒ݁ܪܝܼܢ ܠܹܗ ܥܲܠ ܓܲܫܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">that when they were bringing him across the bridge,</ab>
+<ab xml:id="s7" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܸܬ݁ܬ݁ܥܝܼܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">then he awoke,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܚ̣ܙܵܐ ܠܕܸܩܠܲܬ݂ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he saw the Tigris and said,</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܲܬ݁ܛܲܒܥܘܼܢܵܢܝ ܨܵܒܹܝܢ ܐ̄ܢ̄ܬ݁ܘܿܢ؟ ܗܸܢܘܿܢ ܕܹܝܹܢ ܦܲܢܼܝܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&quot;Do you wish to drown me?&quot; But they replied,</ab>
+<ab xml:id="s10" xml:lang="syr">ܕܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">&quot;No,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܸܠܵܐ ܒܟܲܘܵܐܫܝܼ ܡܵܘܒ݁ܠܝܼܢܲܢ ܠܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">rather we are taking you to Kawashi.&quot;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܗ݀ܘ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And he said,</ab>
+<ab xml:id="s13" xml:lang="syr">ܕܗܵܕܹܐ ܐܝܼܬܹܝܗ̇ ܗ̄ܘ̣ܵܵܬ݂ ܒܬܲܪܥܝܼܬ݂ܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&quot;This was in my mind,</ab>
+<ab xml:id="s14" xml:lang="syr">ܟܹܐܡܲܬ݂ ܕܲܠܒܹܪܝ ܬܲܡܵܢ ܐܸܚܒܘܿܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">that is, to imprison my son there;</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܗ݀ܘ ܩܲܕܡܲܢܝ ܒܲܥܒ݂ܵܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">but he has anticipated me in doing it.&quot;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܩܲܒܸ݁ܠ̣ ܥܠܵܘܗܝ ܗ݀ܘ ܐܲܒ݁ܘܼܬܲܓ݂ܠܸܒ݁ ܕܲܢܫܲܕܲܪ ܠܒܲܓ݂ܕܵܐܕ ܡܲܕܲܐܬ݂ܵܐ ܕܲܡܫܲܕܲܪ ܗ̄ܘ̣ܵܐ ܐܲܒ݂ܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And this Abu Taghlib undertook to send to Baghdad the tribute that his father used to send,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܫܠܸܡ ܠܹܗ ܥܹܙܐܲܠ̄ܕܵܘܠܵܗ ܐܲܡܝܼܪܵܐ ܕܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and &#x27;Izz al-Dawlah, the emir of Baghdad, made peace with him.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܒ݂ܕ݂ܘܼܟܲܬ݂ ܤܲܝܦܵܐܲܠܕܵܘܠܵܗ ܐܲܡܝܼܪܵܐ ܕܚܵܠܵܒ݁ ܘܲܕ݂ܚܸܡܨ ܝܲܬܸܒ݂ ܒܪܹܗ ܐܲܒ݁ܘܼܐ̄ܠܡܲܥܵܐܠܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in the place of Sayf al-Dawlah, the emir of Aleppo and of Homs, his son Abu&#x27;l-Ma&#x27;ali sat.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܪܥܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And in the year one thousand two hundred and seventy-nine</ab>
+<ab xml:id="s20" xml:lang="syr">1279 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">[1279] of the Greeks,</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ .ܫܢܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">which is the year 357</ab>
+<ab xml:id="s22" xml:lang="syr">357 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">[357] of the Arabs,</ab>
+<ab xml:id="s23" xml:lang="syr">ܟ݂ܘܿܪܵܐܤܵܐܢܵܝܹܐ ܐ̄ܢܵܫ̈ܝܼܢ ܥܲܡ ܬܠܵܬ݂ܵܐ ܐܲܠܦܲܝ̈ܐ ܛܲܝܵܝܹ̈ܐ ܒܢܲܝ̈ ܐܲܢܛܝܘܿܟ݂ܝܵܐ ܥܲܓܼܘ ܠܐܲܬ݂ܪܵܐ ܕܩܵܦܵܕ݂ܘܿܩܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">certain Khurasanians together with three thousand Arabs, the people of Antioch, campaigned into the country of Cappadocia.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܦ݂ܓܲܥܘ ܒܗܘܿܢ ܐܲܪܒ݁ܥܝܼܢ ܐܲܠܦܲܝ̈ܐ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And forty thousand Romans met them,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܩܲܛܸܠܼܘ ܠܤܘܿܓ݂ܵܐܐ ܕܲܒ݂ܢܲܝ̈ ܟ݂ܘܿܪܵܐܤܵܐܢ ܘܲܒ݂ܢܲܝ̈ ܐܲܢܛܝܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and they killed the majority of the Khurasanians and the people of Antioch,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܠܤܲܓ݁ܝܹ̈ܐܹܐ ܡܸܢܗܘܿܢ ܐܸܤܲܪܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and they captured many of them.</ab>
+<ab xml:id="s27" xml:lang="syr">ܛܲܝܵܝܹ̈ܐ ܕܝܹܢ ܕܒܲܐܢܛܝܵܟ݂ ܩܲܛܸܠܼܘ ܠܦܵܛܪܝܼܵܪܟܵܐ ܕܟܲܠܩܝ̈ܕܘܿܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And the Arabs who were in Antioch killed the patriarch of the Chalcedonians,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ܘ ܤܘܿܓ݂ܵܐ ܕܥܹ̈ܕܵܬ݂ܵܐ ܕܐܲܢܛܝܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and they destroyed most of the churches of Antioch.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܬܘܼܒ݂ ܪ̈ܗܘܿܡܵܝܹܐ ܠܲܤܪܘܿܓ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And the Romans went out again to Sarug,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܸܤܲܪܘ ܬܠܵܬ݂ܡܵܐܐ ܛܲܝܵܝܹ̈ܐ ܘܲܒ݂ܥܝܼܪܵܐ ܤܘܿܓ݂ܵܐܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and they captured three hundred Arabs and much cattle,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܙܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and they departed.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܡܝܼܬ݂ ܢܵܐܨܪ ܐܲܠܕܵܘܠܵܗ ܒܲܚܒ݂ܘܼܫܝܵܐ ܕܟܲܘܵܐܫܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And in the same year Nasir al-Dawlah died in the prison of Kawashi,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܬ݁ܬܲܝܬ݁ܝܼ ܠܬܸܠܠܵܐ ܕܲܬ݂ܝܵܒ݂ܘܼܬܵܐ ܕܠܘܼܩܒܲܠ ܡܵܘܨܸܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and he was brought to the Hill of Repentance opposite Mosul,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܒܲܪ ܬܲܡܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and he was buried there;</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܒܢܵܘ̈ܗܝ ܟܲܕ݂ ܫܡܝܼܛܝܼܢ ܗܲܠܸܟ݂ܘ ܩܕܵܡ ܥܲܪܣܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and all his sons walked with their swords drawn before his bier.</ab>
+<ab xml:id="s36" xml:lang="syr">ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܟܲܕ݂ ܐܸܫ̣ܬ݁ܟܲܚ ܠܐܲܒ݁ܘܼܐ̄ܠܥܵܠܵܐ ܤܘܼܠܲܝܡܵܐܢ ܒܲܪ ܘܲܗܵܒ݁̇ ܒܲܪ ܤܘܿܦܝܵܢ ܢܘܼܡܝܼܩܵܐ ܟܪܸܤܛܝܵܢܵܐ ܒܲܓ݂ܕܵܐܕܵܝܵܐ ܬܠܵܬ݂ܡܵܐܐ ܘܚܲܡܫܝܼܢ ܐܲܠܦܲܝ̈ܐ ܙܘ̈ܙܹܐ ܨܹܝܕ݂ ܡܥܲܪܦܵܢܵܐ ܐ̄ܢܵܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">In this year, when Abu&#x27;l-&#x27;Ala Sulayman bar Wahb bar Sufyan, a Christian notary of Baghdad, was found to have three hundred and fifty thousand zuzes with a certain banker,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܬ݂ܪܸܥܤܲܪ ܐܲܠܦܲܝ̈ܵܐ ܚܸܙܒܹ̈ܐ ܚܲܡܪܵܐ ܒܒܲܝܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and twelve thousand casks of wine in his house,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܲܚܤ̣ܪܘܼܲܗܝ ܡܵܐܐ ܘܐܲܪܒ݁ܥܝܼܢ ܐܲܠܦܲܝ̈ܐ ܚܸܘܵܪܹ̈ܐ ܘܫܲܒ݂ܩ̣ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">they fined him one hundred and forty thousand white pieces and let him go.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And in this year,</ab>
+<ab xml:id="s40" xml:lang="syr">ܢܸܦ݂ܠܲܬ݀ ܦܠܝܼܓ݂ܘܼܬ݂݂ܵܐ ܒܹܝܬ݂ ܟ݂ܘܿܪ̈ܵܐܤܵܐܢܵܝܹܐ ܕܒܲܐܢܛܝܵܟ݂ ܠܛܲܝܵܝܹ̈ܐ ܒܢܲܝ̈ ܐܲܢܛܝܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">division fell between the Khurasanians who were in Antioch and the Arabs, the people of Antioch.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܪ̈ܗܘܿܡܵܝܹܐ ܘܲܫ̣ܒ݂ܵܘ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܐܲܢܛܝܵܟ݂ ܬܪܸܥܤܲܪ ܐܲܠܦܲܝ̈ܐ ܒܢܲܝ̈ܢܵܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And the Romans came and took captive from the region of Antioch twelve thousand people:</ab>
+<ab xml:id="s42" xml:lang="syr">ܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ ܘܲܛܠܵܝܹ̈ܐ ܘܛܲܠ̈ܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">men and women, boys and girls.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܢ̄ܬܵܐ ܐܵܘܟܹܝܬ݂ ܒܲܫܢܲܬ݂ .ܐܪܦ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And after a year, that is in the year one thousand two hundred and eighty</ab>
+<ab xml:id="s44" xml:lang="syr">1280 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">[1280] of the Greeks</ab>
+<ab xml:id="s45" xml:lang="syr">(969 ܕܡܵܪܲܢ؟):</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">([969] of our Lord?),</ab>
+<ab xml:id="s46" xml:lang="syr">ܐܸܬ݂ܵܘ ܪ̈ܗܘܿܡܵܝܹܐ ܠܲܟ݂ܦܲܪܬܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">the Romans came to Kfartuta,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܘ ܡܸܢܵܗ̇ ܬܡܵܢܹܡܵܐܐ ܒܢܲܝ̈ܢܵܫܵܐ ܥܲܡ ܒܸܙܬ݂ܐ ܤܲܓ݁ܝܼܐܬ݂݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and they carried off eight hundred people from it, along with much plunder.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܠܚܸܡܨ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And they went to Homs,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܸܫܟ݁ܚܼܘܼܗ̇</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and they found it</ab>
+</div>
+</body></text>
+</TEI>

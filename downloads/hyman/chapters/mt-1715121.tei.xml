@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Levi bar Ḥama</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715121.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715121.html"><head>R&#x27; Levi bar Ḥama</head>
+<ab xml:id="s1" xml:lang="he">בברכות ה. א&quot;ר לוי ב&quot;ח אר&quot;ל לעולם ירגיז אדם יצ&quot;ט על יצה&quot;ר וכו&#x27;. וכן אמר שם משמו מאי דכתיב ואתנה לך את לוחות - מלמד שכולם נתנו למשה מסיני, וגרסת דק&quot;ס ר&#x27; לוי בר לחמא, ובסוכה מז. א&quot;ר יוחנן אומרים זמן בשמיני - וא&quot;ר לוי בר חמא ואיתימא ר&#x27; חמא בר&#x27; חנינא תדעו וכו&#x27;, וגם שם גרסת דק&quot;ס בר לחמא, וכן הוא בדפוס פיזרו ווינציא וקושטא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Berakhot 5a: R&#x27; Levi bar Ḥama said in the name of Resh Lakish: &quot;A person should always incite the good inclination against the evil inclination, etc.&quot; And likewise he said there in his name: &quot;What is [the meaning of] that which is written, &#x27;And I will give you the tablets&#x27;—this teaches that all of them were given to Moses at Sinai&quot;; and the reading of Dikdukei Soferim is R&#x27; Levi bar Laḥma. And in Sukkah 47a: R&#x27; Yoḥanan said: &quot;One recites the *zeman* [the *Sheheḥeyanu* blessing] on the Eighth Day [Shemini Atzeret]&quot;—and R&#x27; Levi bar Ḥama, and some say R&#x27; Ḥama bar R&#x27; Ḥanina, said: &quot;Know [that this is so], etc.&quot;; and there too the reading of Dikdukei Soferim is bar Laḥma, and so it is in the Pesaro, Venice, and Constantinople printings.</ab>
+<ab xml:id="s2" xml:lang="he">ובתענית טז. למה נותנין אפר בראש כל או&quot;א פליגי בה ר&#x27; לוי בר חמא ור&#x27; חנינא - ולמה יוצאין לבית הקברות פליגי בה ר&#x27; לוי ב&quot;ח ור&#x27; חנינא, וגרסת דק&quot;ס ר&#x27; לוי בר לחמא ור&#x27; חמא בר&#x27; חנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Ta&#x27;anit 16a: &quot;Why do they place ashes on the head of each and every one? R&#x27; Levi bar Ḥama and R&#x27; Ḥanina disagree about it&quot;—&quot;And why do they go out to the cemetery? R&#x27; Levi bar Ḥama and R&#x27; Ḥanina disagree about it&quot;; and the reading of Dikdukei Soferim is R&#x27; Levi bar Laḥma and R&#x27; Ḥama bar R&#x27; Ḥanina.</ab>
+<ab xml:id="s3" xml:lang="he">ובזבחים נג: ר&#x27; לוי בר חמא א&quot;ר חמא בר&#x27; חנינא רצועה היתה יוצאה וכו&#x27; וגרסת דק&quot;ס ר&quot;ל בר לחמא. וכן מצינו באמת ר&quot;ה כט: א&quot;ר לוי בר לחמא א&quot;ר חמא בר&#x27; חנינא. וב&quot;ב טו. א&quot;ר לוי בר לחמא איוב בימי משה היה, ובל&quot;ס הוא שם של אמורא אחד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Zevaḥim 53b: R&#x27; Levi bar Ḥama said in the name of R&#x27; Ḥama bar R&#x27; Ḥanina: &quot;A strip went out, etc.&quot;; and the reading of Dikdukei Soferim is R&#x27; Levi bar Laḥma. And so we find in truth [in] Rosh Hashanah 29b: R&#x27; Levi bar Laḥma said in the name of R&#x27; Ḥama bar R&#x27; Ḥanina. And [in] Bava Batra 15a: R&#x27; Levi bar Laḥma said: &quot;Job was in the days of Moses&quot;; and without doubt it is the name of one Amora.</ab>
+</div>
+</body></text>
+</TEI>

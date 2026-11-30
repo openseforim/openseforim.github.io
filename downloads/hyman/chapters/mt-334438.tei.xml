@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Taḥlifa bar bar Ḥana</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334438.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334438.html"><head>R&#x27; Taḥlifa bar bar Ḥana</head>
+<ab xml:id="s1" xml:lang="he">נזכר אס&quot;ר פ&quot;א-א. דרש שהיה אחשורוש אחיו של ראש אחיו נבוכדנצר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Esther Rabbah 1:1. He expounded that Aḥashverosh was the brother of the head, the brother of Nebuchadnezzar.</ab>
+<ab xml:id="s2" xml:lang="he">ושם פ&#x27; חור אמר של זהב היו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there, on the verse &quot;ḥur [white linen],&quot; he said: &quot;They were of gold.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ושם פ&#x27; וכלים אמר כלים שצורתן משתנין לימים קלים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there, on the verse &quot;and vessels,&quot; he said: &quot;Vessels whose appearance changes within a few days.&quot;</ab>
+</div>
+</body></text>
+</TEI>

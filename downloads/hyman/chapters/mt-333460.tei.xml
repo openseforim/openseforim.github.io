@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Oshaya bar R&#x27; Shammai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333460.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333460.html"><head>R&#x27; Oshaya bar R&#x27; Shammai</head>
+<ab xml:id="s1" xml:lang="he">(אמורא ירושלמי בדור ה&#x27; בקיסרין).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(An Amora of Eretz Yisrael in the fifth generation in Caesarea).</ab>
+<ab xml:id="s2" xml:lang="he">אביו ר&#x27; שמאי היה גדול הדור בדור ר&#x27; יוסי, כמבואר בערכו, והוא היה גדול הדור בזמן ר&#x27; מנא, כמגילה פ&quot;ג ה&quot;ב ר&#x27; מנא שלח כתב לר&#x27; הושעיא בר&#x27; שימי ראשיתך מצער וכו&#x27;, ובכלאים פ&quot;ו ה&quot;ג א&quot;ר מנא אזלית לקיסרין ושמעית ר&#x27; הושעיא בר שמי בשם ר&#x27; יצחק בן אלעזר, ובשבת פי&quot;א סה&quot;ד, מו&quot;ק פ&quot;ב ה&quot;ג ר&#x27; יצחק בר&#x27; אלעזר מפקד לר&#x27; הושעיא בר&#x27; שימי, ובסוטה פ&quot;א סה&quot;א, כתובות פ&quot;ב ה&quot;ד חולק עם ר&#x27; יוסי בר&#x27; בון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">His father, R&#x27; Shammai, was the great man of the generation in the generation of R&#x27; Yosi, as explained in his entry, and he [R&#x27; Oshaya] was the great man of the generation in the time of R&#x27; Mana, as in Yerushalmi Megillah 3:2: &quot;R&#x27; Mana sent and wrote to R&#x27; Hoshaya bar R&#x27; Shimi: &#x27;Your beginning was small,&#x27; etc.&quot; And in Yerushalmi Kilayim 6:3: &quot;R&#x27; Mana said: I went to Caesarea and heard R&#x27; Hoshaya bar Shami in the name of R&#x27; Yitzḥak ben Elazar.&quot; And in Yerushalmi Shabbat 11, end of halakhah 4, and Yerushalmi Moed Katan 2:3: &quot;R&#x27; Yitzḥak bar R&#x27; Elazar commanded R&#x27; Hoshaya bar R&#x27; Shimi.&quot; And in Yerushalmi Sotah 1, end of halakhah 1, and Yerushalmi Ketubot 2:4, he disputes with R&#x27; Yosi bar R&#x27; Bun.</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר תרומות פ&quot;ג ה&quot;ג, ובכתובות פ&quot;ב ה&quot;ד איתא ר&#x27; יהושעיא בריה דר&#x27; שמאי וצ&quot;ל ר&#x27; הושעיא, ובקה&quot;ר פ&quot;ט-י ר&#x27; יצחק בן אלעזר קרא לר&#x27; יהושע בר&#x27; טימי ור&#x27; בורקי עדה קדושה, נראה שצ&quot;ל לר&#x27; אושעיא בר&#x27; שימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in Yerushalmi Terumot 3:3, and in Yerushalmi Ketubot 2:4 it is found &quot;R&#x27; Yehoshaya the son of R&#x27; Shammai,&quot; and one must read &quot;R&#x27; Hoshaya.&quot; And in Kohelet Rabbah 9:10, R&#x27; Yitzḥak ben Elazar called R&#x27; Yehoshua bar R&#x27; Timi and R&#x27; Borkai a &quot;holy congregation&quot;; it appears that one must read &quot;to R&#x27; Oshaya bar R&#x27; Shimi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

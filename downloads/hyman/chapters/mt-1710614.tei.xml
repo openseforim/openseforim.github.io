@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Mar Zutra the son of Rav Naḥman (bar Yaakov)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710614.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710614.html"><head>Mar Zutra the son of Rav Naḥman (bar Yaakov)</head>
+<ab xml:id="s1" xml:lang="he">היה גדול הדור בזמן רבא ושניהם קבלו מרב נחמן כביצה לד: שבעי רבא מר&quot;נ ומר זוטרא אמר ע&quot;ז אף אנן נמי תנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the great man of the generation in the time of Rava, and both of them received [traditions] from Rav Naḥman, as in Beitzah 34b, where Rava inquired of Rav Naḥman, and Mar Zutra said regarding this: &quot;We too have learned thus.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וסוטה י. שאל מר&quot;נ היכי דמי פדגרא ובגיטין נ. אמר משמיה דר&quot;ג ואביי אמר תדע, וב&quot;ב קנא: אמרוהו רבנן קמיה דרבא משמיה דמר זוטרא בריה דר&quot;נ דאמר משמיה דר&quot;נ, וכן הוא ע&quot;ז לז:, ובב&quot;ב ז. איתא בטעות קמיה דרבה וצ&quot;ל דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And [in] Sotah 10a, he asked of Rav Naḥman: &quot;What is podagra like?&quot; And in Gittin 50a, he said [a statement] in the name of Rav Naḥman [text has ר&quot;ג, a typo for ר&quot;נ], and Abaye said: &quot;Know [that this is so].&quot; And [in] Bava Batra 151b: &quot;The Rabbis said it before Rava in the name of Mar Zutra the son of Rav Naḥman, who said it in the name of Rav Naḥman.&quot; And so it is [in] Avodah Zarah 37b, and in Bava Batra 7a it appears erroneously &quot;before Rabbah,&quot; and one must read &quot;[before] Rava.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובחולין צד: שהוה קא אזיל מסיכרא לבי מחוזא ורבא ורב ספרא הוו קאתו לסיכרא פגעו אהדדי, הוא (מר זוטרא) סבר לאפיה קאתו אמר להו למה להו לרבנן לטרוח כולי האי? א&quot;ל רב ספרא אנן לא הוה ידעינן דקאתי מר, אי הוה ידעינן טפי הוה טרחינן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Ḥullin 94b, [it is told] that &quot;he was going from Sikhra to Bei Maḥoza, while Rava and Rav Safra were coming to Sikhra; they met one another. He (Mar Zutra) thought that they were coming out to meet him. He said to them: &#x27;Why did the Rabbis take so much trouble?&#x27; Rav Safra said to him: &#x27;We did not know that the Master was coming; had we known, we would have taken even more trouble.&#x27;&quot;</ab>
+<ab xml:id="s4" xml:lang="he">הלכותיו מצינו ברכות מג:, שבת פח: צו., ב&quot;מ ד: פח:, ודינו הנודע בגיטין מט: שסובר שכתובת אשה בבינונית, וע&quot;ז אמרו אביי ורבא ת&quot;ש, ובהוריות יג. אמר ת&quot;ש על בעית רמי בר חמא ואיכא דאמרי שהוא בעצמו פשיט ואמר ולאו מי אתמר עלה אמר רבא אר&quot;נ (ע&quot;ש ברש&quot;י) וברכות נד: אמר לר&quot;ה (הון) בריה דר&quot;נ ומתרץ דברי רבא, ובסנהדרין ה. יסופר שדן דינא וטעה אתא לקמיה דרב יוסף א&quot;ל אם קיבלוך עלייהו לא תשלם – ש&quot;מ כי לא נקיט רשותא דיניה דינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">We find his halakhot [in] Berakhot 43b; Shabbat 88b, 96a; Bava Metzia 4b, 88b; and his well-known ruling in Gittin 49b, where he holds that a woman&#x27;s ketubah [is collected] from [land of] medium quality, and regarding this Abaye and Rava said: &quot;Come and hear.&quot; And in Horayot 13a, he said &quot;Come and hear&quot; regarding the inquiry of Rami bar Ḥama, and there are some who say that he himself resolved [it] and said: &quot;And was it not stated regarding it: Rava said in the name of Rav Naḥman&quot; (see Rashi there). And [in] Berakhot 54b, he spoke to Rav Huna (Hon) the son of Rav Naḥman and resolved the words of Rava. And in Sanhedrin 5a, it is recounted that &quot;he judged a case and erred. He came before Rav Yosef, [who] said to him: &#x27;If they accepted you upon themselves, you do not have to pay&#x27;—conclude from this that when one has not taken authorization, his judgment is a valid judgment.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ממעשיו הפרטים מצינו שהיה עשיר ומדקדק במעשיו כמו&quot;ק יב. שבנו לו אפדנא מקבלי קיבולת חוץ לתחום (בשבת) איקלע רב ספרא ור&quot;ה בר חיננא ולא עלו לגביה, איכא דאמרי הוא נמי לא על בגוויה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Of his personal deeds, we find that he was wealthy and scrupulous in his deeds, as in Moed Katan 12a: &quot;Contractors built a mansion for him outside the [Shabbat] boundary (on Shabbat). Rav Safra and Rav Huna bar Ḥinana happened to come by and did not enter in to him; and some say that he himself also did not enter into it.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥlai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333572.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333572.html"><head>Rav Aḥlai</head>
+<ab xml:id="s1" xml:lang="he">(ובניו ששן, אחלי ד&quot;ה פ&quot;ב-לא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(&quot;And the sons of Sheshan: Aḥlai,&quot; 1 Chronicles 2:31).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר עירובין יב. אמר רב אחלי ואיתימא רב יחיאל, ובדק&quot;ס גורס רב אהלי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Eruvin 12a: &quot;Rav Aḥlai said, and some say Rav Yeḥiel&quot;; and in Dikdukei Soferim it reads Rav Ohali.</ab>
+<ab xml:id="s3" xml:lang="he">וביוחסין כתב שהיה בזמן שמואל, והוציא זה מדמקשה שם על מה דאמר שמואל לר&#x27; חנניה בר שילא מרב אחלי, אך אין זה ראיה מזה כלום כי ידוע</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Sefer Yuḥasin he wrote that he lived in the time of Shmuel, and he derived this from the fact that [the Talmud] raises a difficulty there against that which Shmuel said to R&#x27; Ḥanania bar Sheila from [the statement of] Rav Aḥlai; however, this is no proof at all from this, for it is known</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 311</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p311.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p311.html"><head>Page 311</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܵܐ ܝܚܝ ܡܲܠܹ̈ܐ ܐܲܪ̈ܒ݂ܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">... and sent thirty {OCR?} camel loads</ab>
+<ab xml:id="s2" xml:lang="syr">ܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">to [Sayf] al-Din,</ab>
+<ab xml:id="s3" xml:lang="syr">ܒܡܵܘ̈ܗܒ݂ܵܬ݂ܵܐ ܘܕܲܤܛܲܪ ܫܘܼܥܒܵܕܵܐ ܡܚܵܘܸܐ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and showed submission by gifts and other things.</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܹܝܢ ܡ̣ܢ ܸܓ݂ܝܹܗ ܩܵܢܹܛ ܗ̄ܘܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Yet, he was afraid of him.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܡܵܘ̈ܡܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And after oaths,</ab>
+<ab xml:id="s6" xml:lang="syr">ܟܲܕ݂ ܐܸܙܲܠ̣ ܤܲܝܦܵ ܐܲܠܕܝܼܢ ܠܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">when Sayf al-Din went to Syria,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܸܬܹܐ ܠܘܵܬܹܗ ܢܘܼܪ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Nur al-Din came to him.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܟܲܕ݂ ܦܓܲܥܼܘ ܒܲܚ̈ܕܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And when they met each other,</ab>
+<ab xml:id="s9" xml:lang="syr">ܢܲܚܸܬ݂ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܘܲܢܫܲܩ ܐܲܪܥܵܐ ܩܕܵܡ ܐܲܚܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Nur al-Din dismounted and kissed the ground before his brother.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܢ̱ܚܸܬ݂ ܐܵܦ ܗ݀ܘ ܤܲܝܦܵ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And that Sayf al-Din also dismounted,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܥܲܦܸܩܼܘ ܠܲܚ̈ܕܵܕܹܐ ܘܲܒ݂ܟ݂ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and they embraced each other and wept.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܸܡܲܪܲ ܤܲܝܦ̇ ܐܲܠ̄ܕܝܼܢ ܠܢܘܼܪ ܐܲܠ̄ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And Sayf al-Din said to Nur al-Din:</ab>
+<ab xml:id="s13" xml:lang="syr">ܠܡܵܢܵܐ ܠܵܐ ܐܵܬܹ̇ܐ ܗ̄ܘܲܝܬ݁ ܠܘܵܬ݂ܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&quot;Why were you not coming to me?</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܲܠܡܵܐ ܩܵܢܹ̇ܛ ܗ̣̄ܘܲܝܬ݁ ܡܹܢܝ؟ ܗܲܝܡܸܢ ܐܵ̄ܚܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Were you perhaps afraid of me? Believe me, my brother,</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܠܵܐ ܤܸܠܩܲܬ݀ ܥܲܠ ܒܵܠܝ ܡܲܚܫܲܒ݂ܬ݂ܵܐ ܕܐܸܬ݂ܚܲܫܲܒ݂ܬ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">that the thought you imagined never entered my mind.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܢܵܐ ܠܡܘܿܢ ܐܵܙ̇ܠܝܼܢ ܠܝܼ ܚܲܝܹ̈ܐ ܘܐܲܬ݂ܪ̈ܵܘܵܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And for what purpose would life and lands be of any use to me,</ab>
+<ab xml:id="s17" xml:lang="syr">ܟܲܕ ܠܐ̄ܚܝ ܒܝܼܫܬܵܐ ܥܵܒܹܕ݂ ܐ̄ܢܵܐ؟ ܘܗܵܟܲܢܵܐ ܟܲܕ݂ ܐܸܫܬ݁ܘܝܼܘ ܥܲܡ ܚܕܵܕܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">if I do evil to my brother?&quot; And so, when they were reconciled with each other,</ab>
+<ab xml:id="s18" xml:lang="syr">ܗ̣ܦܲܟ݂ ܟܠܚܲܕ݂ ܠܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">each one returned to his own territory.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܟܲܕ݂ ܐܸܬ݂ܩܲܛܸܠ ܙܲܢܓ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And at that time, when Zengi was killed,</ab>
+<ab xml:id="s20" xml:lang="syr">ܢܦܲܩ̣ ܒܲܝܡܘܿܢܕ (ܪܲܝܡܘܿܢܕ؟ ܡܵܪܵܗ̇ ܕܐܲܢܛܝܵܟ݂ ܠܐܲܬ݂ܪܵܐ ܕܚܵܠܵܒ̇ ܘܕܲܚܡܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Bohemond (Raymond?), the lord of Antioch, marched out to the territory of Aleppo and of Hama,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܩܸܛܠܵܐ ܪܲܒܵܐ ܥ̣ܒܲܕ݂ ܒܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and made a great slaughter among the Arabs.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܟܲܕ݂ ܢ̣ܤܲܒ݂ ܫܒ݂ܝܼܬ݂ܵܐ ܪܲܒ݁ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And when he took much plunder,</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܲܕ݂ܪܟܹܗ ܫܝܼܪܟ݁ܘܼܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Shirkuh overtook him,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܲܗܦ݂ܟ݂ܵܗ̇ ܠܲܫܒ݂ܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and turned back the plunder.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܵܦ ܫܘܼܓ̰ܝܼܪ ܐܲܠ̄ܕܝܼܢ ܡܵܪܵܗ̇ ܕܕܲܪܡܤܘܿܩ ܐܸܙܲܠ̣ ܥܲܠ ܒܥܸܠܒܵܟ݂̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And also Mujir al-Din, the lord of Damascus, went against Baalbek,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܲܠ݂ܨܵܗ̇ ܒܲܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and pressed it hard in battle,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܢܲܤ̣ܒܵܗ̇ ܡ̣ܢ ܢܲܓ̰ܸܡ ܐܲܠܕܝܼܢ ܐܲܝܘܼܒ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and took it from Najm al-Din Ayyub,</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܲܒ݂ܘܼܗܝ ܕܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">the father of Saladin.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܠܢܲܓ̰ܸܡ ܐܲܠܕܝܼܢ ܩܘܼܪ̈ܝܵܐ ܡܸܕܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And he gave some villages to Najm al-Din,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܵܘܒ݁ܵܠܹܗ ܠܘܵܬܹܗ ܠܕܲܪܡܤܘܿܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and brought him with him to Damascus.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܕܐܝܼܬܹܝܗ̇ .ܐܬܢܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in that same year, which was 1458,</ab>
+<ab xml:id="s32" xml:lang="syr">1458 ܕܝܵܘ̈ܢܵܝܹܐ (1146 ܕܡܵܪܲܢ؟ ܒܬܸܫܪܝܼܢ ܩܕܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">1458 of the Greeks (1146 of our Lord), in the First Tishrin (October),</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܸܬ݂ܵܘ ܓ̰ܘܿܤܠܹܝܢ ܘܒ݂ܘܿܥܕܘܹܝܢ ܡܵܪܵܗ̇ ܕܟ݂ܝܼܫܘܼܡ ܠܐܘܼܪܗܵܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Joscelin and Baldwin, the lord of Kesoun, came to Edessa.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܒ݂ܠܸܠܝܵܐ ܪ̈ܲܓ݂ܠܵܝܹܐ ܦܪ̈ܲܢܓܵܝܹܐ ܒܤܸܒ̈ܠܵܬ݂ܵܐ ܤܠܸܩܼܘ ܠܲܬ݂ܪܹܝܢ ܒܘܼܪ̈ܓܹܐ ܒܝܲܕ݂ ܐܵܦܲܪܤܢܵܐ ܕܲܥ̣ܒܲܕ݂ܘ ܥܲܡ ܐ̄ܢܵܫ̈ܝܼܢ ܡ̣ܢ ܐܲܪ̈ܡܢܵܝܹܐ ܢܵܛܪ̈ܲܝ ܫܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And at night, Frankish foot soldiers went up by ladders onto two towers by means of an arrangement they had made with some of the Armenians guarding the wall;</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܬ݂ܘܼܪ̈ܟܵܝܹܐ ܥܪܲܩܼܘ ܠܚܸܤܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and the Turks fled to the citadel.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܒ݂ܨܲܦܪܵܐ ܐܸܬ݂ܦ݂ܬܲܚ ܬܲܪܥܵܐ ܕܡܲܝ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And in the morning the Water Gate was opened,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܥܲܠ̣ ܓ̰ܘܿܤܠܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and Joscelin entered.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܟܲܕ݂ ܫܬܵܐ ܝܵܘ̈ܡܵܬܵܐ ܦܵܫ̣ܘܿ ܦܪ̈ܲܢܓܵܝܹܐ ܒܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And when the Franks had remained in Edessa for six days,</ab>
+<ab xml:id="s39" xml:lang="syr">ܨܦܲܚ̣ ܥܠܲܝܗܘܿܢ ܢܘܼܪ ܐܲܠܕܝܼܢ ܡ̣ܢ ܚܵܠܵܒ݁ ܥܲܡ ܥܸܤܪܵܐ ܐܲܠܦܲܝ̈ܵܐ ܬܘܼܪ̈ܟܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Nur al-Din attacked them from Aleppo with ten thousand Turks.</ab>
+<ab xml:id="s40" xml:lang="syr">ܓ̰ܘܿܤܠܹܝܢ ܕܹܝܹܢ ܐܲܠܲܨ ܠܥܲܡܵܐ ܕܵܘܝܵܐ ܕܐܘܼܪ̈ܗܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Then Joscelin coerced the wretched people of Edessa,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܓ݂ܪܲܦ݂ ܠܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ ܘܲܛܠܵܝܹ̈ܐ ܘܛܲܠ̈ܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and rounded up the men, women, boys, and girls,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒܲܩܛܝܼܪܵܐ ܐܲܦܸܩ̣ ܐܸܢܘܿܢ ܒܫܵܥܬ݂ܵܐ ܕܬܲܪܬܲܝܢ ܕܠܸܠܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and brought them out by force at the second hour of the night.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܟܲܕ݂ ܢܲܗܲܪ ܨܲܦܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And when morning dawned,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܲܕܪܸܟ݂ܘ ܐܸܢܘܿܢ ܬܘܼܪ̈ܟܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">the Turks overtook them,</ab>
+<ab xml:id="s45" xml:lang="syr">ܟܲܕ݂ ܡܲܡܛܪܝܼܢ ܥܠܲܝܗܘܿܢ ܓܹܐܪܹ̈ܐ ܐܲܝܟ݂ ܟܹܐܦܲܝ̈ ܒܲܪܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">raining arrows upon them like hailstones,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܫܵܦ̇ܕܝܼܢ ܠܗܘܿܢ ܡܲܪܝܼܪܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and cruelly piercing them.</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܘܿ ܠܲܥܢܵܢܵܐ ܕܪܘܼܓ݂ܙܵܐ ܘܲܠܝܵܘܡܵܐ ܕܠܵܐ ܪ̈ܲܚܡܹܐܐ ܐܘܿ ܠܠܸܠܝܵܐ ܕܡܵܘܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">O the cloud of wrath and the merciless day! O the night of death,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܨܲܦܪܵܐ ܕܓܹܗܲܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and the morning of Gehenna,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܝܼܡܵܡܵܐ ܕܐܲܒ݂ܕܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and the day of destruction,</ab>
+<ab xml:id="s50" xml:lang="syr">ܕܲܨܦܲܚ̣ ܥܲܠ ܐܘܼܪ̈ܗܵܝܹܐ ܕܵܘܲܝ̈ܵܐ ܒܢ̈ܗ̇ ܕܲܚܤܝܼܡܬܵܐ! ܦܲܪ̈ܵܫܹܐ ܓܹܝܪ ܦܪ̈ܲܢܓܵܝܹܐ ܟܲܕ݂ ܠܵܐ ܥܲܙܝܼܘ ܩܕ݂ܵܡ ܬܘܼܪ̈ܟܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">which broke upon the wretched Edessenes, the children of the chaste [city]! For the Frankish horsemen, unable to stand firm before the Turks,</ab>
+<ab xml:id="s51" xml:lang="syr">ܫܒܲܩܼܘ ܘܲܥܪܲܩ̣ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">abandoned [them] and fled.</ab>
+</div>
+</body></text>
+</TEI>

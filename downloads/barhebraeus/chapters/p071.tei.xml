@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 71</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p071.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p071.html"><head>Page 71</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ ܝܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The eighteenth dynasty.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Emperors of the Romans.</ab>
+<ab xml:id="s3" xml:lang="syr">ܩܘܿܡܝܼܛܘܿܣ ܐܵܬ݂ܵܐ ܒܲܫܡܲܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">A comet appeared in the sky,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܤܲܓ݁ܝ̈ܐܹܐ ܐܵܡ̇ܪܝܼܢ ܗ̄ܘ̣ܵܘ ܕܲܩ̣ܪܸܒ݂ ܠܹܗ ܫܘܼܠܵܡܵܐ ܒܝܲܕ݂ ܐܵܬ݂ܘ̈ܬ݂݂ܵܐ ܕܤܵܓ݂ܝ̈ܢ ܗ̄ܘܲܝ̈.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and many were saying that his end was near, on account of the signs that were numerous.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܗ݀ܘ ܡܲܠܟܵܐ ܬܹܐܘܿܕܘܿܤܝܘܿܣ ܒܚܲܕ݂ ܡ̣ܢ ܝܵܘ̈ܡܵܬ݂ܵܐ ܟܲܕ݂ ܪܟ݂ܝܼܒ݂ ܤܘܼܤܝܵܐ ܐܲܝܟ݂ ܥܝܵܕܵܐ ܒܲܡܕܝܼܢܲܬ݂ ܡܲܠܟ݁ܘܼܬܵܐ ܘܢܵܦܹ̇ܩ ܠܩܲܢܦܘܿܢ (ܩܲܡܦܘܿܢ؟ ܐܵܘ ܦܩܲܥܬ݂ܵܐ؟ ܐܲܝܟ݂ ܕܲܠܦܘܼܪܓܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And while that emperor Theodosius, on a certain day, was riding a horse as usual in the royal city and going out to the campus (or field) as if for recreation,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܸܬ݁ܬ݁ܩܸܠ ܤܘܼܤܝܵܐ ܘܲܢ̣ܦܲܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">the horse stumbled and fell.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܸܬ݁ܬܲܟܤܲܬ݀ ܚܘܼܡܪܬܵܐ (ܚܡܘܼܪܬܵܐ؟ ܕܲܩܕ݂ܵܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And the vertebra {OCR?} of his neck was crushed,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܲܥܠܼܘܼܗܝ ܒܠܹܩܛܝܼܩܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and they brought him in on a litter.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܟܲܕ݂ ܚ̣ܙܵܐ ܕܲܩܪܸܒ݂ ܫܘܼܠܵܡܹܗ ܩ̣ܪܵܐ ܠܦܘܼܠܟܲܝܪܝܵܐ ܚܵܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And when he saw that his end was near, he summoned Pulcheria, his sister,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܵܘܕܥܲܵܗ̇ ܕܡܲܪܩܝܵܢܘܿܣ ܡܲܡܠܸܟ݂ ܒܵܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and informed her that Marcian would reign after him.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܩ̣ܪܵܐ ܐܵܦ ܠܡܲܪܩܝܵܢܘܿܣ ܘܦܲܩ̣ܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And he also summoned Marcian and commanded him</ab>
+<ab xml:id="s12" xml:lang="syr">ܕܲܒ݂ܕ݂ܸܚܠܲܬ݂ ܐܲܠܵܗܵܐ ܢܕܲܒܲܪ ܠܤܘܼܥܪ̈ܵܢܹܐ ܕܦܘܿܠܝܼܛܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">to conduct the affairs of the state in the fear of God.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܪܹܝܢ ܝܵܘ̈ܡܝܼܢ ܥ̣ܢܲܕ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And after two days he passed away.</ab>
+<ab xml:id="s14" xml:lang="syr">ܒܵܬܪ ܬܐܘܿܕܘܤܝܘܿܣ ܙܥܘܵ؟ ܫ̈ܢܲܝܵܐ ܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">After Theodosius the Younger {OCR?}, [Marcian reigned] seven years.</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܵܢܵܐ ܢ̣ܤܲܒ݂ ܒܢܸܫܹ̈ܐ ܠܦܘܼܠܟܲܝܪܝܵܐ ܚܵܬܹܗ ܕܡܲܠܟܵܐ ܬܹܐܘܿܕܘܿܤܝܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">This man took as a wife Pulcheria, the sister of the emperor Theodosius,</ab>
+<ab xml:id="s16" xml:lang="syr">ܗܵܝ̇ ܕܚܲܝܹ̈ܐ ܕܕܲܝܪܵܝܘܼܬ݂ܵܐ ܠܲܡ ܡܸܬ݂ܥܲܢܘܝܵܐ ܗ̄ܘܵܬ݂ ܟܠܹܗ ܙܲܒ݂ܢܵܐ ܕܐܲܚܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">she who had supposedly lived an ascetic monastic life the whole time of her brother.</ab>
+<ab xml:id="s17" xml:lang="syr">ܡܸܬ݂ܚܲܤܕܵܐ ܗ̄ܘ̣ܬ݂ ܕܹܝܢ ܒܪܲܡ ܥܲܡܹܗ ܕܡܲܪܩܝܵܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">She was, however, suspected of having had relations with Marcian,</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝ̇ ܕܐܵܦ ܓܲܠܝܵܐܝܼܬ݂ ܗܘܵܬ݂ ܠܹܗ ܒܵܬܲܪ ܡܵܘܬܹܗ ܕܬܹܐܘܿܕܘܿܤܝܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">which indeed openly became his wife after the death of Theodosius.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܡܸܛܠ ܕܒܸܐܤܟܹܡܵܐ ܓܒ݂ܝܼܠܵܐ ܘܕܲܓܵܠܵܐ ܠܵܐ ܫܵܠܵܡܵܐ ܗ̄ܘܵܬ݂ ܕܬܸܗܘܸܐ ܠܓܲܒ݂ܪܵܐ ܘܬܸܫܪܸܐ ܢܙܝܼܪܘܼܬܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And because, under an affected and false appearance, she was not consenting to belong to a man and break her ascetic vow,</ab>
+<ab xml:id="s20" xml:lang="syr">ܐܲܦܸܤ̈ܩܘܿܦܹܐ ܐ̄ܢܵܫ̈ܝܼܢ ܢܵܤܒܲܝ̈ ܒܐܲܦܹ̈ܐ ܕܲܨܠܹܝܢ ܗ̄ܘܵܘ ܠܲܬ݂ܪܝܵܢܘܼܬ݂ ܟܝܵܢܹ̈ܐ ܐܲܦܝܼܤܘܼܗ̇ ܕܬܸܫܠܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">certain bishops, who were respecters of persons and inclined toward the duality of natures, persuaded her to consent,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܗܸܢܘܿܢ ܢܬܲܚܡܘܼܢ ܥܲܠ ܟܠܹܗ ܥܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and [promised] that they would impose upon the entire people</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܲܚܕܵܐ ܫܲܒ݁ܬ݂ܵܐ ܒܫܲܢ̄ܬܵܐ ܢܸܬ݂ܢܲܙܪܘܼܢ ܡ̣ܢ ܒܸܤܪܵܐ ܚܠܵܦܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">that for one week in the year they should abstain from meat on her behalf,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܡܹܐܟܲܠܵܬ݂ܵܐ ܕܕܲܝܪ̈ܵܝܹܐ ܢܹܐܟ݂ܠܘܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and eat monastic food.</ab>
+<ab xml:id="s24" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܸܬ݁ܛܦܝܼܤܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Then she was persuaded,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܟܸܦ݂ܪܲܬ݀ ܒܲܩܝܵܡܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and broke her vow,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܫܸܠܼܚܲܬ݀ ܐܸܤܟܹܡܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and stripped off her monastic habit.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܒ݂ܓܵܘ ܬܲܪܬܹܝܢ ܫܢܝ̈ܢ ܟܲܢܫܲܬ݀ ܤܘܼܢܗܵܕܘܿܣ ܒܟܲܠܩܝܼܕܘܿܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And within two years she convened a council at Chalcedon,</ab>
+<ab xml:id="s28" xml:lang="syr">ܗܵܝ̇ ܕܥܲܡ ܬܵܘܕܝܼܬ݂ܵܐ ܕܲܬ݂ܪܲܝܵܢܘܼܬ݂ ܟܝܵܢܹ̈ܐ ܐܵܦ ܢܙܝܼܪܘܼܬܵܐ ܕܫܲܒ݁ܬ݂ܵܐ ܕܲܩܕܵܡ ܨܵܘܡܵܐ ܡܵܪܵܢܵܝܵܐ ܬܲܚ̣ܡܲܬ݀ ܥܲܠ ܗܵܢ̇ܘܿܢ ܕܩܲܒ݁ܠܘܼܗ̇ ܐܝܼܓ݂ܘܼ̈ܦܛܵܝܹܐ ܕܹܝܢ ܐܘܿܪ̈ܬܘܿܕܘܿܟ݁ܤܘܿ ܕܲܒ݂ܡܸܨܪܹܝܢ ܟܲܕ݂ ܚ̣ܙܵܘ ܠܲܬ݂ܪ̈ܲܝܲܝ ܟܝܵܢܹ̈ܐ ܕܡܸܫܬܲܩܠܝܼܢ ܥܠܲܝܗܘܿܢ ܒܲܢܙܝܼܪܘܼܬ݂ܗܘܿܢ ܕܡ̣ܢ ܒܸܤܪܵܐ ܒܫܲܒ݁ܬ݂ܵܐ ܗܵܝ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">which, along with the confession of the duality of natures, also decreed the abstinence of the week before the Dominical Fast upon those who accepted it. But when the Orthodox Egyptians in Egypt saw the Dyophysites boasting over them because of their abstinence from meat during that week,</ab>
+<ab xml:id="s29" xml:lang="syr">ܗܸܢܘܿܢ ܠܵܘ ܒܲܠܚܘܿܕ ܡ̣ܢ ܒܸܤܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">they [abstained] not only from meat,</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܸܠܵܐ ܘܡ̣ܢ ܟܠܗܹܝܢ ܝܲܬܝܼܪ̈ܘܵܬ݂ܵܐ ܒܸܤܪ̈ܵܢܵܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">but also from all carnal superfluities.</ab>
+<ab xml:id="s31" xml:lang="syr">ܸܝܐ ܛܠܹܡ ܠܐܦܸܤ̈ܩܘܿܦܹܐ ܒܢܲܝ̈ ܗܲܝܡܵܢܘܼܬܵܐ ܩܵܬܘܿܠܝܼܩܝܼ ܘܲܠܩܲܕܝܼܫܬܵܐ ܦܘܼܠܟܲܝܪܝܵܐ ܒܥܫܘܼܼ̈ܩܝܹܐ ܕܐܸܫܟܲܚ̣ ܒܲܟ݂ܬܲܒܹ̈ܐ ܕܲܒ݂ܢܲܝ̈ ܬܵܘܕܝܼܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">[Editorial note by Bedjan:] ... he wronged the bishops of the Catholic faith and Saint Pulcheria with the slanders that he found in the books of the members of his sect.</ab>
+<ab xml:id="s32" xml:lang="syr">ܡܸܛܠ ܕܝܲܥܩܘܿܒܵܝܵܐ ܗ̣̄ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Because he was a Jacobite,</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܲܡܝܼܢܵܐܝܼܬ ܠܲܒ̈ܢܲܝ ܓܲܒܹܗ ܬܪ̈ܝܨܝ ܫܘܼܒ݂ܚܵܐ ܩܵܪܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">he continually calls the members of his faction &#x27;Orthodox&#x27;,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܠܲܒ̈ܢܲܝ ܥܹܕܬܵܐ ܫܲܪܝܼܪܬܵܐ ܟܲܠܩܝܼܕܘܿܢܵܝܼܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and the members of the true Church &#x27;Chalcedonians&#x27;.</ab>
+<ab xml:id="s35" xml:lang="syr">ܙܘܼܗܵܪܵܐ ܗܵܢܵܐ ܤܵܦܲܩ ܠܟ݂ܠܵܗ̇ ܬܲܫܥܝܼܬܵܐ ܗܵܕܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">This warning suffices for this entire history.</ab>
+</div>
+</body></text>
+</TEI>

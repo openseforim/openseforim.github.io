@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon bar Karsana.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715909.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715909.html"><head>R&#x27; Shimon bar Karsana.</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי והיה תלמידו דר׳ אחא שאמר תמיד בשמו כשבת פ״א רה״ח, עירובין פ״א ה״ז (פ״ג סה&quot;ד, וברי״ף ספ״א דעירובין גורס ר&quot;ש בר ביסנא), יומא פ״ג ה״ח, ביצה פ״ה ה״ח, ע״ז רפ״א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi, and he was the disciple of R&#x27; Aḥa, for he always spoke in his name, as in Yerushalmi Shabbat 1, start of halakhah 8, Yerushalmi Eruvin 1:7 (3, end of halakhah 4, and in the Rif at the end of chapter 1 of Eruvin he reads R&#x27; Shimon bar Bisna), Yerushalmi Yoma 3:8, Yerushalmi Beitzah 5:8, Yerushalmi Avodah Zarah, start of chapter 1.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו ע״ז פ״א ה״א ר״ש בר ברסנא בשם ר&#x27; אחא וצ״ל בר כרסנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find in Yerushalmi Avodah Zarah 1:1: &quot;R&#x27; Shimon bar Barsana in the name of R&#x27; Aḥa,&quot; and one must read &quot;bar Karsana.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ונשתבש יותר בדמאי פ״ג סה״א ושם ר&#x27; שמעון בר סני בשם ר׳ אחא וצ״ל בר כרסנא, והטעות בא שהיה כתוב בר כרסני ונשמט חד בר ותיבת כרסני נחלק לשתים ומכ״ף נעשה בי״ת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it became even more corrupted in Yerushalmi Demai 3, end of halakhah 1, and there [it reads]: &quot;R&#x27; Shimon bar Sani in the name of R&#x27; Aḥa,&quot; and one must read &quot;bar Karsana&quot;; and the error came about because it was written &quot;bar Karsani,&quot; and one &quot;bar&quot; was omitted, and the word &quot;Karsani&quot; was split into two, and out of the kaf a bet was made.</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר תרומות פ״ב ה״ג, מעשרות פ״א ה״ב, חלה פ״ד סה״ג, שבת רפ״ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned in Yerushalmi Terumot 2:3, Yerushalmi Maaserot 1:2, Yerushalmi Ḥallah 4, end of halakhah 3, Yerushalmi Shabbat, start of chapter 3.</ab>
+<ab xml:id="s5" xml:lang="he">ומצינו שבת רפ״א־ב: ר׳ אלעזר בשם ר״ש כרסנא ונראה שצ״ל ר״א בר׳ יוסי בשם ר״ש בר כרסנא, והוא ר׳ אלעזר ב״ר יוסי האחרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And we find in Yerushalmi Shabbat, start of chapter 1:2: &quot;R&#x27; Elazar in the name of R&#x27; Shimon Karsana,&quot; and it appears that one must read &quot;R&#x27; Elazar bar R&#x27; Yose in the name of R&#x27; Shimon bar Karsana,&quot; and he is the later R&#x27; Elazar bar R&#x27; Yose.</ab>
+</div>
+</body></text>
+</TEI>

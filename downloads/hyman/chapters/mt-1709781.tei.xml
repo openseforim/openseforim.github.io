@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava bar Shaba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709781.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709781.html"><head>Rava bar Shaba</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד רבינא כשבת קלט: שאמר הוה קאימנא קמיה דרבינא ובחשי לי בשופתא דתומא ואכל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Ravina, as in Shabbat 139b, where he said: &quot;I was standing before Ravina, and I stirred for him with the smooth end of a garlic stalk, and he ate.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וברכות יד. רב [רבא, דק&quot;ס] בר שבא איקלע לגביה דרבינא וימים שאין היחיד גומר את ההלל הוה ולא פסיק ליה, כי רבא בר שבא לא חשיב עליה דרבינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Berakhot 14a: &quot;Rav [Rava, Dikdukei Soferim] bar Shaba happened to come before Ravina, and it was one of the days on which an individual does not complete the Hallel, and he did not interrupt for him, because Rava bar Shaba was not considered significant to Ravina.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובס&quot;הד ערבב אותו ביחד עם רב בר שבא מי שהיה תלמיד ר&quot;נ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Seder ha-Dorot he confused him together with Rav bar Shaba, who was a disciple of Rav Naḥman.</ab>
+</div>
+</body></text>
+</TEI>

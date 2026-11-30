@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rami bar Yeḥezkel (brother of Rav Yehuda)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710111.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710111.html"><head>Rami bar Yeḥezkel (brother of Rav Yehuda)</head>
+<ab xml:id="s1" xml:lang="he">בבבלי נזכר תמיד בשם רמי, ובירושלמי בשם אמי בר יחזקאל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In the Bavli he is always mentioned by the name Rami, and in the Yerushalmi by the name Ammi bar Yeḥezkel.</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה אחיו הקטן דרב יהודה כקידושין לב. וסנהדרין פ: מתני ליה רב יחזקאל לרמי בריה – א&quot;ל רב יהודה אבא, לא תיתני הכי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was the younger brother of Rav Yehuda, as in Kiddushin 32a and Sanhedrin 80b: &quot;Rav Yeḥezkel taught Rami his son – Rav Yehuda said to him: &#x27;Father, do not teach it thus.&#x27;&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ואפשר שקבל עוד מרב ושמואל כדמצינו חולין מד. שאמר הכי אמר רב וכתובות ס. עו. הכי אמר שמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it is possible that he still received [traditions] from Rav and Shmuel, as we find in Ḥullin 44a that he said, &quot;Thus said Rav,&quot; and in Ketubot 60a and 76a, &quot;Thus said Shmuel.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ועלה לא&quot;י כמפורש כתובות קיא: רמי בר יחזקאל איקלע לבני ברק (וידוע שעיר בני ברק היא בא&quot;י כמפורש יהושע יט־מה עיר בנחלת דן, ומקום ישיבת ר&quot;ע כסנהדרין לב.)) וראה זבת חלב ודבש. וכפי הנראה שלח משם לר&quot;ה אימא לן איזו הנך מילי מעלייתא דאמרת לן משמיה דרב כשבת קלח:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he went up to Eretz Yisrael, as is explicit in Ketubot 111b: &quot;Rami bar Yeḥezkel happened to come to Bnei Brak&quot; (and it is known that the city of Bnei Brak is in Eretz Yisrael, as is explicit in Joshua 19:45, a city in the inheritance of Dan, and the seat of the yeshiva of R&#x27; Akiva, as in Sanhedrin 32b), and he saw [it] &quot;flowing with milk and honey.&quot; And as it appears, he sent from there to Rav Huna: &quot;Tell us what are those excellent things that you said to us in the name of Rav,&quot; as in Shabbat 138b.</ab>
+<ab xml:id="s5" xml:lang="he">וכן שלח לרב עמרם נימא לן מר מהלין מילי מעלייתא דאמרת לן משמיה דרב אסי כעירובין קב..</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And likewise he sent to Rav Amram: &quot;Let the master tell us some of those excellent things that you once said to us in the name of Rav Assi,&quot; as in Eruvin 102a.</ab>
+<ab xml:id="s6" xml:lang="he">ואח&quot;כ חזר לבבל ככתובות כא. ס. עו: אמרו כי אתא רמי בר יחזקאל אמר לא תציתינהו להני כללי דכייל יהודה אחי משמיה דשמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And afterward he returned to Babylonia, as in Ketubot 21a, 60a, and 76b, they said: &quot;When Rami bar Yeḥezkel came, he said: &#x27;Do not listen to those general rules that my brother Yehuda formulated in the name of Shmuel.&#x27;&quot;</ab>
+<ab xml:id="s7" xml:lang="he">והביא משם ברייתות הרבה כשבת סה. תני רמי בר יחזקאל והוא שקשור באזנה – והוא שקשור לה בסנדלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And he brought many baraitot from there, as in Shabbat 65a: Rami bar Yeḥezkel taught: &quot;Provided that it is tied to its ear&quot; – &quot;provided that it is tied to her sandal.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ושם קלח. טלית כפולה לא יעשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And there, 138a: &quot;One may not make a folded cloak [into a tent].&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ובעירובין יד: ים שעשה שלמה ג&#x27; אמות תחתונות מרובעות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in Eruvin 14b: &quot;The Sea that Solomon made, [its] lowest three cubits were square.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">ושם נח:, סוכה כו. כמה שינת עראי כדי הילוך מאה אמה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And there, 58b, [and] Sukkah 26a: &quot;How much is a temporary sleep? The time it takes to walk one hundred cubits.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ויבמות יב. מיאנה בבעל מותרת לאביו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And Yevamot 12a: &quot;If she performed refusal [mi&#x27;un] against the husband, she is permitted to his father.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ושם טז. אין מקבלין גרים מן הקרתויים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And there, 16a: &quot;We do not accept converts from the Karduans.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">וב&quot;ק יח: תרנגול שהושיט ראשו לאויר כלי זכוכית ושברו משלם נזק שלם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Bava Kamma 18b: &quot;A rooster that stuck its head into the airspace of a glass vessel and broke it pays full damages.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">וסנהדרין טו: מה איש מיתתו בכ&quot;ג אף בהמה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Sanhedrin 15b: &quot;Just as the death penalty of a man is by twenty-three [judges], so too that of an animal.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">וכולן המה ברייתות ואך במ&quot;א מצינו שאמר הלכה מפי עצמו בב&quot;ב קס: שמביא ראיה מן הפסוק שגט פשוט עדיו שנים ומקושר שלשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And all of them are baraitot, and only in one place do we find that he stated a halakhah on his own authority, in Bava Batra 160b, where he brings a proof from the verse that a simple document has two witnesses and a tied [folded] one has three.</ab>
+<ab xml:id="s16" xml:lang="he">ומה שאמר יומא נח: ים שעשה שלמה – כל פנות שאתה פונה לא יהו אלא דרך ימין, הוא ברייתא כדמובא זבחים סב:, אך שם איתא רמי בר חזקיה וצ&quot;ל יחזקאל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And that which he said in Yoma 58b: &quot;The Sea that Solomon made – all turns that you turn shall only be to the right,&quot; is a baraita, as is brought in Zevaḥim 62b; however, there it is written Rami bar Ḥizkiyah, and one must read Yeḥezkel.</ab>
+<ab xml:id="s17" xml:lang="he">ונזכר בירושלמי עירובין פ&quot;ו ה&quot;א כז. ר&#x27; בא אמי בר יחזקאל בשם רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And he is mentioned in Yerushalmi Eruvin 6:1 (27a): &quot;R&#x27; Ba, Ammi bar Yeḥezkel in the name of Rav.&quot;</ab>
+<ab xml:id="s18" xml:lang="he">ובתענית פ&quot;ב ה&quot;יד ר&#x27; בא ר&#x27; אימי בר יחזקאל בשם רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in [Yerushalmi] Ta&#x27;anit 2:14: &quot;R&#x27; Ba, R&#x27; Immi bar Yeḥezkel in the name of Rav.&quot;</ab>
+</div>
+</body></text>
+</TEI>

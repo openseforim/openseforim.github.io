@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 114</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p114.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p114.html"><head>Page 114</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟܬ ܒܲܘܼܬ ܥܤܲܪ ܫ̈ܢܲܝܵܐ ܕܲܗܘܵܐ ܒܐܸܟ݂ܤܘܿܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">after the ten years that he was in exile.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܲܩ̣ܛܲܠ ܠܠܹܐܘܿܢܛܝܼܘܿܣ ܘܠܲܐܦܤܝܼܡܵܪܘܿܣ ܘܲܠܤܲܓ݁ܝ̈ܐܹܐ ܡ̣ܢ ܪܵܘܪ̈ܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he killed Leontius and Apsimar, and many of the nobles,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܥܒܲܕ݂ ܠܦܘܿܠܝܼܛܝܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܕܨܲܕܝܵܐ ܡ̣ܢ ܛܲܪ̈ܩܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he cleared the Roman administration of the patricians {OCR? / Greeks}.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܫܟܲܚ ܫܬܵܐ ܐܲܠܦܲܝ̈ܐ ܐܲܤܝܼܪܹ̈ܐ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he found six thousand Arab captives,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܫܪܵܐ ܐܸܢܘܿܢ ܠܐܲܬܲܪܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and he released them to their country.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܫܲܕܲܪ ܚܲܝܠܵܐ ܤܲܓ݁ܝܵܐܐ ܕܢܲܝܬܸܐ ܠܐܲܢ̄ܬ݁ܬܹܗ ܐܵܦ ܠܲܒ݂ܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he sent a large army to bring his wife and also his son,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܒܡܲܚܫ̈ܘܼܠܹܐ ܕܝܲܡܵܐ ܐܸܒܲܕ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and all of them perished in the surges of the sea.</ab>
+<ab xml:id="s8" xml:lang="syr">ܟܵܐܩܵܐܢ ܕܹܝܢ ܟܲܕ݂ ܫܡܲܥ ܫܲܕܲܪ ܐܲܟ݁ܤܹܗ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Now when the Khagan heard, he sent and rebuked him, saying:</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܕܲܠܝܼ̈ܠܹܐ ܒܲܠܚܘܿܕ݂ ܘܵܠܹܐ ܗ̄ܘ̣ܵܐ ܕܲܬ݂ܫܲܕܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&quot;You ought to have sent only a few men.</ab>
+<ab xml:id="s10" xml:lang="syr">ܡܵܢܵܐ ܐܲܤܒܲܪܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">What did you think,</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܟ݂ܵܠܹܐ ܗ̄ܘܹܝ̇ܬ݂ ܠܵܗ̇ ܡܸܢܵܟ݂؟ ܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">that I would withhold her from you? By no means,</ab>
+<ab xml:id="s12" xml:lang="syr">ܚܲܚܹ̈̈ܗ̇ ܕܫܲܢܝܘܼܬܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">by the life of your madness,</ab>
+<ab xml:id="s13" xml:lang="syr">ܠܵܐ ܟܵܠܹܐ ܐ̄ܢܵܐ ܠܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">I will not withhold her.&quot;</ab>
+<ab xml:id="s14" xml:lang="syr">ܝܘܼܤܛܝܼܢܝܵܢܘܿܣ ܕܹܝܢ ܒܗܸܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Then Justinian was ashamed,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܫܲܕܲܪ ܕܲܠܝܼ̈ܠܹܐ ܘܐܲܝܼܬ݁ܝܵܗ̇ ܘܥܲܡܵܗ̇ ܠܲܒ݂ܪܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and he sent a few men, and they brought her and her son with her.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And in the year</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܝܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">1017</ab>
+<ab xml:id="s18" xml:lang="syr">1017 ܒܢܵܘ ܐܲܪ̈ܒ݂ܵܝܹܐ ܫܘܼܪܹ̈ܝܗ̇ ܕܡܲܡܦܤܘܼܤܛܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">[1017] the Arabs rebuilt the walls of Mopsuestia,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܤܵܡ̣ܘ ܒܵܗ̇ ܚܲܝܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and placed a garrison in it,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܥܲܒ݂ܕܘܼܗ̇ ܡܲܛܲܪܬܵܐ ܒܲܬ݂ܚܘܼܡܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and made it a watch-post on the Roman border.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܙܲܠ̣ ܠܵܗ̇ ܗ݀ܘ ܡܲܠܟܵܐ ܥܲܒ݁ܕܐܲܠܡܵܠܹܟ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And that King Abd al-Malik went to it,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܬܲܡܵܢ ܫܲܠܸܡ .ܵܒܵܬܲܪ ܥܲܒ݁ܕܐܲܠܡܵܠܹܟ݁ ܒܲܪ ܡܲܪܘܵܐܢ ܘܲܠܝܼܕ ܒܪܹܗ ܫ̈ܢܲܝܵܐ ܬܫܲܥ ܘܝܲܪ̈ܚܹܐ ܚܲܡܫܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and there he died. After Abd al-Malik son of Marwan, his son Walid [ruled] for nine years and five months.</ab>
+<ab xml:id="s23" xml:lang="syr">ܗܵܢܵܐ ܫܲܕܲܪ ܚܲܝܠܵܐ ܥܲܡ ܡܲܤܠܹܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">He sent an army with Maslama,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܢܩܲܫܘ ܥܲܠ ܛܘܐܵܢܵܐ (ܐܲܕܵܢܵܐ؟ ܡܕܝܼܢ̄ܬܵܐ ܕܩܵܦܵܕ݂ܘܿܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and they struck against Tyana (Adana?), a city of Cappadocia,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܲܩܪܸܒ݂ܘ ܥܠܹܝܗ̇ ܬܸܫܥܵܐ ܝܲܪ̈ܚܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and they waged war against it for nine months.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܫܲܕܲܪ ܝܘܼܤܛܝܼܢܝܵܢܘܿܣ ܚܲܝܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And Justinian sent a Roman army,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܕ݂ ܦܓܲܥܼܘ ܒܛܲܝܵܝܹ̈ܐ ܚܲܒ݂ܘ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and when they met the Arabs, the Romans were defeated,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܢܦܲܠܼܘ ܡܸܢܗܘܿܢ ܐܲܝܟ݂ ܐܲܪܒ݁ܥܝܼܢ ܐܲܠܦܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and about forty thousand of them fell.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܟܲܒ݂ܫܼܘܼܗ̇ ܛܲܝܵܝܹ̈ܐ ܘܒܲܙܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And the Arabs captured it and plundered it.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܟܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And in the year 1022,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܟ݂ܒܲܫ̣ ܐܵܦ ܚܸܤ̈ܢܹܐ ܐ̄ܚܪ̈ܵܢܹܐ ܘܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">he captured also other many fortresses,</ab>
+<ab xml:id="s32" xml:lang="syr">ܤܵܒܲܪ ܐ̄ܢܵܐ ܕܐܲܒܠܵܤܬܝܼܢ ܐܝܼܬܹܝܗ̇ ܕܲܒ݂ܒ݂ܵܤܹܦܘܿܠܝܼܣ ܕܒܲܬ݂ܚܘܼܡܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">I think it is Ablasthin, which is Sebasteia {OCR: Sebastepolis?}, which is on the border of the Romans.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ ܕܘܲܠܝܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And in the sixth year of Walid,</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ ܐܟܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">which is the year 1022</ab>
+<ab xml:id="s35" xml:lang="syr">1022 ܕܝܵܘ̈ܢܵܝܹܐ ܡ̣ܪܲܕ ܦܝܼܠܝܼܦܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">[1022] of the Greeks, Philippicus rebelled,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܩܛܲܠ ܠܝܘܼܤܛܝܼܢܝܵܢܘܿܣ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܘܲܠܛܹܒܲܪܝܼܘܿܣ ܒܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and killed Justinian, king of the Romans, and Tiberius his son,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܗ݀ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and he himself reigned.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܛ̣ܪܲܕ݂ ܐܵܦ ܠܐܲܪ̈ܡܢܵܝܹܐ ܕܲܒ݂ܫܘܼܠܛܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And he also expelled the Armenians who were in his dominion,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܵܘܬܸܒ݂ܘ ܐܸܢܘܿܢ ܛܲܝܵܝܹ̈ܐ ܒܡܝܼܠܝܼܛܝܼܢܝܼ ܘܐܲܬ݂ܪܵܗ̇ ܘܒܲܐܪܡܵܢ ܕܐܲܪܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and the Arabs settled them in Melitene and its region and in Fourth Armenia.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܗܘ݀ܵܘ ܐܲܪ̈ܡܢܵܝܹܐ ܡܥܲܕܪ̈ܵܢܹܐ ܠܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And the Armenians became helpers to the Arabs</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܕܲܠܩܘܼܒ݂ܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and opponents of the Romans.</ab>
+<ab xml:id="s42" xml:lang="syr">ܗܵܢܵܐ ܡܠܝܼܛ ܗ̄ܘ̣ܵܐ ܒܚܸܟ݂ܡܲܬ݂ ܒܲܪܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">He was steeped in pagan {external} philosophy,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܨܒ݂ܵܐ ܕܢܲܤܠܸܐ ܠܤܘܼܢܗܵܕܘܿܣ ܕܫܸܬ݂ ܕܫܲܪܪܲܬ݀ ܠܕܘܿܓܡܵܐ ܕܡܲܟܤܝܼܡܘܿܣ ܕܲܬ݂ܪܹܝܢ ܨܒ̈ܝܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and wanted to reject the Sixth Synod, which had confirmed the dogma of Maximus of two wills.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܟܲܕ݂ ܐܲܡ̣ܠܸܟ݂ ܫ̈ܢܲܝܵܐ ܬܲܪܬܹܝܢ ܘܝܲܪ̈ܚܹܐ ܫܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when he had reigned two years and six months,</ab>
+<ab xml:id="s45" xml:lang="syr">ܤܲܚ̣ܦܘܼܗܝ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">the Romans overthrew him</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܟ݂ܚܲܠܼܘ ܥܲܝ̈ܢܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and blinded his eyes.</ab>
+<ab xml:id="s47" xml:lang="syr">ܕܝܼܬ ܒܡܫܝܼܚܐ ܬܪܹܝܢ ܨܒ݂ܝܵܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">that there are in Christ two wills,</ab>
+<ab xml:id="s48" xml:lang="syr">ܚܲܕ݂ ܐܲܠܵܗܵܝܵܐ ܘܲܐ̄ܚܪܹܢܵܐ ܐ̄ܢܵܫܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">one divine and the other human,</ab>
+<ab xml:id="s49" xml:lang="syr">ܐܲܝܟ݂ ܕܗܘ ܢܗܘܐ (ܠܘܩܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">as he was (Luke</ab>
+<ab xml:id="s50" xml:lang="syr">ܟܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">22:</ab>
+<ab xml:id="s51" xml:lang="syr">ܡܒ.ܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">42) {note}.</ab>
+<ab xml:id="s52" xml:lang="syr">1020 ܕܝܵܘ̈ܢܵܝܹܐ ܟܲܒ݂ܫܵܗ̇ ܡܲܤܠܹܡܵܐ ܠܛܘܼܪܲܢܕܵܐ: ܘܤܵܡ̣ ܒܵܗ̇ ܡܲܛܲܪܬܵܐ ܕܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">1020 of the Greeks, Maslama conquered Tyana and stationed an Arab garrison in it.</ab>
+</div>
+</body></text>
+</TEI>

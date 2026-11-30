@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bira - Biraah - Birai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379265.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379265.html"><head>Bira - Biraah - Birai</head>
+<ab xml:id="s1" xml:lang="he">נזכר סוכה כז. א&quot;ר בירא א&quot;ר אמי, ושם לד: אמר ביראה א&quot;ר אמי, וב&quot;ר פ&quot;מז-ה ר&#x27; אבא בר כהנא בשם ר&#x27; בירי, וכן נזכר בירושלמי רפ&quot;ג דסוטה. ויש ר&#x27; יהושע בריה דר&#x27; בירי מד&#x27; שמואל פ&quot;יג-ו, ובתרומות פ&quot;י ה&quot;ו ר&quot;ז אדא בר גרשון ר&#x27; ביריי, ופסחים ספ&quot;ב חד מן אילין דר&#x27; ביריי הוה ליה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Sukkah 27a: &quot;R&#x27; Bira said [that] R&#x27; Ammi said&quot;; and there, 34b: &quot;Biraah said [that] R&#x27; Ammi said&quot;; and in Bereishit Rabbah 47:5: &quot;R&#x27; Abba bar Kahana in the name of R&#x27; Biri&quot;; and so too he is mentioned in the Yerushalmi, start of chapter 3 of Sotah. And there is R&#x27; Yehoshua the son of R&#x27; Biri in Midrash Shmuel 13:6; and in [Yerushalmi] Terumot 10:6: &quot;R&#x27; Zeira, Adda bar Gershon, R&#x27; Birai&quot;; and in [Yerushalmi] Pesaḥim, end of chapter 2: &quot;One of those of [the household of] R&#x27; Birai had etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

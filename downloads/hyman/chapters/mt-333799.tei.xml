@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Elazar Zeira</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333799.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333799.html"><head>Elazar Zeira</head>
+<ab xml:id="s1" xml:lang="he">אדם גדול בזמן שמואל כאשר יסופר ב&quot;ק נט: אלעזר זעירא הוה סיים מסאני אובמי (הלך בסנדלים שחורים) וקאי בשוקא דנהרדעא, אשכחוהו דבי ריש גלותא, ושאלוהו למה הוא הולך בסנדלים שחורים, והשיב להם שהוא מתאבל אירושלים, א&quot;ל את חשיבת לאתאבולי אירושלים? סבור יוהרא הוה אתיוה וחבשוה, אמר להו גברא רבה אנא, א&quot;ל מנא ידעינן, אמר להו או אתון בעו מינאי מלתא או אנא איבעי מינייכו מלתא א&quot;ל בעי את, אמר להו האי מאן דקץ כופרא מאי משלם ולא יכלו להשיבו כראוי א&quot;ל אימא לן את א&quot;ל בששים, א&quot;ל מאן אמר כוותיך, א&quot;ל הא שמואל חי וב&quot;ד קיים, שדרו לקמיה דשמואל א&quot;ל שפיר קאמר לכו בששים ושבקוהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great man in the time of Shmuel, as is recounted in Bava Kamma 59b: &quot;Elazar Zeira was wearing black shoes&quot; (he walked in black sandals) &quot;and stood in the marketplace of Nehardea. Those of the house of the Exilarch found him,&quot; and they asked him why he was walking in black sandals, and he replied to them that he was mourning for Jerusalem. &quot;They said to him: &#x27;Are you important enough to mourn for Jerusalem?&#x27; They thought it was arrogance; they brought him and imprisoned him. He said to them: &#x27;I am a great man.&#x27; They said to him: &#x27;How do we know?&#x27; He said to them: &#x27;Either you ask me a matter [of law] or I will ask you a matter.&#x27; They said to him: &#x27;You ask.&#x27; He said to them: &#x27;One who cuts a date-flower from a palm tree, what does he pay?&#x27;&quot; And they could not answer him properly. &quot;They said to him: &#x27;You tell us.&#x27; He said to them: &#x27;[It is evaluated] at sixtyfold [with the land].&#x27; They said to him: &#x27;Who says like you?&#x27; He said to them: &#x27;Behold, Shmuel is alive and his court is extant.&#x27; They sent [the question] before Shmuel. He said to them: &#x27;He said well to you, at sixtyfold,&#x27; and they released him.&quot;</ab>
+</div>
+</body></text>
+</TEI>

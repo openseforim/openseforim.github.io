@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Bavahu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335058.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335058.html"><head>Rav Bavahu</head>
+<ab xml:id="s1" xml:lang="he">כן מובא ביוחסין &quot;א&quot;ל רב בבהו לרב אשי בסוף פ&quot;ב דיבמות&quot; ובסה&quot;ד כתב לא מצאתי, אבל באמת נמצא ב&quot;ק קיז. מתיב ר&#x27; אבהו לרב אשי ובדק&quot;ס גרס רבבהו (וזה ר&#x27; אבהו היה מראשי כלי דרפרם כמבואר בערכו) וכן ביבמות כו. גרסת אור זרוע הגדול א&quot;ל ר&#x27; אבהו לרב אשי ובל&quot;ס כן היתה גרסת היוחסין גם שם רבבהו, ובחולין מט. א&quot;ר שמואל בריה דר&#x27; אבהו גרסת דק&quot;ס בריה דרבבהו, ועיין ערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus is it cited in Yuḥasin: &quot;Rav Bavahu said to Rav Ashi at the end of the second chapter of Yevamot,&quot; and in Seder ha-Dorot he wrote: I did not find it. However, in truth it is found in Bava Kamma 117a: &quot;R&#x27; Abbahu raised an objection to Rav Ashi,&quot; and in Dikdukei Soferim the reading is &quot;Ravavahu&quot; (and this R&#x27; Abbahu was among the heads of the Kallah of Rafram, as is explained in his entry). And similarly in Yevamot 26a, the reading of the Or Zaru&#x27;a ha-Gadol is: &quot;R&#x27; Abbahu said to Rav Ashi,&quot; and without doubt thus was the reading of the Yuḥasin there as well, &quot;Ravavahu.&quot; And in Ḥullin 49a: &quot;R&#x27; Shmuel the son of R&#x27; Abbahu said,&quot; the reading of Dikdukei Soferim is &quot;the son of Ravavahu&quot;; and see his entry.</ab>
+</div>
+</body></text>
+</TEI>

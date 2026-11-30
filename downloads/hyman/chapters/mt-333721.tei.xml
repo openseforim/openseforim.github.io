@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar ben Dalgai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333721.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333721.html"><head>R&#x27; Elazar ben Dalgai</head>
+<ab xml:id="s1" xml:lang="he">נזכר במשנה תמיד פ&quot;ג מ&quot;ח שאמר עזים היו לבית אבא בהר מכוור והיו מתעטשות מריח פיטום הקטורת, ושם במשנה איתא בן דגלאי אבל במתניתא דבני מערבא גרס בן דלגאי וכן הוא בירושלמי סוכה פ&quot;ה ה&quot;ג, וביומא לט: גרס בן דולגאי, ויש גורסין שם ר&#x27; יוסי בן דולגאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in the Mishnah, Tamid 3:8, where he said: &quot;My father&#x27;s house had goats on Mount Mikhvar, and they would sneeze from the smell of the compounding of the incense.&quot; There in the Mishnah it is found as &quot;ben Diglai,&quot; but in the Mishnah of Eretz Yisrael the reading is &quot;ben Dalgai,&quot; and so it is in Yerushalmi Sukkah 5:3. And in Yoma 39b the reading is &quot;ben Dolgai,&quot; and some read there &quot;R&#x27; Yose ben Dolgai.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובעיתון &quot;השקפה&quot; שנה ז&#x27; גליון לב כותב הרב ר&#x27; ברוך חומה מירושלים שמצא במשניות דפוס בומבורגי בוינציאה שנת רפח ושם א&quot;ר אלעזר שני דלגי עזים וכו&#x27;, וישער שהמעתיק הראשון כתב ב&#x27; דלגי עזים, ובא המעתיק השני וכתב &quot;בן דלגי&quot;, ואם כי דבר חכמה דיבר אבל קשה מאוד לשבש בארבע מקומות, וכן צריכין אנו לשבש ולומר &quot;ר&#x27; אליעזר&quot; כי ר&#x27; אלעזר (בן שמוע) לא היה בזמן הבית, ועוד שלא מצינו בשום מקום בש&quot;ס לקרא &quot;דלגי&quot; על עדרי צאן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in the newspaper &quot;Hashkafah&quot;, year 7, issue 32, Rabbi R&#x27; Barukh Ḥomah of Jerusalem writes that he found in the Mishnayot of the Bomberg printing in Venice of the year 5288 [1528], and there [it reads]: &quot;R&#x27; Elazar said: Two skips [dalgei] of goats, etc.&quot; And he conjectures that the first copyist wrote &quot;2 [ב&#x27;] dalgei of goats&quot;, and the second copyist came and wrote &quot;ben Dalgai&quot;. And although he spoke a matter of wisdom, it is very difficult to emend [as corrupt] in four places, and likewise we would need to emend and say &quot;R&#x27; Eliezer&quot;, because R&#x27; Elazar (ben Shammua) was not in the time of the Temple; and furthermore, we have not found in any place in the Talmud that flocks of sheep and goats are called &quot;dalgei&quot;.</ab>
+</div>
+</body></text>
+</TEI>

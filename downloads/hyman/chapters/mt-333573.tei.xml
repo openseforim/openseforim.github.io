@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Aḥerim [Others]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333573.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333573.html"><head>Aḥerim [Others]</head>
+<ab xml:id="s1" xml:lang="he">בהוריות יג. יסופר שמפני המחלוקת שרצו ר&#x27; מאיר ור&quot;נ לדחות את רשב&quot;ג מנשיאותו קנס את ר&quot;מ להקרא בשם אחרים, אבל אין זה כלל כי מצינו סוטה יב. מחלוקת אחרים עם ר&quot;מ, ובכריתות ימות עולם כתב כשהיה ר&quot;מ אומר הלכה בשם רבו אלישע-אחר קראוהו אז בשם אחרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Horayot 13a it is recounted that because of the dispute in which R&#x27; Meir and R&#x27; Natan wanted to depose Rabban Shimon ben Gamliel from his office as Nasi, he penalized R&#x27; Meir by having him called by the name Aḥerim [Others]. However, this is not a universal rule, for we find in Sotah 12a a dispute of Aḥerim with R&#x27; Meir; and in Keritot [Sefer Keritot], Yemot Olam, he wrote that when R&#x27; Meir would state a halakhah in the name of his teacher Elisha—Aḥer—they would then call him by the name Aḥerim.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר בשם זה ברכות כט., שבת ה., עירובין נח:, סוכה ז: נד:, מגילה לא:, חגיגה ד., יבמות מח:, נדרים כ., סוטה מו:, גיטין כז:, ב&quot;ב צו: קז., סנהדרין סג., שבועות לה:, ע&quot;ז ל:, הוריות ט., זבחים כט. מג: צד., מנחות טז: לז., חולין סה. קיט., כריתות יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned by this name in Berakhot 29a, Shabbat 5a, Eruvin 58b, Sukkah 7b, 54b, Megillah 31b, Ḥagigah 4a, Yevamot 48b, Nedarim 20a, Sotah 46b, Gittin 27b, Bava Batra 96b, 107a, Sanhedrin 63a, Shevuot 35b, Avodah Zarah 30b, Horayot 9a, Zevaḥim 29a, 43b, 94a, Menaḥot 16b, 37a, Ḥullin 65a, 119a, Keritot 11a.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ahava the son of R&#x27; Zeira</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333430.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333430.html"><head>Ahava the son of R&#x27; Zeira</head>
+<ab xml:id="s1" xml:lang="he">(ובירושלמי נקרא אחוו או אחוא - אחייא ובמדרשים נשתבש לשם אחא בריה דר&quot;ז).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(And in the Yerushalmi he is called Aḥavva or Aḥava - Aḥiyya, and in the midrashim it was corrupted to the name Aḥa the son of R&#x27; Zeira).</ab>
+<ab xml:id="s2" xml:lang="he">הוא קיבל תורה מאביו שהיה דר בקיסרין במקום אביו שהיו כולם תחת צל ר&#x27; אבהו, והיה שם &quot;התנא&quot; שונה ברייתות כעירובין צו:, ר&quot;ה ל: שא&quot;ל ר&quot;ז לאהבה בריה פוק תני להו, ובר&quot;ה כט. נדרים לב. תני אהבה ברי דר&quot;ז, ובפסחים פ&quot;ב ה&quot;ד א&quot;ר מנא אזלית לקיסרין ושמעת ר&#x27; אחווה בר זעירא אמר וכו&#x27;, ובריש חלה נשתבש ושם א&quot;ר מנא - ר&#x27; אחווה ור&quot;ז וצ&quot;ל בר זעירא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He received Torah from his father, as he lived in Caesarea in the place of his father, where they were all under the shadow of R&#x27; Abbahu. He was &quot;the Tanna&quot; there, reciting baraitot, as in Eruvin 96b and Rosh Hashanah 30b, where R&#x27; Zeira said to Ahava his son: &quot;Go out and teach them,&quot; and in Rosh Hashanah 29a and Nedarim 32a: &quot;Ahava the son of R&#x27; Zeira taught [a baraita],&quot; and in Yerushalmi Pesaḥim 2:4: R&#x27; Mana said, &quot;I went to Caesarea and I heard R&#x27; Aḥavva bar Zeira say, etc.,&quot; and at the beginning of Yerushalmi Ḥallah it was corrupted, and there [it reads]: R&#x27; Mana said - R&#x27; Aḥavva and R&#x27; Zeira, and one must read: &quot;bar Zeira.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר ברכות פ&quot;ה ה&quot;א ר&#x27; אחווא בר&quot;ז, ושם ספ&quot;א בעון קומי ר&#x27; אחווא בר&quot;ז האיך אביך נוהג, ופסחים פ&quot;א ה&quot;א ב. ובעירובין פ&quot;ו ה&quot;ז ר&#x27; אחא בר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He is mentioned in Yerushalmi Berakhot 5:1 [as] R&#x27; Aḥava bar R&#x27; Zeira, and there at the end of chapter 1: &quot;They asked before R&#x27; Aḥava bar R&#x27; Zeira: How did your father conduct himself?&quot; and in Yerushalmi Pesaḥim 1:1 (2a), and in Yerushalmi Eruvin 6:7 [as] R&#x27; Aḥa bar R&#x27; Zeira.</ab>
+<ab xml:id="s4" xml:lang="he">וב&quot;ר פל&quot;ט-יא א&quot;ר אחווה בשם ר&quot;ז צ&quot;ל בר זעירא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Bereshit Rabbah 39:11: &quot;R&#x27; Aḥavva said in the name of R&#x27; Zeira&quot; — one must read: &quot;bar Zeira.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ופדר&quot;כ פ&#x27; אחרי ר&#x27; ברכיה אחי דר&quot;ז צ&quot;ל ר&#x27; ברכיה ור&#x27; אחיה בריה דר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Pesikta de-Rav Kahana, Parashat Aḥarei: &quot;R&#x27; Berekhiah the brother of R&#x27; Zeira&quot; — one must read: &quot;R&#x27; Berekhiah and R&#x27; Aḥiyya the son of R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ובתנחומא נח-ה, אחרי-ה פדר&quot;כ קג: בשם ר&#x27; אחא ר זעירא. וכן הוא בויק&quot;ר פכ&quot;ו-ד רב שלום בשם ר&#x27; אחא בריה דר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Tanḥuma Noaḥ 5, Aḥarei 5, Pesikta de-Rav Kahana 103b: &quot;in the name of R&#x27; Aḥa [bar] R&#x27; Zeira.&quot; And so it is in Vayikra Rabbah 26:4: &quot;Rav Shalom in the name of R&#x27; Aḥa the son of R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ולפעמים נשתבש מאהבה לר&#x27; אבא, כב&quot;ר פפ&quot;ד-ב ושם אהבה בריה דר&quot;ז, והמאמר נשנה מד&#x27; תהלים פכח-ד ושם ר&#x27; אבא ב&quot;ז, וכן בב&quot;ר פ&quot;א-ד אהבה ב&quot;ז והמאמר במד&#x27; תהלים פ&quot;צ-יב ר&#x27; אבהו בר&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And sometimes it was corrupted from Ahava to R&#x27; Abba, as in Bereshit Rabbah 84:2, where [it reads] &quot;Ahava the son of R&#x27; Zeira,&quot; and the statement is repeated in Midrash Tehillim 28:4, and there [it reads] &quot;R&#x27; Abba bar Zeira&quot;; and similarly in Bereshit Rabbah 1:4, &quot;Ahava bar Zeira,&quot; and the statement in Midrash Tehillim 90:12 [reads] &quot;R&#x27; Abbahu bar R&#x27; Zeira.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ומצינו אלעזר בר אחוי ב&quot;ר פצח-ג אולי הוא בנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And we find Elazar bar Aḥavvai in Bereshit Rabbah 98:3; perhaps he is his son.</ab>
+</div>
+</body></text>
+</TEI>

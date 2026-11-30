@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava of Barnish</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709790.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709790.html"><head>Rava of Barnish</head>
+<ab xml:id="s1" xml:lang="he">שקיל וטרי תמיד עם רב אשי כשבת כח. אמר לרב אשי איכא למיפרך – אלא אמר רבא מברניש, ובר&quot;ה כו: אמר לרב אשי אי הואי התם הוה אמינא ליה היכי קבעך וכו&#x27;, וב&quot;מ עג: אמר לרב אשי חזי מר רבנן דקא אכלי רביתא. וזבחים יא. אמר לרב אשי ולפרוך – אלא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He constantly engages in halakhic give-and-take with Rav Ashi. In Shabbat 28a, he said to Rav Ashi, &quot;It can be refuted&quot; — &quot;Rather,&quot; Rava of Barnish said; and in Rosh Hashanah 26b, he said to Rav Ashi, &quot;Had I been there, I would have said to him: How did he establish for you, etc.&quot;; and in Bava Metzia 73b, he said to Rav Ashi, &quot;Does the Master see the rabbis who are consuming interest?&quot;; and in Zevaḥim 11a, he said to Rav Ashi, &quot;And let him refute — Rather, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ומזה אנו רואין שלקח חלק עם רב אשי בסידור הש&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And from this we see that he took part with Rav Ashi in the redaction of the Talmud.</ab>
+<ab xml:id="s3" xml:lang="he">ובנזיר לא. מ. מצינו שאמר לרבא, ואפשר שהיה כתוב לרב&quot;א והוא ר&quot;ת רב אשי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Nazir 31a, 40a, we find that he spoke to Rava, and it is possible that it was written &quot;to רב&quot;א&quot;, which is the abbreviation for Rav Ashi.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ami Vardina&#x27;ah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333829.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333829.html"><head>Ami Vardina&#x27;ah</head>
+<ab xml:id="s1" xml:lang="he">בביצה כז: אמי וורדנאה חזי בוכרא דבי נשיאה הוה, ביו&quot;ט לא הוה חזא, אתו וא&quot;ל לר&#x27; אמי א&quot;ל שפיר קא עביד (ופרש&quot;י נאה היה ועל שם ורדים היה נקרא, ול&quot;נ מאותו מקום ששמו ורדינא כעירובין מט.), ובנדה יט: אמי וורדנאה א&quot;ר אבהו ושם פירש&quot;י ג&quot;כ כמו בביצה כז: וכתב שם שבגיטין מא. נקרא אמי שפיר נאה. ושם אמר בשם ר&#x27; יוחנן, ור&quot;נ בר יצחק אמר עליו משום דאמי שפיר נאה הוא אמר שמעתא דלא שפירין?</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Beitzah 27b: &quot;Ami Vardina&#x27;ah was the examiner of the firstborn [animals] of the house of the Nasi. On a festival he would not examine [them]. They came and told R&#x27; Ami, [and] he said to them: &#x27;He is acting properly&#x27;&quot; (and Rashi explained: He was handsome, and was called after roses [veradim]; and to me it seems [he was] from that place whose name is Vardina, as in Eruvin 49a). And in Niddah 19b: &quot;Ami Vardina&#x27;ah said in the name of R&#x27; Abbahu,&quot; and there Rashi also explained as in Beitzah 27b, and wrote there that in Gittin 41a he is called &quot;Ami Shappir Na&#x27;eh&quot; [Ami the Handsome]. And there he spoke in the name of R&#x27; Yoḥanan, and Rav Naḥman bar Yitzḥak said concerning him: &quot;Because Ami is handsome [shappir na&#x27;eh], he states legal traditions that are not good [shappirin]?&quot;</ab>
+</div>
+</body></text>
+</TEI>

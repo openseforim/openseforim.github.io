@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 358</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p358.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p358.html"><head>Page 358</head>
+<ab xml:id="s1" xml:lang="syr">158 ܚܵܠܵܒܵܝܹ̈ܐ ܒܢܲܝ̈ ܡܕܝܼܢ̄ܬܵܐ ܠܝܵܐܪ̈ܘܼܩܵܝܹܐ ܕܲܠܒܲܪ ܡ̣ܢ ܚܵܠܵܒ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">page 358. The Aleppines, the citizens of the town, [sided with] the Yaruqis who were outside Aleppo.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܫܲܕܲܪܘ ܝܵܐܪ̈ܘܼܩܵܝܹܐ ܠܘܵܬ݂ ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܙܲܢܓ݁ܝܼ ܡܵܪܵܗ̇ ܕܫܝܼܓ݂ܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And the Yaruqis sent to &#x27;Imad al-Din Zengi, the lord of Sinjar,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܘܼܗܝ ܠܘܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and brought him to them</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܢܲܫܠܸܡܘܼܢ ܠܹܗ ܚܵܠܵܒ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">so that they might hand Aleppo over to him.</ab>
+<ab xml:id="s5" xml:lang="syr">ܚܵܠܵܒܵܝܹ̈ܐ ܕܝܢ ܫܲܕܲܪܘ ܓܲܙܡ̣ܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">The Aleppines, however, sent and threatened him,</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܐܸܢ ܠܵܐ ܫܵܒ̇ܩ ܘܐܵܙܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">that if he did not leave and go away,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܵܤ̇ܪܝܼܢ ܠܹܗ ܒܝܼܫܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">they would bind him maliciously.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܟܲܕ݂ ܫܒܲܩ̣ ܘܐܸܙܲܠ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And when he departed and went away,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܸܬ݂ܵܐ ܥܹܙ ܐܲܠܕܝܼܢ ܡܲܤܥܘܼܕ ܠܚܵܠܵܒܲ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&#x27;Izz al-Din Mas&#x27;ud came to Aleppo,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܤܠܸܩ ܠܚܸܤܢܵܗ̇ ܘܐܸܫܬܲܠܲܛ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">went up to its citadel, and took control.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܢܤܲܒ݂ ܠܐܸܡܹܗ ܕܡܵܠܹܸܟܵ ܨܵܐܠܹܚ ܒܢܸܫܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And he took the mother of al-Malik al-Salih as his wife,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܫܲܕܪܵܗ̇ ܠܡܵܘܨܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and sent her to Mosul.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܦ݂ܬܲܚ ܠܓ݂ܢܹ̈ܐ ܗܵܢ̇ܘܿܢ ܕܡ̣ܢ ܙܲܒ݂ܢܵܐ ܕܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܘܲܕ݂ܙܲܢܓ݁ܝܼ ܐܲܒ݂ܘܼܗܝ ܚܡܝܼܠܝܼܢ ܗ̄ܘ̣ܵܘ ܒܗܘܿܢ ܢܸܟ݂̈ܤܹܐ ܕܠܵܐ ܡܸܤܬܲܝܟ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And he opened the storehouses in which boundless treasures had been laid up since the days of Nur al-Din and of Zengi his father,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܫܲܕܲܪ ܠܡܵܘܨܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he sent them all to Mosul.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܥ݂ܒܲܕ݂ ܫܲܝܢܵܐ ܥܲܡ ܒܘܿܗܵܝܡܘܿܢܕ̄ ܦܪܲܝܢܣ ܡܵܪܵܗ̇ ܕܐܲܢܛܝܵܟ݂ ܡܸܬ݂ܚܵܐ ܕܬܲܪ̄ܬܹܝܢ ܫܢܝܼܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And he made peace with Bohemond the Prince, the lord of Antioch, for a period of two years.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܫ̣ܒܲܩ ܒܚܸܤܢܵܐ ܕܚܵܠܵܒ݁ ܠܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܒܪܹܗ ܛܲܠܝܵܐ ܙܥܘܿܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And he left in the citadel of Aleppo Nur al-Din, his young son,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܲܩ̣ܝܼܡ ܠܹܗ ܡܕܲܒ݁ܪܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and appointed a governor for him.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܗ݀ܘ ܐܸܙܲܠ ܫ̣ܪܵܐ ܒܡܲܪܓܵܐ ܕܩܵܪܵܐܚܸܨܵܐܪ (ܕܩܵܪܵܐ ܚܸܨܲܐܪ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And he himself went and encamped in the meadow of Qara Hisar,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܫܲܕܲܪ ܐܝܼܙܓܲܕܵܐ ܠܘܵܬ݂ ܐܲܚܘܼܗܝ ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܙܲܢܓ݁ܝܼ ܡܵܪܵܗ̇ ܕܫܝܼܓܵܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and sent an envoy to his brother &#x27;Imad al-Din Zengi, the lord of Sinjar,</ab>
+<ab xml:id="s20" xml:lang="syr">ܡܸܛܠ ܕܲܢܦܲܩ̣ ܗ̄ܘ̣̣ܵܐ ܒܟ݂ܠܵܗ̇ ܝܼܩܲܪܬܹܗ ܘܲܒ݂ܢܵܘ̈ܗܝ ܘܒܲܝܬܵܝܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">because he had set out with all his household, his sons, and his retainers,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݂݂ܵܐ ܗ̄ܘ̣̣ܵܐ ܠܩܲܪܩܝܼܤܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and had come to Qarqisya</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܢܹܐܙܲܠ ܢܹܐܚܘܿܕ݂ ܓܵܘܤܵܐ ܒܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">in order to go and take refuge with Saladin,</ab>
+<ab xml:id="s23" xml:lang="syr">ܕܲܢܥܲܕܪܝܼܘܗܝ ܘܢܲܗܦܸܟ݂ ܠܹܗ ܡܲܠܟ݁ܘܼܬܵܐ ܕܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">so that he might help him and restore to him the kingdom of his father.</ab>
+<ab xml:id="s24" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܦܲܢܝܼ ܠܐܝܼܙܓܲܕܵܐ ܕܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Then &#x27;Imad al-Din replied to his brother&#x27;s envoy:</ab>
+<ab xml:id="s25" xml:lang="syr">ܕܠܵܐ ܤܵܟ݂ ܗܵܦܹ̇ܟ݂ ܐ̄ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">&quot;I will not return at all,</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܸ ܠܵܐ (ܐܸܠܵܐ ܐܸܢ) ܝܵܗܹ̇ܒ݂ ܠܝܼ ܚܵܠܵܒ݁ ܐܵܘ ܡܵܘܨܸܠ ܐܵܘ ܟܠܵܗ̇ ܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">unless he gives me Aleppo, or Mosul, or the whole of Mesopotamia.&quot;</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܥܹܙ ܐܲܠܕܝܼܢ ܫܠܸܡ ܕܢܸܬܲܠ ܠܹܗ ܚܵܠܵܒ݁̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Then &#x27;Izz al-Din agreed to give him Aleppo—</ab>
+<ab xml:id="s28" xml:lang="syr">ܠܲܡܕܝܼܢ̄ܬܵܐ ܒܲܠܚܘܿܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">the city alone—</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܒ݂ܚܸܤܢܵܐ ܒܪܹܗ ܕܝܼܠܹܗ ܢܦܘܼܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">while his own son would remain in the citadel.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܦܲܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And &#x27;Imad al-Din replied:</ab>
+<ab xml:id="s31" xml:lang="syr">ܕܠܵܐ ܫܵܠܲܡ ܐ̄ܢܵܐ ܕܐܸܗܘܸܐ ܘܸܓ݂ܡܘܿܢܵܐ ܠܲܒ݂ܪܵܟ݂ ܒܚܵܠܵܒ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">&quot;I do not agree to be a governor under your son in Aleppo.&quot;</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܥܹܙ ܐܲܠܕܝܼܢ ܦܲܢ̣ܝܼ (ܐܸܡܲܪܢ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And &#x27;Izz al-Din answered [saying]:</ab>
+<ab xml:id="s33" xml:lang="syr">ܕܡܵܘܤܸܦ ܐ̄ܢܵܐ ܠܵܟ݂ ܥܲܪܵܒܵܐܢ ܘܡܲܓ݂ܕܲܠ ܘܕ݂ܘܼ̈ܪ݁ܝܵܬ݂ܵܐ ܐ̄ܚܪ̈ܵܢܝܵܬ݂ܵܐ ܡ̣ܢ ܚܲܒ݁ܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">&quot;I will add for you &#x27;Arban, and Majdal, and other villages along the Khabur.&quot;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܚܪܝܼ ܘܠܵܐ ܩܲܒܸ݁ܠ̣ ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And when &#x27;Imad al-Din contended and would not accept,</ab>
+<ab xml:id="s35" xml:lang="syr">ܡ̣ܠܲܟ݂ܘ ܪܵܘܼܪ̈ܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">the nobles advised:</ab>
+<ab xml:id="s36" xml:lang="syr">ܕܗܲܒ݂ ܠܹܗ ܚܵܠܵܒ݁ ܘܚܸܤܢܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">&quot;Give him Aleppo and its citadel,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܠܵܐ ܬܸܬ݂ܚܪܸܐ ܥܲܡ ܐܲܚܘܼܟ݂ ܥܲܠ ܡܸܕܲܡ ܕܠܵܐ ܡܨܸܐ ܐܲܢ̄ܬ݁ ܕܬܸܛܪܝܼܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and do not quarrel with your brother over something that you cannot protect—</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܵܦܠܵܐ ܗ݀ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">nor can he—</ab>
+<ab xml:id="s39" xml:lang="syr">ܡ̣ܢ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">from Saladin.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܡܵܢܵܐ ܐܵܪܵܐ ܫܒܲܩܲܬ ܒܵܗ̇ ܕܚܵܐܹܣ ܐܲܢ̄ܬ݁ ܥܠܹܝܗ̇؟ ܕܗܵܐ ܟܠܹܗ ܥܘܼܬ݂ܪܵܗ̇ ܠܡܵܘܨܸܠ ܐܵܘܒܸ݁ܠܼܬ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And what, pray, have you left in it that you should spare it? For lo, you have carried away all its wealth to Mosul!&quot;</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܝܼܡ̣ܝܼܘ (ܘܝܼܡܵܘ؟ ܬܪ̈ܲܝܗܘܿܢ ܐܲܚܹ̈ܐ ܠܲܚ̈ܕܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">So both brothers swore an oath to one another,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܥܸܡܵܐܕ ܐܲܠܕܝܼܢ ܚܵܠܵܒ݁ ܘܐܲܬ݂ܪܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and &#x27;Imad al-Din took Aleppo and its territory,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܫ̣ܒܲܩ ܫܝܼܓܵܪ ܠܥܹܙ ܐܲܠܕܝܼܢ ܥܲܡ ܡܵܘܨܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and he left Sinjar to &#x27;Izz al-Din, along with Mosul.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܢܸܦ݂ܩܲܬ̤ ܤܦܝܼܢ̄ܬܵܐ ܪܲܒ݁ܬ݂ܵܐ ܡ̣ܢ ܕܲܦܪ̈ܲܢܓ݁̈ܝܹܐ ܠܕܲܡܝܵܐܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And in this year, a large ship of the Franks sailed to Damietta,</ab>
+<ab xml:id="s45" xml:lang="syr">ܡܸܛܠ ܕܫܲܝܢܵܐ ܗ̄ܘ̣ܵܐ ܠܗܘܿܢ ܥܲܡ ܛܲܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">because they had peace with the Muslims.</ab>
+</div>
+</body></text>
+</TEI>

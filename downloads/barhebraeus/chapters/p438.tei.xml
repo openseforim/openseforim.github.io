@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 438</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p438.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p438.html"><head>Page 438</head>
+<ab xml:id="s1" xml:lang="syr">488 ܡܲܟ݂ܬܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">488. Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܗܵܠܹܝܢ ܟܲܕ݂ ܚ̣ܙܵܘ ܠܤܲܓ݁ܝܼܐܘܼܬ݂ ܦܵܠܚܘܼܬ݂ܵܐ ܕܬܵܬܵܪܵܝܹܐ ܦܤܲܩܼܘ ܤܲܒ݂ܪܵܐ ܡ̣ܢ ܩܲܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">When these saw the multitude of the army of the Tatars, they despaired of fighting;</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܒ݂ܡܲܥܪܵܒܲܝ ܫܸܡܫܵܐ ܢܦܲܩܼܘ ܡ̣ܢ ܡܕܝܼܢ̄ܬܵܐ ܠܡܸܥܪܵܩܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and at sunset they went out from the city to flee.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܟܲܕ ܡܛܵܘ ܠܲܤܦܵܪ̈ܝ ܓܝܼܚܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And when they reached the banks of the Jayhun (Oxus),</ab>
+<ab xml:id="s5" xml:lang="syr">ܢܦܲܓܼܘ ܥܠܲܝܗܘܿܢ ܢܵܛܪ̈ܝ ܐܘܼܪ̈ܚܵܬ݂ܵܐ ܕܡܘ̈ܓ݂ܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">the road-guards of the Mongols fell upon them,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܚܲܪܲܒ݂ܘ ܒܦܘܼܡܵܐ ܕܤܲܝܦܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and destroyed them all with the edge of the sword.</ab>
+<ab xml:id="s7" xml:lang="syr">ܡܕܝܼܢܵܝܹ̈ܐ ܕܹܝܢ ܟܲܕ݂ ܚ̣ܙܵܘ ܕܠܲܝܬ݁ ܠܗܘܿܢ ܡ̇ܢ ܕܩܵܐ̇ܡ ܒܐܲܦܲܝ̈ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Now when the citizens saw that they had no one to stand against them,</ab>
+<ab xml:id="s8" xml:lang="syr">ܦܬܲܚ̣ܘ ܬܲܪ̈ܥܹܐ ܕܲܡܕܹܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">they opened the gates of the city,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܠܬܸܫܡܸܫܬܵܐ ܕܟܲܢܓܸܙ ܟ݂ܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and went to submit to Genghis Khan.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܸܬ݂ܪܲܚܲܡ ܥܠܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he had mercy on them,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܠܵܐ ܩܲܛܲܠ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and did not kill them.</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܸܠܵܐ ܥܲܠ̣ ܠܵܗ̇ ܠܲܡܕܝܼܢ̄ܬܵܐ ܕܢܸܚܙܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Rather, he entered the city to see it;</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܟܲܕ݂ ܡܛܵܐ ܠܬܲܪܥܵܐ ܕܡܲܤܓܕܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and when he reached the gate of the great mosque,</ab>
+<ab xml:id="s14" xml:lang="syr">ܫܲܐܸܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">he asked,</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܕܲܵܪܬܵܐ ܗ̄ܘ ܕܫܲܠܝܼܛܵܐ؟ ܘܐܸܡܲܪܘ ܠܹܗ ܤܵܦ̇ܪܹ̈ܐ ܕܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">&quot;Is this the court of the ruler?&quot; And the scribes of the Arabs said to him,</ab>
+<ab xml:id="s16" xml:lang="syr">ܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">&quot;No,</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܸܠܵܐ ܒܲܝܬܵܐ ܗ̣̄ܘ ܕܐܲܠܵܗܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">rather it is the house of God.&quot;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܢܚܸܬ݂ ܟܲܢܓܸܙ ܟ݂ܵܐܢ ܡ̣ܢ ܤܘܼܤܝܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And Genghis Khan dismounted from his horse,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܥܲܠ̣ ܘܝܼܬܹܒ݂ ܩܕܵܡ ܡܹܚܪܵܐܒܵ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and entered and sat before the mihrab.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܬ݂ܘܼܠܝܼ ܒܫܪܹܗ ܙܥܘܿܪܵܐ ܤ̣ܠܸܩ ܥܲܠ ܕܲܪ̈ܵܓܹܐ ܕܡܸܢܒܵܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And Tolui, his younger son, ascended the steps of the minbar.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܟ̰ܲܢܓ̰ܸܙ ܟܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And Genghis Khan commanded:</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܪܲܟ݂ܫܵܐ ܕܝܼܠܲܢ ܟܵܦ̇ܢܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">&quot;Our horses are hungry,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܦܩܲܥܬ݂ܵܐ ܤܦܝܼܩܵܐ ܡ̣ܢ ܥܸܤܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and the plain is devoid of grass.&quot;</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܪܵܘܼܪ̈ܒ݂ܵܢܹܐ ܕܲܡܕܝܼܢ̄ܬܵܐ ܘܲܦ݂ܬܲܚܘ ܚܲܕ݂ܘ̈ܬ݂ܵܐ ܘܓ݂ܘܼ̈ܒܹܐ ܕܚܸܛܹ̈ܐ ܘܲܤܥܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">So the notables of the city went and opened the granaries and pits of wheat and barley,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܥܲܠ ܟܲܬ̈ܦܵܬ݂ܗܘܿܢ ܛܵܥ̇ܢܝܼܢ ܗ̄ܘ̣ܵܘ ܘܡܲܝܬܲܝܢ ܘܪܵܡܹ̇ܝܢ ܟܸܤܬ݂ܵܐ ܠܤܘܼ̈ܤܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and carried them on their shoulders, brought them, and threw fodder to the horses,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܝܵܬ̇ܒ݁ܝܼܢ ܢܵܛܪܝܼܢ ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and sat watching over them.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܼܘ ܐܵܦ ܚܲܡܪܵܢܹܐ ܘܐܲܫܩܝܼܘ ܠܬ݂ܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And they also brought wine-servers and gave drink to the Tatars,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܙܲܡܵܪܹ̈ܐ ܘܙܲܡܵܪܵܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">as well as male and female singers,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܵܦ ܐ̄ܚܪܵܢܝܵܬ݂ܵܐ ܕܲܡܪ̈ܩܕܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and also other women who danced,</ab>
+<ab xml:id="s30" xml:lang="syr">ܟܲܕ݂ ܒܲܫܪܵܪܵܐ ܡܲܪ̈ܩܕܵܢ ܗ̄ܘܲܝ̈ ܒܠܸܒܵܘܵܬ݂ܗܹܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">while in truth their hearts were trembling.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܟܲܢܓܸܙ ܩܲܐܢ ܩ̣ܪܵܐ ܠܪܵܘܼܪ̈ܒ݂ܵܢܹܐ ܕܲܡܕܝܼܢ̄ܬܵܐ ܘܐܸܡܲܪ ܠܗܘܿܢ ܗܵܟܲܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And Genghis Khan called the notables of the city and said to them thus:</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܲܠܢܸܟ݂ܤܹ̈ܐ ܕܲܠܥܸܠ ܡ̣ܢ ܐܲܪܥܵܐ ܐܸܢܘܿܢ ܠܵܐ ܤܢܝܼܩܝܼܢܲܢ ܕܲܬ݂ܚܵܘܘܿܢ ܠܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">&quot;As for the treasures that are above the earth, we have no need for you to show them to us;</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܸܠܵܐ ܠܗܵܢܘܿܢ ܕܲܛܡܝܼܪܝܼܢ ܒܠܸܒܵܗ̇ ܕܐܲܪܥܵܐ ܒܵܥܹ̇ܝܢܲܢ ܕܬܲܦܩܘܼܢ ܘܬܸܬ݁ܠܘܼܢ ܠܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">rather, those which are buried in the heart of the earth, we require you to bring out and give to us,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܬܸܚܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and you shall live.&quot;</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܗܸܢ̣ܘܿܢ ܐܸܲܡܲܪܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And they said,</ab>
+<ab xml:id="s36" xml:lang="syr">ܕܦܘܼܩܕܵܢܵܟ݂ ܢܸܫܬܲܡܠܸܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">&quot;May your command be fulfilled.&quot;</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܚ̣ܦܲܪܘ ܘܐܲܦܸܩܼܘ ܘܐܲܝܼܬ݁ܝܼܘ ܡܠܘܿܐܵܐ ܕܥܵܒܲܪ ܠܚܘܼܫܒܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And they went and dug and brought out and presented wealth beyond reckoning.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡܸܛܠ ܕܤܘܿܓܵܐ ܕܡܲܩܪ̈ܒ݂ܵܢܹܐ ܐܸܬ݁ܛܲܫܝܼܘ ܗ̄ܘ̣ܵܘ ܒܵܗ̇ ܫܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And because the multitude of the warriors had hidden themselves in the city {OCR: ܒܵܗ̇ ܒܲܡܕܝܼܢ̄ܬܵܐ?},</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܲܪܡ̣ܝܼܘ ܒܵܗ̇ ܢܘܼܪܵܐ ܘܝܸܩ̣ܕܲܬ݀ ܟܠܵܗ̇ ܥܲܡ ܟܠ ܕܲܡܛܲܫܲܝ ܗ̄ܘ̣ܵܐ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">they cast fire into it, and it all burned, along with everyone who was hidden in it.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܗܵܢ̇ܘܿܢ ܕܲܠܒܲܪ ܗ̄ܘ̣ܵܘ ܐܸܬ݂ܦܲܠܗܲܕ݂ܘ ܒܐܲܬ݂ܪܵܘܵܬ݂݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And those who were outside were dispersed throughout the lands.</ab>
+<ab xml:id="s41" xml:lang="syr">ܡ̣ܢ ܓܹܝܪ ܚܲܕ݂ ܒܘܼܟ݂ܵܐܪܵܝܵܐ ܟܲܕ݂ ܐܸܬ݂ܵܐ ܠܟ݂ܘܿܪܵܐܤܵܐܢ ܟܲܕ݂ ܫܲܐܠ̣ܼܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">For when one man of Bukhara came to Khorasan, and they asked him,</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܐܲܝܟܲܢܵܐ ܓܸܕ݂ܫܲܬ݀ ܠܗܘܿܢ؟ ܗ݀ܘ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">&quot;How did it happen with them?&quot;, he said,</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܡܵܢܵܐ ܡܲܠܐܹܝܢ ܐܲܢ̄ܬ݁ܘܿܢ ܠܝܼ؟ ܐܸܬ݂ܵܘ ܓܹܝܪ ܬܵܬܵܪ̈ܵܝܹܐ ܘܩܲܛܸܠܼܘ ܘܲܚ̣ܦܲܪܘ ܘܐܵܘܼܩܸܕ݂ܘ ܘܲܫ̣ܒ݂ܵܘ ܘܐܸܙܲܠܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">&quot;Why do you weary me? For the Tatars came, and they killed, and dug, and burned, and took captive, and went away.</ab>
+<ab xml:id="s44" xml:lang="syr">ܡ̇ܢ ܕܐܝܼܬ݂ ܠܹܗ ܐܸܕ݂ܢܹ̈ܐ ܠܡܸܫܡܲܥ ܢܸܫܡܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">He who has ears to hear, let him hear.&quot;</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܒܲܪ ܡܲܫܛܘܼܒ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And in this same year, Bar Mashtub,</ab>
+<ab xml:id="s46" xml:lang="syr">ܗܵܘ̇ ܕܐܸܡܲܪܢܲܢ ܕܲܡ̣ܪܲܕ݂ ܥܲܠ ܐܲܫܪܵܦܵ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">he who, as we said, had rebelled against al-Ashraf,</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܙܲܠ̣ ܠܘܼܩܒܲܠ ܢܨܝܼܒ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">went toward Nisibis,</ab>
+<ab xml:id="s48" xml:lang="syr">ܕܡܸܢܵܗ̇ ܢܸܥܒܲܪ ܠܐܲܪܒܹ݁ܝܠ ܠܘܵܬ݂ ܡܘܼܛܲܦܵܪ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">that from there he might cross over to Erbil to Muzaffar al-Din.</ab>
+</div>
+</body></text>
+</TEI>

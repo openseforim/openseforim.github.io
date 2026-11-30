@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rafram bar Pappa II</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710120.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710120.html"><head>Rafram bar Pappa II</head>
+<ab xml:id="s1" xml:lang="he">הוא היה קטן מרבא כברכות נ. שרפרם ב&quot;פ איקלעא לבי כנישתא דאבי גיבר קם קרא בספרא ואמר ברכו – א&quot;ל רבא פתיא אוכמא (ופירש&quot;י כלי חרס ולא פירש כדמפרש בע&quot;ז טז: כי רפרם זה היה כמו תלמידו) בהדי פלוגתא למה לך, ועוד הא נהוג עלמא כר&quot;י, ואי אפשר לומר בשום אופן שהוא רפרם ב&quot;פ תלמידו הגדול דר&quot;ח ואשר הכיר את ר&quot;ח, שאיך יאמר רבא עליו כלשון הזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was younger than Rava, as in Berakhot 50a, where Rafram bar Pappa happened to come to the synagogue of Avi Gubar; he stood up, read in the Torah scroll, and said &quot;Bless [the Lord]&quot;; Rava said to him, &quot;Black pot!&quot; (and Rashi explained: an earthenware vessel, and he did not explain it as he explains in Avodah Zarah 16b, because this Rafram was like his disciple) &quot;What do you have to do with a matter of dispute? And furthermore, the world acts in accordance with R&#x27; Yoḥanan!&quot; And it is impossible to say in any way that he is the Rafram bar Pappa who was the great disciple of Rav Ḥisda and who knew Rav Ḥisda, for how could Rava speak about him in such language?</ab>
+<ab xml:id="s2" xml:lang="he">ורפרם בר פפא זה זכה לישב על כסא פומבדיתא אחר רב דימי מנהרדעא משנת תרצ&quot;ו עד שנת תש&quot;ו כדמובא באגרת דרש&quot;ג ספ&quot;ג אך שם איתא סתם רפרם, אבל בספר הקבלה להראב&quot;ד איתא רפרם בר פפא, ושם נפל ט&quot;ס שכותב שמלך תרצ&quot;ו ונפטר תרצ&quot;ו וצ&quot;ל תש&quot;ו, וזה רפרם נזכר כתובות פו. וב&quot;ק צח: שאמרו הוה עובדא וכפייה רפרם [בר פפא] לרב אשי ואגבי ביה כי כשורא לצלמא, ופי&#x27; רש&quot;י ואכפיי לרב אשי ששרף שטר חבירו בילדותו כי באמת חי רב אשי שנים הרבה אח&quot;כ שנפטר תשל&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And this Rafram bar Pappa merited to sit on the throne of Pumbedita after Rav Dimi of Nehardea from the year 696 [of the Seleucid era] until the year 706, as is brought in the Epistle of Rav Sherira Gaon at the end of chapter 3. However, there it states simply &quot;Rafram&quot;, whereas in the Sefer ha-Kabbalah of the Ra&#x27;avad it states &quot;Rafram bar Pappa&quot;; and there a scribal error crept in, for he writes that he reigned in 696 and passed away in 696, and one must read 706. And this Rafram is mentioned in Ketubot 86a and Bava Kamma 98b, where they said: &quot;There was an incident, and Rafram [bar Pappa] compelled Rav Ashi and collected from him [a choice beam] like a beam for an image.&quot; And Rashi explained: &quot;And he compelled Rav Ashi&quot; – who had burned his fellow&#x27;s document in his youth; for in truth, Rav Ashi lived many years afterward, as he passed away in 738.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Reuven (an Amora in Eretz Yisrael in the third and fourth generations)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709727.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709727.html"><head>R&#x27; Reuven (an Amora in Eretz Yisrael in the third and fourth generations)</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי כתובות פ&quot;יא ה&quot;ז בעי קומי ר&#x27; מנא א&#x27;, ובמד&#x27; תהלים פ&quot;א־כ אמר בשם ר&#x27; חנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Ketubot 11:7, he asked before R&#x27; Mana I, and in Midrash Tehillim 1:20 he said in the name of R&#x27; Ḥanina.</ab>
+<ab xml:id="s2" xml:lang="he">ובשבת ספ&quot;ו אמר ר&#x27; ראובן באותה שעה ירד מלאך וסטרו על פיו (של נבוכדנצר).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Shabbat, end of chapter 6 [67b], R&#x27; Reuven said: &quot;At that moment, an angel descended and struck him on his mouth&quot; (of Nebuchadnezzar).</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו שהיה בקי בלשון יוני כפתיחתא דאיכא־לא, שם פ&quot;א־כג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find that he was an expert in the Greek language, in the Petiḥta of Eikhah Rabbah 31, [and] there 1:23.</ab>
+<ab xml:id="s4" xml:lang="he">האומרים בשמו מצינו ר&#x27; ביבי כסנהדרין פ&quot;א ה&quot;א שאמר חותמו של הקב&quot;ה אמת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Those who say in his name: we find R&#x27; Bibi in Yerushalmi Sanhedrin 1:1, where he said: &quot;The seal of the Holy One, blessed be He, is truth.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; חלקיה הדרומי בשמו כתנחומא קדושים־א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Ḥilkiyah ha-Daromi [said] in his name in Tanḥuma Kedoshim 1.</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; פנחס בשמו כתנחומא בראשית־יח, ב&quot;ר רפ&quot;עה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Pinḥas [said] in his name in Tanḥuma Bereshit 18, [and] Bereshit Rabbah, beginning of chapter 75.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; פנחס הכהן בשמו כתנחומא תולדות־יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Pinḥas ha-Kohen [said] in his name in Tanḥuma Toledot 11.</ab>
+</div>
+</body></text>
+</TEI>

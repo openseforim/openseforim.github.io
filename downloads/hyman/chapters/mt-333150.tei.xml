@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba HaKohen</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333150.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333150.html"><head>R&#x27; Abba HaKohen</head>
+<ab xml:id="s1" xml:lang="he">נזכר ר&quot;ה טו: שאמר לר&#x27; יוסי הכהן אמאי אישתיק ר&#x27; יוחנן ולא השיב לר&quot;ל, ובשביעית פ&quot;ה ה&quot;א המאמר הזה על שם ר&#x27; בון בר כהנא, ונזכר עוד תענית יג. שאמר משום ר&#x27; יוסי הכהן מעשה ומתו בניו של ר&#x27; יוסי בר&#x27; חנינא, ורחוק מאוד לומר שר&#x27; יוסי הכהן הוא ר&#x27; אסי חבירו דר&#x27; אמי, כדעת משפחות סופרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Rosh Hashanah 15b, where he said to R&#x27; Yosi HaKohen: &quot;Why was R&#x27; Yoḥanan silent&quot; and did not reply to Resh Lakish. And in Yerushalmi Sheviit 5:1, this statement is in the name of R&#x27; Bun bar Kahana. And he is mentioned further in Taanit 13a, where he said in the name of R&#x27; Yosi HaKohen: &quot;An incident occurred in which the sons of R&#x27; Yosi bar Ḥanina died.&quot; And it is very far-fetched to say that R&#x27; Yosi HaKohen is R&#x27; Assi, the colleague of R&#x27; Ammi, as is the opinion of Mishpaḥot Soferim.</ab>
+</div>
+</body></text>
+</TEI>

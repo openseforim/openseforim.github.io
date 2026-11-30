@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Hyrcanus, the son of R&#x27; Eliezer ben Hyrcanus</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710570.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710570.html"><head>Hyrcanus, the son of R&#x27; Eliezer ben Hyrcanus</head>
+<ab xml:id="s1" xml:lang="he">נזכר שבת קמז. שיצא בסודר שעל כתיפו בשבת. ובמנחות לה. שהיה קושר תפיליו בלשונות של ארגמן ולא אמר לו [אביו] דבר. ובירושלמי סוטה פ&quot;ג ה&quot;ד שא&quot;ל הורקנוס לר&quot;א בשביל שלא להשיבה ד&quot;א מן התורה איבדת ממגי ג&#x27; מאות כור מעשר בכל שנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Shabbat 147a as having gone out on Shabbat with a scarf upon his shoulder. And in Menaḥot 35a, that he used to tie his tefillin with strips of purple wool and [his father] did not say anything to him. And in Yerushalmi Sotah 3:4, that Hyrcanus said to R&#x27; Eliezer: &quot;In order not to answer her a single word from the Torah, you have caused me to lose three hundred kor of tithes every year.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובסנהדרין סח. יסופר כשחלה ר&quot;א — אותו היום ע&quot;ש היה ונכנס הורקנוס בנו לחלוץ תפיליו גער בו ויצא בנזיפה אמר להו לחביריו (של ר&quot;א) כמדומה אני שדעתי של אבא נטרפה, א&quot;ל דעתו ודעת אמו נטרפה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Sanhedrin 68a it is recounted: When R&#x27; Eliezer fell ill — &quot;that day was Shabbat eve, and his son Hyrcanus entered to remove his tefillin. He rebuked him, and he went out in a state of reprimand. He said to his (R&#x27; Eliezer&#x27;s) colleagues: &#x27;It seems to me that my father&#x27;s mind has become deranged.&#x27; He [R&#x27; Eliezer] said to him: &#x27;His mind and the mind of his mother have become deranged.&#x27;&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ולפי גרסת השאלתות פ&#x27; שמות הוא הנזכר שבת קכז: שאביו ר&quot;א הקדיש כל נכסיו בשביל הורקנוס בנו שלא עסק בתורה. וביבמות פי&quot;ב משנה וי&quot;ו מצינו וכשהקרא ר&#x27; הורקנוס תחת האלה בכפר עיטם (ובירושלמי שם גרס בכפר אביה) וגמר כל הפרשה, הוחזקו להיות גומרין כל הפרשה. וצ&quot;ע אם הוא בנו של ר&quot;א יען כי בכ&quot;מ נזכר בלי תואר &quot;רבי&quot;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And according to the version of the She&#x27;iltot, Parashat Shemot, he is the one mentioned in Shabbat 127b, whose father R&#x27; Eliezer consecrated all his property on account of his son Hyrcanus, who did not engage in Torah. And in Yevamot, chapter 12, mishnah 6, we find: &quot;And when R&#x27; Hyrcanus dictated [the formula of ḥalitzah] under the terebinth tree in Kefar Eitam (and in the Yerushalmi there, the reading is &#x27;in Kefar Aviah&#x27;) and completed the entire section, it became established to complete the entire section.&quot; And this requires further study whether he is the son of R&#x27; Eliezer, because in every place he is mentioned without the title &quot;Rabbi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

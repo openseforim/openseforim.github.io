@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar of Hagronya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333802.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333802.html"><head>R&#x27; Elazar of Hagronya</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבא כתענית כד: שרבא גזר תעניתא ולא אתא מטרא, א&quot;ל מי איכא דחזא חלמא לימא, א&quot;ל ר&quot;א מהגרוניא לדידי אקריון בחלמי שלם טב לרב טב מריבון טב דמטוביה מטיב לעמיה, אמר ש&quot;מ עת רצון היא, ובעירובין סג. יסופר שר&quot;א מהגרוניא ורב אחא בר תחליפא איקלעו לרב אחא בריה דרב איקא באתריה דרב אחא בר יעקב, והביא לפניהם רב אחא בריה דרב איקא סכין לבדוק, ולא רצה רב אחא בר תחליפא לבדקו מפני כבודו דרב אחא בר יעקב שהיה הזקן שבהם, אך ר&#x27; אלעזר מהגרוניא א&quot;ל הכי אמר רבא צורבא מרבנן חזי לנפשיה, ונענש ע&quot;ז. וב&quot;מ סט. יסופר שר&quot;א מהגרוניא קנה בהמה ויהיב לאריסא למחצית שכר, ובסוף כשחלקו נתן להאריס מלבד מחצית הריוח גם את הראש, אמרה אשת האריס לבעלה אי משתתפת בהדיה יהיב לך נמי האליה, וכן עשה ולבסוף הפסיד האריס גם מחצה מהראש שא&quot;ל ר&quot;א השתא שותפי אנן וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rava, as in Ta&#x27;anit 24b, where Rava decreed a fast and rain did not come. He said to them: &quot;Is there anyone who has seen a dream? Let him tell [it].&quot; R&#x27; Elazar of Hagronya said to him: &quot;To me they read in my dream: Good peace to the good master from the good Lord, Who from His goodness does good to His people.&quot; He [Rava] said: &quot;Learn from this that it is a time of favor.&quot; And in Eruvin 63a it is recounted that R&#x27; Elazar of Hagronya and Rav Aḥa bar Taḥlifa happened to visit Rav Aḥa the son of Rav Ika in the place of Rav Aḥa bar Yaakov, and Rav Aḥa the son of Rav Ika brought a knife before them to examine, and Rav Aḥa bar Taḥlifa did not want to examine it out of respect for Rav Aḥa bar Yaakov, who was the elder among them. However, R&#x27; Elazar of Hagronya said to him: &quot;Thus said Rava: A young rabbinic scholar may examine [his own knife] for himself,&quot; and he was punished for this. And in Bava Metzia 69a it is recounted that R&#x27; Elazar of Hagronya bought an animal and gave it to a sharecropper for half the profit, and in the end when they divided [it], he gave the sharecropper, aside from half the profit, also the head. The wife of the sharecropper said to her husband: &quot;If you enter into a full partnership with him, he will give you the fat-tail as well.&quot; And so he did, and in the end the sharecropper lost even half of the head, for R&#x27; Elazar said to him: &quot;Now we are partners,&quot; etc.</ab>
+</div>
+</body></text>
+</TEI>

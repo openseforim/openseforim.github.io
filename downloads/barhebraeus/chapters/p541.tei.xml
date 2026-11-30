@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 541</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p541.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p541.html"><head>Page 541</head>
+<ab xml:id="s1" xml:lang="syr">1 ܘܲܒ݁ܠܐ ܝܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">541 [Page 541].</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹܐ ܗܘ̈ܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the Hunnic kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܦܲܪܙܵܡܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">of Farzaman.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܫܲܕܲܪܘ ܬܪܹܝܢ ܩܢܘܿܡܹ̈ܐ ܐܝܼ̈ܙܓܲܕܹܐ ܠܘܵܬ݂ ܩܵܬ݂ܘܿܠܝܼܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And they sent two persons as envoys to the Catholicos:</ab>
+<ab xml:id="s5" xml:lang="syr">ܚܲܕ݂ ܛܲܝܵܝܵܐ ܘܲܐ̄ܚܪܹ̈ܢܵܐ ܐܲܪܡܢܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">one an Arab, and the other an Armenian.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܡܲܪܼܘ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And they said to him:</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܤܘܼܠܛܵܐܢ ܠܲܡ ܦܲܩܸܕ݂ ܕܬܲܫܠܸܡ ܚܸܤܢܵܐ ܒܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">&quot;The Sultan has commanded that you surrender the fortress peacefully,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܬܸܤܲܒ݂ ܕܲܝܪ̈ܵܝܲܝܟ݂ ܘܬܹܐܙܲܠ ܬܸܬܸܒ݂ ܒܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and take your monks and go dwell in Jerusalem,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܝܵܗܹ̇ܒ݂ ܠܵܟ݂ ܩܘܼܪ̈ܝܵܐ ܕܤܵܦ̈ܩܵܢ ܠܩܘܼܝܵܡܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he will give you villages sufficient for your maintenance.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܸܢ ܠܵܐ ܨܵܒܹܐ ܐܲܢ̄ܬ݁ ܒܗܵܟܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And if you do not want this,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܸܠܵܐ ܬܸܨܒܸܐ ܕܬܹܐܙܲܠ ܠܩܝܼܠܝܼܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">but wish to go to Cilicia,</ab>
+<ab xml:id="s12" xml:lang="syr">ܗܵܟ݂ܘܵܬ݂ ܥܲܠ ܟܘܿܕܲܢ̈ܘܵܬ݂ܵܐ ܘܪ̈ܲܟ݂ܫܵܐ ܕܝܼܠܲܢ ܡܵܘܒܲܠܝܼܢܲܢ ܠܵܟ݂ ܒܐܝܼܩܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">likewise on our mules and horses we will convey you with honor.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܸܢ ܬܸܥܨܐ ܘܠܵܐ ܬܲܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">But if you resist and do not surrender,</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܡܵܐ ܕܗܵܠܹܝܢ ܟܪܸ̈ܤܛܝܵܢܹܐ ܟܠܗܘܿܢ ܡܸܢܵܟ݂ ܢܸܬ݂ܒܲܥ ܐܲܠܵܗܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">God will require the blood of all these Christians from you!&quot;</ab>
+<ab xml:id="s15" xml:lang="syr">ܩܵܬ݂ܘܿܠܝܼܩܵܐ ܕܹܝܢ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">The Catholicos, however, replied:</ab>
+<ab xml:id="s16" xml:lang="syr">ܕܐܸܢܵܐ ܥܕܲܡܵܐ ܕܐܸܡܘܼܬ݂ ܡܸܬ݂ܟܲܬܲܫ ܐ̄ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">&quot;Until I die, I will fight,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܠܵܐ ܗܵܘܹ̇ܐ ܐ̄ܢܵܐ ܠܵܐ ܡܗܲܝܡܢܵܐ ܠܘܵܬ݂ ܐܲܠܵܗܵܐ ܘܲܠܘܵܬ݂ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and I will not be unfaithful to God and to the king.&quot;</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝܕܲܝܢ ܟܠܹܗ ܠܸܠܝܵܐ ܚܕܲܪܘ ܡܸܨܪ̈ܵܝܹܐ ܒܓܲܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Then all that night the Egyptians went around in the orchards,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܦ݂ܤܲܩܘ ܐܝܼܠܵܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and cut down trees,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܬܲܩܸܢܼܘ ܤܸܒ̈ܠܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and prepared ladders.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܒ݂ܨܲܦܪܵܐ ܕܝܘܿܡ ܫܲܒ݁ܬ݂ܵܐ ܐܲܩ̣ܲܝܼܡܘ ܩܪܵܒ݂ܵܐ ܩܲܫܝܵܐ ܥܠܹܝܗ̇ ܕܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in the morning of Saturday they launched a fierce attack against the city,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܐܲܥ̣ܪܸܩܘ ܠܐܲܪ̈ܵܡܢܵܝܹܐ ܕܡܲܩܪܒ݂ܝܼܢ ܗ̄ܘܵܘ ܥܲܠ ܫܘܼܪܵܐ ܗܵܘ̇ ܚܲܕ݂ܬܵܐ ܕܲܒ݂ܢܵܘ ܗ̄ܘ̣ܵܘ ܠܬܲܚܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and they put to flight the Armenians who were fighting on that new wall which they had built below.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܤܵܡ̣ܘ ܤܸܒ̈ܠܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And they set up the ladders,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܥܲܠܼܘ ܠܵܗ̇ ܠܲܡܕܝܼܢ̄ܬܵܐ ܕܵܘܝܼܬ݂ܵܐ ܘܒܲܙܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and entered the wretched city, and plundered it,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܵܘܼܩܸܕ݂ܘ ܟܠܗܘܿܢ ܒܵܬܹܝ̈ܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and burned all its houses.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܡܸܛܠ ܕܟ݂ܠܵܗ̇ ܐ̄ܢܵܫܘܼܬܵܗ̇ ܠܥܸܠ ܒܚܸܤܢܵܐ ܥܲܪܝܼܩܝܼܢ ܗ̄ܘܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And because all its people had fled above into the citadel,</ab>
+<ab xml:id="s27" xml:lang="syr">ܠܵܐ ܐܸܫܟܲܚܼܘ ܒܵܗ̇ ܒܲܡܕܝܼܢ̄ܬܵܐ ܐ̄ܢܵܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">they did not find anyone in the city.</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܸܠܵܐ ܚܲܡܫܵܐ ܝܵܘ̈ܡܵܬ݂ܵܐ ܦܵܫܼܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">However, for five days they remained in it,</ab>
+<ab xml:id="s29" xml:lang="syr">ܟܲܕ݂ ܒܵܙ̇ܝܲܢ ܘܫܵܒܹܝܢ ܘܡܵܘܩܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">plundering, taking captives, and burning.</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܝܼܛܵܐ ܫܲܢ̣ܝܼܘ ܡܸܢܵܗ̇ ܒܵܬܲܪ ܚܲܪܒܵܐ ܪܲܒܵܐ ܕܲܥ̣ܒܲܕ݂ܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Then they departed from it, after the great devastation which they had wrought in it;</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܟܲܠܼܘ ܥܲܠ̈ܠܵܬ݂ܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and they consumed its crops,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܓܲܕܸܡ̣ܘ ܟܲܪ̈ܡܹܝܗ̇ ܘܐܝܼܠܵܢܹܝ̈ܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and cut down its vineyards and its trees,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܬܲܒܲܪܘ ܟܹܐܦܹ̈ܐ ܕܪ̈ܲܚܝܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and broke the millstones,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܠܩܸܕ݂ܪܹ̈ܐ ܕܒܲܠܵܢܵܣ̈ ܥ̣ܩܲܪܘ ܘܐܵܘܒܸ݁ܠܼܘ ܠܒܹܪܘܿܐܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and uprooted the boilers of the baths and took them away to Aleppo.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܒ݂ܗܘܿܢ ܒܝܵܘ̈ܡܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And in those days,</ab>
+<ab xml:id="s36" xml:lang="syr">ܕܚܲܝܠܵܐ ܕܡܸܨܪ̈ܵܝܹܐ ܥܲܠ ܩܲܠܥܵܗ ܪܗܘܿܡܵܝܬܵܐ ܫܪܸܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">while the army of the Egyptians was encamped against Qal&#x27;ah Rumaytā (Hromgla),</ab>
+<ab xml:id="s37" xml:lang="syr">ܫܲܕܲܪ ܒܲܪ ܩܵܪܵܐܡܵܐܢ ܬܘܼܪܟܡܵܢܵܝܵܐ ܐܘܓܵܝܵܐ ܡ̣ܢ ܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ ܠܘܵܬ݂ ܡܵܪܵܐ ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">the son of Qaramān the Turkmen sent an envoy from the territory of the Romans (Anatolia) to the master of Egypt (the Sultan),</ab>
+<ab xml:id="s38" xml:lang="syr">ܕܲܢܫܲܕܲܪ ܠܹܗ ܚܲܝܠܵܐ ܕܢܸܕ݂ܪܘܿܫ ܐܘܼܪܚܵܐ ܩܕ݂ܡܵܘܗܝ ܘܢܲܥܒ݁ܪܝܼܘܗ̇ܝ ܠܤܘܼܪܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">asking him to send him troops to clear the road before him and bring him over into Syria,</ab>
+<ab xml:id="s39" xml:lang="syr">ܫܸܛܠ ܕܕܵܚܹܠ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܬ݂ܵܬܵܪܵܝܹܐ ܘܡ̣ܢ ܡܲܠܟܵܐ ܕܐܲܪ̈ܡܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">because {OCR: ܡܛܠ} he was afraid of the forces of the Tatars and of the king of the Armenians.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܫܲܕܲܪ ܡܵܪܵܐ ܕܡܸܨܪܹܝܢ ܠܘܵܬܹܗ ܕܡܲܠܟܵܐ ܠܹܐܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And the master of Egypt sent to King Leon,</ab>
+<ab xml:id="s41" xml:lang="syr">ܕܢܸܬܲܠ ܐܘܼܪܚܵܐ ܠܐܲܡܝܼܪܵܐ ܒܝܼܤܵܐܪܝܼ ܕܢܹܐܙܲܠ ܢܲܝܬܹܝܘܗܝ ܠܒܲܪ ܩܵܪܵܐܡܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">asking him to grant passage to Amir Baysari to go and bring the son of Qaramān.</ab>
+<ab xml:id="s42" xml:lang="syr">ܡܲܠܟܵܐ ܫܠܸܡ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">The king consented</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܲܒ݂ܤܵܘ̈ܦܲܝ ܐܲܪܥܹܗ ܢܸܥܒ݁ܪܘܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">that they should pass through the borders of his land.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܥ̣ܒܲܕ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And they did so.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܥ̣ܒܲܪܘ ܒܛܘܼܪܹ̈ܐ ܘܲܢܦܲܩܼܘ ܒܩܘܼܪܒܵܗ̇ ܕܩܹܤܲܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And they passed through the mountains and came out near Caesarea,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܢ݂ܤܲܒ݂ܘ ܠܒܲܪ ܩܵܪܵܐܡܵܐܢ ܘܲܗ̣ܦܲܟ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and they took the son of Qaramān and returned.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܒܲܗܦܘܼܟ݂ܝܼܗܘܿܢ ܤܵܡ ܟܢܝܼܫܹܗ ܗ݀ܘ ܐܲܡܝܼܪܵܐ ܒܝܼܤܵܐܪܝܼ ܕܢܸܡܪܲܕ݂ ܥܲܠ ܡܲܵܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And on their return, that Amir Baysari resolved secretly {OCR: ܤܵܡ ܟܢܝܼܫܹܗ / ܟܢܝܼܫܵܐܝܼܬ݂} to rebel against his master,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܵܘܡ̣ܝܼ ܠܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܒܵ1</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and he made the troops swear... [Page ends]</ab>
+<ab xml:id="s49" xml:lang="syr">14 ܩܵܪܵܡܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">14 Qarāmā.</ab>
+</div>
+</body></text>
+</TEI>

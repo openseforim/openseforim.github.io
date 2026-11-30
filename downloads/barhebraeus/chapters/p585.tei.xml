@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 585</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p585.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p585.html"><head>Page 585</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒ݁ܠܐ ܙܢܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">and without fornication.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܗܘܼ̈ܢ̄ܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">[Header: The Hunnic (Mongol) Kings]</ab>
+<ab xml:id="s3" xml:lang="syr">ܢܪܝܼܡܘܼܢܵܝܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">they should depose him,</ab>
+<ab xml:id="s4" xml:lang="syr">ܡܸܛܠ ܕܠܵܐ ܝܵܫܲܚ ܐܵܕܫܹܗ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">because his character was not suitable for kingship,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܠܵܟ݂ ܢܵܘܬ݁ܒ݂ܘܼܢ ܥܲܠ ܟܘܼܪܤܲܝ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܒܹܝܬ݂ ܡܵܓ݂ܘܿܓ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and they should seat you upon the royal throne of the house of Magog.</ab>
+<ab xml:id="s6" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܩܵܙܵܐܢ ܫܲܕܲܪ ܐܸܡܲܪ ܠܒܲܝܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Then Ghazan sent word to Baydu, saying:</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܐܲܢ̄ܬ݁ ܪܲܒܵܐ ܐܝܼܬܲܝܟ݂ ܒܝܼܤܪܵܝܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">&quot;You are the great one in Israel,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܟ݂ܠܲܢ ܥܲܡ ܟܠܲܢ ܠܵܟ݂ ܫܵܠ̇ܡܝܼܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and all of us together submit to you,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܕ݂ܘܼܒܵܪܵܟ݂ ܡܸܬ݂ܗܲܦܟ݂ܝܼܢܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and we conduct ourselves according to your leadership.</ab>
+<ab xml:id="s10" xml:lang="syr">ܟܠܡܸܕܲܡ ܕܝܵܕܲܥ ܐܲܢ̄ܬ ܕܘܵܠܹܐ ܘܙܵܕܹ̇ܩ ܘܚܵܫܲܚ ܥܒܸܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Whatever you know is fitting, right, and useful, do it,</ab>
+<ab xml:id="s11" xml:lang="syr">ܒܲܠܚܘܿܕ݂ ܕܲܕܠܵܐ ܢܸܟ݂ܝܵܢ ܘܲܕܠܵܐ ܙܘܼܥܙܵܥ ܬܟܲܬܲܪ (ܢܟܲܬܪܘܼܢ؟ ܕܘܼ̈ܡܤܲܝ ܡܲܠܟ݁ܘܼܬܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">provided only that without harm and without commotion the foundations {OCR?} of our kingdom remain firm.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܝܢܵܐ ܕܢܸܬ݂ܓ݁ܒܸܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And whoever is chosen,</ab>
+<ab xml:id="s13" xml:lang="syr">ܠܵܘ ܒܐܵܤܘܿܛܘܼܬ݂ܵܐ ܘܡܹܐܟ݂ܠܵܐ ܘܡܲܫܬܝܵܐ ܘܲܒ݂̈ܓ݂ܐܘܵܬ݂ܵܐ ܘܦܘܼܢܵܩܹ̈ܐ ܘܵܠܹܐ ܕܢܬ݂ܚܲܫܲܚ (ܕܢܸܫܬܲܪܬܲܚ) ܘܲܒ݂ܡܵܘ̈ܗܒ݂ܵܬ݂ܵܐ ܫܦܝܼ̈ܥܵܬ݂ܵܐ ܕܠܵܐ ܒܙܸܕ݂ܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">it is not in profligacy, eating, drinking, boastings, and luxuries that he ought to indulge himself, nor in lavish gifts given unjustly,</ab>
+<ab xml:id="s14" xml:lang="syr">ܐܸܠܵܐ ܕܒܲܙܗܝܼܪܘܼ ܢܸܛܲܪ ܡܲܠܟ݁ܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">but he should guard his kingdom with vigilance,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܕܲܐܝܟܲܢܵܐ ܢܹܐܪܘܿܥ ܠܲܒ݂ܥܸܠܕܒ݂ܵܒ݂ܵܘ̈ܗܝ ܒܐܲܡܝܼܢܘܼ ܢܸܬ݂ܚܲܫܲܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and continually consider how he may meet his enemies;</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܸܛܠ ܕܲܒ݂ܚܸܟ݂ܡܲܬ݂ ܡܲܠܟܵܐ ܝܲܬܝܼܪ ܡ̣ܢ ܕܲܒ݂ܪܸ̈ܒ݁ܘܵܬܵܐ ܕܲܩܪ̈ܲܒ݂ܬܵܢܹܐ ܡܸܬ݂ܢܲܛܪܵܐ ܡܲܠܟ݁ܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">because by the wisdom of a king, more than by tens of thousands of warriors, a kingdom is preserved.&quot;</ab>
+<ab xml:id="s17" xml:lang="syr">ܪܵܘܪ̈ܒ݂ܵܢܹܐ ܕܹܝܢ ܘܲܒ݂̈ܢܲܝ ܡܲܠܟܹ̈ܐ ܘܪܹ̈ܫܲܝ ܪܸ̈ܒ݁ܘܵܬ݂ܵܐ ܕܡܘܼ̈ܓ݂ܠܵܝܹܐ ܟܲܕ݂ ܐܸܫ̣ܬܲܪܲܪܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Then the grandees, the sons of the kings, and the commanders of tens of thousands of the Mongols, when they were assured</ab>
+<ab xml:id="s18" xml:lang="syr">ܕܐܸܬ݂ܐܵܘܼܝܼܘ ܩܵܙܵܐܢ ܘܒܲܝܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">that Ghazan and Baydu were in agreement,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܲܚܕܵܐ ܫܲܠܡܘܼܬܵܐ ܘܚܲܕ݂ ܨܸܒ݂ܝܵܢܵܐ ܚܘܼܒܵܢܵܐܝܼܬ݂ ܡܸܬ݂ܚܲܫܝܚܝܼܢ ܥܲܡ ܚ̈ܕܵܕ݂ܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and were acting with one accord and one will lovingly toward each other,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܡܸܬ݂ܥܢܹܝܢ ܒܝܲܕ݂ ܐܝܼ̈ܙܓܲܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and were communicating by means of envoys,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܓܲܠܝܵܐ ܗ̄ܝ ܠܘܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and it was evident to them</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܠܹܗ ܠܩܵܙܵܐܢ ܡܙܲܕܸܩ ܢܵܡܘܿܤܗܘܿܢ ܟܘܼܪܤܲܝ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܒܵܬܲܪ ܟܲܝܓ݂ܵܬܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">that their law justified Ghazan having the royal throne after Gaykhatu,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܕ݂ܒܲܝܕܘܼ ܠܲܡ ܕܥܲܠ ܕܢܵܘܬ݁ܒ݂ܝܼܘܗܝ ܠܩܵܙܵܐܢ ܥܲܠ ܟܘܼܪܤܲܝ ܡܲܠܟ݁ܘܼܬܵܐ ܡܸܬ݂ܟܲܬܲܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and that Baydu was fighting in order to seat Ghazan upon the royal throne,</ab>
+<ab xml:id="s24" xml:lang="syr">ܚܘܝܼܚܵܐܝܼܬ݂ ܡܸܫܬܲܥܒ݁ܕܝܼܢ ܗ̄ܘ̣̣ܵܘ ܠܒܲܝܕܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">cheerfully submitted to Baydu.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܡܸܢܹܗ ܕܟܲܝܓ݂ܵܬܘܼ ܐܲܗ̣ܦܸܟ݂ܘ ܐܲܦܹ̈ܐ ܟܲܕ݂ ܠܵܐ ܪܓܝܼܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And they turned their faces away from Gaykhatu without his noticing,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܠܵܐ ܝܵܕܲܥ ܡܵܢܵܐ ܡܸܫܬܲܡܲܫ ܒܥܵܠܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and he did not know what was going on in the world,</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܸܠܵܐ ܡܸܬ݂ܦܲܢܲܩ ܛܵܒ݂ ܒܲܪ̈ܓ݂ܝܼܓܵܬ݂ܵܐ ܥܵܠ̈ܡܵܢܵܝܵܬ݂ܵܐ ܥܕܲܡܵܐ ܕܐܸܬ݂ܓ݁ܠ̣ܝܼ ܐܵܦܲܪܤܢܵܐ ܠܓ݂ܘܵܝܹ̈ܐ ܘܒܲܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">but was indulging himself greatly in worldly lusts, until the matter was revealed to those inside and outside.</ab>
+<ab xml:id="s28" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܲܕ݂ ܐܲܝܟ݂ ܕܡ̣ܢ ܫܸܢܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Then he awoke as if from sleep,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܫܲܕܲܪ ܐܝܼܙܓܲܕܵܐ ܠܐܲܦܲܝ̈ ܓܲܪܒ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and sent an envoy toward the north,</ab>
+<ab xml:id="s30" xml:lang="syr">ܕܢܸܪܟ݁ܒ݂ܘܼܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܬܲܡܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">so that the armies there might mount up</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܢܸܠܒ݁ܟ݂ܘܼܢܵܝܗܝ ܠܒܲܝܕܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and seize Baydu.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܟܲܕ݂ ܡ̣ܛܵܐ ܐܝܼܙܓܲܕܵܐ ܠܦܸܢܝܲܬ݂ ܓܲܪܒ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And when the envoy reached the northern region,</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܘܟܹܝܬ݂ ܐܲܬ݂ܪܵܐ ܕܲܕܝܵܐܪܒܲܟ݁ܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">that is, the land of Diyarbakr,</ab>
+<ab xml:id="s34" xml:lang="syr">ܐܸܫ̣ܟܲܚ ܕܟ݂ܠܗܘܿܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܬܲܡܵܢ ܐܸܬ݂ܚܲܝܲܕܘ ܠܒܲܝܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">he found that all the armies there had joined Baydu,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܥܬ݂ܝܼܕܝܼܢ ܕܢܹܐܙܠ̄ܘܼܢ ܢܸܦ̮ܓ݁ܥܘܼܢ ܒܟܲܝܓܵܬܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and were about to go and attack Gaykhatu.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܲܝܟ݂ ܕܲܒ݂ܛܘܼܫܝܵܐ ܫܒܲܩܲ ܘܲܥ݂ܪ̈ܲܩ ܗܵܘ̇ ܐܝܼܙܓܵܲܕܵܐ ܠܒܸܤܬ݁ܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And as if in secret, that envoy slipped away and fled back,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܸܙܲܠ ܐܵܘܕܲܥ̣ ܢܝܼܫܗܘܿܢ ܕܗܵܢ̄ܘܿܢ ܠܟܲܝܓܵܬܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and went and informed Gaykhatu of their intention.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡܸܚܕܵܐ ܕܲܫܡܲܥܘ ܗܵܠܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And as soon as he heard these things,</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܲܤ̣ܒܲܪ ܕܡܸܥܪܲܩ ܥܬ݂ܝܼܕ݂ ܕܢܸܥܪܘܿܩ ܒܲܝܕܘܼ ܘܢܹܐܙܲܠ ܠܘܵܬ݂ ܩܵܙܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">he supposed that Baydu was about to flee and go to Ghazan;</ab>
+<ab xml:id="s40" xml:lang="syr">ܫܲܕܲܪ ܥܲܤܟܵܪ̈ܵܬ݂ܵܐ ܘܐܸܚܲܕ݂ ܐܘܼܪ̈ܚܵܬ݂ܵܐ ܘܩܲܠܝܼܤܘܼܪܹ̈ܐ ܕܟ݂ܘܿܪܵܐܤܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">he sent troops and seized the roads and mountain passes (kleisourai) of Khorasan.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܲܪܟܸܒ݂ ܬܘܼܒ݂ ܠܛܵܐܓܸܪ ܪܹܫܵܐ ܪܲܒܵܐ ܒܪܸܒ݁ܘܿܬܵܐ ܚܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And he also mounted Taghar, the great general, with ten thousand men,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܫܲܕܪܹܗ ܐܡܝܼܤܘܼܕܹܐ ܵܐ ܓܹܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and sent him... {OCR?}</ab>
+<ab xml:id="s43" xml:lang="syr">ܛܵܐܫܹܪ ܕܸܚܬܪܝ؟ 3 ܠܦܢܝܬ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">... toward the region {OCR?}.</ab>
+</div>
+</body></text>
+</TEI>

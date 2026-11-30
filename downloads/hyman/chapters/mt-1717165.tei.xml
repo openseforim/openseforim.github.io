@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥama bar R&#x27; Yose (or Yosef)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717165.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717165.html"><head>R&#x27; Ḥama bar R&#x27; Yose (or Yosef)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד דר&#x27; אושעיא כסנהדרין קיב. אר&quot;ח בר יוסי א&quot;ר אושעיא, ושם טז: גרס ר&#x27; חייא בר יוסף, ובע&quot;ז מד: א&quot;ר חמא בר יוסף ברבי א&quot;ר אושעיא (וצ&quot;ל ר&#x27; חמא ב&quot;י א&quot;ר אושעיא ברבי כגרסת דקדוקי סופרים) תשובה גנובה השיבו ר&quot;ג וכו&#x27; ואני אומר אינה גנובה. ובנדה יט. אמר בשם ר&#x27; אושעיא מאי קרא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of R&#x27; Oshaya, as in Sanhedrin 112a: &quot;R&#x27; Ḥama bar Yose said in the name of R&#x27; Oshaya&quot;; and there on 16b the reading is &quot;R&#x27; Ḥiyya bar Yosef.&quot; And in Avodah Zarah 44b: &quot;R&#x27; Ḥama bar Yosef Berabbi said in the name of R&#x27; Oshaya (and one must read: R&#x27; Ḥama bar Yosef said in the name of R&#x27; Oshaya Berabbi, as is the reading of Dikdukei Soferim): &#x27;Rabban Gamliel gave him an evasive answer etc., and I say it is not evasive.&#x27;&quot; And in Niddah 19a he said in the name of R&#x27; Oshaya: &quot;What is the verse etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובימי ר&#x27; יוחנן היה כבר זקן הדור. והיה אז הריש בחמתא דגדר (סמוכה לטבריא כעירובין פ&quot;ה ה&quot;ז). כירושל&#x27; עירובין פ&quot;ו ה&quot;ד ר&#x27; חייא (בר אבא) ר&#x27; יסא ר&#x27; אימי סלקין לחמתה דגדר שאלון לר&#x27; חמא בר יוסף ושרא, שמע ר&#x27; יוחנן ואמר יפה עשיתם. ובבבלי עירובין סה: מובא המאמר ר&#x27; חנינא (צ&quot;ל ר&#x27; חמא כגרסת ר&quot;ח ודק&quot;ס) בר יוסף ורחב&quot;א ור&#x27; אסי אקלעו לההוא פונדק – ר&quot;ח בר יוסף אמר נשכור, ור&#x27; אמי לא נשכור, א&quot;ל רחב&quot;א נסמוך על דברי זקן (ר&#x27; חמא ב&quot;י) אתו שיילו לר&#x27; יוחנן א&quot;ל יפה עשיתם ששכרתם, ובערלה פ&quot;ב ה&quot;ה התיב ר&#x27; חמא בר יוסף קומי ר&quot;י. וכן נזכר ע&quot;ז יד: כי אתא רב דימי א&quot;ר חמא בר יוסף קורייטי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in the days of R&#x27; Yoḥanan he was already the elder of the generation. And he was then the head in Ḥamta of Gader (adjacent to Tiberias, as in Yerushalmi Eruvin 5:7), as in Yerushalmi Eruvin 6:4: &quot;R&#x27; Ḥiyya (bar Abba), R&#x27; Yasa, [and] R&#x27; Immi went up to Ḥamta of Gader; they asked R&#x27; Ḥama bar Yosef and he permitted [it]. R&#x27; Yoḥanan heard and said: &#x27;You acted well.&#x27;&quot; And in Eruvin 65b the statement is brought: &quot;R&#x27; Ḥanina (one must read: R&#x27; Ḥama, as is the reading of Rabbenu Ḥananel and Dikdukei Soferim) bar Yosef, and R&#x27; Ḥiyya bar Abba, and R&#x27; Assi happened to come to a certain inn – R&#x27; Ḥama bar Yosef said, &#x27;Let us rent,&#x27; and R&#x27; Ammi [said], &#x27;Let us not rent.&#x27; R&#x27; Ḥiyya bar Abba said to them, &#x27;Let us rely on the words of the elder&#x27; (R&#x27; Ḥama bar Yosef). They came and asked R&#x27; Yoḥanan; he said to them, &#x27;You acted well in that you rented.&#x27;&quot; And in Yerushalmi Orlah 2:5: &quot;R&#x27; Ḥama bar Yosef objected before R&#x27; Yoḥanan.&quot; And similarly he is mentioned in Avodah Zarah 14b: &quot;When Rav Dimi came, he said in the name of R&#x27; Ḥama bar Yosef: &#x27;Kuryati.&#x27;&quot;</ab>
+</div>
+</body></text>
+</TEI>

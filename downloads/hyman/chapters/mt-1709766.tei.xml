@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava bar Meḥasia</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709766.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709766.html"><head>Rava bar Meḥasia</head>
+<ab xml:id="s1" xml:lang="he">ע&quot;י נשארו לנו עשרה מאמרים יקרים דרב כשבת י: שאמר רבא בר מחסיא אמר רב גידל אמר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Through him [reading ע&quot;י as על ידו], ten precious statements of Rav have remained for us in Shabbat 10b, which Rava bar Meḥasia said in the name of Rav Giddal in the name of Rav:</ab>
+<ab xml:id="s2" xml:lang="he">א) שרי למימר הימנותא בב&quot;הכ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">1) &quot;It is permitted to say [a vow of] trust in a bathhouse.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ב) הנותן מתנה לחבירו צריך להודיעו. ובשביל מאמר זה זכה בב&#x27; מתנתא דתורא מרב חסדא וא&quot;ל חביבין עליך שמעתתא דרב כולי האי? א&quot;ל אין, א&quot;ל היינו דאמר רב מילתא אלבישייהו יקירא, א&quot;ל ר&quot;ח אמר רב הכי? בתרייתא עדיפא מקמייתא ואי הוה נקיטנא אחריתא יהבינא לך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">2) &quot;One who gives a gift to his fellow must inform him.&quot; And on account of this statement he merited two gift-portions of an ox from Rav Ḥisda. And he said to him: &quot;Are the teachings of Rav so dear to you?&quot; He said to him: &quot;Yes.&quot; [3)] He said to him: &quot;This is what Rav said: &#x27;A cloak is precious to the one who wears it.&#x27;&quot; Rav Ḥisda said to him: &quot;Did Rav say thus? The latter [statement] is better than the former, and if I were holding another [portion], I would give it to you.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ד) אל ישנה אדם בנו בין הבנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">4) &quot;A person should never single out his son among the other sons.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ה) לעולם יחזר אדם וישב בעיר שישיבתה קרובה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">5) &quot;A person should always seek out and dwell in a city whose settlement is recent.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ו) כל עיר שגגותיה גבוהין מב&quot;הכנס לסוף חרבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">6) &quot;Any city whose roofs are higher than the synagogue is ultimately destroyed.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ז) תחת ישמעאל ולא תחת עכ&quot;ום, תחת עכ&quot;ום ולא תחת חבר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">7) &quot;Under Ishmael and not under an idolater [lit., worshipper of stars and constellations]; under an idolater and not under a ḥaver [Persian fire-priest], etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ח) כל חולי ולא חולי מעיין, כל כאב ולא כאב לב, כל מיחוש ולא מיחוש ראש, כל רעה ולא אשה רעה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">8) &quot;Any illness and not an intestinal illness; any pain and not heart pain; any ache and not a headache; any evil and not an evil wife.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ט) אם יהיו כל הימים דיו – אין מספיקין לכתוב חללה של רשות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">9) &quot;If all the seas were ink – they would not suffice to write the inner space [depth of mind] of the ruling authority.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">י) יפה תענית לחלום כאש לנעורת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">10) &quot;A fast is as effective for a [bad] dream as fire is for tow.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ובתענית יב: איתא רבה בר חמסיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Ta&#x27;anit 12b it is stated: Rabbah bar Ḥamsia.</ab>
+</div>
+</body></text>
+</TEI>

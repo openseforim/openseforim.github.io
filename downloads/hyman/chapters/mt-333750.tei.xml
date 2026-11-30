@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar ben Mahavai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333750.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333750.html"><head>R&#x27; Elazar ben Mahavai</head>
+<ab xml:id="s1" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of the Baraita).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר שבת קו: בדין הצד חגבים בשבת אומר אם היו מקלחות ובאות פטור, וכן הוא בתוספתא שם פ&quot;יג, וכן נזכר יבמות קב. וב&quot;מ כז. שמעידין על השומא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Shabbat 106b: regarding the law of one who traps locusts on Shabbat, he says, &quot;If they were streaming and coming, he is exempt,&quot; and so it is in the Tosefta there, chapter 13 [perhaps 12]. And he is also mentioned in Yevamot 102a [perhaps 120a] and Bava Metzia 27a: that one may testify [to identify a corpse] on the basis of a mole.</ab>
+</div>
+</body></text>
+</TEI>

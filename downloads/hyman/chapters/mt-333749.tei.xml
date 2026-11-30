@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar bar Yishmael</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333749.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333749.html"><head>R&#x27; Elazar bar Yishmael</head>
+<ab xml:id="s1" xml:lang="he">נזכר תוספתא תרומות פ&quot;ט ה&quot;ו, אבל בתוספתא כ&quot;י גרס ר&quot;ש בן אלעזר, ומה שנמצא תרומות פי&quot;א ה&quot;ב ר&#x27; פריגורי דקיסרין א&quot;ר לעזר בי ר&#x27; ישמעאל צ&quot;ל שם א&quot;ר לעזר כר&#x27; ישמעאל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Tosefta Terumot 9:6, however in a manuscript of the Tosefta the reading is R&#x27; Shimon ben Elazar. And regarding that which is found in Yerushalmi Terumot 11:2, &quot;R&#x27; Prigori of Caesarea, R&#x27; Lazar bar R&#x27; Yishmael said,&quot; one must read there: &quot;R&#x27; Lazar said in accordance with R&#x27; Yishmael.&quot;</ab>
+</div>
+</body></text>
+</TEI>

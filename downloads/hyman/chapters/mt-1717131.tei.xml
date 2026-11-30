@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥalafta ben Shaul</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717131.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717131.html"><head>R&#x27; Ḥalafta ben Shaul</head>
+<ab xml:id="s1" xml:lang="he">נזכר בירושלמי ברכות פ&quot;א ה&quot;ה־י., פאה פ&quot;ב סה&quot;ד, מעשרות פ&quot;ב סה&quot;ג, תרומות פ&quot;י ה&quot;ו, בכורים פ&quot;ב ה&quot;א (ומובא במד&#x27; תהלים פ&quot;כו־ז), שבת פ&quot;ד ה&quot;ב, מו&quot;ק פ&quot;א רה&quot;ט, ובכולן בלשון תני ר&#x27; חלפתא בן שאול, ומזה אנו רואין שהיה מהתנאים השונים ברייתות, ובבבלי נשתבש שמו על ר&#x27; תחליפא כמו&quot;ק י. והא תני ר&#x27; תחליפא בר שאול ושוין שאין מפשילין, ובדק&quot;ס גרס ר&#x27; חלפתא ב&quot;ש, ובזבחים צג: דתניא ר&#x27; תחליפא בר שאול אומר, ונפל ב&#x27; טעותים א) שלא היה תנא וצ&quot;ל תני ר&#x27; וכו&#x27; כדמובא המאמר במנחות ז., ב) שצ&quot;ל ר&#x27; חלפתא ב&quot;ש, כגרסת דק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Berakhot 1:5 (10a), Yerushalmi Peah 2, end of halakhah 4, Yerushalmi Maaserot 2, end of halakhah 3, Yerushalmi Terumot 10:6, Yerushalmi Bikkurim 2:1 (and brought in Midrash Tehillim 26:7), Yerushalmi Shabbat 4:2, and Yerushalmi Moed Katan 1, beginning of halakhah 9, and in all of them with the phrasing &quot;R&#x27; Ḥalafta ben Shaul taught [a baraita]&quot;. From this we see that he was among the Tannaim [reciters] who taught baraitot. In the Bavli his name was corrupted to R&#x27; Taḥlifa, as in Moed Katan 10a: &quot;But did not R&#x27; Taḥlifa bar Shaul teach [a baraita]: And they agree that one may not twist ropes?&quot;, and in Dikdukei Soferim the reading is &quot;R&#x27; Ḥalafta bar Shaul&quot;. And in Zevaḥim 93b: &quot;For it was taught in a baraita: R&#x27; Taḥlifa bar Shaul says&quot;, and two errors fell in here: 1) for he was not a Tanna, and one must read &quot;R&#x27; [Ḥalafta] etc. taught [a baraita]&quot;, as the statement is brought in Menaḥot 7a; 2) that one must read &quot;R&#x27; Ḥalafta bar Shaul&quot;, in accordance with the reading of Dikdukei Soferim.</ab>
+<ab xml:id="s2" xml:lang="he">וכן במגילה כג. תני ר&#x27; תחליפא בר שמואל וצ&quot;ל כגרסת דק&quot;ס ר&#x27; חלפתא בר שאול, ונזכר ברכות כט. שאמרו הני שבע דשבתא כנגד מי א&quot;ר חלפתא ב&quot;ש כנגד שבעה קולות שאמר דוד על המים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly in Megillah 23a: &quot;R&#x27; Taḥlifa bar Shmuel taught [a baraita]&quot;, and one must read in accordance with the reading of Dikdukei Soferim: &quot;R&#x27; Ḥalafta bar Shaul&quot;. And he is mentioned in Berakhot 29a, where they said: &quot;These seven [blessings] of Shabbat, to what do they correspond? R&#x27; Ḥalafta bar Shaul said: Corresponding to the seven voices that David uttered over the waters, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

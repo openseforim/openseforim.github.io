@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 224</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p224.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p224.html"><head>Page 224</head>
+<ab xml:id="s1" xml:lang="syr">ܡܸܟ݂ܬܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܐܸܤ̣ܬ݁ܚܸܦ ܚܸܤܢܵܗ̇ ܘܫܘܼܪܵܗ̇ ܘܤܘܿܓ݂ܵܐܐ ܕܕܵܪ̈ܵܬ݂ܵܐ ܘܲܕ݂ܒܲܠܵܢܵܣ̈ ܕܒ݂ܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And its fortress and its wall and many of the courts and baths in it were overthrown,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܲܝܟ݂ ܚܲܡܫܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܢܲܦ̮ܫ̈ܬ݂ܵܐ ܡܝܼܬܼܘ ܬܚܹܝܬ݂ ܗܓ݂ܘܼܡܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and about fifty thousand souls died under the ruins.</ab>
+<ab xml:id="s4" xml:lang="syr">ܡܵܪܵܗ̇ ܕܹܝܢ ܐܸܬ݂ܦܲܠܲܛ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Its lord, however, escaped,</ab>
+<ab xml:id="s5" xml:lang="syr">ܡܸܛܠ ܕܲܠܒܲܪ ܒܓܲܢܬ݂ܵܐ ܐܸܬ݁ܛܲܝܲܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">because he happened to be outside in a garden.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܠܲܒܸܫ ܤܲܩܵܐ ܘܝܼܬܸܒ݂ ܥܲܠ ܩܸܛܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he put on sackcloth and sat upon ashes,</ab>
+<ab xml:id="s7" xml:lang="syr">ܡܸܛܠ ܬܵܘܓܵܢܵܐ (ܛܘܼܓܵܢܵܐ؟) ܪܲܒܵܐ ܕܲܗ݀ܘܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">because of the great grief (or sorrow?) that had happened.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܫ̣ܒܲܩ ܘܐܸܙܲܠ̣ ܐܸܬ݂ܚܲܤܲܢ ܒܚܲܕ݂ ܡ̣ܢ ܡܵܚܘܼ̈ܙܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he departed and went and fortified himself in one of his fortresses,</ab>
+<ab xml:id="s9" xml:lang="syr">ܒܝܲܕ݂ ܕܸܚܠܬ݂ܵܐ ܕܡ̣ܢ ܓܘ̈ܙܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">through fear of the Ghuzz,</ab>
+<ab xml:id="s10" xml:lang="syr">ܗܵܢ̇ܘܿܢ ܕܐܵܦ ܥܲܠ ܟ݂ܵܘܵܐܪܲܙܡ ܐܲܫ̣ܬܲܠܲܛܘ ܗ̄ܘ̣ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">those who had also gained dominion over Khwarazm.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܥܲܠ ܟ݂ܘܿܪܵܐܤܵܐܢ ܩܵܡ̣ ܪܹܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And over Khorasan arose as chief</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܸܒ݁ܪܵܗܝܼܡ ܒܲܪ ܝܘܼܣܸܦ̇ ܐܲܚܘܼܗܝ ܕܛܘܼܓ݂ܪܸܠ ܒܵܓ ܡ̣ܢ ܐܸܡܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Ibrahim son of Yusuf, the uterine brother of Toghril Beg.</ab>
+<ab xml:id="s13" xml:lang="syr">ܗܵܢܵܐ ܟܬܲܒ݂ ܐܸܓܲܪܬܵܐ ܘܫܲܕܲܪ ܥܲܡ ܐܝܼܙܓܲܕܵܐ ܠܒܲܓ݂ܕܵܐܕ ܘܐܸܡܲܪ ܒܵܗ̇ ܗܵܟܲܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">This man wrote a letter and sent it with an envoy to Baghdad, and spoke in it thus:</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܫܵܐܗܹܢܫܵܐܗ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">&quot;The great Shahanshah,</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܵܘܟܹܝܬ݂ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ ܛܘܼܓ݂ܪܸܠ ܒܵܓ݁ ܤܲܠܓ̰ܘܼܩܵܝܵܐ ܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܟ݂ܘܿܪܵܐܤܵܐܢ ܘܟ݂ܵܘܵܐܪܲܙܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">that is, the king of kings, Toghril Beg the Seljuk, has been made king over Khorasan and Khwarazm,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܡܛܲܝܲܒ݂ ܠܲܡܫܲܕܵܪܘܼ ܚܲܝܠܵܐ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and he is prepared to send an army to Baghdad,</ab>
+<ab xml:id="s17" xml:lang="syr">ܡܸܛܠ ܕܲܫ̣ܡܲܥ ܡܸܕܲܡ ܕܥܵܒܲܕܝܼܢ ܡܲܥܕܵܝܹ̈ܐ ܒܐܘܼܪܚܵܐ ܕܚܲܓ̰݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">because he has heard what the Ma&#x27;addites are doing on the pilgrimage route,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܫܵܒܹܝܢ ܘܒ݂ܵܙܹܝܢ ܠܗܵܢ̇ܘܿܢ ܕܐܵܙ̇ܠ̄ܝܼܢ ܠܡܸܤܓ݁ܲܕ݂ ܒܒܲܝܬܵܐ ܕܐܲܠܵܗܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and how they take captive and plunder those who go to worship in the House of God.</ab>
+<ab xml:id="s19" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܚܙܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Therefore, see to it</ab>
+<ab xml:id="s20" xml:lang="syr">ܐܲܝܟܲܢܵܐ ܒܐܝܼܩܵܪܹ̈ܐ ܘܡܵܘ̈ܗܒ݂݂ܵܐ ܬܹܐܪܥܘܼܢ ܠܚܲܝ̈ܠܵܘܵܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">that with honours and gifts you meet his forces,</ab>
+<ab xml:id="s21" xml:lang="syr">ܐܲܝܟܲܢܵܐ ܕܢܲܡܠܸܟ݂ ܫܲܝܢܵܐ ܥܲܠ ܟܠܵܗ̇ ܥܵܡܲܪܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">so that he may cause peace to reign over all the inhabited world.&quot;</ab>
+<ab xml:id="s22" xml:lang="syr">ܪܫܲܡ ܗ̄ܘ̣ܵܐ ܕܝܢ ܒܪܹܫܵܗ̇ ܕܐܸܓܲܪܬܵܐ ܛܘܼܦ̮ܤܵܐ ܕܩܸܫܬ݂ܵܐ ܘܓܹܐܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Now he had drawn at the head of the letter the figure of a bow and an arrow.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܢܸܚܸܬ݂ ܒܲܪܕܵܐ ܡ̣ܢ ܠܝܼܛܪܵܐ ܘܡ̣ܢ ܬܲܪܬܹܝܢ ܒܒܲܓ݂ܕܵܐܕܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And in this year hail fell of one and two Baghdad litras [in weight],</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ ܝܲܬ݁ܝܼܪ ܡ̣ܢ ܬܠܵܬ݂ܝܼܢ ܩܘܼܪ̈ܝܵܐ ܒܐܲܬ݂ܪܵܐ ܕܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and it destroyed more than thirty villages in the region of Baghdad.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܫܢܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in the year 1354</ab>
+<ab xml:id="s26" xml:lang="syr">1354 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">1354 of the Greeks [1042-1043 AD],</ab>
+<ab xml:id="s27" xml:lang="syr">ܢܦܲܩ̣ ܡܵܪܘܿܕܵܐ ܐ̄ܢܵܫ ܡ̣ܢ ܪ̈ܗܘܿܡܵܝܹܐ ܕܲܫܡܹܗ ܡܝܼܢܵܟܘܿܣ(ܡܲܢܝܵܟܘܿܣ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">a certain rebel among the Romans went forth whose name was Maniaces (or Maniakes?),</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܢܩܸܦܼܘ ܠܹܗ ܐܲܝܟ݂ ܥܸܤܪܝܼܢ ܐܲܠܦܲܝ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and about twenty thousand men joined him.</ab>
+<ab xml:id="s29" xml:lang="syr">ܡܲܠܟܵܐ ܕܹܝܢ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܫܲܕܲܪ ܥܠܵܘܗܝ ܠܲܟ݂ܪܸܤܛܘܿܦܵܘܿܪܘܿܣ ܐܸܘܢܘܿܟ݂ܤܵܐ ܒܐܲܪܒ݁ܲܥܝܼܢ ܐܲܠܦܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Then King Constantine sent against him Christopher the eunuch with forty thousand men,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܙܟ݂ܵܝܗܝ ܠܡܵܪܘܿܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and he defeated the rebel,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܩܲܛ̣ܠܹܗ ܘܤܵܡ̣ ܕܹܫܹܗ ܥܲܠ ܩܲܢܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and killed him, and set his head upon a reed.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܐܲܪܟܸܒ݂ ܥܲܠ ܚܸܡܪܵܐ ܡܲܐܬܹܝܢ ܡ̣ܢ ܚܲܝܠܵܐ ܕܡܵܪܘܿܕܵܐ ܟܲܕ݂ ܐܲܤܝܼܪܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And he mounted upon donkeys two hundred of the rebel&#x27;s force bound in chains,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܲܦܲܝ̈ܗܘܿܢ ܠܘܼܩܒܲܠ ܕܘܼ̈ܢܒܵܬ݂ܵܐ ܕܚܸܡܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">with their faces toward the tails of the donkeys.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܬ݂ܠܵܐ ܒܹܝܬ݂ ܥܲܝ̈ܢܹܐ ܕܟ݂ܠܚܲܕ݂ ܡܸܢܗܘܿܢ ܐܲܪܒܲܥ ܐܸܫ̈ܟܹܐ ܡ̣ܢ ܕܲܩܛܝܼܠܹܐ ܘܩܲܢܝܵܐ ܕܪܵܐܬ݂݂ܵܐ ܘܟܲܒ݂ܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And between the eyes of each one of them he hung four testicles of the slain, and the windpipe of the lungs, and the liver.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܟ݂ܵܪ̈ܘܿܙܹܐ ܕܩܵܪܹܝܢ ܩܕ݂ܵܡܲܝܗܘܿܢ ܒܫܘܼ̈ܩܹܐ ܕܲܡܕܝܼܢܲܬ݂ ܡܲܠܟ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And heralds proclaimed before them in the streets of the imperial city:</ab>
+<ab xml:id="s36" xml:lang="syr">ܗ̄ܢܵܘ ܙܸܕ݂ܩܵܐ ܕܟ݂ܠ ܕܡܵܪܹܕ ܥܲܠ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">&quot;This is the just reward of everyone who rebels against the king.&quot;</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܟܲܕ݂ ܒܲܙܲܚ̣ ܒܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And when he had mocked them,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܸܬ݂ܪܲܚܲܡ̣ ܥܠܲܝܗܘܿܢ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">the king had mercy upon them,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܠܵܐ ܩܲܛܸܠ̣ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and did not kill them,</ab>
+<ab xml:id="s40" xml:lang="syr">ܐܸܠܵܐ ܫܲܡܲܪ ܐܸܢܘܿܢ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">but dismissed them and said,</ab>
+<ab xml:id="s41" xml:lang="syr">ܙܸܠܘ ܐܲܝܟܵܐ ܕܨܵܒܹܝܢ ܐ̄ܢ̄ܬ݁ܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">&quot;Go wherever you wish.&quot;</ab>
+<ab xml:id="s42" xml:lang="syr">ܠܲܒ݂ܲܢܲܝ ܦܵܠܚܘܼܬܹܗ ܕܹܝܢ ܝܲܗ̣̄ܒ݂ ܡܲܠܟܵܐ ܡܵܘ̈ܗܒ݂ܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">To his soldiers, however, the king gave gifts,</ab>
+<ab xml:id="s43" xml:lang="syr">ܡ̣ܢ ܫܲܒ݂ܥܝܼܢ ܕܹܝܢܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">of seventy dinars [each],</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܡ̣ܢ ܬܠܵܬ݂ܝܼܢ ܘܚܲܡܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and of thirty-five,</ab>
+<ab xml:id="s45" xml:lang="syr">ܚܠܵܦ ܙܵܟ݂ܘܼܬ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">for their victory.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܠܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And in the year 435</ab>
+<ab xml:id="s47" xml:lang="syr">435 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">435 of the Arabs [1043-1044 AD]:</ab>
+</div>
+</body></text>
+</TEI>

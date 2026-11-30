@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Beruna</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381524.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381524.html"><head>Rav Beruna</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד מובהק לרב כמפורש פסחים קג. רב ברונא ורב חננאל תלמידי דרב הוו יתבי בסעודתא קאי עלייהו רב ייבא דבר א&quot;ל הב לן וניבריך וכו&#x27;, וביבמות קי. ההיא עובדא דהיה בנרש ואיקדשה כשהיא קטנה - ורב ברונא ורב חננאל תלמידי דרב הוו התם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a distinguished disciple of Rav, as is explicitly stated in Pesaḥim 103a: &quot;Rav Beruna and Rav Ḥananel, the disciples of Rav, were sitting at a meal, and Rav Yeiva Saba stood over them [to serve them]. They said to him: &#x27;Give us [the cup] and we will recite the blessing,&#x27; etc.&quot; And in Yevamot 110a: &quot;There was a certain incident in Naresh where she was betrothed while a minor—and Rav Beruna and Rav Ḥananel, the disciples of Rav, were there, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">רב ברונא אמר רב שבת כא. כד. כו., עירובין סג:, כתובות סב:, סנהדרין כח:, ע&quot;ז לח. מ., ובעירובין פה: א&quot;ל ר&#x27; אלעזר (שבא מא&quot;י לבבל) לרב ברונא אמר רב הכי? א&quot;ל אין, אחוי לי אושפיזיה אחוי ליה, ובפסחים קו: אמר רב ברונא אמר רב הנוטל ידיו לא יקדש א&quot;ל רב יצחק בר שמואל בר מרתא אכתי לא נח נפשיה דרב שכחנינהו לשמעתיה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">&quot;Rav Beruna said in the name of Rav&quot;: Shabbat 21a, 24a, 26a; Eruvin 63b; Ketubot 62b; Sanhedrin 28b; Avodah Zarah 38a, 40a. And in Eruvin 85b: &quot;R&#x27; Elazar (who came from Eretz Yisrael to Babylonia) said to Rav Beruna: &#x27;Did Rav say thus?&#x27; He said to him: &#x27;Yes.&#x27; &#x27;Show me his lodging.&#x27; He showed it to him.&quot; And in Pesaḥim 106b: &quot;Rav Beruna said in the name of Rav: &#x27;One who washes his hands should not recite Kiddush.&#x27; Rav Yitzḥak bar Shmuel bar Marta said to him: &#x27;Rav&#x27;s soul has not yet rested, and we have forgotten his teachings!&#x27; etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן קיבל משמואל כעירובין עד. יתיב רב ברונא וקא אמר להא שמעתא (דשמואל) א&quot;ל ר&quot;א בר בי רב אמר שמואל הכי? א&quot;ל אין, א&quot;ל אחוי לי אושפיזיה אחוי ליה, והיה חביב על ר&#x27; אלעזר מאוד כברכות ט: שא&quot;ל ר&quot;א (כן הוא הגרסא בדק&quot;ס וסה&quot;ד) לעולא כי עיילת להתם שאיל בשלמה דרב ברונה אחי במעמד כל החבורה דאדם גדול הוא ושמח במצות, זימנא חדא סמך גאולה לתפלה ולא פסיק חוכא מפומיה כולה יומא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise he received [traditions] from Shmuel, as in Eruvin 74a: &quot;Rav Beruna was sitting and stating this teaching (of Shmuel). R&#x27; Elazar, a student of the academy, said to him: &#x27;Did Shmuel say thus?&#x27; He said to him: &#x27;Yes.&#x27; He said to him: &#x27;Show me his lodging.&#x27; He showed it to him.&quot; And he was very dear to R&#x27; Elazar, as in Berakhot 9b, where R&#x27; Elazar (so is the reading in Dikdukei Soferim and Seder HaDorot) said to Ulla: &quot;When you go up there, inquire after the welfare of Rav Beruna my brother in the presence of the entire company, for he is a great man and rejoices in mitzvot. Once he joined [the blessing of] redemption to prayer, and a smile did not cease from his mouth the entire day.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן מצינו אותו עם רב יהודה כעירובין ס. רמי ליה רב ברונא לרב יהודה במעצרתא דבי רב חנינא (וגרסת סה&quot;ד בר חנינא, ובדק&quot;ס דבי סטא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise we find him with Rav Yehudah, as in Eruvin 60a: &quot;Rav Beruna pointed out a contradiction to Rav Yehudah at the winepress of the house of Rav Ḥanina&quot; (and the reading of Seder HaDorot is &quot;bar Ḥanina&quot;, and in Dikdukei Soferim &quot;of Be Sata&quot;).</ab>
+<ab xml:id="s5" xml:lang="he">ובע&quot;ז יא. רב יהודה שרא לרב ברונא לזבוני חמרא (לעכו&quot;ם ביום אידם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Avodah Zarah 11a: &quot;Rav Yehudah permitted Rav Beruna to sell wine (to idolaters on the day of their festival).&quot;</ab>
+<ab xml:id="s6" xml:lang="he">האומרים בשמו מצינו אך רב טבלא אמר רב ברונא אמר רב כסנהדרין כח:, ומצינו רבה בר ברונא אולי ה</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Among those who state [traditions] in his name, we find only: &quot;Rav Tavla said in the name of Rav Beruna who said in the name of Rav,&quot; as in Sanhedrin 28b. And we find Rabbah bar Beruna; perhaps [he was his son...]</ab>
+</div>
+</body></text>
+</TEI>

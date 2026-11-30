@@ -267,14 +267,31 @@
     }
     var files = DOWNLOADS[slug] || [];
     if (files.length) {
-      var names = { txt: 'Plain text', xml: 'TEI XML', epub: 'EPUB' }, dl = ['Download: '];
+      var names = { txt: 'Plain text', xml: 'TEI XML', epub: 'EPUB' }, dl = ['Download the whole work: '];
       files.forEach(function (fn, i) {
         var ext = fn.split('.').pop(), x = a('/downloads/' + slug + '/' + fn, names[ext] || ext);
         x.setAttribute('download', '');
         if (i) dl.push(' · ');
         dl.push(x);
       });
-      c2.appendChild(para(dl));
+      var dlp = para(dl);
+      c2.appendChild(dlp);
+      // this chapter alone: plain text and TEI (tools/export.py writes downloads/<slug>/chapters/<page>.*), and
+      // PDF through the browser's print dialog with the print stylesheet of os.css (issue #15)
+      var page = location.pathname.replace(new RegExp('^/' + slug + '/'), '').replace(/\.html$/, '').replace(/\//g, '-');
+      if (page && page !== 'index' && document.querySelector('.row, .en')) {
+        var pdf = el('a', { href: '#', 'class': 'os-pdf', title: 'Opens the print dialog: choose "Save as PDF"' }, 'PDF');
+        pdf.addEventListener('click', function (ev) { ev.preventDefault(); window.print(); });
+        var cp2 = para(['This chapter: ', pdf]);
+        c2.insertBefore(cp2, dlp.nextSibling);
+        var cbase = '/downloads/' + slug + '/chapters/' + page;
+        fetch(cbase + '.txt', { method: 'HEAD' }).then(function (r) {
+          if (!r.ok) return;
+          var t = a(cbase + '.txt', 'Plain text'), x2 = a(cbase + '.tei.xml', 'TEI XML');
+          t.setAttribute('download', ''); x2.setAttribute('download', '');
+          cp2.replaceChildren('This chapter: ', t, ' · ', x2, ' · ', pdf);
+        }, function () {});
+      }
     }
     if (w.doi) c2.appendChild(para(['DOI: ', a('https://doi.org/' + w.doi, w.doi)]));
     fi.appendChild(c2);

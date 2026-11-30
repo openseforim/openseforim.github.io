@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba, the father of R&#x27; Simlai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/332938.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/332938.html"><head>Abba, the father of R&#x27; Simlai</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי פסחים פ&quot;ה ה&quot;ג כשבא ר&#x27; שמלאי בנו לר&#x27; יוחנן שילמדנו אגדה השיב לו שאינו רוצה יען שהוא מנהרדעא ודר בדרום. ובפסחים סב: איתא להיפוך שהוא מלוד ומקום מושבו בנהרדעא. ונראה יותר גרסת הירושלמי כדמוכח ר&quot;ה כ: שא&quot;ל אבא אבוה דר&quot;ש לשמואל ידע מר האי מלתא דתניא בסוד העיבור, וידוע ששמואל היה בנהרדעא, ובפסחים שם שבא לפני ר&#x27; יוחנן צ&quot;ל לפני ר&#x27; יונתן, כבירושלמי, ור&#x27; שמלאי בנו היה תלמידו דר&#x27; יהודה נשיאה א&quot;כ היה אביו בסוף ימי התנאים אחרי רבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Pesaḥim 5:3, when his son R&#x27; Simlai came to R&#x27; Yoḥanan so that he would teach him Aggadah, he replied to him that he did not want to, because he was from Nehardea and lived in the South. And in Pesaḥim 62b it is stated the opposite: that he was from Lod and his place of residence was in Nehardea. And the version of the Yerushalmi seems more likely, as is proven from Rosh Hashanah 20b, where Abba the father of R&#x27; Simlai said to Shmuel, &quot;Does the master know this matter that is taught in the secret of intercalation?&quot; And it is known that Shmuel was in Nehardea. And in Pesaḥim there, [where it says] that he came before R&#x27; Yoḥanan, one must read: before R&#x27; Yonatan, as in the Yerushalmi. And his son R&#x27; Simlai was the student of R&#x27; Yehuda Nesi&#x27;ah; if so, his father was at the end of the days of the Tannaim, after R&#x27; Yehuda HaNasi.</ab>
+</div>
+</body></text>
+</TEI>

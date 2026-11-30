@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna the Exilarch</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710565.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710565.html"><head>Rav Huna the Exilarch</head>
+<ab xml:id="s1" xml:lang="he">בזמן רבי בירושלמי כלאים פ&quot;ט ה&quot;ג אמר רבי כי סליק ר&quot;ה ריש גלותא להכא אנא מותיב ליה לעיל מינאי דהוא מן יהודה ואנא מן בנימין דהוא מן דכריא ואנא מן נוקבתא. חד זמן אעל ר&quot;ח רובה לגביה א&quot;ל הא רב הונא לבר נתכרכמו פניו של רבי א&quot;ל ארונו בא, ובהוריות יא: בעי מיניה רבי מר&#x27; חייא כגון אני בשעיר מהו א&quot;ל הרי צרתך בבבל, ובל&quot;ס היתה כוונתו על ר&quot;ה ריש הגולה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">[He lived] in the time of R&#x27; Yehuda HaNasi. In Yerushalmi Kilayim 9:3: R&#x27; Yehuda HaNasi said: &quot;When Rav Huna the Exilarch comes up here [to Eretz Yisrael], I would seat him above me, for he is from Judah and I am from Benjamin; for he is [descended] from the males [of the House of David] and I am from the females.&quot; One time R&#x27; Ḥiyya the Great entered before him [and] said to him: &quot;Behold, Rav Huna is outside.&quot; The face of R&#x27; Yehuda HaNasi turned pale. He said to him: &quot;His coffin has come.&quot; And in Horayot 11b: R&#x27; Yehuda HaNasi inquired of R&#x27; Ḥiyya: &quot;Someone such as I, what is the law regarding [my bringing] the he-goat [of a ruler]?&quot; He said to him: &quot;Behold, your rival is in Babylonia,&quot; and without doubt his intention was regarding Rav Huna the Exilarch.</ab>
+<ab xml:id="s2" xml:lang="he">וברו&quot;ר רפ&quot;ג שאל ר&quot;ה ריש גלותא לרב חסדא מהו דין הסר המצנפת וכו&#x27;, ונפל שם ט&quot;ס וצ&quot;ל כמו בגיטין ז. שאל ריש גלותא לרב הונא אדהכי קם ר&quot;ה לאפנוי א&quot;ל רב חסדא. ובירושלמי סוטה פ&quot;ט סהט&quot;ו ריש גלותא שלח שאל לר&#x27; חסראי - שמע ר&#x27; יוחנן, ומשני המקומות הללו נעתק בטעות ברו&quot;ר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Ruth Rabbah, start of chapter 3: &quot;Rav Huna the Exilarch asked Rav Ḥisda: What is the meaning of this [verse], &#x27;Remove the mitre&#x27; etc.&quot; And a scribal error fell in there, and one must read as in Gittin 7a: &quot;The Exilarch asked Rav Huna... Meanwhile, Rav Huna rose to relieve himself, [and] Rav Ḥisda said to him...&quot; And in Yerushalmi Sotah 9, end of halakhah 15: &quot;The Exilarch sent [and] asked R&#x27; Ḥisdai... R&#x27; Yoḥanan heard...&quot; And from these two places it was copied in error in Ruth Rabbah.</ab>
+</div>
+</body></text>
+</TEI>

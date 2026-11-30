@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zuti of the academy of Rav Papi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710602.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710602.html"><head>Rav Zuti of the academy of Rav Papi</head>
+<ab xml:id="s1" xml:lang="he">נזכר בשם זה שבת קנז. ונדרים עז. דתני רב זוטי דבי ר&quot;פ ומשמע שם שהיה בזמן רב אשי שאמר שבת שם רב אשי והאנן תנן וכו&#x27;, וכן יבמות כה: תני לה ר&quot;ז דבי רב פפי וקאי על דברי ר&quot;כ ורב אשי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned by this name in Shabbat 157a and Nedarim 77a, &quot;for Rav Zuti of the academy of Rav Papi taught a baraita.&quot; And it is implied there that he lived in the time of Rav Ashi, for Rav Ashi said in Shabbat there, &quot;But did we not learn in a mishnah, etc.?&quot; And likewise in Yevamot 25b, &quot;Rav Zuti of the academy of Rav Papi taught it as a baraita,&quot; and it refers to the words of Rav Kahana and Rav Ashi.</ab>
+<ab xml:id="s2" xml:lang="he">ונראה שהוא היה התנא השונה בישיבת רב פפי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it appears that he was the Tanna [reciter of baraitot] who taught in the academy of Rav Papi.</ab>
+</div>
+</body></text>
+</TEI>

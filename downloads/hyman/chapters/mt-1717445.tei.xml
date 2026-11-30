@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanina ben Gamla</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717445.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717445.html"><head>R&#x27; Ḥanina ben Gamla</head>
+<ab xml:id="s1" xml:lang="he">נזכר סנהדרין קיא. דרש הפסוק וימהר משה ויקוד וכו&#x27; מה ראה אר&quot;ח בן גמלא ארך אפים ראה, אבל יש גורסין שם בן גמליאל, ובתוספתא פרה פ&quot;ד ה&quot;ח א&quot;ר שמעון מצאתי חנינא בן גמליאל בציידן וגרסת הגר&quot;א חנינא בן גמלא, וזה אמת כי לר&quot;ח בן גמליאל לא היה קורא ר&quot;ש &quot;חנינא&quot; שהיה קשיש מיניה, ואפשר ששם אביו היה גמליאל וקראוהו גמלא כדי להבדילו מן ר&quot;ח בן גמליאל הנשיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Sanhedrin 111a, [where] he expounded the verse &quot;And Moshe hastened and bowed down, etc. What did he see? R&#x27; Ḥanina ben Gamla said: He saw long-suffering.&quot; However, there are some who read there &quot;ben Gamliel&quot;. And in Tosefta Parah 4:8, &quot;R&#x27; Shimon said: I found Ḥanina ben Gamliel in Tzaydan,&quot; and the reading of the Vilna Gaon is &quot;Ḥanina ben Gamla&quot;. And this is true, for R&#x27; Shimon would not have called R&#x27; Ḥanina ben Gamliel &quot;Ḥanina&quot;, since he was older than him. And it is possible that his father&#x27;s name was Gamliel, and they called him Gamla in order to distinguish him from R&#x27; Ḥanina ben Gamliel the Nasi.</ab>
+</div>
+</body></text>
+</TEI>

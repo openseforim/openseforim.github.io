@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Reḥumei I)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710095.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710095.html"><head>Rav Reḥumei I)</head>
+<ab xml:id="s1" xml:lang="he">(רחום, עזרא פ&quot;ב־ב).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(Reḥum, Ezra 2:2).</ab>
+<ab xml:id="s2" xml:lang="he">היה תלמיד דאביי ורבא כנזיר יג. שבעי מאביי, ופסחים לט. הקשה לאביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a student of Abaye and Rava, as in Nazir 13a where he inquired of Abaye, and Pesaḥim 39a where he raised an objection to Abaye.</ab>
+<ab xml:id="s3" xml:lang="he">ובכתובות סב: יסופר שפטירתו שרב רחומי הוה שכיח קמיה דרבא במחוזא הוה רגיל דאתי לביתיה כל ערב יו&quot;הכפ, יומא חד משכתיה שמעתא הוה מסכיא דביתהו השתא אתי השתא אתי, לא אתא חלש דעתה אחית דמעתא מעינה, הוה יתיב באיגרא אפחית איגרא מתותיה ונח נפשיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Ketubot 62b his passing is recounted: &quot;Rav Reḥumei used to frequent [the study hall] before Rava in Meḥoza. He was accustomed to come to his home every Yom Kippur eve. One day the legal tradition drew him in. His wife was looking out [saying], &#x27;Now he is coming, now he is coming.&#x27; He did not come; her mind grew weak [with distress and] a tear fell from her eye. He was sitting on the roof; the roof collapsed under him and his soul rested.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר בעירובין יד: רב רחומי מתני הכי אר&quot;י בריה דר&quot;ש בר שילת משמיה דרב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned in Eruvin 14b: &quot;Rav Reḥumei taught it thus: R&#x27; Yehudah the son of R&#x27; Shimon bar Shilat said in the name of Rav.&quot;</ab>
+</div>
+</body></text>
+</TEI>

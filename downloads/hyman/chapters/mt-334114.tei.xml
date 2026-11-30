@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Holy Congregation of Jerusalem</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334114.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334114.html"><head>The Holy Congregation of Jerusalem</head>
+<ab xml:id="s1" xml:lang="he">בברכות ט: העיד ר&#x27; יוסי בן אליקים משום קהלה קדישא דבירושלים כל הסומך גאולה לתפלה וכו&#x27;. ובר&quot;ה יט: היעד רי&quot;בל בשמם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Berakhot 9b: R&#x27; Yosi b. Elyakim testified in the name of the Holy Congregation of Jerusalem, &quot;Whoever joins redemption to prayer, etc.&quot; And in Rosh Hashanah 19b, R&#x27; Yehoshua b. Levi testified in their name.</ab>
+<ab xml:id="s2" xml:lang="he">וביצה יד: כז. אר&quot;ש בן פזי ארי&quot;בל א&quot;ר יוסי בן שאול אמר רבי משום קהלה קדישא דבירושלים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Beitzah 14b, 27a: R&#x27; Shimon b. Pazi said in the name of R&#x27; Yehoshua b. Levi, who said in the name of R&#x27; Yosi b. Shaul, who said that R&#x27; Yehuda HaNasi said in the name of the Holy Congregation of Jerusalem.</ab>
+<ab xml:id="s3" xml:lang="he">ונראה שנקראו כך יען שמחורבן ביתר ואילך לא היה רשאי שום אש ישראל ליכנס אפילו לתחום ירושלים ואעפ&quot;כ מסרו חסידי עליון את נפשם ודרו בחשאי בירושלים (בל&quot;ס שיחדו בעדם) ועסקו בתורה ובתפלה, ולכן קראו אותם קהלה קדישה כי היו צפוים אלי חרב בכל עת, אבל אינם שייכים לעדה קדושה כמבואר בערכם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it appears that they were called thus because from the destruction of Beitar and onward, no Israelite man was permitted to enter even the boundary of Jerusalem, and nevertheless these supreme pietists risked their lives and dwelt secretly in Jerusalem (without doubt they gave bribes on their own behalf) and engaged in Torah and prayer. Therefore they called them the Holy Congregation, for they were destined for the sword at every moment. However, they are not connected to the &quot;Holy Edah [Assembly],&quot; as is explained in their entry.</ab>
+</div>
+</body></text>
+</TEI>

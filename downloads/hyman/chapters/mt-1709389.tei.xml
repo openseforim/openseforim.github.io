@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shiyyan</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709389.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709389.html"><head>R&#x27; Shiyyan</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד ר&#x27; אחא בעירובין פ&quot;א ה&quot;ו תנא ר&#x27; שיין קומי ר&#x27; אחא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of R&#x27; Aḥa. In Yerushalmi Eruvin 1:6: &quot;R&#x27; Shiyyan taught before R&#x27; Aḥa.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובשבת פ&quot;ז רה&quot;ב א&quot;ר שיין אשגרת עיינה דר&#x27; אחא בכל אורייתא ולא אשכח (חפש בכל התורה מקום שכתוב מלאכות ולא מצא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Shabbat, chapter 7, start of halakhah 2: &quot;R&#x27; Shiyyan said: The eye of R&#x27; Aḥa scanned the entire Torah and did not find&quot; (he searched throughout the entire Torah for a place where &quot;labors&quot; [melakhot] is written, and did not find it).</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר שבת רפ&quot;ג, עירובין פ&quot;ו ה&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in Yerushalmi Shabbat, start of chapter 3, [and] Yerushalmi Eruvin 6:6.</ab>
+<ab xml:id="s4" xml:lang="he">ונשאר לנו ממנו מאמרו היקר בכורים פ&quot;ג ה&quot;ג א&quot;ר שיין זה שהוא מתמני בכסף אין עומדין מפניו, ואין קורין אותו רבי, והטלית שעליו כמרדעת של חמור, ועיין ערך ר&#x27; אשיין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And there remains to us from him his precious statement in Yerushalmi Bikkurim 3:3: &quot;R&#x27; Shiyyan said: One who is appointed for money—one does not stand up before him, and one does not call him &#x27;Rabbi,&#x27; and the cloak [tallit] upon him is like the saddlecloth of a donkey.&quot; And see the entry for R&#x27; Ashiyyan.</ab>
+</div>
+</body></text>
+</TEI>

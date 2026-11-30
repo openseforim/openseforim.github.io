@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 228</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p228.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p228.html"><head>Page 228</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܕܟ݂ܠܗܘܿܢ ܢܸܟ݂ܤܲܝ̈ܟ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">of all your possessions,</ab>
+<ab xml:id="s3" xml:lang="syr">ܐܸܢ ܬܸܥܨܐ ܠܦܘܼܩܕܵܢܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">if you rebel against our command.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܬ݂ܠܝܼܬܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And the third:</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܬܸܥܒܸ݁ܕ݂ ܟܹܐܢܘܼܬ݂ܵܐ ܘܠܵܐ ܬܸܛܠܘܿܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">that you do justice and do not oppress,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܵܦܠܵܐ ܬܲܫܠܸܛ ܛܵܠܘܿܡܹ̈ܐ ܥܲܠ ܒܢܲܝ̈ ܡܲܪܥܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">nor set oppressors over the subjects (literally: sheep of the pasture).</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܪܒ݂ܝܼܥܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And the fourth:</ab>
+<ab xml:id="s8" xml:lang="syr">ܕܲܬ݂ܫܲܕܲܪ ܟܠ ܫܢܵܐ ܡܲܕܲܐܬܵܐ ܕܐܲܬ݂ܪ̈ܵܘܵܬ݂ܐ ܕܲܢ̱ܤܲܒ݂ܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">that you send every year the tribute of the lands that you have taken,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܲܝܟ݂ ܥܝܵܕܵܐ ܕܗܵܢ̇ܘܿܢ ܕܲܩܕܵܡܲܝܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">according to the custom of those who were before you.</ab>
+<ab xml:id="s10" xml:lang="syr">ܟܲܕ݂ ܗܵܠܹܝܢ ܬܸܥܒܸܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">When you do these things,</ab>
+<ab xml:id="s11" xml:lang="syr">ܬܸܬ݂ܗܲܕܲܪ ܡܸܢܲܢ ܒܲܠܒ݂ܘ̈ܫܹܐ ܘܫܘܼ̈ܡܵܗܹܐ ܡܝܲܩܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">you shall be honored by us with robes and honorable titles,</ab>
+<ab xml:id="s12" xml:lang="syr">ܗܵܢܘܿܢ ܕܢܵܡܘܿܤܵܝܬܵܐ ܥܵܒܲܕܝܼܢ ܠܵܗ̇ ܠܡܲܠܟ݁ܘܼܬܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">which will make your rule lawful,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܠܵܐ ܬܗܹܐ ܛܪܘܼܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and you shall not be a tyrant.&quot;</ab>
+<ab xml:id="s14" xml:lang="syr">ܛܘܼܓ݂ܪܸܠ ܒܵܓ̇ ܕܹܝܢ ܟܲܕ݂ ܫܲܡ̣ܥܵܗ̇ ܠܐܝܼܙܓ݂ܲܕܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Now when Toghril Beg heard the embassy,</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܸܡܲܪ ܒܦܘܼܢܵܝܵܐ ܕܢܝܼܫܵܐ ܩܲܕ݂ܡܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">he said in reply to the first point:</ab>
+<ab xml:id="s16" xml:lang="syr">ܕܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܝܼܠܝ ܤܲܓ݁ܝܼܐܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">&quot;My forces are numerous,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܠܵܐ ܤܵܦ̇ܩܝܼܢ ܠܗܘܿܢ ܐܲܬ݂ܪܵܘܵܬ݂݂ܵܐ ܗܵܠܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and these lands do not suffice for them.&quot;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܝܼܙܓܲܕܵܐ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And the ambassador replied:</ab>
+<ab xml:id="s19" xml:lang="syr">ܡܸܛܠ ܕܐܲܚ̣ܪܸܒ݂ܬ݁ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">&quot;Because you have devastated them;</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܠܘܼ ܠܟ݂ܠܵܗ̇ ܐܲܪܥܵܐ ܢܵܤܹ̇ܒ݂ ܐܲܢ̄ܬ݁ ܘܡܲܚܪܸܒ݂ ܐܲܢ̄ܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and if you were to take the whole earth and devastate it,</ab>
+<ab xml:id="s21" xml:lang="syr">ܠܵܐ ܤܵܦܩܵܐ ܠܵܟ݂ ܘܲܠܐ̄ܢܵܫܲܝ̈ܟ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">it would not suffice for you and your people.&quot;</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܒ݂ܦܘܼܢܵܝܵܐ ܕܢܝܼܫܵܐ ܬܪܲܝܵܢܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And in reply to the second point he said:</ab>
+<ab xml:id="s23" xml:lang="syr">ܕܲܙ̈ܢܲܝܵܐ ܗܵܠܹܝܢ ܕܡܵܘ̈ܡܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">&quot;These forms of oaths,</ab>
+<ab xml:id="s24" xml:lang="syr">ܤܵܦ̇ܪܹ̈ܐ ܟܒܲܪ ܡܸܤܬܲܟ݁ܠܝܼܢ ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">the scribes perhaps understand them,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܸܢܵܐ ܐܲܝܟܲܢܵܐ ܡܨܸܐ ܐ̄ܢܵܐ ܠܡܸܙܕܗܵܪܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">but I, how am I able to take heed</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܠܵܐ ܐܸܫܪܲܥ ܘܐܵܦܸܢ ܒܡܸܕܲܡ ܒܨܝܼܪܵܐ ܡ̣ܢ ܗܘܼ̈ܦܵܟܲܝ؟ ܘܐܝܼܙܓܲܕܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">not to violate [them], even in some small way, through my conduct?&quot; And the ambassador said:</ab>
+<ab xml:id="s27" xml:lang="syr">ܕܟܲܕ݂ ܒܟ݂ܠܹܗ ܠܸܒܵܟ݂ ܬܚܵܘܸܐ ܫܘܼܥܒܵܕܵܐ ܘܬܸܥܒܲܕ݂ ܟ݂ܐܢܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">&quot;When in all your heart you show submission and do justice,</ab>
+<ab xml:id="s28" xml:lang="syr">ܠܵܐ ܫܵܪܲܥ ܐܲܢ̄ܬ݁.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">you will not violate [them].&quot;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܒ݂ܦܘܼܢܵܝܵܐ ܕܢܝܼܫܵܐ ܬܠܝܼܬܵܝܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And in reply to the third point he said:</ab>
+<ab xml:id="s30" xml:lang="syr">ܕܐܸܢܵܐ ܟܡܵܐ ܕܲܡܨܐ ܐ̄ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">&quot;As for me, as much as I am able,</ab>
+<ab xml:id="s31" xml:lang="syr">ܕܟܹܐܢܵܐ ܐܸܗܘܸܐ ܝܵܨܦ ܐ̄ܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">I am careful to be just;</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܐܸܢ ܐ̄ܢܵܫ ܡ̣ܢ ܟܲܦܢܹ̈ܐ ܕܥܲܡܝ ܡܲܥ̄ܘܠܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">but if any of the famished who are with me act unjustly,</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܸܢܵܐ ܡܵܢܵܐ ܐܸܥܒܸ݁ܕ݂؟ ܘܲܒ݂ܦ̈ܘܼܢܵܝܵܐ ܕܢܝܼܫܵܐ ܪܒ݂ܝܼܥܵܝܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">what can I do?&quot; And in reply to the fourth point he said:</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܡܲܕܲܐܬܵܐ ܕܐܸܡܲܪܬ݁ (ܕܐܸܡܲܪ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">&quot;As for the tribute that you mentioned (or: he mentioned),</ab>
+<ab xml:id="s35" xml:lang="syr">ܚܵܘܵܢܝ ܟܡܵܝܘܼܬܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">show me its amount,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܢ ܡܸܫܟܲܚ ܐ̄ܢܵܐ ܚܲܝܠܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and if I am able to bear it,</ab>
+<ab xml:id="s37" xml:lang="syr">ܠܵܐ ܟܵܠܹ̈ܐ ܐ̄ܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">I will not withhold it.&quot;</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܗܵܝ̇ ܕܚܲܬܝܼܬ݂ܵܐ ܗܵܕܲܐ ܗ̄ܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And the certainty of the matter is this:</ab>
+<ab xml:id="s39" xml:lang="syr">ܕܠܵܐ ܩܲܒܸ݁ܠ̣ ܐܵܦܠܵܐ ܠܚܲܕ݂ ܡ̣ܢ ܢܝܼܫܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">that he did not accept even one of the points.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܫܢܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And in the year one thousand three hundred and fifty-six [1356]</ab>
+<ab xml:id="s41" xml:lang="syr">ܘ135 ܕܝܵܘ̈ܢܵܝܹܐ ܛܸܒ݂ܥܲܬ̤ ܐܲܪܙܸܢܓܵܐܢ ܡܕܝܼܢ̄ܬܵܐ ܒܡܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">of the Greeks [1044-1045 AD], the city of Erzincan was submerged in water,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܕܵܪܬܵܐ ܒܲܠܚܘܿܕ݂ ܕܲܒ݂ܢܲܝ̈ ܩܘܼܪܝܵܩܘܿܣ ܤܘܼܪ̈ܚܵܝܹܐ ܒܓܸܢܤܵܐ ܐܸܫ݂ܬܵܘܙܲܒ݂ܘ (ܐܸܫ݂ܬܵܘܙܲܒ݂) ܐܸܫ݂ܬܵܘܙܒܲܬ݀؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and only the courtyard of the sons of Cyriacus, who were Syrian {Suryaye} by race, was saved (were saved),</ab>
+<ab xml:id="s43" xml:lang="syr">ܟܲܕ݂ ܚܕܝܼܪܵܐ ܗ̄ܘ̣ܵܬ݂ ܠܵܗ̇ ܝܲܡܬ݂ܵܐ ܕܡܲܝ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">while a lake of water surrounded it;</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܝܼܬܲܝܗܘܿܢ ܗ̄ܘܵܘ ܐܹܝܪ ܡܪ̈ܲܚܡܵܢܹܐ ܘܤܵܥܪ̈ܲܝ ܛܵܒ̈ܵܬ݂ܐ ܠܟ݂ܠܢܵܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">for they were merciful and doers of good deeds to everyone.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܬܠܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And in the year 438</ab>
+<ab xml:id="s46" xml:lang="syr">(438 ܕܛܲܝ̈ܝܹ̈ܐ؟ ܟܒܲܫܼܘ ܓ݂ܘ̈ܙܵܝܹܐ ܠܚܘܼܠܘܵܐܢ (ܚܠܲܚ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">of the Arabs [1046-1047 AD], the Ghuzz conquered the city of Hulwan (Halah? /</ab>
+<ab xml:id="s47" xml:lang="syr">ܚܸܠܵܗ؟) ܡܕܝܼܢ̄ܬܵܐ ܘܐܵܘܩ̣ܕ݂ܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Hillah?), and burned it,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܫ̣ܬܲܢܲܕܘ ܒܓܲܒ݂ܪܹ̈ܐ ܥܕܲܡܵܐ ܕܐܲܦܸܩܼܘ ܟܠܗܹܝܢ ܛܡܝܼܪ̈ܵܬ݂ܗܘܿܢ ܘܝܲܗ̣̄ܒ݂ܘ ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and they tortured the men until they brought out all their hidden treasures and gave them to them,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܙܲܢܼܝܼܘ ܒܢܸܫܲܝ̈ܗܘܿܢ ܠܥܹܝܢܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and they raped their wives before their eyes,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܚܲܒܸ݁ܠܼܘ ܐܵܦ ܒܬ݂ܘ̈ܠܵܬ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and defiled also their virgins.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܫܲܕܲܪ ܡܝܼܛܪܵܦܘܿܠܹܝܛܵܐ ܢܸܤܛܘܿܪܝܵܢܵܐ ܕܤܵܡܲܪܩܲܢܕ ܐܸܓܲܪܬܵܐ ܠܘܵܬ݂ ܩܵܬ݂ܘܿܠܝܼܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And in this year the Nestorian Metropolitan of Samarkand sent a letter to the Catholicos,</ab>
+<ab xml:id="s52" xml:lang="syr">ܗܵܝ̇ ܕܐܵܦ ܐܸܬ݂ܩܲܪܝܲܬ݀ ܒܕܵܪܬܵܐ ܕܟ݂ܵܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">which was also read in the court of the Caliph,</ab>
+<ab xml:id="s53" xml:lang="syr">ܕܠܲܡ ܥܲܡܵܐ ܡܸܕܲܡ ܕܕܵܡܹܐ ܠܩܲܡܨܵܐ ܒܤܲܓ݁ܝܼܐܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">stating: &quot;A certain people who resemble locusts in their multitude</ab>
+<ab xml:id="s54" xml:lang="syr">ܥ̣ܒܲܕ݂ܘ ܬܘܼܪܥ̱ܬ݂ܵܐ ܒܛܘܼܪܵܐ ܕܒܲܝܢܵܬ݂ ܬܸܒܹܬ ܘܟ݂ܘܼܬܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">have made a breach in the mountain that is between Tibet and Khotan,</ab>
+</div>
+</body></text>
+</TEI>

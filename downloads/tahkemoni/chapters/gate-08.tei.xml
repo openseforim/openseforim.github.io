@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Eighth Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-08.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-08.html"><head>The Eighth Gate</head>
+<ab xml:id="s1" xml:lang="he">נְאֻם הֵימָן הָאֶזְרָחִי&quot; הָיִיתִי בְּאֶרֶץ מִצְרַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: I was in the land of Egypt,</ab>
+<ab xml:id="s2" xml:lang="he">וְהָיְתָה בָעֵת הַהִיא תַּאֲוָה לָעֵינַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and at that time it was a delight to the eyes [Gen 3:6],</ab>
+<ab xml:id="s3" xml:lang="he">וְנָאוָה כִּירוּשָׁלַ ם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and comely as Jerusalem [Song 6:4].</ab>
+<ab xml:id="s4" xml:lang="he">נְאוֹתֶיהָ מְלֵאוֹת מַעֲדַנִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Its pastures were full of dainties,</ab>
+<ab xml:id="s5" xml:lang="he">מְגָדֶיהֶ חֲדָשִׁים גַּם יְשָׁנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">its choice fruits new and old [Song 7:14],</ab>
+<ab xml:id="s6" xml:lang="he">וְגַנֶּיהָ דְשֵׁנִים וְרַעֲנַנִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and its gardens fat and green [Ps 92:15],</ab>
+<ab xml:id="s7" xml:lang="he">נְטוּעִים נִטְעֵי נַעֲמָנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">planted with pleasant plants [Isa 17:10].</ab>
+<ab xml:id="s8" xml:lang="he">וְהִיא כְּכַלָּה בְּצַוָּארָהּ עֲנַק הַיְאוֹר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">It was like a bride with the Nile a necklace on her neck,</ab>
+<ab xml:id="s9" xml:lang="he">כְּאִלּוּ הָעוֹלָם חָשַׁךְ וְהִיא מְנוֹרַת הַמָּאוֹר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">as if the world were dark and she the lamp for the light [Exod 35:14].</ab>
+<ab xml:id="s10" xml:lang="he">וּּמָצָאתִי בָּהּ בַּחוּרֵי חֶמֶד מַשְׂכִּילִים וּנְעִימִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">I found there desirable young men [Ezek 23:6], wise and pleasant,</ab>
+<ab xml:id="s11" xml:lang="he">וְהֵמָּה חֲכָמִים מְחֻכָּמִים , מְבָאֲרֵי סְתוּמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and they were exceedingly wise [Prov 30:24], expounders of what is sealed,</ab>
+<ab xml:id="s12" xml:lang="he">וּמְגַלֵּי תַעֲלוּמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and revealers of hidden things.</ab>
+<ab xml:id="s13" xml:lang="he">יִקְרְעוּ יָם הַמַּדָּע קְרָעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">They rend the sea of knowledge into pieces,</ab>
+<ab xml:id="s14" xml:lang="he">וִיפוֹרְרוּ לְחָכְמוֹת סְלָעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and crumble rocks to get at wisdom.</ab>
+<ab xml:id="s15" xml:lang="he">וְהַמְּלִיצוֹת כִּמְנוֹרוֹת וְהֵמָּה גְבִיעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Their figures of speech are like lampstands, and they the cups [Exod 25:31];</ab>
+<ab xml:id="s16" xml:lang="he">אוֹ כַמְּאוֹרוֹת וְהֵמָּה רְקִיעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">or like the lights, and they the firmament.</ab>
+<ab xml:id="s17" xml:lang="he">יָפִיצוּ מֵעֲנַק שִׂכְלָם יִפְעַת לְשָׁמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">From the necklace of their mind they scatter splendour to the sky,</ab>
+<ab xml:id="s18" xml:lang="he">וְיַטִּיפוּ מֵעֲנַן לִקְחָם שִׁפְעַת גְּשָׁמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and from the cloud of their teaching they drip abundance of rain.</ab>
+<ab xml:id="s19" xml:lang="he">וְנִיבָם לִצְמֵאִים כְּפַלְגֵי מַיִם בְּצָיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Their speech is to the thirsty as streams of water in a dry place [Isa 32:2],</ab>
+<ab xml:id="s20" xml:lang="he">וְלִבָּם לִנְבוּאַת הַשִּׁיר גֵּיא חִזָּיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and their heart, for the prophecy of song, a valley of vision [Isa 22:1].</ab>
+<ab xml:id="s21" xml:lang="he">וְכֻלָּם בָּרֵי לֵבָב וְרַעְיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">All of them were pure of heart and thought,</ab>
+<ab xml:id="s22" xml:lang="he">וְיוֹדְעֵי דַעַת עֶלְיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and knew the knowledge of the Most High [Num 24:16].</ab>
+<ab xml:id="s23" xml:lang="he">וּבְתוֹכָם אִישׁ זָקֵן יְקַבֵּץ מִן הַתְּעוּדוֹת נְפוּצוֹתֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Among them was an old man who gathered from the testimonies their scattered parts,</ab>
+<ab xml:id="s24" xml:lang="he">וִישַׁבֵּץ מִן הַמְּלִיצוֹת חֲלִיצוֹתֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and set in the figures of speech their ornaments.</ab>
+<ab xml:id="s25" xml:lang="he">פַּעַם יִרְקֹם בִּכְתָבָיו רִקְמַת שְׂרָד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">At times he embroidered his writings with embroidery of fine cloth [Exod 31:10],</ab>
+<ab xml:id="s26" xml:lang="he">וְיִשְׁטַח עֲלֵיהֶם זְהַב שִׂכְלוֹ מַעֲשֵׂה מוֹרָד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and spread over them the gold of his mind, in hanging work [1 Kgs 7:29].</ab>
+<ab xml:id="s27" xml:lang="he">פַּעַם יָבוֹא בְיָם הַבִּינָה לִבְקֹעַ מִשְׁבָּרָיו בִּדְבָרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">At times he came into the sea of understanding to split its breakers with his words,</ab>
+<ab xml:id="s28" xml:lang="he">וּלְהוֹצִיא מֵחֲדָרָיו דָּרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and to bring out of its chambers its pearls,</ab>
+<ab xml:id="s29" xml:lang="he">וּלְהַעֲלוֹת מִמְּצוּלוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and to raise up from its depths</ab>
+<ab xml:id="s30" xml:lang="he">פְנִינֵי מְלִיצוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">the pearls of its eloquence.</ab>
+<ab xml:id="s31" xml:lang="he">וַיִּשְׁאָלוּהוּ הָעוֹמְדִים לְפָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Those who stood before him asked him,</ab>
+<ab xml:id="s32" xml:lang="he">וְהַשּׁוֹאֲבִים מִמַּעְיָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">those who drew from his springs,</ab>
+<ab xml:id="s33" xml:lang="he">לְלַמְּדָם מְלֶאכֶת הַמְּלִיצָה הַחֲזָקָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">to teach them the craft of strong eloquence,</ab>
+<ab xml:id="s34" xml:lang="he">וְדַרְכָּה הָעֲמֻקָּה וְהָרְחוֹקָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and its way, deep and far off,</ab>
+<ab xml:id="s35" xml:lang="he">אֲשֶׁר יִלְאוּ גִּבּוֹרֵי הַמַּחֲשָׁבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">which the heroes of thought are too weary,</ab>
+<ab xml:id="s36" xml:lang="he">וּכְפִירֵי הַלְּבָבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and the young lions of the heart,</ab>
+<ab xml:id="s37" xml:lang="he">וַחֲלוּצֵי הַקְּרָבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and the vanguard of the battles,</ab>
+<ab xml:id="s38" xml:lang="he">לִדְרֹךְ שְׁבִילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">to tread in its paths,</ab>
+<ab xml:id="s39" xml:lang="he">וְלַהֲלֹךְ בְּמַעְגָּליהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and to walk in its tracks;</ab>
+<ab xml:id="s40" xml:lang="he">כִּי הִיא נָתִיב לֹא יְדָעוֹ עַיִט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">for it is a path no bird of prey knows [Job 28:7],</ab>
+<ab xml:id="s41" xml:lang="he">וּמְלִיצָתָהּ יָם גָּדוֹל בַּל תֵּלֶךְ בּוֹ אֳנִי שַׁיִט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and its eloquence a great sea where no galley goes [Isa 33:21].</ab>
+<ab xml:id="s42" xml:lang="he">וַיֹאמֶר לָהֶם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">He said to them:</ab>
+<ab xml:id="s43" xml:lang="he">אֲנִי אַעֲבִיר כָּל טוּבִי עַל פְנֵיכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">&quot;I will make all my goodness pass before you [Exod 33:19],</ab>
+<ab xml:id="s44" xml:lang="he">וְאָשִׂים חִידוֹת הַתְּעוּדוֹת לִפְנֵיכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and set the riddles of the testimonies before you.</ab>
+<ab xml:id="s45" xml:lang="he">וְעַתָּה הַטּוּ אָזְנְכֶם וּדְעוּ כִּי יֵשׁ לַשִּׁירוֹת הַמְאֻשָּׁרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Now incline your ears, and know that the happy poems,</ab>
+<ab xml:id="s46" xml:lang="he">וְלַחִידוֹת הַמֲחמוּדוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and the delightful riddles,</ab>
+<ab xml:id="s47" xml:lang="he">וְלָאִגְּרוֹת הַיְקָרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and the precious letters,</ab>
+<ab xml:id="s48" xml:lang="he">וְלַמְּלִיצוֹת הַנִּמְרָצוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and the forceful phrases,</ab>
+<ab xml:id="s49" xml:lang="he">כַּמָּה דְרָכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">have many ways,</ab>
+<ab xml:id="s50" xml:lang="he">וְכַמָּה מַהְלְכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and many courses,</ab>
+<ab xml:id="s51" xml:lang="he">אֳשֶׁר יִתְעוּ בָהּ מוֹרֵי הַנְּבוּכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">in which the guides of the perplexed go astray.</ab>
+<ab xml:id="s52" xml:lang="he">וְהַמְּלָאכָה הָעֶלְיוֹנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">And the highest craft,</ab>
+<ab xml:id="s53" xml:lang="he">הַיּוֹשְׁבִים בַּמַלְכוּת רִאשׁוֹנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">of those who sit first in the kingdom [Esth 1:14],</ab>
+<ab xml:id="s54" xml:lang="he">הִיא מְלֶאכֶת הָאִגְּרוֹת הַהֲפוּכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">is the craft of the letters that turn,</ab>
+<ab xml:id="s55" xml:lang="he">אֲשֶׁר קַשְּׁתוֹתָם לְאָחֹר דְּרוּכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">whose bows are drawn backward,</ab>
+<ab xml:id="s56" xml:lang="he">וּמִשְּׁנֵי דְרָכִים עֲרוּכוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">and set out in two ways.</ab>
+<ab xml:id="s57" xml:lang="he">אִם בְּדַרְכָּם תִּקְרָאֵם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">If you read them in their way,</ab>
+<ab xml:id="s58" xml:lang="he">נְכֹוחִים תִּמְצָאֵם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">you will find them straight [Prov 8:9];</ab>
+<ab xml:id="s59" xml:lang="he">וְאִם תַּהַפְכֵם לְאָחוֹר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">and if you turn them backward,</ab>
+<ab xml:id="s60" xml:lang="he">תַּחְשֹׁב כִי אֲפָפוּךָ נַחֲלֵי שִיחוֹר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">you would think the streams of Shihor had compassed you [Ps 18:5],</ab>
+<ab xml:id="s61" xml:lang="he">אוֹ הַיַּרְדֵּן יִסֹּב לְאָחוֹר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">or the Jordan was turning back [Ps 114:3].&quot;</ab>
+<ab xml:id="s62" xml:lang="he">אָמְרוּ לוֹ כָּל הָעָם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">All the people said to him:</ab>
+<ab xml:id="s63" xml:lang="he">זֹאת דֶּרֶךְ לֹא עָבַר בָּהּ אִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">&quot;This is a way no man has passed through [Jer 2:6],</ab>
+<ab xml:id="s64" xml:lang="he">וְזֹאת הַמְּלָאכָה בְּתוּלָה לֹא יְדָעָהּ אִישׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">and this craft is a virgin whom no man has known [Gen 24:16].</ab>
+<ab xml:id="s65" xml:lang="he">וְאִם תְּאָרֵשׂ אוֹתָהּ אֵלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">If you will betroth her to us,</ab>
+<ab xml:id="s66" xml:lang="he">הַרְבֵּה מֹהַר וּמַתָּן עָלֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">ask of us ever so much dowry and gift [Gen 34:12],</ab>
+<ab xml:id="s67" xml:lang="he">וִיהִי לְךָ חֵלֶק בְּהוֹנֵנוּ וְחֵילֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">and you shall have a share in our wealth and our substance.&quot;</ab>
+<ab xml:id="s68" xml:lang="he">אָמַר לָהֶם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">He said to them:</ab>
+<ab xml:id="s69" xml:lang="he">לְכוּ בָנִים שִׁמְעוּ לִי יִרְאַת ה&#x27; אֲלַמֶּדְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">&quot;Come, children, listen to me; I will teach you the fear of the LORD [Ps 34:12].</ab>
+<ab xml:id="s70" xml:lang="he">וּמִנְחָה לֹא אֶרְצֶה מִיֶּדְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">And I will not accept an offering from your hand [Mal 1:10].</ab>
+<ab xml:id="s71" xml:lang="he">וְהִנְנִי מַמְטִיר לָכֶם לֶחֶם חֲמוּדוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">Behold, I will rain down for you bread of delights [Exod 16:4]</ab>
+<ab xml:id="s72" xml:lang="he">מִשְּׁמֵי הַתְּעוּדוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">from the heavens of the testimonies,</ab>
+<ab xml:id="s73" xml:lang="he">וְאַשְׁמִיעֲכֶם אִגֶּרֶת חֲמוּדָה יְפֵה-פִיָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">and let you hear a lovely letter, fair and beautiful [Jer 46:20],</ab>
+<ab xml:id="s74" xml:lang="he">כְּתַפּוּחֵי זָהָב בְּמַשְׂכִּיָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">like apples of gold in settings of silver [Prov 25:11],</ab>
+<ab xml:id="s75" xml:lang="he">חֲצוּבָה מֵהַרְרֵי תוּשִׁיָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">hewn from mountains of sound wisdom,</ab>
+<ab xml:id="s76" xml:lang="he">בְּנוּיָה לְתַלְפִיָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">built for a showpiece [Song 4:4].</ab>
+<ab xml:id="s77" xml:lang="he">לָהּ חֵן צְבִיָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">She has the grace of a gazelle,</ab>
+<ab xml:id="s78" xml:lang="he">וְאֵימַת לְבִיָּא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">and the terror of a lioness.</ab>
+<ab xml:id="s79" xml:lang="he">תִּתְהַפֵּךְ כְּקֶשֶׁת רְמִיָּה וְאֵין לָהּ בְּתֵבֵל שְׁנִיָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">She turns like a deceitful bow [Ps 78:57], and has no second in the world.</ab>
+<ab xml:id="s80" xml:lang="he">אַחַת הִיא לְאִמָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">She is the only one of her mother [Song 6:9],</ab>
+<ab xml:id="s81" xml:lang="he">וּפְלִיאָה בֵּין בְּנֵי עַמָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">and a wonder among the children of her people.</ab>
+<ab xml:id="s82" xml:lang="he">רָאוּהָ בָנוֹת וַיְּאַשְּרוּהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">The daughters saw her and called her happy [Song 6:9];</ab>
+<ab xml:id="s83" xml:lang="he">שָׁמְעוּ שִׁמְעָהּ עֲדִינוֹת וַיְהַלְלוּהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">noble women heard her fame and praised her.</ab>
+<ab xml:id="s84" xml:lang="he">אִם יִקְרָאֶנָּה אִישׁ מֵרֹאשׁ וְעַד סוֹף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">If a man reads her from the beginning to the end,</ab>
+<ab xml:id="s85" xml:lang="he">לְבָבוֹ אֵלֶיהָ יִכְסֹף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">his heart will long for her,</ab>
+<ab xml:id="s86" xml:lang="he">וְיִמְצָאֶנָּה תְּהִלָּה חֲמוּדָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">and he will find her a lovely praise,</ab>
+<ab xml:id="s87" xml:lang="he">כְּאִשָּׁה צְנוּעָה וַחֲסִידָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">like a modest and pious woman.</ab>
+<ab xml:id="s88" xml:lang="he">וְאִם מִסּוֹפָהּ וְעַד רֹאשָׁהּ יִקְרָאֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">But if he reads her from her end to her head,</ab>
+<ab xml:id="s89" xml:lang="he">וּלְאָחוֹר יַהַפְכֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">and turns her backward,</ab>
+<ab xml:id="s90" xml:lang="he">תָּשׁוּב הַחֲסִידָה אֲנָפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">the pious one, the stork, becomes a heron,</ab>
+<ab xml:id="s91" xml:lang="he">וְתִתְהַפֵּךְ הַשָּׂפָה הַיָּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">and the fair speech is turned</ab>
+<ab xml:id="s92" xml:lang="he">לְשַׁמָּה וְלִקְצָפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">to desolation and to splinters [Joel 1:7],</ab>
+<ab xml:id="s93" xml:lang="he">וְתַחְזֹר הַתְהִלָּה תָּהֳלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">and the praise becomes folly,</ab>
+<ab xml:id="s94" xml:lang="he">וְהַבְּרָכָה קְלָלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">and the blessing a curse.</ab>
+<ab xml:id="s95" xml:lang="he">וּבְאוֹרָהּ תָּאִיר הָאֲפֵלֹות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">By her light she makes the dark places shine,</ab>
+<ab xml:id="s96" xml:lang="he">וְתָשִׁיב הַשֶּׁמֶשׁ אֲחֹרַנִּית עֶשֶׂר מַעֲלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">and turns the sun back ten degrees backward [Isa 38:8],</ab>
+<ab xml:id="s97" xml:lang="he">לְהַחֲרִיד כָּל רוֹאֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">to make all who see her tremble</ab>
+<ab xml:id="s98" xml:lang="he">בִּפְלָאֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">at her wonders.</ab>
+<ab xml:id="s99" xml:lang="he">שְׁחוֹרָה הִיא וְנָאוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">She is black and comely [Song 1:5];</ab>
+<ab xml:id="s100" xml:lang="he">בְּפִיהָ שׂוֹחֶקֶת וְנַפְשָׁהּ דָּוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">with her mouth she laughs, and her soul is sick.</ab>
+<ab xml:id="s101" xml:lang="he">בְּפָנֶיהּ עֲנָוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">In her face is humility,</ab>
+<ab xml:id="s102" xml:lang="he">וּבְלִבָּהּ מַעֲוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">and in her heart perversity.</ab>
+<ab xml:id="s103" xml:lang="he">בִּלְשׁוֹנָהּ נֹפֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">On her tongue is honeycomb,</ab>
+<ab xml:id="s104" xml:lang="he">וּבְקִרְבָּהּ תֹּפֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">and in her inward parts Topheth.</ab>
+<ab xml:id="s105" xml:lang="he">אִם תִּמְתַּק בְּרֵאשִׁיתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">Though she is sweet at her beginning,</ab>
+<ab xml:id="s106" xml:lang="he">מַר מִמָּוֶת אַחֲרִיתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">her end is more bitter than death [Eccl 7:26].</ab>
+<ab xml:id="s107" xml:lang="he">לָהּ שְׁנֵי פָנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">She has two faces,</ab>
+<ab xml:id="s108" xml:lang="he">כְּלֶחֶם הַפָּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">like the bread of the faces.</ab>
+<ab xml:id="s109" xml:lang="he">וְכָל קוֹרְאָהּ כְּדַרְכָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">Whoever reads her in her way,</ab>
+<ab xml:id="s110" xml:lang="he">וְיִטְעַם מֶתֶק חִכָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">and tastes the sweetness of her palate [Song 5:16],</ab>
+<ab xml:id="s111" xml:lang="he">יֹאמַר: זֶה לֶחֶם ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">will say: &#x27;This is the bread of the LORD,</ab>
+<ab xml:id="s112" xml:lang="he">וְזֶה הַשֻּׁלְחָן אֲשֶׁר לִפְנֵי ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">and this is the table that is before the LORD [Ezek 41:22].&#x27;</ab>
+<ab xml:id="s113" xml:lang="he">וְאִם יַהַפְכֶנָּה יִמְצָא לֶחֶם הַפָּנִים הַמּוּסָרִים מִלִּפְנֵי ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">But if he turns her round, he will find the bread of the faces taken away from before the LORD [1 Sam 21:7].</ab>
+<ab xml:id="s114" xml:lang="he">כִּי הַטּוֹב וְהָרַע נִצְמְדוּ בָהּ , וְאִישׁ וָאִישׁ יוּלַּד בָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">For good and evil are joined in her, and this man and that man was born in her [Ps 87:5],</ab>
+<ab xml:id="s115" xml:lang="he">וַיִתְרוֹצְצוּ הַבָּנִים בְּקִרְבָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">and the children struggled together within her [Gen 25:22].</ab>
+<ab xml:id="s116" xml:lang="he">וַיֵּצֵא הָאֶחָד אִישׁ תָּם יוֹשֵׁב אֹהָלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">The one came out a plain man, dwelling in tents [Gen 25:27],</ab>
+<ab xml:id="s117" xml:lang="he">וְאַחֲרֵי כֵן יָצָא אָחִיו בְּלִיַּעַל וְרַע מַעֲלָלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">and after that his brother came out [Gen 25:26], worthless and evil in deeds.</ab>
+<ab xml:id="s118" xml:lang="he">וְזֹאת הָאִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">This letter</ab>
+<ab xml:id="s119" xml:lang="he">שַׂמְתִּיהָ עַל מִשְׁבְּצוֹת הַמְּלִיצוֹת שַׁרְשֶרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">I have set as a chain on the settings of eloquence [Exod 28:14].</ab>
+<ab xml:id="s120" xml:lang="he">בְכוּר שִׂכְלִי צְרַפְתִּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">In the furnace of my mind I refined her [Isa 48:10],</ab>
+<ab xml:id="s121" xml:lang="he">וּבִפְנִינֵי מַאֲמָרַי רְצַפְתִּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">and paved her with the pearls of my sayings [Song 3:10],</ab>
+<ab xml:id="s122" xml:lang="he">וְכַחֶרֶב בְּיַד הַזְּמַן שְׁלַפְתִּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">and like a sword in the hand of Time I drew her.</ab>
+<ab xml:id="s123" xml:lang="he">רֵיחַ מָר דְּרוֹר רֵיחָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">Her scent is the scent of flowing myrrh [Exod 30:23],</ab>
+<ab xml:id="s124" xml:lang="he">וְרֶקַח הָרוֹכְלִים רִקְחָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">and her spice the spice of the merchants.</ab>
+<ab xml:id="s125" xml:lang="he">וְאֵין בְּכָל דּוֹרְכֵי נְתִיבָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">And among all who tread her path,</ab>
+<ab xml:id="s126" xml:lang="he">וְשׁוֹמְעֵי נִיבָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">and who hear her speech,</ab>
+<ab xml:id="s127" xml:lang="he">אִישׁ אֲשֶר יַעֲשֶׂה כָמוֹהָ לְהָרִיחַ בָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">there is no man who could make one like her, to smell of it [Exod 30:38].</ab>
+<ab xml:id="s128" xml:lang="he">וַעֲשִׂיתִיהּ לְיַסֵּר בְּשׁוֹט לְשׁוֹנִי הַסְּכָלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">I made her to chastise the fools with the whip of my tongue [Job 5:21],</ab>
+<ab xml:id="s129" xml:lang="he">וּלְעוֹרֵר מִשְּׁנַת נַבְלוּתָם הַנְּבָלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">and to rouse the base from the sleep of their baseness.</ab>
+<ab xml:id="s130" xml:lang="he">וְחִבַּרְתִּיהָ עַל אַחַד הַשָּׂרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">I composed her about one of the princes,</ab>
+<ab xml:id="s131" xml:lang="he">הַצָּרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">the oppressors,</ab>
+<ab xml:id="s132" xml:lang="he">וְהַסְּגָנִים הַנִּרְגָּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">the quarrelsome governors,</ab>
+<ab xml:id="s133" xml:lang="he">וְהַמִּנְזָרִים הַזָּרֵים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">the strange nobles,</ab>
+<ab xml:id="s134" xml:lang="he">וְהָרוֹעִים הָרָעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">the evil shepherds,</ab>
+<ab xml:id="s135" xml:lang="he">בַּעֲבוּר כִּי שִׁבַּחְתִּיו בַּתְּחִלְּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">because I praised him at first,</ab>
+<ab xml:id="s136" xml:lang="he">וְלֹא נָשָׂא פְנֵי הַתְּהִלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">and he paid the praise no regard.</ab>
+<ab xml:id="s137" xml:lang="he">וְעַל כֵּן עָשִׂיתִי לוֹ זֹאת הָאִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">Therefore I made him this letter,</ab>
+<ab xml:id="s138" xml:lang="he">לִהְיוֹת לְדוֹר אַחֲרוֹן מְסַפֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">to tell it to the generation to come [Ps 78:6].</ab>
+<ab xml:id="s139" xml:lang="he">וּבְהַגִּיעָהּ עָדָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">When it reached him,</ab>
+<ab xml:id="s140" xml:lang="he">וַיְמֻשֶּׁנָּה בְיָדָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">and he felt it with his hands,</ab>
+<ab xml:id="s141" xml:lang="he">חָשַׁב כִּי לְשׁוֹנִי הִלְלוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">he thought that my tongue had praised him,</ab>
+<ab xml:id="s142" xml:lang="he">וְלֹא יָדַע כִּי קִלְלוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">and did not know that it had cursed him.</ab>
+<ab xml:id="s143" xml:lang="he">מְבָרֵך רֵעֵהוּ בְּקוֹל גָּדוֹל בַּבֹּקֶר הַשְׁכֵּם קְלָלָה תֵּחָשֶׁב-לוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">He who blesses his friend with a loud voice, rising early in the morning, it shall be counted to him a curse [Prov 27:14].</ab>
+<ab xml:id="s144" xml:lang="he">וְעַתָּה הַטּוּ אָזְנְכֶם אֵלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">Now incline your ears to her,</ab>
+<ab xml:id="s145" xml:lang="he">וְהַקְשִׁיבוּ לְנוֹרְאוֹת מִלֶּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">and hearken to the wonders of her words.&quot;</ab>
+<ab xml:id="s146" xml:lang="he">וַיַּעַן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">And he answered and said:</ab>
+<ab xml:id="s147" xml:lang="he">גְּבִירֵנוּ צִירֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">&quot;Our lord, our envoy,</ab>
+<ab xml:id="s148" xml:lang="he">מַגְדִּיל יְקָרֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">who makes great our honour,</ab>
+<ab xml:id="s149" xml:lang="he">מֵסִיר אַנְחָתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">who takes away our sighing,</ab>
+<ab xml:id="s150" xml:lang="he">מֵעְיר שִׂמְחָתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">who stirs up our joy,</ab>
+<ab xml:id="s151" xml:lang="he">מֵנִיס מְגִנָּתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">who puts our grief to flight,</ab>
+<ab xml:id="s152" xml:lang="he">מְחַדֵשׁ גְּדֻלָּתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">who renews our greatness,</ab>
+<ab xml:id="s153" xml:lang="he">מַשְׁבִּית חֶרְפָּתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">who ends our reproach,</ab>
+<ab xml:id="s154" xml:lang="he">רֹאשׁ לִקְהִלָּתֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">head of our congregation:</ab>
+<ab xml:id="s155" xml:lang="he">נוֹדַע שְׁמוֹ בָאִיִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">his name is known in the isles,</ab>
+<ab xml:id="s156" xml:lang="he">וְנִשְׁמַע בַּגּוֹיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">and heard among the nations.</ab>
+<ab xml:id="s157" xml:lang="he">יָצָא שְׁמוֹ בִּתְהִלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">His name has gone out in praise,</ab>
+<ab xml:id="s158" xml:lang="he">וּמוֹאֵס בַּנְּבָלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">and he despises folly,</ab>
+<ab xml:id="s159" xml:lang="he">וּמִתְעַטֵּף הַיֹּשֶׁר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">and wraps himself in uprightness,</ab>
+<ab xml:id="s160" xml:lang="he">וְשׂוֹנֵא הָעשֶׁר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">and hates riches,</ab>
+<ab xml:id="s161" xml:lang="he">וְרוֹדֵף הַכֹּשֶׁר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">and pursues what is fitting,</ab>
+<ab xml:id="s162" xml:lang="he">וְגוֹעֵל מְשׁוּבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">and loathes backslidings,</ab>
+<ab xml:id="s163" xml:lang="he">וְאוֹהֵב תְּשׁוּבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">and loves repentance,</ab>
+<ab xml:id="s164" xml:lang="he">וְזוֹנֵחַ דִּבּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">and rejects slanders,</ab>
+<ab xml:id="s165" xml:lang="he">וְיוֹעֵץ נְדִיבוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">and counsels generous deeds,</ab>
+<ab xml:id="s166" xml:lang="he">וּמְנָאֵץ מַעֲשַּקּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">and spurns oppressions,</ab>
+<ab xml:id="s167" xml:lang="he">וּמַרְבֶּה צְדָקוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">and multiplies charities,</ab>
+<ab xml:id="s168" xml:lang="he">וּבוֹחֵל גַּאֲוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">and abhors pride,</ab>
+<ab xml:id="s169" xml:lang="he">וּבוֹעֵל עֲנָוָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">and weds humility,</ab>
+<ab xml:id="s170" xml:lang="he">וּמְגָרֵשׁ מַהֲתַלּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">and drives out mockeries,</ab>
+<ab xml:id="s171" xml:lang="he">וּמְאָרֵשׂ תְּהִלּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">and betroths praises,</ab>
+<ab xml:id="s172" xml:lang="he">וּמַרְחִיק פּוֹשְׁעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">and keeps sinners far,</ab>
+<ab xml:id="s173" xml:lang="he">וּמְקָרֵב צְנוּעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">and brings the modest near,</ab>
+<ab xml:id="s174" xml:lang="he">וּמְתַעֵב יְהִירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">and abhors the arrogant,</ab>
+<ab xml:id="s175" xml:lang="he">וּבוֹחֵר מַזְהִירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">and chooses the enlightened,</ab>
+<ab xml:id="s176" xml:lang="he">וְזוֹנֵחַ כְּסִילִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">and rejects fools,</ab>
+<ab xml:id="s177" xml:lang="he">וְחוֹשֵׁק מַשְׂכִּילִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">and desires the wise,</ab>
+<ab xml:id="s178" xml:lang="he">וּמַדִּיחַ אַשְׁמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">and thrusts away guilt,</ab>
+<ab xml:id="s179" xml:lang="he">וְרוֹדֵף תֻּמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">and pursues integrity,</ab>
+<ab xml:id="s180" xml:lang="he">וְגוֹעֵל חַטָּאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">and loathes sinners,</ab>
+<ab xml:id="s181" xml:lang="he">וְאוֹהֵב יְרֵאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">and loves the God-fearing,</ab>
+<ab xml:id="s182" xml:lang="he">וְשׂוֹנֵא הָעֲבֵרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">and hates transgressions,</ab>
+<ab xml:id="s183" xml:lang="he">וּבוֹחֵר בַּתּוֹרוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">and chooses the teachings,</ab>
+<ab xml:id="s184" xml:lang="he">וּמוֹאֵס זְדוֹנוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">and despises wilful sins,</ab>
+<ab xml:id="s185" xml:lang="he">וְאוֹהֵב אֱמוּנוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">and loves faithfulness,</ab>
+<ab xml:id="s186" xml:lang="he">וְשׂוֹנֵא רֶשַׁע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">and hates wickedness,</ab>
+<ab xml:id="s187" xml:lang="he">וְנוֹשֵׂא פֶשַׁע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">and forgives transgression;</ab>
+<ab xml:id="s188" xml:lang="he">יְלִיד חֲסִידוּת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">a child of piety,</ab>
+<ab xml:id="s189" xml:lang="he">בְּלִי מַרְדּוּת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">without rebellion;</ab>
+<ab xml:id="s190" xml:lang="he">יֹפִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">beauty</ab>
+<ab xml:id="s191" xml:lang="he">בְּלֹא דֹפִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">without blemish;</ab>
+<ab xml:id="s192" xml:lang="he">חֶסֶד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">kindness</ab>
+<ab xml:id="s193" xml:lang="he">בְּלִי חֶסֶד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">without disgrace:</ab>
+<ab xml:id="s194" xml:lang="he">הַשַּׂר (פְּלוֹנִי) יוֹצְרֵהוּ יִצְּרֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">the prince (So-and-so), may his Maker guard him;</ab>
+<ab xml:id="s195" xml:lang="he">אַל יִדְעַךְ נֵרוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">may his lamp not go out,</ab>
+<ab xml:id="s196" xml:lang="he">גַּם מְאוֹרוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">nor his light,</ab>
+<ab xml:id="s197" xml:lang="he">בְּעוֹדוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">while he lives.</ab>
+<ab xml:id="s198" xml:lang="he">צוּר כְּבוֹדוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">May the Rock of his glory</ab>
+<ab xml:id="s199" xml:lang="he">יָסִיר אַנְחָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">take away his sighing,</ab>
+<ab xml:id="s200" xml:lang="he">וְיַרְבֶּה שִׂמְחָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">and increase his joy,</ab>
+<ab xml:id="s201" xml:lang="he">וְיַאֲבִיד מְנַדָּיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">and destroy those who cast him out,</ab>
+<ab xml:id="s202" xml:lang="he">וְיַשְׁקִיט יְדִידָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">and give rest to his friends,</ab>
+<ab xml:id="s203" xml:lang="he">וְיַשְׁפִּיל קָמָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">and bring low those who rise against him,</ab>
+<ab xml:id="s204" xml:lang="he">וְיָרִים מְרִימָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">and raise up those who exalt him,</ab>
+<ab xml:id="s205" xml:lang="he">וְיִשְׁבֹּר צוֹרְרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">and break his oppressors,</ab>
+<ab xml:id="s206" xml:lang="he">וְיַרְבֶּה עוֹזְרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">and multiply his helpers,</ab>
+<ab xml:id="s207" xml:lang="he">וְיָאֹר אוֹרְרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">and curse those who curse him,</ab>
+<ab xml:id="s208" xml:lang="he">וְיִנְצֹר צְבָאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">and guard his hosts,</ab>
+<ab xml:id="s209" xml:lang="he">וְיַשְׁמִיד מְשַׂנְאָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s209">and destroy those who hate him,</ab>
+<ab xml:id="s210" xml:lang="he">וְיַגְבִּיהַּ קַרְנוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s210">and lift up his horn,</ab>
+<ab xml:id="s211" xml:lang="he">וְיִגְדַּע יְגוֹנְוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s211">and cut off his sorrow,</ab>
+<ab xml:id="s212" xml:lang="he">וְיַכְפִּיל גְּאוֹנוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s212">and double his majesty,</ab>
+<ab xml:id="s213" xml:lang="he">וְיַשְׁפִּיל שׂוֹטְנוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s213">and bring low his adversary,</ab>
+<ab xml:id="s214" xml:lang="he">וְיַגְבִּיהַּ אוֹהֲבָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s214">and exalt those who love him,</ab>
+<ab xml:id="s215" xml:lang="he">וְיַכְנִיעַ אוֹיְבָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s215">and subdue his enemies,</ab>
+<ab xml:id="s216" xml:lang="he">וְיַעֲזֹר יוֹדְעָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s216">and help those who know him,</ab>
+<ab xml:id="s217" xml:lang="he">אַף יַצְמִית מְרֵעָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s217">yes, cut off those who do him evil.</ab>
+<ab xml:id="s218" xml:lang="he">בּוֹרְאֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s218">May his Creator</ab>
+<ab xml:id="s219" xml:lang="he">חֶסֶד יַמְצִיאֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s219">grant him grace!</ab>
+<ab xml:id="s220" xml:lang="he">אַל יֹאבַד לָנֶצַח גְּבִירֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s220">May our lord never perish!&quot;</ab>
+<ab xml:id="s221" xml:lang="he">וַיֹּאמֶר לָהֶם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s221">And he said to them:</ab>
+<ab xml:id="s222" xml:lang="he">הִנֵּה זֹאת תְּהִלָּה כְלוּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s222">&quot;Here is a perfect praise,</ab>
+<ab xml:id="s223" xml:lang="he">וְתַחְתֶּיהָ רָבְצָה הָאָלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s223">and beneath it the curse lies crouching [Deut 29:19].</ab>
+<ab xml:id="s224" xml:lang="he">רְאֵה אָנֹכִי נוֹתֵן לִפְנֵיכֶם הַיּוֹם בְּרָכָה וּקְלָלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s224">See, I set before you this day a blessing and a curse [Deut 11:26].</ab>
+<ab xml:id="s225" xml:lang="he">אִם תִּקְרָאוּה כְדַרְכָּהּ וְתֵלְכוּ בִנְתִיבָה , הִיא דֶרֶך יָשָׁר לֹא תִכָּשְׁלוּ בָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s225">If you read it in its way and walk in its path, it is a straight way in which you will not stumble [Jer 31:8].</ab>
+<ab xml:id="s226" xml:lang="he">וְאִם תִּרְצוּ לַהֲפֹךְ עִנְיָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s226">But if you wish to overturn its matters,</ab>
+<ab xml:id="s227" xml:lang="he">וְלַהֲרֹס בִּנְיָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s227">and pull down its buildings,</ab>
+<ab xml:id="s228" xml:lang="he">הַתְחִילוּ מִסּוֹפָהּ וְתֵלְכוּ אֲחֹרַנִּית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s228">begin from its end and go backward [Gen 9:23]</ab>
+<ab xml:id="s229" xml:lang="he">מִן הַדֶּרֶךְ הַשֵׁנִית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s229">by the second way,</ab>
+<ab xml:id="s230" xml:lang="he">וְכֹה תֹאמְרוּ: גְּבִירֵנוּ לָנֶצַח יֹאבַד אַל יַמְצִיאֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s230">and say thus: &#x27;Our lord, forever may he perish! May He not grant him</ab>
+<ab xml:id="s231" xml:lang="he">חֶסֶד בוֹרְאֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s231">grace, his Creator!&#x27;</ab>
+<ab xml:id="s232" xml:lang="he">וְכֵן תֵּלְכוּ מֵאַחֲרִיתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s232">And so go on from its end</ab>
+<ab xml:id="s233" xml:lang="he">עַד תַּגִּיעוּ לִתְחִילָתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s233">until you reach its beginning.&quot;</ab>
+<ab xml:id="s234" xml:lang="he">וַיֹּאמֶר לָהֶם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s234">And he said to them:</ab>
+<ab xml:id="s235" xml:lang="he">וְהִנֵּה עוֹד אֵלּוּ שְׁנֵי חֲרוּזִים יִתְהַפְּכוּ לְאָחוֹר כְּמוֹ הָאִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s235">&quot;And here, besides, are these two lines that turn backward like the letter,</ab>
+<ab xml:id="s236" xml:lang="he">וְיִתְּנוּ כָתֵף סוֹרֶרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s236">and give a stubborn shoulder [Neh 9:29].&quot;</ab>
+<ab xml:id="s237" xml:lang="he">וַיִּשָּׂא מְשָלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s237">And he took up his parable and said:</ab>
+<ab xml:id="s238" xml:lang="he">הַשָּׂר, בְּךָ ישֶׁר וְאֵין אִתָּךְ עָוֶל וְכָל חֶסֶד בְּךָ נִמְצָא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s238">O prince, in you is uprightness, and there is with you no wrong, and all kindness is found in you.</ab>
+<ab xml:id="s239" xml:lang="he">מוּסָר בְּלִי רֶשַע בְּךָ שָׂם אֵל כִּי אַתְּ אֶמֶת חֶמְדָּה בְּלִי שִׁמְצָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s239">Discipline without wickedness God has set in you, for you are truth, a delight without taint.</ab>
+<ab xml:id="s240" xml:lang="he">וַיֹּאמֶר לָהֶם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s240">And he said to them:</ab>
+<ab xml:id="s241" xml:lang="he">וְכָל הָרוֹצֶה לִקְרֹא אֵלּוּ הַשִּׁירִים הֲפוּכִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s241">&quot;And whoever wishes to read these poems turned round</ab>
+<ab xml:id="s242" xml:lang="he">יֹאמַר כִּי חֲמַת ה&#x27; שׁוֹפְכִים:</ab>
+<ab type="translation" xml:lang="en" corresp="#s242">will say that they are pouring out the wrath of the LORD:</ab>
+<ab xml:id="s243" xml:lang="he">נִמְצָא בְךָ חֶסֶד וְכָל עָוֶל אִתָּךְ וְאֵין יֹשֶׁר בְּךָ הַשָּׂר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s243">Found in you is disgrace, and all wrong is with you, and there is no uprightness in you, O prince.</ab>
+<ab xml:id="s244" xml:lang="he">שִׁמְצָה בְּלִי חֶמְדָּה אֱמֶת אַתְּ כִּי אֵל שָׂם בְּךָ רֶשַׁע בְּלִי מוּסָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s244">A taint without delight, truly, are you; for God has set in you wickedness without discipline.&quot;</ab>
+<ab xml:id="s245" xml:lang="he">וַיַּחֲרִישׁ כְּפִי שָׁעָה וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s245">He was silent for a while, and said:</ab>
+<ab xml:id="s246" xml:lang="he">הֲרִימוֹתִי יָדִי אֶל ה&#x27; אֵל עֶלְיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s246">&quot;I have lifted up my hand to the LORD, God Most High [Gen 14:22],</ab>
+<ab xml:id="s247" xml:lang="he">וְהַשּׁוֹכֵן בְּרוּם חֶבְיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s247">who dwells in the height of his hiding place [Hab 3:4],</ab>
+<ab xml:id="s248" xml:lang="he">וְהַצּוֹפֶה כָּל רַעְיוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s248">and who watches every thought,</ab>
+<ab xml:id="s249" xml:lang="he">כִּי זֹאת הָאִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s249">that this letter</ab>
+<ab xml:id="s250" xml:lang="he">גְּאוֹן כָּל הַמְשׁוֹרְרִים מְשַׁבֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s250">breaks the pride of all the poets.</ab>
+<ab xml:id="s251" xml:lang="he">וְנִלְאוּ לְהַשִּׂיג אֵלֶיהָ כָּל בְּנֵי מִזְרָח וּמַעֲרָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s251">All the sons of east and west have wearied themselves to reach it,</ab>
+<ab xml:id="s252" xml:lang="he">מִבְּנֵי עֵבֶר וּמִבְּנֵי עֲרָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s252">of the sons of Eber and the sons of Arabia;</ab>
+<ab xml:id="s253" xml:lang="he">כִּי לֹא רָקְמוּ כְּמִשְבְּצוֹתֶיהָ הַיָּדַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s253">for hands have not embroidered the like of its settings,</ab>
+<ab xml:id="s254" xml:lang="he">וְלֹא שָׁמְעוּ כִמְלִיצוֹתֶיהָ הָאָזְנַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s254">nor have ears heard the like of its eloquence.</ab>
+<ab xml:id="s255" xml:lang="he">גָּבְרוּ מֵימֵי מְלִיצָתָהּ עַל מְלִיצַת עֲרָב כִּפְלַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s255">The waters of its eloquence prevailed twice over the eloquence of Arabia [Gen 7:19],</ab>
+<ab xml:id="s256" xml:lang="he">וַיְכֻסּוּ כָל הֶהָרִים הָרָמִים אֲשֶׁר תַּחַת כָּל הַשָּׁמַים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s256">and all the high mountains that are under the whole heaven were covered [Gen 7:19].</ab>
+<ab xml:id="s257" xml:lang="he">וְכָל הַיּוֹדֵעַ לְשׁוֹן עֲרָב וּלְשׁוֹן הַקֹּדֶשׁ עֵרַב הַשְּׁנַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s257">And whoever knows the tongue of Arabia and the holy tongue, the warp and woof of the two,</ab>
+<ab xml:id="s258" xml:lang="he">יוּכַל לִטְעם מֵימֵי מְלִיצוֹתַי הַמְּתוּקִים לַמַּלְקוֹחַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s258">can taste with his palate the sweet waters of my eloquence,</ab>
+<ab xml:id="s259" xml:lang="he">וִיהִי מַבְדִּיל בֵּין מַיִם לָמַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s259">and divide between the waters and the waters [Gen 1:6].&quot;</ab>
+<ab xml:id="s260" xml:lang="he">אָמַר הַמַּגִּיד: וַנִּשְׁמַע וַיִּמַּס לְבָבֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s260">Said the teller: We heard, and our heart melted [Josh 2:11],</ab>
+<ab xml:id="s261" xml:lang="he">וְנִבְהֲלוּ בְנֵי מַחֲשָׁבֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s261">and the children of our thought were dismayed,</ab>
+<ab xml:id="s262" xml:lang="he">וְלֹא קָמָה עוֹד רוּחַ בָּאִישׁ מִפָּנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s262">and there remained no more spirit in any man because of him [Josh 2:11].</ab>
+<ab xml:id="s263" xml:lang="he">וַנְּהִי בְעֵינֵינוּ כַּחֲגָבִים וְכֵן הָיִינוּ בְעֵינָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s263">We were in our own eyes as grasshoppers, and so we were in his eyes [Num 13:33].</ab>
+<ab xml:id="s264" xml:lang="he">רַק שְׁאִלְנוּהוּ עַל שְׁמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s264">We only asked him his name,</ab>
+<ab xml:id="s265" xml:lang="he">וְאַיֵּה מְקוֹמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s265">and where his place was,</ab>
+<ab xml:id="s266" xml:lang="he">וְאָמַרְנוּ לוֹ: הוֹדִיעֵנוּ זֶה הַכֶּתֶם הַטּוֹב מֵאַיִן מַחְצָבוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s266">and said to him: &quot;Tell us, this fine gold, from where is it quarried?</ab>
+<ab xml:id="s267" xml:lang="he">וְזֶה הָאוֹר הַבָּהִיר מֵאֵיזֶה הַמְּרוֹמוֹת דָּרַךְ כּוֹכָבוֹ , וְהַחָכְמָה מֵאַיִן תָּבוֹא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s267">And this bright light [Job 37:21], from which heights did its star come forth [Num 24:17]? And wisdom, from where does it come [Job 28:20]?&quot;</ab>
+<ab xml:id="s268" xml:lang="he">וַיִּשְׂחַק לְמִילֵּנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s268">He laughed at our words,</ab>
+<ab xml:id="s269" xml:lang="he">וַיֹּאמֶר אֵלֵינוּ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s269">and said to us:</ab>
+<ab xml:id="s270" xml:lang="he">אֲנִי חֶבֶר מְחַבֵּר הַתְּהִלּוֹת וְאִמְרוֹתַי פְּאֵר רָאשֵׁי קְהִלּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s270">I am Ḥever, joiner of praises, and my sayings are the glory of the heads of congregations.</ab>
+<ab xml:id="s271" xml:lang="he">אֲחַבֵּר מִנְגִידֵי פִי בְרָכוֹת וְיֵהָפְכוּ לְרֹאשׁ צָרַי קְלָלוָת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s271">For princes I compose blessings from my mouth, and on the head of my foes they turn into curses.</ab>
+<ab xml:id="s272" xml:lang="he">וְאִמְרוֹתַי לְעֵין עִוְרִים מְאִירוֹת וְיָשׁוּבוּ לְעֵין אֹיְבַי אֲפֵלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s272">My sayings give light to the eyes of the blind, and turn to darkness for the eyes of my enemies.</ab>
+<ab xml:id="s273" xml:lang="he">וְאִתִּי כָל בְּנוֹת הַשִּׁיר בְּעוּלוֹת וְאִם הֵנָּה לְזוּלָתִי בְּתוּלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s273">With me all the daughters of song are wedded, though to others they are virgins.</ab>
+<ab xml:id="s274" xml:lang="he">וְהָרוֹדֵף לְהַשִּׂיג מַעֲלָתִי עֲנֵהוּ: אַל תְּבַקֶּשׁ לָךְ גְּדוֹלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s274">And whoever runs to reach my rank, answer him: &quot;Do not seek great things for yourself [Jer 45:5].</ab>
+<ab xml:id="s275" xml:lang="he">הֲכִי תִיגַע וְלֹא תִגַּע וְלָכֵן שְׁמֹר נַפֵשָׁךְ וְלֹא תַעְלֶה בְּמַעְלוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s275">Will you toil and not touch it? Therefore keep your soul [Deut 4:9], and do not go up by steps [Exod 20:23].</ab>
+<ab xml:id="s276" xml:lang="he">הֲכִי תָרוּץ לְנַבֵּל אֶת כְּבוֹדָךְ וְחֶרְפָּתָךְ וְעֶרְוָתָךְ לְגַלּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s276">Will you run to disgrace your honour, and to lay bare your shame and your nakedness?&quot;</ab>
+<ab xml:id="s277" xml:lang="he">וּכְשָׁמְעִי שִׁירוֹ יְדַעְתִּיהוּ וְהִכַּרְתִּיהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s277">When I heard his poem, I knew him and recognized him,</ab>
+<ab xml:id="s278" xml:lang="he">כִּי חֶבֶר הַקֵּינִי הוּא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s278">that he was Ḥever the Kenite.</ab>
+<ab xml:id="s279" xml:lang="he">וּמִהַרְתִּי אֵלָיו וְחִבַּקְתִּיהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s279">I hastened to him and embraced him,</ab>
+<ab xml:id="s280" xml:lang="he">וְעָמַדְתִּי עִמֹּו יָמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s280">and stayed with him some days,</ab>
+<ab xml:id="s281" xml:lang="he">לְכַלּוֹת שְׁנוֹתַי אִתּוֹ בַנְּעִימִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s281">to spend my years with him in pleasures [Job 36:11],</ab>
+<ab xml:id="s282" xml:lang="he">עַד צָעַק בֵּינֵינוּ עוֹרֵב הַפְּרִידָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s282">until the raven of parting cried out between us,</ab>
+<ab xml:id="s283" xml:lang="he">וְנָסַעְתִּי מֵאִתּוֹ בְנֶפֶשׁ חֲרֵדָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s283">and I journeyed from him with a trembling soul,</ab>
+<ab xml:id="s284" xml:lang="he">וְגָלְתָה יְהוָּדה מֵעֹנִי וּמֵרֹב עֲבוֹדָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s284">and Judah went into exile because of affliction and great servitude [Lam 1:3],</ab>
+<ab xml:id="s285" xml:lang="he">וְלָקַחְתִּי עִמִּי טוּב זִכְרוֹ לְצֵידָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s285">and I took with me the good memory of him as provision for the way.</ab>
+</div>
+</body></text>
+</TEI>

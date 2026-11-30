@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Yoḥanan b. Dahabai (a Tanna of the baraitot)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/375061.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/375061.html"><head>R&#x27; Yoḥanan b. Dahabai (a Tanna of the baraitot)</head>
+<ab xml:id="s1" xml:lang="he">‫היה תלמידו דר&#x27; יהודה בן תימא‬ ‫כסנהדרין ד: שאמר משמו שסומא באחת‬ ‫מעיניו פטור מן הראיה. והמאמר מובא‬ בחגיגה ב. ‬וערכין ב: ושם סתם ר&#x27; יהודה‬ ‫אך בדק&quot;ס גרס ר&quot;י בן תימא. ובמנחות‬ מב: ‬חולק עם ר&#x27; חנינא בן גמליאל‬ ‫בענין תכלת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. He was the disciple of R&#x27; Yehuda b. Teima, as in Sanhedrin 4b, where he said in his name that one who is blind in one of his eyes is exempt from the obligation of appearing [at the Temple on the pilgrimage festivals]. And the statement is brought in Ḥagigah 2a and Arakhin 2b, and there it says simply R&#x27; Yehuda, but in Dikdukei Soferim the reading is R&#x27; Yehuda b. Teima. And in Menaḥot 42b he disputes with R&#x27; Ḥanina b. Gamliel regarding tekhelet [the blue dye for fringes].</ab>
+<ab xml:id="s2" xml:lang="he">‫ונשאר לנו ממנו מאמר אגדי בנדרים כ. ‬שאמר ד&#x27; דברים סחו לי מלא&quot;הש‪,‬‬ חיגרין מפני מה הויין וכו&#x27; ובאדר&quot;נ ספ&quot;כז אומר, האומר אין הלכה נבראת‬ (או נראית) אין לו חלק לעולם הבא‪.‬‬ ‫ואמר שם אל תרחק עצמך ממדה שאין‬ ‫לה קצבה וממלאכה שאין לה גמירא‪,‬‬ ‫ואמר שם משל נאה ע&quot;ז‪.‬‬</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. And an aggadic statement of his remains to us in Nedarim 20a, where he said: &quot;The ministering angels told me four things: Why do lame children come to be, etc.&quot; And in Avot de-Rabbi Natan, at the end of chapter 27, he says: &quot;One who says a halakhah is not clear (or: does not appear right) has no share in the World to Come.&quot; And he said there: &quot;Do not distance yourself from a measure that has no limit and from a work that has no end,&quot; and he stated a fine parable there regarding this.</ab>
+<ab xml:id="s3" xml:lang="he">‫</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. (not translated)</ab>
+</div>
+</body></text>
+</TEI>

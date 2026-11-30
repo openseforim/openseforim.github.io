@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rovin [the youths]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710090.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710090.html"><head>Rovin [the youths]</head>
+<ab xml:id="s1" xml:lang="he">כן קרא ר&#x27; ינאי את יהודה וחזקיה בני ר&#x27; חייא כחולין כ. שאמר עליהם יקבלו הרובין את תשובתם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus R&#x27; Yannai called Yehudah and Ḥizkiyah, the sons of R&#x27; Ḥiyya, as in Ḥullin 20a, where he said about them: &quot;Let the youths [ha-rovin] receive their answer.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובחגיגה פ&quot;ג סה&quot;ד א&quot;ר יניי הרובי היו אומרים בתרומה שנעשית ע&quot;ג הקודש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Ḥagigah 3, end of halakhah 4: R&#x27; Yannai said, &quot;The youths [ha-rovi] used to say regarding terumah that was prepared according to the purity rules of sacred food [kodesh].&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובחלה פ&quot;ד ה&quot;ד רבותינו שבגולה היו מפרישין ת&quot;ומ עד שבאו הרובין ובטלו מאן רובין תרגמוניא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Ḥallah 4:4: &quot;Our Rabbis in the Exile used to separate terumah and tithes until the youths [ha-rovin] came and abolished [the practice]. Who are &#x27;the youths&#x27;? The interpreters [targemonaya].&quot;</ab>
+</div>
+</body></text>
+</TEI>

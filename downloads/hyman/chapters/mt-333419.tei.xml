@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Adda Mari</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333419.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333419.html"><head>Rav Adda Mari</head>
+<ab xml:id="s1" xml:lang="he">בזבחים לח. לגרסאת דק&quot;ס אמר רבא, רב אדא מרי אסברא לי, וגרסא שלנו בר אדא מרי, ומו&quot;ק טז. אמר אדא מרי אמר נחמיה בר ברוך וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Zevaḥim 38a, according to the reading of Dikdukei Soferim, Rava said, &quot;Rav Adda Mari explained it to me,&quot; while our reading is &quot;Bar Adda Mari.&quot; And in Moed Katan 16a: Adda Mari said in the name of Neḥemiah bar Barukh, etc.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Shimon of ha-Mitzpah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715128.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715128.html"><head>Shimon of ha-Mitzpah</head>
+<ab xml:id="s1" xml:lang="he">(תנא בזמן הבית)</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna during the time of the Temple)</ab>
+<ab xml:id="s2" xml:lang="he">בפאה פ״ב מ״ו מעשה שזרע ר׳ שמעון איש המצפה (שני מיני חטין) ובא לפני ר״ג (הזקן) ועלו ללשכת הגזית ושאלו אמר נחום הלבלר מקובל אני‬ מר&#x27; מיישא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In Peah 2:6: &quot;It happened that R&#x27; Shimon of ha-Mitzpah sowed (two kinds of wheat) and came before Rabban Gamliel (the Elder), and they went up to the Chamber of Hewn Stone and asked. Naḥum the Scribe said: &#x27;I have received a tradition from R&#x27; Measha,&#x27; etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וביומא יד: ‬אר״ה מאן תנא ״תמיד&quot; ר״ש איש המצפה — ותני עלה ר״ש איש המצפה משנה בתמיד וכו׳, ור&#x27; יוחנן‬ אמר מאן תנא סדר יומא ר״ש איש המצפה, ובירושלמי שם פ״ב ה״ב א״ר יוחנן דתמיד ר״ש איש המצפה הוא, ומהלשון שאמרו ר״ש איש המצפה‬ &quot;משנה בתמיד&quot; משמע קצת שהיה כהן ושימש במקדש. ‫</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yoma 14b: Rav Huna said: &quot;Who taught [Tractate] Tamid? R&#x27; Shimon of ha-Mitzpah&quot; — and it was taught in a baraita concerning it: &quot;R&#x27; Shimon of ha-Mitzpah [made a] change in the Tamid [offering], etc.&quot; And R&#x27; Yoḥanan said: &quot;Who taught the order of Yoma? R&#x27; Shimon of ha-Mitzpah.&quot; And in the Yerushalmi there, 2:2: R&#x27; Yoḥanan said: &quot;That of Tamid is R&#x27; Shimon of ha-Mitzpah.&quot; And from the phrasing that they said, &quot;R&#x27; Shimon of ha-Mitzpah [made a] change in the Tamid [offering],&quot; it is somewhat implied that he was a priest and served in the Temple.</ab>
+</div>
+</body></text>
+</TEI>

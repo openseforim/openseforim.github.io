@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aniniya (Inyani, Anyani) bar Sisi (Sisai, Susai)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333846.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333846.html"><head>R&#x27; Aniniya (Inyani, Anyani) bar Sisi (Sisai, Susai)</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי, ברכות פ&quot;ז ה&quot;ב א&quot;ר נסא כמה זמנין אכלית (כשהיתי קטן) עם ר&#x27; תחליפא אבא (ותיבת אבא מיותר כי ר&#x27; נסא לא הכיר את אביו כירושלמי סוף תרומות) ועם אנינייא בר סיסי חביבי ולא זמנין עלי עד שהבאתי שתי שערות. (ובב&quot;ר פצ&quot;א-ג נשתבש הגרסא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi. [In] Yerushalmi Berakhot 7:2: R&#x27; Nisa said: &quot;How many times did I eat&quot; (when I was a child) &quot;with R&#x27; Taḥlifa Abba&quot; (and the word &quot;Abba&quot; [my father] is superfluous, for R&#x27; Nisa did not know his father, as [stated in] the Yerushalmi at the end of Terumot) &quot;and with Aniniya bar Sisi my uncle, and they did not include me in a zimmun until I produced two [pubic] hairs.&quot; (And in Bereishit Rabbah 91:3 the reading has become corrupted).</ab>
+<ab xml:id="s2" xml:lang="he">ובשבת פ&quot;ו סה&quot;א מצינו ר&#x27; איניינו בר סיסיי אומר משום ר&#x27; ליעזר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Shabbat 6, end of halakhah 1, we find R&#x27; Inyano bar Sisai saying in the name of R&#x27; Liezer.</ab>
+<ab xml:id="s3" xml:lang="he">ובפסחים פ&quot;י סה&quot;א ר&#x27; סימון בשם אינייני בר רבי סיסיי, וביומא פ&quot;ג סה&quot;ה ר&#x27; סימון בשם ר&#x27; אנייני בן סוסיי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Pesaḥim 10, end of halakhah 1: R&#x27; Simon in the name of Inyani bar Rabbi Sisai; and in Yerushalmi Yoma 3, end of halakhah 5: R&#x27; Simon in the name of R&#x27; Anyani ben Susai.</ab>
+<ab xml:id="s4" xml:lang="he">וביומא פ&quot;ג סה&quot;ז מצינו ר&#x27; איניוני בר סוסיי סקל גבי ר&#x27; חנינא לציפורין א&quot;ל איתא ואנא מסר יתיה לך (שם המפורש) עאל ליה בריה תחיתי ערסא, עטש ושמע קליה אמר מה אתון נהיגין גביכון ברמיה? ונראה יותר גרסת קה&quot;ר פ&quot;ג-יא שגרס ענני בר נחשון יען כי ר&#x27; אניניי היה בדור השני והשלישי שר&#x27; סימון אמר בשמו, וא&quot;כ איך הוא שייך לר&#x27; חנינא דציפורן לא ר&quot;ח הראשון ולא ר&#x27; חנינא האחרון שהיה מאוחר הרבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Yerushalmi Yoma 3, end of halakhah 7, we find: &quot;R&#x27; Inyoni bar Susai went up to R&#x27; Ḥanina in Tzippori. He said to him: &#x27;Come and I will transmit it to you&#x27; (the Ineffable Name). His son went in under the bed; he sneezed and he heard his voice. He said: &#x27;Do you practice deceit among yourselves?&#x27;&quot; And the reading of Kohelet Rabbah 3:11, which reads &quot;Anani bar Naḥshon,&quot; appears more [correct], because R&#x27; Anyani was in the second and third generations, as R&#x27; Simon said [teachings] in his name; and if so, how is he connected to R&#x27; Ḥanina of Tzippori—neither the first R&#x27; Ḥanina, nor the last R&#x27; Ḥanina who was much later?</ab>
+<ab xml:id="s5" xml:lang="he">וכן מה שמצינו מע&quot;ש פ&quot;ד סה&quot;ג ר&#x27; אינייא בר ססיי סלק לגבי ר&#x27; יונא הוא אמורא אחר כי שם משמע שהיה קטן מר&#x27; יונה. ומצינו ר&#x27; שמואל בר איניא עירובין סג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And likewise, that which we find [in] Yerushalmi Ma&#x27;aser Sheni 4, end of halakhah 3, &quot;R&#x27; Iniya bar Sasai went up to R&#x27; Yona,&quot; he is another Amora, for there it is implied that he was younger than R&#x27; Yona. And we find R&#x27; Shmuel bar Inya [in] Eruvin 63b.</ab>
+</div>
+</body></text>
+</TEI>

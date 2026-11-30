@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Huna Ruba of Tzipporin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710564.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710564.html"><head>R&#x27; Huna Ruba of Tzipporin</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; יוחנן כירושלמי ברכות ספ&quot;ד ר&quot;ה רובא (ובר&quot;ה ספ&quot;ד ר&#x27; חונה רבה) דציפורן בשם ר&#x27; יוחנן וכן הוא תענית פ&quot;ד ה&quot;ב, ובשקלים פ&quot;א ה&quot;א ר&#x27; חונה רבה דציפורן (ובגיטין פ&quot;ד ה&quot;ט ר&quot;ה דציפורי) אמר הנהיג ר&#x27; חנינא בציפורן וכו&#x27;, וכן הוא דמאי פ&quot;ה ה&quot;ח. ובר&quot;ה לד: רב הונא ציפוראה אר&quot;י לגרסת דק&quot;ס, ובגמרא הגרסא ר&#x27; חנה, ובחולין נא. א&quot;ל רב ספרא לאביי חזי מר האי צורבא מרבנן דאתא ממערבא - אזל אביי לגביה - א&quot;ל מפטיר כנסיות אנא, לעילא מרבי רבה (פירש&quot;י ר&#x27; יהודה הנשיא וכבר תפשו בעל היוחסין שא&quot;א לומר כן, ובל&quot;ס צ&quot;ל ר&#x27; יהודה נשיאה. וביוחסין השלם יאמר שכונתו על ר&#x27; יוחנן שנקרא רבי רבה) והוה רב הונא ציפוראה ור&#x27; יוסי מראה יושבין לפניו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of R&#x27; Yoḥanan, as in Yerushalmi Berakhot, end of chapter 4: &quot;R&#x27; Huna Ruba&quot; (and in Yerushalmi Rosh Hashanah, end of chapter 4: &quot;R&#x27; Ḥunah Rabbah&quot;) &quot;of Tzipporin in the name of R&#x27; Yoḥanan.&quot; And so it is in Yerushalmi Ta&#x27;anit 4:2. And in Yerushalmi Shekalim 1:1: &quot;R&#x27; Ḥunah Rabbah of Tzipporin&quot; (and in Yerushalmi Gittin 4:9: &quot;R&#x27; Huna of Tzippori&quot;) &quot;said: R&#x27; Ḥanina instituted a practice in Tzipporin, etc.,&quot; and so it is in Yerushalmi Demai 5:8. And in Rosh Hashanah 34b: &quot;Rav Huna Tzippora&#x27;ah said in the name of R&#x27; Yoḥanan,&quot; according to the reading of Dikdukei Soferim, while in the Gemara the reading is &quot;R&#x27; Ḥanah.&quot; And in Ḥullin 51a: Rav Safra said to Abaye: &quot;Did the master see this young rabbinic scholar who came from the West [Eretz Yisrael]?&quot; — Abaye went to him — He said to him: &quot;I am a dismissal officer of the assembly, above Rabbi Rabbah&quot; (Rashi explained: R&#x27; Yehuda HaNasi; and the author of HaYuḥasin has already challenged him that it is impossible to say so, and without doubt one must read R&#x27; Yehuda Nesi&#x27;ah. And in Yuḥasin HaShalem he says that his intention is R&#x27; Yoḥanan, who was called Rabbi Rabbah) &quot;and Rav Huna Tzippora&#x27;ah and R&#x27; Yose Meda&#x27;ah were sitting before him, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר תענית רפ&quot;ב, תנחומא וארא־ט, שמיני־י פדר&quot;כ קכד: בשם ר&#x27; חונה רבה בציפורין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he is mentioned in Yerushalmi Ta&#x27;anit, start of chapter 2, Tanḥuma Va&#x27;eira 9, Shemini 10, Pesikta de-Rav Kahana 124b: &quot;in the name of R&#x27; Ḥunah Rabbah in Tzipporin.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">האומרים בשמו מצינו תענית פ&quot;ד ה&quot;ב ר&#x27; יעקב בר אחא, ובתענית פ&quot;ב ה&quot;ב ר&#x27; אחא בר יצחק בשם ר&#x27; חונה רובה דציפורין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Those who say [traditions] in his name we find in Yerushalmi Ta&#x27;anit 4:2: R&#x27; Yaakov bar Aḥa, and in Yerushalmi Ta&#x27;anit 2:2: &quot;R&#x27; Aḥa bar Yitzḥak in the name of R&#x27; Ḥunah Rubah of Tzipporin.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובקידושין פ&quot;א ה&quot;א ר&#x27; יודה בן פזי־ ור&#x27; חנין בשם ר&#x27; חונה רובה דציפורין. וביומא עז: ר&#x27; פנחס משום ר&quot;ה צפוראה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Yerushalmi Kiddushin 1:1: &quot;R&#x27; Yudah ben Pazi and R&#x27; Ḥanin in the name of R&#x27; Ḥunah Rubah of Tzipporin.&quot; And in Yoma 77b: &quot;R&#x27; Pinḥas in the name of Rav Huna Tzippora&#x27;ah.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ונזכר ב&quot;ר פ&quot;ח־ה בשם ר&quot;ה רבה של ציפורן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he is mentioned in Bereishit Rabbah 8:5: &quot;in the name of R&#x27; Huna Rabbah of Tzipporin.&quot;</ab>
+</div>
+</body></text>
+</TEI>

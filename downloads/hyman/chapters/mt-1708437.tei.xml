@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna the son of Rav Naḥman</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1708437.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1708437.html"><head>Rav Huna the son of Rav Naḥman</head>
+<ab xml:id="s1" xml:lang="he">אביו רב נחמן הוא סתם ר&quot;ג הגודע כמפורש חולין מט: אמר רבא שמעית מיניה דר&quot;ג תרתי חימצי ובר חימצי חד סתים יחד לא סתים ולא ידענא הי מינייהו, ר&quot;ה בר חיננא ור&quot;ה בריה דר&quot;ג אמרו בר חימצא סתים חימצא לא סתים א&quot;ר טבות וסימנך יפה כח הבן מכח האב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His father, Rav Naḥman, is the unspecified, well-known Rav Naḥman, as is explicit in Ḥullin 49b: &quot;Rava said: I heard two [rulings] from Rav Naḥman regarding the *ḥimtzi* [fat on the greater curvature of the abomasum] and the *bar ḥimtzi* [fat on the lesser curvature of the abomasum]—one plugs [a perforation in the stomach] and one does not plug, and I do not know which of them is which. Rav Huna bar Ḥinena and Rav Huna the son of Rav Naḥman said: *Bar ḥimtza* plugs; *ḥimtza* does not plug. Rav Tavut said: And your mnemonic is: &#x27;The power of the son [*bar*] is greater than the power of the father.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">(ואף שכונת הגמרא על ההפרש בין חימצא לבר חימצא שבר חימצא סתים, אבל נוכל לומר גם הכונה שהאב לא פירש והבן פירש).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">(And although the intention of the Gemara refers to the difference between *ḥimtza* and *bar ḥimtza*, that *bar ḥimtza* plugs, we can also say that the intention is that the father [Rav Naḥman] did not specify [which was which] and the son [Rav Huna] did specify).</ab>
+<ab xml:id="s3" xml:lang="he">והוא עם חבירו ר&quot;ה בר חיננא היו דרים בעיר סיכרא הסמוכה למחוזא, ושניהם חלקו על רבא כדמובא ע&quot;ז נז: שרבא התיר יין ששיכשך עכו&quot;ם למוכרן לעכו&quot;ם, ור&quot;ה בר חיננא ור&quot;ה בריה דר&quot;נ אסרי, וכשאיקלע למחוזא ושאל לרבא אז חזר ביה רבא. ובבכורות נד: מתקיף על דברי רבא, וכן נזכר עירובין מב:, לגרסת דק&quot;ס ובגמרא איתא ר&quot;ה בריה דרב נתן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he, together with his colleague Rav Huna bar Ḥinena, resided in the city of Sikra, which is adjacent to Maḥoza. Both of them disagreed with Rava, as is brought in Avodah Zarah 57b: that Rava permitted wine in which an idolater splashed [his hand] to be sold to idolaters, whereas Rav Huna bar Ḥinena and Rav Huna the son of Rav Naḥman forbade it; and when he happened to come to Maḥoza and asked Rava [about this], Rava then retracted his [ruling]. And in Bekhorot 54b he objects to the words of Rava. And he is likewise mentioned in Eruvin 42b according to the reading of *Dikdukei Soferim*, while in the [printed] Gemara it is found as Rav Huna the son of Rav Natan.</ab>
+<ab xml:id="s4" xml:lang="he">ומזה אנו רואין שהיה כמו חבירו דרבא. ובהוריות יב: מובא שיתיב רב פפא וקא מבעיא ליה — א&quot;ל הונא בריה דרב נחמן לר&quot;פ תנינא — קם (ר&quot;פ) נשקיה ברישיה ויהיב ליה ברתיה, ונראה בלי שום ספק שאין זה ר&quot;ה בריה דרב נחמן: א) יען שבב&quot;מ קראו &quot;רב&quot; הונא ולא הונא. ב) מי שהיה חבר לרבא יהיה צעיר מר&quot;פ שהיה תלמידו דרבא. ובאמת צ&quot;ל הונא מר בריה דרב נחמיה שהיה בישיבת רב אשי כמפורש בערכו, והיה כתוב בדר&quot;נ ונעשה מזה בריה דרב נחמן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">From this we see that he was like a colleague of Rava. In Horayot 12b it is brought that &quot;Rav Papa sat and raised a dilemma... Huna the son of Rav Naḥman said to Rav Papa: &#x27;We have learned [a Baraita]...&#x27; He (Rav Papa) arose, kissed him on his head, and gave him his daughter [in marriage].&quot; It appears without any doubt that this is not Rav Huna the son of Rav Naḥman: 1) Because in every place they called him &quot;Rav&quot; Huna, and not [merely] Huna. 2) [How could] one who was a colleague of Rava be younger than Rav Papa, who was a disciple of Rava? In truth, one must read &quot;Huna Mar the son of Rav Neḥemiah,&quot; who was in the academy of Rav Ashi, as is explained in his entry; and it was written [in abbreviated form] *b.d.R.N.* [the son of Rav Neḥemiah], and from this it was made into &quot;the son of Rav Naḥman.&quot;</ab>
+</div>
+</body></text>
+</TEI>

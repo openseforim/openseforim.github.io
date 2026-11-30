@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava bar Zavda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709753.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709753.html"><head>Rava bar Zavda</head>
+<ab xml:id="s1" xml:lang="he">נזכר בירושלמי יבמות פ&quot;א ה&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Yevamot 1:6.</ab>
+<ab xml:id="s2" xml:lang="he">ובויק&quot;ר פל&quot;ו־ו אמר ר&#x27; ברכיה בר חלבו בשמו, והיה כתוב רב&quot;א והוא ר&#x27; בא בר זבדא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Vayikra Rabbah 36:6 R&#x27; Berekhiah bar Ḥelbo spoke in his name, and it was written with the abbreviation ר&#x27; ב&quot;א, which stands for R&#x27; Ba, [so he is R&#x27; Ba] bar Zavda.</ab>
+</div>
+</body></text>
+</TEI>

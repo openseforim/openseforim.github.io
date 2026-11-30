@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rami bar Papa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710113.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710113.html"><head>Rami bar Papa</head>
+<ab xml:id="s1" xml:lang="he">יסופר ביומא עז: שרב יהודה ורב שמואל בר יהודה הוו קיימי אגודא דנהר פרת אמברא דחצדד והוה רמי ב&quot;פ מהך גיסא, רמא להו קלא מהו למיעבר למיתי לגבייכו למשאל שמעתא, א&quot;ל רב יהודה רב ושמואל דאמרי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It is related in Yoma 77b that Rav Yehuda and Rav Shmuel bar Yehuda &quot;were standing on the bank of the Euphrates River at the ferry of Ḥatzdad, and Rami bar Papa was on the other side. He called out to them: &#x27;What is [the law] regarding crossing over to come to you to ask a legal teaching?&#x27; Rav Yehuda said to him: &#x27;Rav and Shmuel both say, etc.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וב&quot;ב ק: יסופר שאחותו נשאת לרב אויא ומתה בחייו ועשה לה (בעלה) מעמד ומושב אמר רב יוסף טעה בתרתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bava Batra 100b it is related that his sister was married to Rav Avya and died during his lifetime, and he (her husband) performed for her &quot;standing and sitting&quot; [a mourning rite], [upon which] Rav Yosef said: &quot;He erred in two [matters].&quot;</ab>
+</div>
+</body></text>
+</TEI>

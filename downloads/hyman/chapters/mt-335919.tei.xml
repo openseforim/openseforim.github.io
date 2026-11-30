@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Kedi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335919.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335919.html"><head>Kedi</head>
+<ab xml:id="s1" xml:lang="he">שם זה נזכר בכמה מקומות בש״ס, ביומא מד. עב:, מנחות נה: יתיב רב אדא בר אהבה ואמרי לה כדי. ובמגילה ב:, יבמות צ., נזיר ב., חולין עג. פא. קיח. אמר רבא ואמרי לה כדי. ובמנחות ח. אמר רבי ואיתימא רי״בל ואמרי לה כדי. וכן הוא ברכות ל. לגרסת דק״ס, וב״מ ב. אמר ר״פ ואיתימא רב שימי בר אשי ואמרי לה כדי. ובכל אלו המקומות לא פירש רש״י כלום אך בגיטין פה: ברש״י ד״ה ולורכיה פירש כדי שם חכם. ומהרש״ל כב״מ ד. מפרש שאינו שם חכם אך הוא כמו בכדי-בחנם כלומר בלי שם האומר, וכן כתב בהליכות עולם, וכן הוא דעת רבינו שרירא גאון באגרתו ח״ב פ״ד בנוסח ב״ג תר״ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">This name is mentioned in several places in the Talmud: in Yoma 44a, 72b, and Menaḥot 55b: &quot;Rav Adda bar Ahavah sat, and some say Kedi.&quot; And in Megillah 2b, Yevamot 90a, Nazir 2a, and Ḥullin 73a, 81a, 118a: &quot;Rava said, and some say Kedi.&quot; And in Menaḥot 8a: &quot;R&#x27; Yehuda HaNasi said, and some say R&#x27; Yehoshua ben Levi, and some say Kedi.&quot; And so it is in Berakhot 30a according to the reading of Dikdukei Soferim, and in Bava Metzia 2a: &quot;Rav Pappa said, and some say Rav Shimi bar Ashi, and some say Kedi.&quot; And in all these places Rashi explained nothing, but in Gittin 85b, in Rashi beginning with the words &quot;ve-le-varkheih,&quot; he explained: &quot;Kedi is the name of a sage.&quot; And the Maharshal on Bava Metzia 4a explains that it is not the name of a sage, rather it is like &quot;bi-khedi&quot;—for naught, that is to say, without the name of the speaker. And so it is written in Halikhot Olam, and such is the opinion of Rabbeinu Sherira Gaon in his Epistle, Part 2, Chapter 4, in the version of Binyamin Goldberg, 5605 [1845].</ab>
+</div>
+</body></text>
+</TEI>

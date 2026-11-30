@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ika the son of Rav Ami</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333675.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333675.html"><head>Rav Ika the son of Rav Ami</head>
+<ab xml:id="s1" xml:lang="he">היה בזמן רבא כב&quot;ק קמט. שלמד לאיסור איך להקנות כספו המונח ביד רבא לבנו רב מרי ורבא הקפיד עליו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He lived in the time of Rava, as in Bava Batra [original has the scribal error Bava Kamma] 149a, where he taught Isur how to transfer ownership of his money, which was deposited in the hands of Rava, to his son Rav Mari, and Rava was resentful toward him.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר ב&quot;ק יב., ע&quot;ז ב., כריתות ו:, חולין עז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned in Bava Kamma 12a, Avodah Zarah 2a, Keritot 6b, Ḥullin 77b.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Adda bar Avimi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333357.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333357.html"><head>Rav Adda bar Avimi</head>
+<ab xml:id="s1" xml:lang="he">(אמורא בא&quot;י בדור הרביעי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(An Amora in Eretz Yisrael in the fourth generation).</ab>
+<ab xml:id="s2" xml:lang="he">היה תלמידו דר&#x27; חנינא (חברון דרבנן) כעירובין ט: דתני קמיה, ושם יב. ואמרי לה קמיה דר&#x27; חנינא בר פפי, וביוחסין היה גרסתו אבא בר אבימי, וברש&quot;י שם יד: ד&quot;ה משום, אדא בר מניומי, וכן היה תלמידו דר&#x27; זעירא, ור&#x27; חזקיה ור&#x27; נחום חבריו כברכות פ&quot;ט סה&quot;ב, ובתענית פ&quot;א ה&quot;ג איתא בר איבומה וצ&quot;ל בר אבימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was the disciple of R&#x27; Ḥanina (the colleague of the Rabbis), as in Eruvin 9b, where he recited [a baraita] before him, and there on 12a, &quot;and some say before R&#x27; Ḥanina bar Pappi&quot;; and in the Yuḥasin his reading was Abba bar Avimi, and in Rashi there on 14b, s.v. &quot;Mishum&quot;, Adda bar Minyomi. And likewise he was the disciple of R&#x27; Zeira, and R&#x27; Ḥizkiyah and R&#x27; Naḥum were his colleagues, as in Yerushalmi Berakhot chapter 9, end of halakhah 2; and in Yerushalmi Ta&#x27;anit 1:3 it appears as bar Ivumah, and one must read bar Avimi.</ab>
+</div>
+</body></text>
+</TEI>

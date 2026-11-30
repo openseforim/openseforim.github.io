@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥanan of Nehardea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717398.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717398.html"><head>Rav Ḥanan of Nehardea</head>
+<ab xml:id="s1" xml:lang="he">בשבת פב. חולק עם רב חסדא ורב המנונא, ושם קנה. תני רב חנן מנהרדעא אבל מה שמצינו קידושין פא: רב חנן מנהרדעא איקלעא לרב כהנא לפום נהרא חזיה דיתיב וקא גרס וקיימא בהמה קמיה א&quot;ל לא סבר לה מר אפילו עם בהמה א&quot;ל לאו אדעתאי, ובנדה סו. סבר ר&quot;כ למימר – א&quot;ל רב חנן מנהרדעא וכו&#x27; נראה שבשתי המקומות צ&quot;ל רב נחמן מנהרדעא [כבחולין צה:, כידוע שר&quot;כ מפום נהרא היה רבו דרב אשי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Shabbat 82a he disagrees with Rav Ḥisda and Rav Hamnuna, and there on 155a: &quot;Rav Ḥanan of Nehardea taught.&quot; However, regarding what we find in Kiddushin 81b: &quot;Rav Ḥanan of Nehardea happened to come to Rav Kahana at Pum Nahara. He saw that he was sitting and studying, and an animal was standing before him. He said to him: &#x27;Does the Master not hold [the teaching of banning seclusion] even with an animal?&#x27; He said to him: &#x27;It was not on my mind,&#x27;&quot; and in Niddah 66a: &quot;Rav Kahana thought to say — Rav Ḥanan of Nehardea said to him, etc.,&quot; it appears that in both places one must read Rav Naḥman of Nehardea [as in Ḥullin 95b], as it is known that Rav Kahana of Pum Nahara was the teacher of Rav Ashi.</ab>
+</div>
+</body></text>
+</TEI>

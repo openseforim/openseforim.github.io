@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ḥizkiyah ha-Turgemana [the Interpreter]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710750.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710750.html"><head>Ḥizkiyah ha-Turgemana [the Interpreter]</head>
+<ab xml:id="s1" xml:lang="he">ביוחסין ובסדר הדורות לא נמצא שום אמורא כזה, וכבר תפסו עליהם הגאון בעל ערך מלין ערך אמורא צד 121, והר&quot;ש בובער ז&quot;ל באוצר הספרות חלק ד&#x27; צד 173, והגאון בעל נחל עדן, ובדו&quot;ר חלק ג&#x27; צד 46 בהערה 11, ובהכרם, ובאוצר ישראל וכולם מתנבאין בסגנון אחד שנזכר ב&quot;ר פס&quot;ה-יא וז&quot;ל ויאמר אליו (לעשו) בני ויאמר הנני, הדא הוא דכתיב (משלי כז) כי יחנן קולו אל תאמן בו, חזקיה תורגמינא אמר (שם) כי שבע תועבות לבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yuḥasin and in Seder ha-Dorot no such Amora is found. They have already been criticized for this by the Gaon, the author of Erekh Millin, under the entry &quot;Amora,&quot; page 121; and R&#x27; Shlomo Buber, of blessed memory, in Otzar ha-Sifrut, Part 4, page 173; and the Gaon, the author of Naḥal Eden; and in Dor Dor ve-Dorshav, Part 3, page 46, note 11; and in Ha-Kerem; and in Otzar Yisrael. And all of them prophesy in the same style, that he is mentioned in Bereshit Rabbah 65:11, and these are its words: &quot;&#x27;And he said to him (to Esau): My son; and he said: Here I am&#x27; [Genesis 27:1]. This is what is written (Proverbs 27 [26:25]): &#x27;When he makes his voice gracious, do not believe him&#x27;—Ḥizkiyah ha-Turgemana [the Interpreter] said (ibid.): &#x27;For there are seven abominations in his heart.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובמחילה מכבודם כי כולם שגו ברואה, ואין זה שם אמורא אך קאי על חזקיה המלך, כידוע שמן פ&#x27; כ&quot;ה במשלי, אמרו גם אלה משלי שלמה אשר העתיקו אנשי חזקיה, וזה שאמר המדרש הדא הוא כדתיב כי יחנן קולו אל תאמן בו (וזה מאמר מוסגר שחזקיה שהוא העתיק דברי שלמה אמר הטעם יען) כי שבע תועבות בלבו, וזה ברור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And with all due respect to their honor, they all erred in their vision, for this is not the name of an Amora, rather it refers to King Hezekiah [Ḥizkiyah]. As is known, from Chapter 25 in Proverbs, they said: &quot;These also are proverbs of Solomon, which the men of Hezekiah transcribed&quot; [Proverbs 25:1]. And this is what the Midrash says: &quot;This is what is written: &#x27;When he makes his voice gracious, do not believe him&#x27;&quot; (and this is a parenthetical statement, that Hezekiah, who transcribed the words of Solomon, stated the reason: because) &quot;&#x27;for there are seven abominations in his heart.&#x27;&quot; And this is clear.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Siman</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344876.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344876.html"><head>Siman</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ב קיג. סימן אמר רבה בר רב שילא, ובמסורת הש&quot;ס כתב י&quot;ל שהוא שם חכם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Batra 113a: &quot;Siman said Rabbah bar Rav Shila,&quot; and in Masoret HaShas he wrote that it is possible to say that it is the name of a Sage.</ab>
+<ab xml:id="s2" xml:lang="he">ויותר נראה שחסר בגמרא תיבת אימם סימן, והוא ר&quot;ת המקראות איש, ידבקנו, מטות, ממטה או שצ&quot;ל בחב&quot;ש סימן והוא שמות האמוראין שמתרצין שם, וכן הוא דעת בעל דק&quot;ס שם אות ט&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it seems more likely that the word &quot;Imam [as a] mnemonic [siman]&quot; is missing in the Gemara, and it is an acronym of the verses &quot;Every man [ish],&quot; &quot;shall cleave [yidbekennu],&quot; &quot;tribes [matot],&quot; &quot;from a tribe [mi-mateh]&quot;; or that one must read &quot;BaḤaBaSh [as a] mnemonic [siman],&quot; and it is [an acronym of] the names of the Amoraim who give answers there, and such is the opinion of the author of Dikdukei Soferim there, letter 9.</ab>
+</div>
+</body></text>
+</TEI>

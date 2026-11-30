@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ravin bar Ḥinena (or Ḥanina)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333310.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333310.html"><head>Ravin bar Ḥinena (or Ḥanina)</head>
+<ab xml:id="s1" xml:lang="he">שנים היו אחד היה תלמידו דרב חסדא ככתובות נג. יתיב רבין בר חנינא קמיה דרב חסדא וקאמר משמיה דר&#x27; אלעזר א&quot;ל אי לאו דקאמרת לי משמיה דגברא רבה וכו&#x27;, ובמנחות ל: רבין בר חיננא (ובחולין עה: בר חנינא) אמר עולא א&quot;ר חנינא. ומצינו אותו בא&quot;י כחולין קכב. יתיב ר&#x27; זירא וקמבעי ליה - א&quot;ל רבין בר חיננא הכי אמר עולא ארי&quot;בל - א&quot;ל ר&quot;ז חדא הויא לך אמרת, תא חזי מה בין תקיפי דא&quot;י לחסידי דבבל, והמעשה היה בא&quot;י ששם קראו את ר&quot;ז חסיד דבבל כפר&quot;שי, וגם כשהיה ר&quot;ז בבבל לא בא לידי מדרגה כזו והיה אך מתלמידי דרב יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">There were two. One was a disciple of Rav Ḥisda, as in Ketubot 53a: &quot;Ravin bar Ḥanina sat before Rav Ḥisda and said in the name of R&#x27; Elazar... He said to him: &#x27;Were it not that you said [it] to me in the name of a great man, etc.&#x27;&quot; And in Menaḥot 30b: &quot;Ravin bar Ḥinena (and in Ḥullin 75b: bar Ḥanina) said [in the name of] Ulla [who] said [in the name of] R&#x27; Ḥanina.&quot; And we find him in Eretz Yisrael, as in Ḥullin 122a: &quot;R&#x27; Zeira sat and inquired... Ravin bar Ḥinena said to him: &#x27;Thus said Ulla [who] said [in the name of] R&#x27; Yehoshua ben Levi...&#x27; R&#x27; Zeira said to him: &#x27;You had one [tradition, and] you stated it. Come and see what [difference there is] between the stern ones of Eretz Yisrael and the pious ones of Babylonia.&#x27;&quot; And the incident took place in Eretz Yisrael, for there they called R&#x27; Zeira &quot;the pious one of Babylonia,&quot; as in Rashi&#x27;s commentary; and also, when R&#x27; Zeira was in Babylonia, he had not reached such a stature and was only among the disciples of Rav Yehuda.</ab>
+<ab xml:id="s2" xml:lang="he">ויש רבין בר חיננא אחי רב דימי תלמידו דרבא כב&quot;ב יג: רבה (רבין, דק&quot;ס) בר חיננא ורב דימי בר חיננא שבק להו אבוה ב&#x27; אמהתא אתו לקמיה דרבא, וזה רבין נזכר פסחים קט: אמר רב אשי אמר לי רבין בר חיננא שלחן של מקדש של פרקים הוה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there is Ravin bar Ḥinena, the brother of Rav Dimi, a disciple of Rava, as in Bava Batra 13b: &quot;Rabbah (Ravin, Dikdukei Soferim) bar Ḥinena and Rav Dimi bar Ḥinena—their father left them two maidservants, [and] they came before Rava.&quot; And this Ravin is mentioned in Pesaḥim 109b: &quot;Rav Ashi said: Ravin bar Ḥinena said to me: &#x27;The table of the Sanctuary was made of joints [so that it could be taken apart].&#x27;&quot;</ab>
+</div>
+</body></text>
+</TEI>

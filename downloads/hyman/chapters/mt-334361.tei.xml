@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tavi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334361.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334361.html"><head>R&#x27; Tavi</head>
+<ab xml:id="s1" xml:lang="he">היה בבלי, ושם נקרא אך בשם טבי כתמורה לד. רמי ליה טבי לר&quot;נ - א&quot;ל שנית נזיר - אישתיק ר&quot;נ - א&quot;ל מידי שמיע לך בהא, א&quot;ל הכי אמר רב ששת וכו&#x27;. וכן אמר בשם רב חסדא בירושלמי שבת פ&quot;ג ה&quot;ז, סוכה פ&quot;ג סה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a Babylonian, and there he was called only by the name Tavi, as in Temurah 34a: Tavi raised a contradiction to Rav Naḥman – he said to him: &quot;You have taught: A nazirite&quot; – Rav Naḥman was silent – he said to him: &quot;Have you heard anything on this?&quot;, he said to him: &quot;Thus said Rav Sheshet, etc.&quot; And likewise he spoke in the name of Rav Ḥisda in Yerushalmi Shabbat 3:7, [and Yerushalmi] Sukkah 3, end of halakhah 1.</ab>
+<ab xml:id="s2" xml:lang="he">ועלה אח&quot;כ לא&quot;י והיה תלמידו דר&#x27; יאשיה ב&#x27; כברכות טו: סג., יומא סה: טבי א&quot;ר יאשיה, ובתמורה פ&quot;ב ה&quot;א-ז. ר&#x27; טבי בשם ר&#x27; יאשיה בי ר&#x27; ינאי, ושקלים רפ&quot;א ר&#x27; טבי ר&#x27; יאשיה בשם כהנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And afterwards he went up to Eretz Yisrael and was the disciple of R&#x27; Yoshiyah the Second, as in Berakhot 15b, 63a, [and] Yoma 65b: &quot;Tavi [said that] R&#x27; Yoshiyah said&quot;, and in Temurah chapter 2 halakhah 1 (7a [?]): &quot;R&#x27; Tavi in the name of R&#x27; Yoshiyah son of R&#x27; Yannai&quot;, and [Yerushalmi] Shekalim, start of chapter 1: &quot;R&#x27; Tavi, R&#x27; Yoshiyah in the name of Kahana.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובן מצינו בירושלמי תרומות פ&quot;ח סה&quot;ג, סוכה רפ&quot;ב, סוטה פ&quot;ג סה&quot;א שאמר בשם רב, ובשבת ספ&quot;יט ר&#x27; טביי בשם שמואל, וביבמות פ&quot;ח ה&quot;א גרס ר&#x27; טבי בשם שמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise we find in Yerushalmi Terumot 8, end of halakhah 3, [Yerushalmi] Sukkah, start of chapter 2, [and Yerushalmi] Sotah 3, end of halakhah 1, that he spoke in the name of Rav, and in [Yerushalmi] Shabbat, end of chapter 19: &quot;R&#x27; Tavai in the name of Shmuel&quot;, and in [Yerushalmi] Yevamot 8:1 the reading is: &quot;R&#x27; Tavi in the name of Shmuel.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ונזכר מגילה ו. ר&#x27; טבי אמר טעמא דרש&quot;בג וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he is mentioned in Megillah 6a: &quot;R&#x27; Tavi said: The reason of Rabban Shimon ben Gamliel, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">האומרים בשמו מצינו ר&#x27; חזקיה תרומות פ&quot;ח סה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">[Among] those who speak in his name we find: R&#x27; Ḥizkiyah, [Yerushalmi] Terumot 8, end of halakhah 3.</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; יוסי בשמו סוכה רפ&quot;ג, סוטה פ&quot;ג סה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Yose in his name, [Yerushalmi] Sukkah, start of chapter 3, [and Yerushalmi] Sotah 3, end of halakhah 1.</ab>
+<ab xml:id="s7" xml:lang="he">ומצינו ר&#x27; אבודמי בר ברתיה דר&#x27; טבי סנהדרין פ&quot;ו ה&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And we find R&#x27; Avudimi the son of the daughter of R&#x27; Tavi, [Yerushalmi] Sanhedrin 6:5.</ab>
+</div>
+</body></text>
+</TEI>

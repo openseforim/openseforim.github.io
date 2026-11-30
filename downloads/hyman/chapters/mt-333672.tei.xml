@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ika</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333672.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333672.html"><head>Rav Ika</head>
+<ab xml:id="s1" xml:lang="he">היה אדם גדול בזמן אביי ונשא אחות רב אחא בר יעקב וילדה לו את רב אחא ובנו היה גדול כ&quot;כ עד שאביו נקרא ע&quot;ש בנו כע&quot;ז סה. אבוה דרב אחא בריה דרב איקא הוה שפיך להו חמרא לעכ&quot;ום ואזיל מעביר להוא מעברא ויהבו ליה גולפי באנגרא אתו וא&quot;ל לאביי, ובכתובות עד. רב אחא בריה דרב איקא בר אחתיה דרב אחא ב&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a great man in the time of Abaye, and he married the sister of Rav Aḥa bar Yaakov, and she bore him Rav Aḥa. His son was so great that his father was called after the name of his son, as in Avodah Zarah 65a: &quot;The father of Rav Aḥa the son of Rav Ika used to pour out wine for gentiles and go and carry it for them across the ford, and they gave him the jars as his wage. People came and told Abaye.&quot; And in Ketubot 74a: &quot;Rav Aḥa the son of Rav Ika, the son of the sister of Rav Aḥa bar Yaakov.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וב&quot;ק כב. מצינו ר&quot;ה בר מנוח משמיה דרב איקא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Bava Kamma 22a we find: &quot;Rav Huna bar Manoah in the name of Rav Ika.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ויש רב אידי בריה דרב איקא יבמות מג., ר&quot;ה בריה דרב איקא פסחים נב:, רב חיננא בריה דרב איקא ברכות כה:, רב שמואל בריה דרב איקא ע&quot;ז סט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there is Rav Idi the son of Rav Ika (Yevamot 43a), Rav Huna the son of Rav Ika (Pesaḥim 52b), Rav Ḥinena the son of Rav Ika (Berakhot 25b), [and] Rav Shmuel the son of Rav Ika (Avodah Zarah 69a).</ab>
+</div>
+</body></text>
+</TEI>

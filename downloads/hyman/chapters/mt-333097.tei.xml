@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Yehuda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333097.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333097.html"><head>R&#x27; Abba bar Yehuda</head>
+<ab xml:id="s1" xml:lang="he">או יודן. נזכר בב&quot;ר פ&quot;כג-ה ופדר&quot;ב מג: ר&#x27; אבא בר יודן בשם ר&#x27; אחא, ובנדרים פ&quot;ו ה&quot;ר ר&#x27; בא בר יהודה בשם דבית ר&#x27; אחא ונראה שצ&quot;ל בשם ר&#x27; אחא. וכן מצינו שהש&quot;ר פ&quot;ה-יד שאמר בשם ר&#x27; יהודה (בר סימון) ומה שמצינו עירובין פ&quot;ו ה&quot;ו ר&#x27; אבא בר יהודה בשם רב, הוא ט&quot;ס וצ&quot;ל ר&#x27; אבא בשם רב יהודה בשם רב כדמובא שם פ&quot;ח ה&quot;ד, ובשבועות ר&quot;פג ר&#x27; בא בר רב יהודה בשם רב צ&quot;ל ג&quot;כ בשם רב יהודה ותיבת &quot;רב&quot; מיותר. ובע&quot;ז פ&quot;ב ה&quot;ט ר&#x27; אבא בר רב יהודה, צ&quot;ל כמו שמובא המאמר היקר ויק&quot;ר פ&quot;ז-כ שאמר כל מה שפסל הקב&quot;ה בבהמה הכשיר באדם, פסל בבהמה עורת או שבור - והכשיר באדם שנא&#x27; לב נשבר ונדכה אלקים לא תבזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Or Yudan. He is mentioned in Bereishit Rabbah 23:5 and Pesikta de-Rav Kahana 43b: R&#x27; Abba bar Yudan in the name of R&#x27; Aḥa. And in Yerushalmi Nedarim 6:4 [it reads] R&#x27; Ba bar Yehuda in the name of the house of R&#x27; Aḥa, and it appears that one must read &quot;in the name of R&#x27; Aḥa.&quot; And similarly we find in Shir HaShirim Rabbah 5:14 that he spoke in the name of R&#x27; Yehuda (bar Simon). And that which we find in Yerushalmi Eruvin 6:6, &quot;R&#x27; Abba bar Yehuda in the name of Rav,&quot; is a scribal error, and one must read &quot;R&#x27; Abba in the name of Rav Yehuda in the name of Rav,&quot; as is brought there in 8:4. And in Yerushalmi Shevuot, start of chapter 3, &quot;R&#x27; Ba bar Rav Yehuda in the name of Rav,&quot; one must also read &quot;in the name of Rav Yehuda,&quot; and the word &quot;Rav&quot; [before Yehuda] is superfluous. And in Yerushalmi Avodah Zarah 2:9, &quot;R&#x27; Abba bar Rav Yehuda,&quot; one must read [R&#x27; Abba bar Yudan], as the precious statement is brought in Vayikra Rabbah 7:2, where he said: &quot;Everything that the Holy One, blessed be He, disqualified in an animal, He declared fit in a man; He disqualified in an animal &#x27;blind or broken&#x27; [Leviticus 22:22] — and He declared [it] fit in a man, as it is said: &#x27;A broken and contrite heart, O God, You will not despise&#x27; [Psalms 51:19].&quot;</ab>
+</div>
+</body></text>
+</TEI>

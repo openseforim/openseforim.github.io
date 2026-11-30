@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Todos the Physician</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334422.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334422.html"><head>Todos the Physician</head>
+<ab xml:id="s1" xml:lang="he">נזכר במשנה בכורות פ&quot;ד מ&quot;ד מעשה בפרה שנטלה האם שלה והאכילה ר&#x27; טרפון לכלבים ובא מעשה לפני חכמים (ביבנה, גמרא) והתירוה, אמר תודוס הרופא אין פרה וחזירה יוצאה מאלכסנדריא עד שהם חותכין את האם שלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in the Mishnah, Bekhorot 4:4: &quot;There was an incident concerning a cow whose womb was removed, and R&#x27; Tarfon fed it to the dogs; and the matter came before the Sages (in Yavneh, Gemara) and they permitted it. Todos the Physician said: &#x27;No cow or sow leaves Alexandria until they cut out its womb.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובנזיר נב. ותוספתא אהלות פ&quot;ד מעשה שהביאו קופה מלאה עצמות לב&quot;הכנ של טרסיים והניחוה באויר ונכנס תודוס הרופא וכל הרופאים ואמרו אין כאן שדרה ממת אחד, ומובא המעשה בברכות פ:א ה&quot;א-ו: ושם היה ר&quot;ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Nazir 52a and Tosefta Oholot Chapter 4: &quot;There was an incident where they brought a basket full of bones to the synagogue of the Tarsians and placed it in the open air, and Todos the Physician and all the physicians entered and said: &#x27;There is not here a spinal column from a single corpse.&#x27;&quot; And the incident is brought in Yerushalmi Berakhot 1:1 (6b), and R&#x27; Akiva was there.</ab>
+</div>
+</body></text>
+</TEI>

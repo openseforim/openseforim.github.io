@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 499</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p499.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p499.html"><head>Page 499</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܒ̈ܠܐ ܙܚܝ ܡܠ̈ܐܐܪܝܐ ܗ̄ܘܵܘ ܛܘܼܪܹ̈ܐ ܘܪ̈ܵܡܵܬ݂ܵܐ ܘܢܲܚ̈ܠܹܐ ܕܲܚܕ݂ܵܪ̈ܲܝ ܡܝܼܠܝܼܛܝܼܢܝܼ ܡ̣ܢ ܬܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ ܐܲܓܵܐܓܪ̈ܵܢܹܐ (ܐܲܓܵܐܓܪܵܝܹ̈ܐ) ܕܲܡܓܲܝܵܤܝܼܢ ܗ̄ܘ̣ܵܘ ܒܟ݂ܠܕܘܼܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The mountains, hills, and valleys around Melitene were full of Agagrian (or Hagarene) Turkmens, who were raiding everywhere.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡ̣ܢ ܚܕܵܐ ܒܲܠܚܘܿܕ݂ ܩܪܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">From a single village,</ab>
+<ab xml:id="s3" xml:lang="syr">ܒܐܲܬ݂ܪܵܐ ܕܲܚܤܸܢܡܲܢܨܘܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">in the district of Ḥiṣn Manṣūr,</ab>
+<ab xml:id="s4" xml:lang="syr">ܫܲܒ݂ܥܵܐ ܐܲܠܦܲܝ̈ܵܐ ܬܵܘܪܹ̈ܐ ܘܬ݂ܵܘܪ̈ܵܬ݂ܵܐ ܘܚܸܡܪܵܐ ܘܐܲܬܵܢܹ̈ܐ ܢ̣ܤܲܒ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">they took seven thousand oxen, cows, donkeys, and she-asses,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܐܲܪܒ݁ܥܝܼܢ ܘܚܲܡܫܵܐ ܐܲܠܦܲܝܵܐ ܥܸܪ̈ܒܹܐ ܘܥܸ̈ܙܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and forty-five thousand sheep and goats.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܚܲܕ݂ܘ ܬܘܼܒ݂ ܓܕܲܝܪܵܐ ܕܡܵܐܕܝܼܩ ܘܲܕ݂ܡܵܪܝ ܐܵܤܝܵܐ ܘܡܵܪܝ ܕܝܼܡܲܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And they also seized the pen (sheepfold) of Mādīq, and of Mār Asyā and Mār Dīmaṭ,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܚܲܠܸܨܘ ܡܸܢܗܘܿܢ ܡܠܘܿܐܵܐ ܪܲܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and carried off from them a great amount of booty.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܗ݀ܘ ܥܵܠܝܼ ܒܲܗܵܐܕܘܼܪ ܪܕܲܦ ܘܐܲܦܸܩ̣ ܐܸܢܘܿܢ ܡ̣ܢ ܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And that ʿAlī Bahādur pursued and drove them out of the country,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܠܪܹܫܗܘܿܢ ܕܲܫܡܹܗ ܫܘܼܬܝܼ (ܓ̰ܘܼܬܝܼ؟) ܒܵܓ̇ ܠܲܒ݂ܟܹܗ ܘܚܲܒ݂ܫܹܗ ܒܚܸܤܢܵܐ ܕܡܲܤܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and their leader, whose name was Shūtī (Jūtī?) Beg, he captured and imprisoned in the fortress of Masara.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܟܲܕ݂ ܒܫܲܝܢܵܐ ܗܵܢܵܐ ܐܲܫܝܼܠܵܐ ܥܢܹܝܢ ܗ̄ܘ̣ܵܘ ܒܢܲܝ̈ ܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And while the people of Melitene were occupied in this false peace,</ab>
+<ab xml:id="s11" xml:lang="syr">ܢܦܲܩ̣ܘ ܒܵܐܓ̰ܘܼ ܥܲܡ ܚܲܝ̈ܠܵܘܵܬܹܗ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܓܵܘܵܝܵܐ ܕܒ݂ܹܬ݂ܘܿܢܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Baiju went forth with his forces from the inner country of Bithynia,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܸܬ݂ܦ̮ܫܸܛܘ ܒܝܵܘ̈ܡܲܝ ܢܝܼܤܵܢ ܒܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܓܵܠܵܛܝܵܐ ܘܲܕ݂ܩܵܦܵܕ݂ܘܿܩܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and they spread out during the days of Nisan into the regions of Galatia and Cappadocia.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܫܲܪܝܼܘ ܡܲܩܪܒ݂ܝܼܢ ܥܲܠ ܚܸܤ̈ܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And they began attacking the fortresses,</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܢܲܫܠ̱ܡܘܼܢ ܠܪܘܼܟ̇ܢ ܐܲܠܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">so that they might surrender to Rukn al-Dīn.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܡܛܵܘ ܠܐܲܒܠܲܤܬܲܝܢ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And they arrived at the city of Albistan,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܫܲܕ݂ܘ ܕܡܵܐ ܕܟ݂ܠܹܗ ܥܲܡܵܐ ܕܒ݂ܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and shed the blood of all the people who were in it,</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܲܝܟ݂ ܫܲܒ݂ܥܵܐ ܐܲܠܦܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">about seven thousand,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܛܠܵܝܹ̈ܐ ܘܛܲܠ̈ܝܵܬ݂ܵܐ ܕܒܲܪܘ ܒܫܸܒ݂ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and the boys and girls they carried off into captivity.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܡ̣ܛܵܘ ܠܡܝܼܠܝܼܛܝܼܢܝܼ ܒܝܘܿܡ ܫܲܒ݁ܬ݂ܵܐ ܟܸܤܐܵܐ ܕܐܝܼܠܘܿܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And they reached Melitene on Saturday, the day of the new moon of Elul.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܗ݀ܘ ܒܲܗܵܐܕܘܼܪ ܥ̣ܪܲܩ ܠܓܵܐܟ݂ܬܲܝ (ܠܓܵܐܟ݂ܬܝܼ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And that Bahādur fled to Gākhtai (Gākhtī?).</ab>
+<ab xml:id="s21" xml:lang="syr">ܒܵܐܓ̰ܘܼ ܕܹܝܢ ܐܵܘܡ̣ܝܼ ܠܲܒ̈ܢܲܝ ܡܝܼܠܝܼܛܝܼܢܝܼ ܒܐܲܦܲܝ̈ ܪܘܼܟ̇ܢ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Then Baiju made the people of Melitene swear allegiance to Rukn al-Dīn,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܫ̣ܩܲܠ ܡܸܢܵܗ̇ ܡܠܘܿܐܵܐ ܕܕܹܝܼܢܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he took from it a full load of dinars,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܫ݂ܒܲܩ ܒܵܗ̇ ܚܲܕ݂ ܡ̣ܢ ܥܲܒ̈ܲܕܹܐ ܕܪܘܼܟ̇ܢ ܐܲܠܕܝܼܢ ܕܲܫܡܹܗ ܦܲܟ݂ܪ ܐܲܠܕܝܼܢ ܐܲܝܵܐܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and left in it one of the servants of Rukn al-Dīn named Fakhr al-Dīn Ayaz,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܗ݀ܘ ܐܲܫ̣ܩܸܠ ܠܐܲܦܲܝ̈ ܚܸܤܢܵܐ ܕܙܵܐܝܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and he himself set out towards Ḥiṣn Ziyād (Kharput),</ab>
+<ab xml:id="s25" xml:lang="syr">ܡܸܛܠ ܕܐܸܬ݂ܵܐ ܠܹܗ ܦܘܼܩܕܵܢܵܐ ܡ̣ܢ ܡܠܸܟ ܡܲܠܟܹ̈ܐ ܗܘܼܠܵܐܟܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">because a command had come to him from the King of Kings, Hulegu,</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܒܲܪܗܝܼܒ݂ܘܼ ܢܸܚܘܿܬ݂ ܠܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">that he should quickly go down to Baghdad.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܕ݂ ܥܸܠܲܬ݀ ܫܲܢ̄ܬܵܐ .ܐܢܤܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And when the year 1569 entered,</ab>
+<ab xml:id="s28" xml:lang="syr">ܤܲܓ݁ܝܼ ܠܐܲܬ݂ܪܵܐ ܗܵܘ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">[Baiju did] great [harm] to that country {OCR?}.</ab>
+<ab xml:id="s29" xml:lang="syr">ܡܸܛܠ ܕܡܵܠܹܟ̇ ܨܵܐܠܹܚ ܒܲܪ ܒܲܕܪܐܲܠܕܝܼܢ ܡܵܪܵܐ ܕܡܵܘܨܠ ܒܗܘܿܢ ܒܝܵܘ̈ܡܵܬܵܐ ܗܵܢ̇ܘܿܢ ܐܲܬܝܼ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܬܸܫܡܸܫܬܵܐ ܕܗܘܼܠܵܐܟܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Because Malik Ṣāliḥ, son of Badr al-Dīn, the lord of Mosul, had in those days come from the service of Hulegu,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܸܬ݂ܝܲܗܒܲܬ݀ ܠܹܗ ܬܘܼܪܟܵܐܢ ܒܲܪ̄ܬ݂ ܓ̰ܲܠܵܐܠ ܐܲܠܕܝܼܢ ܟ݂ܵܘܵܐܪܲܙܡܫܵܐܗ ܐܲܢ̄ܬ݁ܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and Turkān, the daughter of Jalāl al-Dīn Khwarazmshah, had been given to him as a wife,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܥܲܡܹܗ ܗ̄ܘܵܬ݂ ܒܐܸܤܟ݂ܡܵܐ ܕܡܘܼܓ݂ܠܵܝ̈ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and she was with him dressed in the attire of Mongol women.</ab>
+<ab xml:id="s32" xml:lang="syr">ܐܹܝܢ ܒܢܲܝ̈ ܐܲܬ݂ܪܵܐ ܟܠܗܘܿܢ ܠܲܡܕܝܼܢ̄ܬܵܐ ܥ̣ܪܲܩܘ ܘܐܸܬ݁ܛܲܫܼܝܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Indeed, all the inhabitants of the country fled and hid in the city,</ab>
+<ab xml:id="s33" xml:lang="syr">ܥܕܲܡܵܐ ܕܲܥ̣ܒܲܪ ܒܵܐܓ̰ܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">until Baiju had passed through.</ab>
+<ab xml:id="s34" xml:lang="syr">ܥܵܠܝܼ ܒܲܗܵܐܕܘܼܪ ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Then ʿAlī Bahādur,</ab>
+<ab xml:id="s35" xml:lang="syr">ܡܸܚܕܵܐ ܕܲܥܒܲܪ ܦܪܵܬ݂ ܒܵܐܓ݂ܘܼ ܢܘܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">as soon as Baiju Noyan had crossed the Euphrates,</ab>
+<ab xml:id="s36" xml:lang="syr">ܗ̣ܦܲܟ݂ ܐܸܬ݂ܵܐ ܠܡܝܼܠܝܼܛܝܼܢܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">returned and came to Melitene.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܒ̈ܢܲܝ ܡܕܝܼܢ̄ܬܵܐ ܡܸܛܠ ܕܝܼܡ̣ܝܼܘ ܗ̄ܘ̣ܵܘ ܠܪܘܼܟܿܢ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And the citizens, because they had sworn allegiance to Rukn al-Dīn,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܵܦ ܡ̣ܢ ܕܸܚܠܲܬ݂ܗܘܿܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and also out of their fear</ab>
+<ab xml:id="s39" xml:lang="syr">1500 ܕܝܵܘ̈ܢܵܝܹܐ: ܒܙܲܒ݂ܢܵܐ ܕܬܸܫܪ̈ܝܵܬ݂ܵܐ ܡܛܵܐ ܒܵܐܓ̰ܘܼ ܢܘܝܼܢ ܠܡܵܘܨܸܠ: ܘܠܵܐ ܐܲܗܲܪ</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">1500 of the Greeks: in the season of the Tishrins Baiju Noyan reached Mosul, and did not delay</ab>
+</div>
+</body></text>
+</TEI>

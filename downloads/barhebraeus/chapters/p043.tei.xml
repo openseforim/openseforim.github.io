@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 43</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p043.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p043.html"><head>Page 43</head>
+<ab xml:id="s1" xml:lang="syr">2 ܝܘܼܒܵܠܐܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The 21st Jubilee {OCR?}.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܝܘܢܵܝܹ̈ܐ ܚܲܢ̈ܦܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Pagan Greek Kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܥܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Ten.</ab>
+<ab xml:id="s4" xml:lang="syr">ܗܵܢܵܐ ܒܲܫܢܲܬ݂ ܐܲܪܒܲܥ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">In his fourth year,</ab>
+<ab xml:id="s5" xml:lang="syr">ܠܩܘܼܙܝܼܩܘܿܣ ܡܲܠܟܵܐ ܕܤܘܼܪܝܼܐ ܒܢܘܼܪܵܐ ܐܘܩܸܕ݂ ܟܲܕ݂ ܚܲܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">he burned Cyzicus, king of Syria, with fire while he was alive.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܗ݀ܘ ܥܲܠ ܤܘܼܪܝܵܐ ܫܲܢ̄ܬܵܐ ܚܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he ruled over Syria for one year.</ab>
+<ab xml:id="s7" xml:lang="syr">ܟܸܢ ܩܵܡ̣ ܦܝܼܠܝܼܦܘܿܣ ܥܲܠ ܤܘܼܪܝܵܐ ܬܲܪܬܹܝܢ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Then Philip arose over Syria for two years.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܵܦ ܗ݀ܘ ܐܸܬ݁ܕܚܸܩ ܡ̣ܢ ܥܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he too was expelled by the people,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܲܟ݂ܡܲܢ ܕܲܡܥܲܕܪܵܢܵܐ ܗ̄ܘ̣ܵܐ ܒܝܲܩܕܵܢܹܗ ܕܩܘܼܙܝܼܩܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">inasmuch as he was an accomplice in the burning of Cyzicus.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܥܲܡܵܐ ܠܫܘܼܥܒܵܕܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܢܩܸܦ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Therefore, the people joined themselves in subjection to the Romans.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ ܕܗܵܢܵܐ ܦܛܘܿܠܘܿܡܹܐܘܿܣ ܐܵܠܹܟ݂ܤܲܢܕܪܘܿܣ ܒܸܛ̣ܠܲܬ݀ ܡܲܠܟ݁ܘܼܬܵܐ ܕܝܵܘܢܵܝܹ̈ܐ ܟܠܵܢܵܐܝܼܬ݂ ܡ̣ܢ ܤܘܼܪܝܼܵܐ ܘܐܵܤܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in the sixth year of this Ptolemy Alexander, the kingdom of the Greeks ceased entirely from Syria and Asia.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܸܫܬܲܥܒ݁ܕܲܬ݀ ܐܲܢܛܝܘܿܟ݂ܝܵܐ ܠܪ̈ܗܘܿܡܵܝܹܐ ܒܲܫܢܲܬ݂ ܡܲܐܬܹܲܝܢ ܘܥܸܤܪܝܼܢ ܕܝܵܘܢܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And Antioch was subjected to the Romans in the year two hundred and twenty of the Greeks.</ab>
+<ab xml:id="s13" xml:lang="syr">ܒܵܬܲܪ ܝܟ݂ܤܲܢܕܪܘܿܣ ܬܘܼܒ݂ ܦܢܵܐ ܤܘܿܛܲܝܪ ܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">After Alexander, Soter his brother returned again,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܫܢܲܝ̈ܐ ܬܡܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he reigned for eight years.</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܵܢܵܐ ܗܦܲܟ݂ ܐܸܬ݂݂ܵܐ ܡ̣ܢ ܩܘܼܦܪܘܿܣ ܕܐܝܼܬ݂ܵܘܗܝ ܒܲܥܪܘܼܩܝܵܐ ܡ̣ܢ ܐܸܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">This man returned and came from Cyprus, where he had been in flight from his mother,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܬ݂ܟܲܬܲܫ ܘܐܲܦ݂ܩܹܗ ܠܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and he fought and expelled his brother,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܦܢܵܐ ܥܲܠ ܫܸܕ̄ܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and returned to his throne {OCR?}.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܗ݀ܘ ܤܘܿܛܲܝܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And that Soter,</ab>
+<ab xml:id="s19" xml:lang="syr">ܕܐܸܬ݂ܩ̣ܪܝܼ ܦܘܼܤܩܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">who was called Physcon,</ab>
+<ab xml:id="s20" xml:lang="syr">ܒܐܵܠܹܟ݂ܤܲܢܕܪܝܼܵܐ ܘܲܒ݂ܟ݂ܠܵܗ̇ ܐܝܼܓ݂ܘܼܦܛܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">reigned in Alexandria and in all Egypt.</ab>
+<ab xml:id="s21" xml:lang="syr">ܬܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">[Rule] {OCR?}:</ab>
+<ab xml:id="s22" xml:lang="syr">ܦܛܘܿܠܘܿܡܹܐܘܿܣ ܤܘܿܛܲܝܪ ܙܒܲܢ̄ܬܐ ܕܬܲܪܬܲܝܢ ܦܛܘܿ ܤܝܼܘܿܣ ܒܪܹܗ ܫ̈ܐܲܝܵܐ ܬܠܵܬ݂ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Ptolemy Soter for the second time, [and] Ptolemy [Diony]sius his son, thirty years {OCR?}.</ab>
+<ab xml:id="s23" xml:lang="syr">ܒܲܫܢܲܬ݂ ܚܲܡܸܫ ܕܝܼܠܹܗ ܡܝܼܬ݂ ܝܘܿܚܲܢܵܢ 6 ܐܲܠܹܟ݂ܤܲܢܕܪܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">In his fifth year died John [called] Alexander {OCR?}.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܩܲܡܲܬ̤ ܐܵܠܹܟ݂ܤܲܢܕܪܵܐ ܐܲܢ̄ܬ݁ܬܹܗ ܗܵܝ̇ ܕܐܸܫܬܲܡܗܲܬ̤ ܤܹܝܠܹܝܢܵܐ ܢܵܢܲܝܵܐ ܬܫܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And Alexandra his wife, who was named Salome, reigned for nine years {OCR?}.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܤܲܓ݁ܝܼ ܢ̄ܛܪܵܐ ܗ̄ܘ̣ܵܬ݂ ܦܘܼ̈ܩܕܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And she observed the commandments greatly,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܤܵܝܡܵܐ ܒܪܹܫܵܐ ܕܐܲܝܠܹܝܢ ܕܫܵܪܹܝܢ ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and imposed capital punishment on those who dissolved them.</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܸܠܵܐ ܐܸܬ݂ܒܲܠܒܲܠܘ ܤܘܼܥܪ̈ܵܢܹܐ ܕܲܝܗܘܼܕܵܝܹ̈ܐ ܒܥܸܠܲܬ݂ ܗܵܝ̇ ܕܥܸܒ݂ܕܲܬ݀ ܠܗܝܼܪܩܵܢܘܼܣ ܒܪܵܗ̇ ܪܹܫܟܵܗ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">However, the affairs of the Jews were disturbed because she made Hyrcanus, her son, high priest.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܬ݂ܟ݁ܫܸܠ ܐܵܪܝܼܤܛܘܿܒܘܿܠܘܿܣ ܒܪܵܗ̇ ܐ̄ܚܪܹܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And Aristobulus, her other son, took offense,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܸܬ݂ܚܪܝܼܘ ܥܲܡ ܚ̈ܕܵܕܹܐ ܤܲܓ݁ܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and they quarreled with each other greatly.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܕܠܘܼܚܝܵܐ ܤܲܓ݁ܝܼܵܐܐ ܗܝܼܪܩܵܢܘܿܣ ܐܸܫܬܲܪܲܪ ܫܟܵܗ̈ܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And after much turmoil, Hyrcanus was confirmed as high priest,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܵܪܝܼܤܛܘܿܒܘܿܠܘܿܣ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and Aristobulus as king.</ab>
+<ab xml:id="s32" xml:lang="syr">ܗܵܘ̇ ܕܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܐܸܬ݂ܵܐ ܦܘܿܡܦܵܝܘܿܣ ܪܹܲܫܚܲܝܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܘܲܫ̣ܒ݂ܵܝܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">A short time later Pompey, the general of the Romans, came and took him captive,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒܲܦܟ݂ܵܪܹ̈ܐ ܐܵܘܒ݁ܠܹܗ ܠܪܗܘܿܡܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and carried him off in fetters to Rome,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܲܩ̣ܝܼܡ ܠܗܝܼܪܩܵܢܘܿܣ ܐܲܚܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and he established Hyrcanus his brother.</ab>
+<ab xml:id="s35" xml:lang="syr">ܩܵܡ̣ ܕܝܢ ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂ܝܼܢ ܘܐܲܪܒܲܥ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he stood for thirty-four years,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܠܫܘܼܪܹ̈ܝܗ̇ ܕܐܘܿܪܸܫܠܸܡ ܕܲܥܩܲܪ ܦܘܿܡܦܵܝܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and rebuilt the walls of Jerusalem which Pompey had demolished.</ab>
+<ab xml:id="s37" xml:lang="syr">ܗ݀ܘ ܓܹܝܪ ܦܘܿܡܦܵܝܘܿܣ ܗܵܢܵܐ ܟܕܲܢ ܠܲܝܗܘܼ̈ܕܵܝܹܐ ܒܡܲܕܲܐܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">For this Pompey subjugated the Jews with tribute,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܫܲܥܒܸܕ݂ ܐܵܦ ܠܐܲܪܡܵܢܝܼܵܐ ܪܲܒ݁ܬ݂ܵܐ ܘܠܐܝܼܒ݂ܪܝܵܐ ܘܠܐܝܼܤܘܿܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and subjected also Greater Armenia, Iberia, and Isauria,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܝܼܪܸܒ݂ ܛܵܒ݂ ܐܵܦ ܐܵܘܛܘܿܩܪܵܛܘܿܪ ܐܸܫܬܲܡܲܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and he became very great and was also named Autocrat.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܕܡܝܼܬ݂ ܦܛܘܿܠܘܿܡܹܐܘܿܣ ܕܝܘܿܢܹܘܤܝܼܘܿܣ ܕܡܸܨܪܹܝܢ ܫܲܪܝܼܘ ܗܘܿܦܵܛ̈ܘ̇ ܬܠܵܬ݂ܵܐ ܒܪܗܘܿܡܹܐ ܗܵܢܘܿܢ ܕܲܫܡܵܗܲܝ̈ܗܘܿܢ ܓܲܐܝܘܿܣ ܝܘܼܠܝܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And in the year in which Ptolemy Dionysius of Egypt died, there began three consuls in Rome, whose names were Gaius Julius,</ab>
+<ab xml:id="s41" xml:lang="syr">ܡܵܪܩܘܿܣ ܐܲܢܛܘܿܢܝܼܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Marcus Antoninus [Antony],</ab>
+<ab xml:id="s42" xml:lang="syr">(ܘܲܩܪ̈ܲܤܘܿܣ؟</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and Crassus.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Ludwig Lewysohn, Die Zoologie des Talmuds: Title page and dedication</title>
+<author>Ludwig Lewysohn</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/lewysohn/front.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Frankfurt am Main 1858 <ref target="https://archive.org/details/diezoologiedesta00lewyuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>OCR with the Hebrew checked against the scan; English translation with AI models. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/lewysohn/front.html"><head>Title page and dedication</head>
+<ab xml:id="s1" xml:lang="de">Die
+Zoologie des Talmuds.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The
+Zoology of the Talmud.</ab>
+<ab xml:id="s2" xml:lang="de">Von
+Dr. L. Lewysohn.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">By
+Dr. L. Lewysohn.</ab>
+<ab xml:id="s3" xml:lang="de">[unnumbered (scan 3)] Die
+Zoologie des Talmuds.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">[unnumbered (scan 3)] The
+Zoology of the Talmud.</ab>
+<ab xml:id="s4" xml:lang="de">Eine umfassende Darstellung
+der rabbinischen Zoologie, unter steter Vergleichung
+der Forschungen älterer und neuerer Schriftsteller</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">A comprehensive presentation
+of rabbinic zoology, with constant comparison
+of the researches of older and more recent writers</ab>
+<ab xml:id="s5" xml:lang="de">von</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">by</ab>
+<ab xml:id="s6" xml:lang="de">Dr. L. Lewysohn,
+Prediger der israelitischen Gemeinde zu Worms.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Dr. L. Lewysohn,
+Preacher of the Israelite Congregation of Worms.</ab>
+<ab xml:id="s7" xml:lang="de">Selbstverlag des Verfassers.
+In Commission bei Joseph Baer in Frankfurt am Main.
+1858.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Published by the author.
+On commission with Joseph Baer in Frankfurt am Main.
+1858.</ab>
+<ab xml:id="s8" xml:lang="de">[unnumbered (scan 5)] Seinem ältesten Bruder
+Abraham Lewysohn
+in Peiskretscham, O. S.,
+(Verfasser des Werkes: Mekore Minhagim, Berlin 1846)</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">[unnumbered (scan 5)] To his eldest brother
+Abraham Lewysohn
+in Peiskretscham, Upper Silesia,
+(author of the work: Mekore Minhagim, Berlin 1846)</ab>
+<ab xml:id="s9" xml:lang="de">und</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and</ab>
+<ab xml:id="s10" xml:lang="de">seinem ältern Bruder
+Salomon Lewysohn
+in Posen,
+(Verfasser der Schrift: Chibbat Jeruschelajim we-Ahabat Zion, Wollstein 5615)</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">to his elder brother
+Salomon Lewysohn
+in Posen,
+(author of the treatise: Chibbat Jeruschelajim we-Ahabat Zion, Wollstein 5615)</ab>
+<ab xml:id="s11" xml:lang="de">widmet dieses Buch als Zeichen innigster Liebe</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">this book is dedicated as a token of the most heartfelt love</ab>
+<ab xml:id="s12" xml:lang="de">der Verfasser.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">by the author.</ab>
+<ab xml:id="s13" xml:lang="de">[unnumbered (scan 6)] והחוט המשולש לא במהרה ינתק!
+(Pred. 4, 12).</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">[unnumbered (scan 6)] והחוט המשולש לא במהרה ינתק!
+(Pred. [=Ecclesiastes (German Prediger)] 4, 12).</ab>
+</div>
+</body></text>
+</TEI>

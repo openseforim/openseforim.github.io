@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: &quot;They say in the West&quot;</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333837.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333837.html"><head>&quot;They say in the West&quot;</head>
+<ab xml:id="s1" xml:lang="he">אמרו בסנהדרין יז: שהוא ר&#x27; ירמיה והכונה שר&#x27; ירמיה שעלה מבבל לא&quot;י וגדל והצליח מאוד בלימודו עד שבסוף ימיו היה אחד מגדולי הדור וקנה לו זכות אזרח עד שידעו שבכ&quot;מ שאמרו במערבא היה ידוע להם שהוא מר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">They said in Sanhedrin 17b that he is R&#x27; Yirmeyah. And the intention is that R&#x27; Yirmeyah, who ascended from Babylonia to Eretz Yisrael, grew great and succeeded greatly in his learning, until at the end of his days he was one of the great ones of the generation and acquired for himself citizenship, to the point that they knew that in every place that they said &quot;in the West,&quot; it was known to them that it was from R&#x27; Yirmeyah.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו הלשון אמרי במערבא נזיר כ:, סוטה יח:, ב&quot;מ צד:, זבחים פט: צ. צא:, חולין נה:, בכורות יג., ערכין יז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find the expression &quot;they say in the West&quot; [in] Nazir 20b, Sotah 18b, Bava Metzia 94b, Zevaḥim 89b, 90a, 91b, Ḥullin 55b, Bekhorot 13a, Arakhin 17a.</ab>
+<ab xml:id="s3" xml:lang="he">ומה שמצינו ברכות ח. אמרי במערבא הא דמר זוטרא עדיפי מכולהו, לא שר&#x27; ירמיה שמע מדברי מר זוטרא, כי מר זוטרא היה כבר אחרי ר&#x27; ירמיה ובימיו לא היה שריד ופליט מישיבות א&quot;י ואך המימרא דמר סוטרא נאמרה כבר בימי ר&#x27; ירמיה, ואך בבבל נישנית בבמה&quot;ד ע&quot;ש מר זוטרא ונקבעה על שמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And that which we find [in] Berakhot 8a, &quot;they say in the West: This of Mar Zutra is better than all of them&quot; — it is not that R&#x27; Yirmeyah heard of the words of Mar Zutra, for Mar Zutra was already after R&#x27; Yirmeyah, and in his days there was no remnant or survivor from the yeshivot of Eretz Yisrael; rather, the dictum of Mar Zutra was already stated in the days of R&#x27; Yirmeyah, and only in Babylonia was it taught in the study hall in the name of Mar Zutra and established in his name.</ab>
+<ab xml:id="s4" xml:lang="he">אבל גם מצינו בפירוש הלשון אמרי במערבא שאינם שייכים לר&#x27; ירמיה כברכות יד: דבי אתא רב שמואל בר יהודה אמר אמרי במערבא. ובסנהדרין כג. אמרי במערבא משמיה דר&quot;ז, בכורות טו: משמיה דר&#x27; חנינא, וב&quot;ב פ., חולין לב. נ: נז. משמיה דר&#x27; יוסי בר&#x27; חנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">However, we also explicitly find the expression &quot;they say in the West&quot; where they do not pertain to R&#x27; Yirmeyah, such as Berakhot 14b, &quot;for when Rav Shmuel bar Yehudah came, he said: They say in the West.&quot; And in Sanhedrin 23a, &quot;they say in the West in the name of R&#x27; Zeira&quot;; Bekhorot 15b, &quot;in the name of R&#x27; Ḥanina&quot;; and Bava Batra 80a, Ḥullin 32a, 50b, 57a, &quot;in the name of R&#x27; Yose bar R&#x27; Ḥanina.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובהוריות יג., ב&quot;ב טז:, יומא פו., זבחים צד. משמיה דרבא בר מרי. וברכות לג: משמיה דרבינא (וצ&quot;ל דרבינאי). וברכות ב: במערבא הא דרבא בר שילא לא שמיע להו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Horayot 13a, Bava Batra 16b, Yoma 86a, Zevaḥim 94a, &quot;in the name of Rava bar Mari.&quot; And Berakhot 33b, &quot;in the name of Ravina&quot; (and one must read: &quot;of Ravinai&quot;). And Berakhot 2b, &quot;in the West they did not hear this [teaching] of Rava bar Shila.&quot;</ab>
+</div>
+</body></text>
+</TEI>

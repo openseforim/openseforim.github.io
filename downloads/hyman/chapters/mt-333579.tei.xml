@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aivu or Ayvu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333579.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333579.html"><head>R&#x27; Aivu or Ayvu</head>
+<ab xml:id="s1" xml:lang="he">הוא זכה עוד לקבל מכל גדולי אמוראי דור הראשון והשני כדמצינו ר&#x27; איבו א&quot;ר ינאי פסחים מו., כתובות נד:, קידושין יט. לג., זבחים קג., וכן אמר בשם ר&#x27; יוחנן כב&quot;ר פפ&quot;ב-ה ר&#x27; יודן ור&#x27; איבו ור&#x27; משין בר נגרא בשם ר&#x27; יוחנן, וב&quot;ר פי&quot;ב-ו ר&quot;ה בשם ר&#x27; יוחנן, אך שם צ&quot;ל כדמובא המאמר שם פי&quot;א-ג ר&quot;ה בשם רב ור&#x27; אבהו בשם ר&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He merited still to receive [traditions] from all the great Amoraim of the first and second generations, as we find: R&#x27; Aivu said in the name of R&#x27; Yannai (Pesaḥim 46a, Ketubot 54b, Kiddushin 19a, 33a, Zevaḥim 103a). And similarly he spoke in the name of R&#x27; Yoḥanan, as in Bereshit Rabbah 82:5: R&#x27; Yudan and R&#x27; Aivu and R&#x27; Mashin bar Nagra in the name of R&#x27; Yoḥanan; and in Bereshit Rabbah 12:6: he himself [R&#x27; Aivu] in the name of R&#x27; Yoḥanan, however there one must read as the statement is brought there in 11:3: Rav Huna in the name of Rav, and R&#x27; Abbahu in the name of R&#x27; Yoḥanan.</ab>
+<ab xml:id="s2" xml:lang="he">בשם ר&#x27; יוסי בן זימרא מד&#x27; תהלים פק&quot;ז-ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In the name of R&#x27; Yosi ben Zimra: Midrash Tehillim 107:4.</ab>
+<ab xml:id="s3" xml:lang="he">בשם ר&quot;ל פסחים מו..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">In the name of Resh Lakish: Pesaḥim 46a.</ab>
+<ab xml:id="s4" xml:lang="he">האומרים בשמו מצינו ר&#x27; יודן מד&#x27; תהלים פכ&quot;ד-יא, ושם פ&quot;ח-כ ר&#x27; יהודה בשמו בל&quot;ס הוא ר&#x27; יודן. ר&#x27; פנחס בשמו ב&quot;ר פמ&quot;ב-ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">[As for] those who speak in his name, we find: R&#x27; Yudan (Midrash Tehillim 24:11); and there 8:20 [?], R&#x27; Yehuda in his name, [which] without doubt is R&#x27; Yudan. R&#x27; Pinḥas in his name (Bereshit Rabbah 42:2).</ab>
+<ab xml:id="s5" xml:lang="he">ומצינו אותו ביחד עם כל גדולי הדרשנים כמו עם ר&#x27; יהודה בר&#x27; סימון כמד&#x27; תהלים פקיג-א ועם ר&#x27; שמואל בר נחמני שם פצ&quot;ד-ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And we find him together with all the great expounders, such as with R&#x27; Yehuda bar Simon, as in Midrash Tehillim 113:1, and with R&#x27; Shmuel bar Naḥmani, there 94:3.</ab>
+<ab xml:id="s6" xml:lang="he">ונמצאו דרשותיו הרבה במדרשים, ונזכיר אך מאמרו היקר המובא קה&quot;ר פ&quot;א-יג, ופ&quot;ג-י אין אדם יוצא מן העולם וחצי תאותו בידו אית ליה מאה בעי למעבד יתהון תרי מאתן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And his homilies are found frequently in the Midrashim, and we will mention only his precious statement brought in Kohelet Rabbah 1:13 and 3:10: &quot;No person departs from the world with half his desire in his hand; if he has a hundred, he wants to make them two hundred.&quot;</ab>
+</div>
+</body></text>
+</TEI>

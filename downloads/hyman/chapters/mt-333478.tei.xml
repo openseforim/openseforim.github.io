@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa bar Ada</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333478.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333478.html"><head>Rav Aḥa bar Ada</head>
+<ab xml:id="s1" xml:lang="he">הוא זכה עוד לקבל מרב כעדות בנו רב פפא ברכות כט: שאמר מאבא מרי שמיע לי ואבא מרי מרב, וכן אמר משמיה דרב כחולין טו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He merited to still receive [teachings] from Rav, as attested by his son Rav Papa [in] Berakhot 29b, who said: &quot;I heard from my father, my master, and my father, my master, [heard it] from Rav&quot;; and likewise he spoke in the name of Rav, as in Ḥullin 15b.</ab>
+<ab xml:id="s2" xml:lang="he">אבל עיקר קבלותיו היה מרב המנונא הלכות רב, וזה שאמרו קידושין סה. אמר רב אחא בר אדא אמר רב ואמרי לה אמר רב המנונא אמר רב, וכן הוא סוכה כא:, ובע&quot;ז יט: נשתבש לרב אחא בר אבא וצ&quot;ל בר אדא, וכן הוא בעירובין עז: שקיבל מרב המנונא הלכות רב, וכן מצינו שאמר משמיה דרב יהודה כסנהדרין צ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">However, the main part of his received traditions of the halakhot of Rav was from Rav Hamnuna. And this is what they said [in] Kiddushin 65a: &quot;Rav Aḥa bar Ada said in the name of Rav, and some say Rav Aḥa bar Ada said in the name of Rav Hamnuna who said in the name of Rav&quot;; and so it is [in] Sukkah 21b. And in Avodah Zarah 19b it was corrupted to &quot;Rav Aḥa bar Abba,&quot; and one must read &quot;bar Ada.&quot; And so it is in Eruvin 77b, that he received the halakhot of Rav from Rav Hamnuna. And likewise we find that he spoke in the name of Rav Yehudah, as in Sanhedrin 90b.</ab>
+<ab xml:id="s3" xml:lang="he">וכפי הנראה עלה לא&quot;י לזמן קצר וזה שאמרו קידושין ל. כי אתא רב אחא בר אדא אמר, במערבא פסקי וכו&#x27;, ובנדרים לח. חסר תיבת כי אתא, ושם קיבל מר&#x27; יצחק כשבת יז: ומעולא כב&quot;מ קיז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And as it appears, he went up to Eretz Yisrael for a short time. And this is what they said [in] Kiddushin 30a: &quot;When Rav Aḥa bar Ada came, he said: In the West [Eretz Yisrael] they divide, etc.&quot;; and in Nedarim 38a the words &quot;When he came&quot; are missing. And there he received [teachings] from R&#x27; Yitzḥak, as in Shabbat 17b, and from Ulla, as in Bava Metzia 117b.</ab>
+<ab xml:id="s4" xml:lang="he">והאריך ימים עד שהיו ידיו מרתתין כב&quot;ב קסז. שיצא שטר שהיה חתוך עליו רב אחא בר אדא ורבא, וכשבא השטר לפני רבא אמר אמת שזה הוא חתימת ידי אבל מעולם לא חתמתי עם רב אחא ב&quot;א והודה בעל השטר שזייף חתימתם, ושאלו רבא איך היה יכול לזייף חתימת רב אחא ב&quot;א שידיו מרתתין. ובסוכה כו. התירו רבא לישן חוץ לסוכה מפני שהיה מצטער, ואע&quot;פ שרבא היה צעיר הרבה ממנו אך יען שרבא אז גדול הדור לכן שאלו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he lived a long life until his hands trembled, as in Bava Batra 167a, where a document was produced upon which Rav Aḥa bar Ada and Rava were signed [emending חתוך to חתום]. And when the document came before Rava, he said: &quot;It is true that this is my signature, but I have never signed together with Rav Aḥa bar Ada.&quot; And the holder of the document confessed that he had forged their signatures, and Rava asked him how he was able to forge the signature of Rav Aḥa bar Ada, whose hands trembled. And in Sukkah 26a Rava permitted him to sleep outside the sukkah because he was in distress; and even though Rava was much younger than he, nevertheless, because Rava was then the greatest of the generation, he therefore asked him.</ab>
+<ab xml:id="s5" xml:lang="he">ונזכר חגיגה יט:, אבל מה שמצינו ב&quot;מ ח. שאמר לרב אשי דיוקא דרמי בר חמא מהיכי, הוא ט&quot;ס וצ&quot;ל רב אחא בר אויא כגרסת דק&quot;ס, והשבוש בא שמן הוי&quot;ו והיו&quot;ד נעשה דלי&quot;ת שנמחקה קוצו של יו&quot;ד, ומצינו רב פפא בריה דרב אחא בר אדא עירובין כא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he is mentioned [in] Ḥagigah 19b. However, what we find [in] Bava Metzia 8a, that he said to Rav Ashi: &quot;From where is the inference of Rami bar Ḥama?&quot;, is a scribal error, and one must read &quot;Rav Aḥa bar Avya,&quot; according to the reading of Dikdukei Soferim. And the corruption came about because a dalet was made out of the vav and the yod, as the tip of the yod was erased. And we find Rav Papa the son of Rav Aḥa bar Ada [in] Eruvin 21b.</ab>
+</div>
+</body></text>
+</TEI>

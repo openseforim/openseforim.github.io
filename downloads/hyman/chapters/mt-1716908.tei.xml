@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Luliani–Luliva–Lulita</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716908.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716908.html"><head>R&#x27; Ḥiyya bar Luliani–Luliva–Lulita</head>
+<ab xml:id="s1" xml:lang="he">בתענית כה. יסופר שר&quot;ח בר לולייני שמע להנך ענני דקאמרי ניתו וניתבי מיא בעמון ומואב אמר לפניו רבש&quot;ע כשנתת תורה למעך ישראל חזרת על כל או&quot;ה ולא קבלוה, ועכשיו אתה נותן להם מטרו שדו הכא, שדיוה אדוכתייהו, ושם דרש – אם נאמר תמר למה נאמר ארז וכו&#x27;, ובירושלמי ע&quot;ז רפ&quot;ב אמר בשם ר&#x27; הושעיא, ובכתובות פ&quot;יג ה&quot;ב נדרים פ&quot;ד ה&quot;ב ר&#x27; יוסי בר&#x27; בון ור&quot;ח בר לוליינו תרוויהו בשם שמואל אמרי, ובנזיר פ&quot;ד סה&quot;ד תרוייהו אמרי בשם (ר&#x27;) שמי, ובערלה רפ&quot;ב ר&#x27; חייא בר לוליבא אמר לר&#x27; חנניא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Taanit 25a it is recounted that R&#x27; Ḥiyya bar Luliani overheard those clouds saying, &quot;Let us go and give water in Ammon and Moab.&quot; He said before Him: &quot;Master of the Universe! When You gave the Torah to Your people Israel, You went around to all the nations of the world and they did not accept it, and now You give them rain? Cast it here!&quot; They cast it upon their place. And there he expounded: &quot;If &#x27;palm tree&#x27; is stated, why is &#x27;cedar&#x27; stated, etc.&quot; And in Yerushalmi Avodah Zarah, start of chapter 2, he said [a statement] in the name of R&#x27; Hoshaya. And in [Yerushalmi] Ketubot 13:2 [and Yerushalmi] Nedarim 4:2, R&#x27; Yosi bar R&#x27; Bun and R&#x27; Ḥiyya bar Luliani both say in the name of Shmuel. And in [Yerushalmi] Nazir 4, end of halakhah 4, they both say in the name of (R&#x27;) Shimi. And in [Yerushalmi] Orlah, start of chapter 2, R&#x27; Ḥiyya bar Luliva said to R&#x27; Ḥanania.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו שהיו לו תלמידים כחלה ספ&quot;ב, יומא פ&quot;ב רה&quot;ב, נדרים רפ&quot;ג, נזיר פ&quot;ה ה&quot;ג, שבועות פ&quot;ח ה&quot;ג תלמידויי דר&#x27; חייא בר לולייתא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find that he had disciples, as in [Yerushalmi] Ḥallah, end of chapter 2; [Yerushalmi] Yoma, chapter 2, start of halakhah 2; [Yerushalmi] Nedarim, start of chapter 3; [Yerushalmi] Nazir 5:3; [and Yerushalmi] Shevuot 8:3: &quot;The disciples of R&#x27; Ḥiyya bar Lulita, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

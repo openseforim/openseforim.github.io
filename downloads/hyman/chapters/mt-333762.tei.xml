@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Elazar ben Po&#x27;irah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333762.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333762.html"><head>Elazar ben Po&#x27;irah</head>
+<ab xml:id="s1" xml:lang="he">נשאר שמו לדראון ולחרפת עולם שע&quot;י נהפך יוחנן כה&quot;ג לצדוקי והרג את חכמי ישראל כאשר יסופר קידושין סו. שבימי ינאי (והוא יוחנן) המלך היה לא אוהב איש לץ לב רע ובליעל, ואלעזר בן פועירה שמו, והוא הנזכר סוטה פ&quot;ט הי&quot;א בשם אלעזר בן פתורה ויהודה בן פכורה כהני</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His name remained for everlasting abhorrence and disgrace, for through him Yoḥanan the High Priest turned into a Sadducee and killed the Sages of Israel, as is recounted in Kiddushin 66a: that in the days of King Yannai (and he is Yoḥanan), &quot;there was a certain man who was a scoffer, of evil heart and a worthless fellow, and Elazar ben Po&#x27;irah was his name.&quot; And he is the one mentioned in Yerushalmi Sotah 9:11 by the name Elazar ben Paturah and Yehudah ben Pakhorah the priests [?].</ab>
+</div>
+</body></text>
+</TEI>

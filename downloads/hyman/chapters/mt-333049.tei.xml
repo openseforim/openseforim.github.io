@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Aivu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333049.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333049.html"><head>R&#x27; Abba bar Aivu</head>
+<ab xml:id="s1" xml:lang="he">נזכר ש&quot;ר פמ&quot;כ-ד, א&quot;ר ברכיה בשם ר&#x27; חלבו בשם רב חנן (או ענן) בר יוסף בשם ר&#x27; אבא בר איבו, וכן נזכר במ&quot;ר פ&quot;ה־ה, ויען שרב לא נזכר בשום מקום בשם אביו לכן נראה שהוא הנזכר גיטין לב. בשם רבה בר איבו בשם רב ששת, ודעת הר&quot;ש בובר באוצר הספרות שנה ד&#x27; צד 168 שהוא ר&#x27; אבא בר אבינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Shemot Rabbah פמ&quot;כ:4 [perhaps 42:4]: R&#x27; Berekhiah said in the name of R&#x27; Ḥelbo in the name of Rav Ḥanan (or Anan) bar Yosef in the name of R&#x27; Abba bar Aivo. And likewise he is mentioned in Bamidbar Rabbah 5:5. And since Rav is not mentioned in any place by his father&#x27;s name, therefore it appears that he is the one mentioned in Gittin 32a: &quot;in the name of Rabbah bar Aivo in the name of Rav Sheshet.&quot; And the opinion of R&#x27; Shlomo Buber in Otzar HaSifrut year 4, page 168 is that he is R&#x27; Abba bar Avina.</ab>
+</div>
+</body></text>
+</TEI>

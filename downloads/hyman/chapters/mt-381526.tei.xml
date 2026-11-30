@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Beroka</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381526.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381526.html"><head>R&#x27; Beroka</head>
+<ab xml:id="s1" xml:lang="he">בזכר בזהר חדש בראשית פ&#x27; ויטע א&quot;ר שמעון אנא היות קמיה ד&#x27; ברוקא. וכן הנזכר זהר תלדות במדרש הנעלם קלט: רב כהנא בשמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Zohar Ḥadash, Bereshit, on the verse &quot;And he planted&quot;: R&#x27; Shimon said, &quot;I was before R&#x27; Beroka.&quot; And likewise he is mentioned in Zohar, Toledot, in Midrash HaNe&#x27;elam 139b, where Rav Kahana [transmits] in his name.</ab>
+<ab xml:id="s2" xml:lang="he">ר&#x27; ברוקא חוזאה</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">R&#x27; Beroka Ḥoza&#x27;ah</ab>
+<ab xml:id="s3" xml:lang="he">בתענית כב. יסופר שאליהו היה שכיח גביה, ופ&quot;א היה עומד בשוקא דבי לפט, ושאל לאליהו אם ימצא בשוקא בר עלמא דאתי, א&quot;ל לא, אדהכי והכי חזא לההוא גברא דהוו סיים מסאני אוכמי - א&quot;ל האי בר עלמא דאתי הוא, רהט אבתריה - ובקשו שיספר לו מה מעשיו, אדכי והכי אתו תרי אחי א&quot;ל אליהו הנך נמי בני עלמא דאתי נינהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">In Ta&#x27;anit 22a it is related that Elijah used to appear to him frequently. Once he was standing in the marketplace of Bei Lapat, and he asked Elijah if there was to be found in the marketplace a son of the World to Come. He said to him, &quot;No.&quot; Meanwhile, he saw a certain man who was wearing black shoes — he [Elijah] said to him, &quot;This one is a son of the World to Come.&quot; He ran after him — and asked him to tell him what his deeds were. Meanwhile, two brothers came along. Elijah said to him, &quot;These also are sons of the World to Come.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובסה&quot;ד מביא מיוחסין ר&#x27; ברוקא אמר רב, וכותב &quot;לא מצאתי&quot; ובמחילה שגגה יצתה מלפני השליט כי ביוחסין מביא הלשון ר&#x27; ברוקא אמר רב ברוקה חוזאה, וסה&quot;ד סבר שהמה ב עניינים ר&#x27; ברוקא אמר רב, ואח&quot;כ ברוקא חזואה, אבל האמת שכונת היוחסין הוא כן, ר&#x27; ברוקה: (אמר) רב ברוקה חוזאה, וכן מובא ביוחסין השלם, אך שם הגרסא שהוה קאי בשוקא ר&#x27; אלישפט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Seder HaDorot he cites from Yuḥasin: &quot;R&#x27; Beroka said in the name of Rav,&quot; and writes, &quot;I did not find it.&quot; With all due respect, an error went forth from the ruler, for in Yuḥasin he brings the wording: &quot;R&#x27; Beroka said Rav Beroka Ḥoza&#x27;ah,&quot; and Seder HaDorot thought that they were two [separate] matters: &quot;R&#x27; Beroka said in the name of Rav,&quot; and afterwards &quot;Beroka Ḥoza&#x27;ah.&quot; However, the truth is that the intention of Yuḥasin is thus: &quot;R&#x27; Beroka: (he said) Rav Beroka Ḥoza&#x27;ah,&quot; and so it is brought in Yuḥasin HaShalem, except that there the reading is that he was standing in the marketplace of R&#x27; Elishafat.</ab>
+</div>
+</body></text>
+</TEI>

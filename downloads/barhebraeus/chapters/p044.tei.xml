@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 44</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p044.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p044.html"><head>Page 44</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܬܲܪܬܲܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">twenty-two years.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ ܕܝܼܠܵܗ̇ ܥܒܲܕ݂ܘ ܐܵܗܘܿܡܵܝܹܐ ܠܓܲܐܝܘܿܣ ܝܘܼܠܝܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in the third year of hers, the Romans made Gaius Julius—</ab>
+<ab xml:id="s4" xml:lang="syr">ܚܲܕ݂ ܡ̣ܢ ܗܘܿܦܵܛܘ̇ ܬܠܵܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">one of the three consuls—</ab>
+<ab xml:id="s5" xml:lang="syr">ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">king;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܫܬܲܡܲܗ ܩܸܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and he was named Caesar,</ab>
+<ab xml:id="s7" xml:lang="syr">ܡܸܛܠ ܕܟܲܕ݂ ܡܝܼܬܲܬ̤݀ ܐܸܡܹܗ ܨܪܵܐܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">because when his mother died they cut her open</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܲܦܩܘܼܗܝ ܡ̣ܢ ܟܲܪܤܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and took him out of her belly.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܗܸܘ ܢܸܚܸܬ݂ ܠܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And he went down to Egypt</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܫܲܪܲܪ ܡܲܠܟ݁ܘܼܬܵܐ ܠܲܩܠܹܐܘܿܦܲܛܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and confirmed the kingdom to Cleopatra.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܒܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܕܐܲܡ̣ܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in that same year he became king,</ab>
+<ab xml:id="s12" xml:lang="syr">ܩܘܸܢܛܝܼܠܝܼܣ ܝܲܪܚܵܐ ܝܘܼܠܝܘܿܣ ܐܸܬ݂ܩܲܪܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">the month Quintilis was called Julius.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܟܲܕ݂ ܐܲܡ̣ܠܸܟ݂ ܝܘܼܠܝܘܿܣ ܒܪܗܘܿܡܹܐ ܫ̈ܢܲܝܵܐ ܐܲܪܒܲܥ ܡܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And when Julius had reigned in Rome four years, he died.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܒܵܬ݂ܪܹܗ ܐܵܓ݂ܘܼܤܛܘܿܣ ܩ̣ܤܲܪ ܚܲܡܫܝܼܢ ܘܲܫܒܲܥ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And after him Augustus Caesar reigned fifty-seven years.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And in his sixth year,</ab>
+<ab xml:id="s16" xml:lang="syr">ܗܝܼܪܩܵܢܘܿܣ ܪܹܫܟܵܗ̈ܢܹܐ ܐܸܫ̣ܬ݁ܒ݂ܝܼ ܠܒܹܝܬ݂ ܦܲܪ̈ܬܘܵܝܹܐ ܐܵܘܟܹܝܬ݂ ܦܵܪ̈ܤܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Hyrcanus the high priest was taken captive to the country of the Parthians, that is, the Persians.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܥܸܠܬ݂ܵܐ ܤ̣ܠܸܩ ܗܹܪܘܿܕܸܹܣ ܒܲܪ ܐܲܢܛܝܼܦܲܛܪܘܿܣ ܒܲܪ ܗܹܪܘܿܕܸܣ ܟܘܼܡܪܵܐ ܕܒܹܝܬ݂ ܦܬܲܟ݂ܪܹ̈ܐ ܕܐܲܦܘܿܠܘܿܢ ܕܲܠܘܵܬ݂ ܫܘܼܪܵܐ ܕܐܲܫܩܵܠܘܿܢ ܠܪܗܘܿܡܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And for this reason Herod, the son of Antipater, the son of Herod the priest of the idol-temple of Apollo near the wall of Ashkelon, went up to Rome.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܢܤܲܒ݂ ܡܲܠܟ݁ܘܼܬܵܐ ܥܲܠ ܝܗ̄ܘܼ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And from there he received the kingdom over the Jews,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂ܝܼܢ ܘܲܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and reigned thirty-seven years.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟܲܕ݂ ܦܢܵܐ ܗܝܼܪܩܵܢܘܿܣ ܡ̣ܢ ܫܸܒ݂ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And when Hyrcanus returned from captivity,</ab>
+<ab xml:id="s21" xml:lang="syr">ܩܲܛ̣ܠܹܗ ܗ̣ܪܘܿܕܸܣ ܘܠܲܒ݂ܪܹܗ ܝܘܿܢܵܬ݂ܵܢ ܒܲܫܢܲܬ݂ ܚܕܲܥܸܤܪܹ̈ܐ ܕܐܵܓ݂ܘܼܤܛܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Herod killed him and his son Jonathan in the eleventh year of Augustus.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܗܵܪܟܵܐ ܫܸܠܡܲܬ݀ ܡܸܠܲܬ݂ ܢܒ݂ܝܼܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And here the word of prophecy was fulfilled,</ab>
+<ab xml:id="s23" xml:lang="syr">ܕܠܵܐ ܢܸܥܢܲܕ݂ ܫܲܒ݂ܛܵܐ ܡ̣ܢ ܝܼܗܘܼܕܵܐ ܥܕܲܡܵܐ ܕܢܹܐܬܸܐ ܡ̇ܢ ܕܕܝܼܠܹܗ ܗ̄ܝ ܡܲܠܟ݁ܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">that &#x27;the sceptre shall not depart from Judah until He comes whose kingdom it is.&#x27;</ab>
+<ab xml:id="s24" xml:lang="syr">ܒܙܲܒ݂ܢܹܗ ܓܹܝܪ ܕܗܵܢܵܐ ܗܹܪܘܿܕܸܣ ܗܘ݀ܵܐ ܝܲܠܕܹܗ ܕܦܵܪܘܿܩܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">For in the time of this Herod the birth of our Saviour took place,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܫܠܸܡ̣ܘ ܫܵܒ̈ܘܿܥܹܐ ܫܲܒ݂ܥܵܐ ܘܫܵܒ̈ܘܿܥܹܐ ܫܬ݁ܝܼܢ ܘܲܬ݂ܪܹܝܢ ܕܕܵܢܝܼܐܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and the seven weeks and sixty-two weeks of Daniel were fulfilled,</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܗܵܘ̈ܝܵܢ ܫ̈ܢܲܝܵܐ ܐܲܪܒܲܥܡܵܐܐ ܘܲܬ݂ܡܵܢܐܝܼܢ ܘܲܬ݂ܠܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">which make four hundred and eighty-three years,</ab>
+<ab xml:id="s27" xml:lang="syr">ܕܲܡܫܲܪܹܝܢ ܡ̣ܢ ܫܢܲܬ݂ ܫܸܬ݂ ܕܕܲܪܝܵܘܵܫ ܒܲܪ ܐܸܫܬܵܤܵܦ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">which begin from the sixth year of Darius the son of Hystaspes.</ab>
+<ab xml:id="s28" xml:lang="syr">ܗ݀ܘ ܓܹܝܪ ܗܹܪܘܿܕܸܣ ܟܲܕ݂ ܐܸܬ݂ܵܐ ܡ̣ܢ ܪܗܘܿܡܹܐ ܘܠܵܐ ܩܲܒ݁ܓ݂ܘܼܗܝ ܝܗ̄ܘܼ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">For that Herod, when he came from Rome and the Jews did not receive {OCR: accept} him,</ab>
+<ab xml:id="s29" xml:lang="syr">ܐܸܬ݂ܟܲܬܲܫ̣ ܘܲܙܟ݂ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">fought and conquered,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ ܠܲܬ݂ܪ̈ܲܝܗܘܿܢ ܫܘܼܪܹ̈ܐ ܕܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and destroyed both walls of Jerusalem,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܵܘܒܸܕ݂ ܤܲܓ݁ܝ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and destroyed many [people].</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܠܐܸܤܛܠܵܐ ܕܟ݂ܵܗܢܘܼܬܵܐ ܬܚܹܝܬ݂ ܐܝܼܕ݂ܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And he took the robe of the high priesthood under his own hand,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܠܵܐ ܚܕܵܐ ܫܲܢ̄ܬܵܐ ܠܵܐ ܡܲܪܦܸܐ ܗ̄ܘ̣ܐ ܪܹܫܟܵܗ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and would not leave a high priest [in office] except for one year.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܟܲܕ݂ ܠܗܝܼܪܩܵܢܘܿܣ ܩ̣ܛܲܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And when he killed Hyrcanus,</ab>
+<ab xml:id="s35" xml:lang="syr">ܫܲܕܲܪ ܠܒ݂ܵܒ݂ܹܠ ܘܐܲܝܼܬ݁ܝܼ ܡ̣ܢ ܬܲܡܵܢ ܠܐ̄ܢܵܫ ܕܲܫܡܹܗ ܚܢܵܢܵܐܹܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">he sent to Babylon and brought from there a man whose name was Ananel,</ab>
+<ab xml:id="s36" xml:lang="syr">ܠܵܘ ܡ̣ܢ ܫܲܪܒ݁ܬܵܐ ܕܟ݂ܵܗ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">not of the family of the priests,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܥܲܒ݂ܕܹܗ ܪܹܫܟܵܗ̈ܢܹܐ ܫܲܢ̄ܬܵܐ ܚܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and made him high priest for one year,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܫܼܪܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and deposed him.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܠܵܐܵܪܝܼܤܛܘܿܒܘܿܠܘܿܣ ܒܲܪ ܗܝܼܪܩܵܢܘܿܣ ܕܐܝܼܬܵܘܗܝ ܗ̄ܘ̣ܵܐ ܐܲܚܵܐ ܕܐܲܢ̄ܬ݁ܬܹܗ ܕܝܼܠܹܗ ܕܗܹܪܘܿܕܸܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And he made Aristobulus, the son of Hyrcanus, who was the brother of Herod&#x27;s own wife.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܩܲܛ̣ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And after a little while he killed him,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܠܡܲܪܝܲܡ ܚܵܬܹܗ ܕܐܝܼܬܹܝܗ̇ ܗ̄ܘܵܬ݂ ܐܲܢ̄ܬ݁ܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and Mariamne his sister, who was his wife,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܠܸܐܡܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and their mother,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܟ݂ܢܝܼܫܵܐܝܼܬ݂ ܠܟ݂ܠ ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܓܸܢܤܵܐ ܕܪܹ̈ܫܲܝ ܟܵܗ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and altogether everyone who was of the lineage of the high priests.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܐܲܩ̣ܝܼܡ ܠܲܚܢܵܢܵܐܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And again he appointed Ananel.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬܲܥܸܤܪܹ̈ܐ ܕܐܵܓ݂ܘܼܤܛܘܿܣ ܡ̣ܪܲܕ݂ ܥܠܵܘܗܝ ܐܲܢܛܘܿܢܝܼܢܘܿܣ ܪܹܫܚܲܝܠܵܐ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And in the thirteenth year of Augustus, Antoninus {OCR: Antony}, the commander of his army, rebelled against him,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܪܚܸܡ̣ 88</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and loved {OCR: 88?}</ab>
+</div>
+</body></text>
+</TEI>

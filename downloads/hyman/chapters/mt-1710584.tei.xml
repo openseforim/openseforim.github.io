@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zevid (2)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710584.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710584.html"><head>Rav Zevid (2)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבא שאמר תמיד משמיה כשבת צג., ר&quot;ה ו., סוכה מד., ב&quot;ק ה. כא: כז: כח. לג. סה., ב&quot;מ כג., ב&quot;ב צט:, הוריות יא., ובברכות כה: רב זביד מתני הכי אביי אמר אסור ורבא אמר מותר, וברכות נח. אמר רבא ואיתימא רב זביד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Rava, as he constantly reported in his name, as in Shabbat 93a, Rosh Hashanah 6a, Sukkah 44a, Bava Kamma 5a, 21b, 27b, 28a, 33a, 65a, Bava Metzia 23a, Bava Batra 99b, Horayot 11a, and in Berakhot 25b: &quot;Rav Zevid taught it thus: Abaye said it is forbidden and Rava said it is permitted,&quot; and Berakhot 58a: &quot;Rava said, and some say Rav Zevid.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן היה תלמידו דאביי כסוטה לב: שהקשה לאביי, ובע&quot;ז לח: אמר רב זביד הכי אמר אביי, וברכות מו: אמר משמיה דאביי, ובשבת קנד. רב זביד מתני הכי אמר רמי בר חמא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Likewise, he was the disciple of Abaye, as in Sotah 32b, where he raised a difficulty to Abaye, and in Avodah Zarah 38b: &quot;Rav Zevid said: Thus said Abaye,&quot; and Berakhot 46b, where he reported in the name of Abaye, and in Shabbat 154a: &quot;Rav Zevid taught it thus: Rami bar Ḥama said, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכל גדולי תלמידי דאביי ורבא היו חבריו, ר&quot;פ כגיטין פט: שאותיב ליה ר&quot;פ, ובזבחים כ: הקשה רב זביד לר&quot;פ, וברכות מה: נזכרו ביחד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And all the great disciples of Abaye and Rava were his colleagues: Rav Papa, as in Gittin 89b, where Rav Papa raised an objection to him, and in Zevaḥim 20b, where Rav Zevid raised a difficulty to Rav Papa, and in Berakhot 45b they are mentioned together.</ab>
+<ab xml:id="s4" xml:lang="he">רב מרי ב) היה חבירו כחולין קיז. שהקשה לרב זביד – א&quot;ל עליך אמר קרא וכו&#x27;, ודבריהם קאי לפרש דברי אביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Rav Mari (2) was his colleague, as in Ḥullin 117a, where he raised a difficulty to Rav Zevid — he said to him: &quot;Concerning you the verse states, etc.,&quot; and their words stand to explain the words of Abaye.</ab>
+<ab xml:id="s5" xml:lang="he">אמימר היה כמו תלמיד חבר לו כביצה כב. שא&quot;ל אמימר לרב אשי איכא רב זביד דקאי כוותך (שהיה מקשה לי כמותך, רש&quot;י) ושניי ליה (ופרקתי ליה, רש&quot;י) ובחולין עו: אמר אמימר משמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Amemar was like a disciple-colleague to him, as in Beitzah 22a, where Amemar said to Rav Ashi: &quot;There is Rav Zevid who stands like you (who used to raise a difficulty to me like you, Rashi) and I answered him (and I resolved it for him, Rashi),&quot; and in Ḥullin 76b Amemar reported in his name.</ab>
+<ab xml:id="s6" xml:lang="he">וזה רב זביד תני ברייתות דר&#x27; אושעיא כב&quot;ב צה., ע&quot;ז נה. תני רב זביד בדבי ר&#x27; אושעיא ופרש&quot;י במתניתא דבי ר&#x27; אושעיא, וכן מצינו הלשון ב&quot;מ צב., ע&quot;ז ו:, וביבמות צו. תנא רב זביד בר&#x27; אושעיא צ&quot;ל ברבי ר&#x27; אושעיא, ובשבועות מז. וע&quot;ז לג: תני רב זביד בר אושעיא וצ&quot;ל בדבי ר&#x27; אושעיא וכן הוא בדק&quot;ס כשבועות שם וכן הוא דעת רבינו בעסה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And this Rav Zevid taught the baraitot of R&#x27; Oshaya, as in Bava Batra 95a, Avodah Zarah 55a: &quot;Rav Zevid taught from the school of R&#x27; Oshaya,&quot; and Rashi explained: &quot;in the baraita of the school of R&#x27; Oshaya.&quot; And likewise we find the expression in Bava Metzia 92a, Avodah Zarah 6b; and in Yevamot 96a: &quot;Rav Zevid taught in R&#x27; Oshaya,&quot; one must read: &quot;in the school of R&#x27; Oshaya&quot;; and in Shevuot 47a and Avodah Zarah 33b: &quot;Rav Zevid bar Oshaya taught,&quot; one must read: &quot;in the school of R&#x27; Oshaya,&quot; and so it is in Dikdukei Soferim on Shevuot there, and such is the opinion of our master the author of Seder HaDorot.</ab>
+<ab xml:id="s7" xml:lang="he">מתלמידיו מצינו רב כהנא (חבירו דרב אשי) שהקשה לרב זביד כב&quot;מ קא., סוטה מה., מעילה יט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Among his disciples we find Rav Kahana (the colleague of Rav Ashi), who raised a difficulty to Rav Zevid, as in Bava Metzia 101a, Sotah 45a, Me&#x27;ilah 19a.</ab>
+<ab xml:id="s8" xml:lang="he">וע&quot;פ עדות רש&quot;ג באגרתו ח&quot;ג ספ&quot;ג מלך רב זביד בפומבדיתא משנת תרפח עד שנת תרצו, כי אחרי פטירת רבא נתחלקו הישיבות, ר&quot;פ מלך בנרש עד תרפב ור&quot;נ בר יצחק מפומבדיתא ואחריו רב זביד ועל אותו הזמן נאמר קידושין עב: שא&quot;ל רב אשי לאמימר מאי דעתך – והא בי ר&quot;כ לא מתני הכי וכי ר&quot;פ לא מתני הכי ובי רב זביד לא מתני הכי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And according to the testimony of Rav Sherira Gaon in his Epistle, Part 3, end of Chapter 3, Rav Zevid reigned [as head of the academy] in Pumbedita from the year 688 [of the Seleucid era] until the year 696, for after the passing of Rava the academies were divided: Rav Papa reigned in Naresh until 682, and Rav Naḥman bar Yitzḥak in Pumbedita, and after him Rav Zevid. And concerning that time it is said in Kiddushin 72b that Rav Ashi said to Amemar: &quot;What is your opinion? ... Why, in the school of Rav Kahana they do not teach so, and in the school of Rav Papa they do not teach so, and in the school of Rav Zevid they do not teach so.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">מחייו הפרטים מצינו ב&quot;ב קנא. שנשא את אם רב זוטרא בר טוביא וגרשה. וסיבת מיתתו יסופר ע&quot;ז לח: שר&#x27; חייא פרוואה איקלע לבי ריש גלותא ופסק כחזקיה ובר קפרא דשרי א&quot;ל רב זביד לא תציתו ליה הכי אמר אביו – אשקוהו נגוטא דחלא ונח נפשיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">From his private life we find in Bava Batra 151a that he married the mother of Rav Zutra bar Tuvia and divorced her. And the cause of his death is recounted in Avodah Zarah 38b: that R&#x27; Ḥiyya Parva&#x27;ah happened to come to the house of the Exilarch and ruled in accordance with Ḥizkiyah and Bar Kappara that it is permitted; Rav Zevid said to them: &quot;Do not listen to him, thus said Abaye&quot; — they gave him a draught of vinegar to drink, and his soul rested.</ab>
+</div>
+</body></text>
+</TEI>

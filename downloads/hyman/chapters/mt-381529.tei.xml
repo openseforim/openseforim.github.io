@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Beruriah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381529.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381529.html"><head>Beruriah</head>
+<ab xml:id="s1" xml:lang="he">היא האחת מכל בנות ישראל הנזכרות בשני התלמודים אשר זכתה ליקח חלק בהלכה עם תנאי גדולי הדור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">She is the one among all the daughters of Israel mentioned in the two Talmuds who merited to take part in halakhah with the Tannaim, the great ones of the generation.</ab>
+<ab xml:id="s2" xml:lang="he">היא היתה בת התנא המפורסם בצדקתו ר&#x27; חנינא בן תרדיון אשר נהרג על קידוש השם מהרוגי מלכות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">She was the daughter of the Tanna famous for his righteousness, R&#x27; Ḥanina ben Teradyon, who was killed in sanctification of the Divine Name among the martyrs of the [Roman] government.</ab>
+<ab xml:id="s3" xml:lang="he">בעודה בימי עלומיה הראתה לדעת כי אשה גדולה ומלומדת היא כדמובא עירובין נג: שר&#x27; יוסי הגלילי הוה קאזיל באורחא אשכחיה לברוריה אמר לה באיזה דרך נלך ללוד אמרה ליה גלילי שוטה לא כך אמרו חכמים אל תרבה שיחה עם האשה, היה לך לומר באיזה ללוד, וכידוע שריה&quot;ג היה חבר לר&#x27; עקיבא לכן בע&quot;כ היה זה בימי עלומיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">While still in the days of her youth, she showed that she was a great and learned woman, as is brought in Eruvin 53b: that R&#x27; Yosi ha-Gelili &quot;was walking on the road. He met Beruriah. He said to her: &#x27;By which road shall we go to Lod?&#x27; She said to him: &#x27;Foolish Galilean! Did the Sages not say thus: Do not engage in much conversation with a woman? You should have said: Which to Lod?&#x27;&quot; And as is known, R&#x27; Yosi ha-Gelili was a colleague of R&#x27; Akiva; therefore, perforce, this was in the days of her youth.</ab>
+<ab xml:id="s4" xml:lang="he">ובתוספתא דכלים ב&quot;מ פ&quot;א, אמרו, קלוסטרא ר&#x27; טרפון מטמא וחכמים מטהרין וברוריה אומרת שומטה מן הפתח זה ותולה בחבירו בשבת, כשנאמרו דבריה לפני ר&#x27; יהושע וגרסת הגר&quot;א ר&#x27; יהודה [בן בבא], אמר יפה אמרה ברוריה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in the Tosefta of Kelim Bava Metzia chapter 1, they said: &quot;A bolt [kelustera]—R&#x27; Tarfon declares it susceptible to ritual impurity, and the Sages declare it pure. And Beruriah says: One removes it from this door and hangs it on another on Shabbat. When her words were stated before R&#x27; Yehoshua&quot;—and the reading of the Vilna Gaon is R&#x27; Yehuda [ben Bava]—&quot;he said: Beruriah spoke well.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובתוספתא דכלים ב&quot;ק פ&quot;ד ה&quot;ט תנור מאימתי טהרתו א&quot;ר חלפתא איש כפר חנניא שאלתי את שמעון בן חנניה ששאל את ר&#x27; חנינא בן תרדיון ואמר משיסיענו ממקומו ובתו אומרת משיפשטו את חלוקו, כשנאמרו דברים לפני ר&#x27; יהודה בן בבא אמר יפה אמרה בתו מהוא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in the Tosefta of Kelim Bava Kamma 4:9: &quot;An oven, from when does its purification take effect? R&#x27; Ḥalafta, a man of Kefar Ḥanania, said: I asked Shimon ben Ḥanania, who asked R&#x27; Ḥanina ben Teradyon, and he said: From when one moves it from its place. And his daughter says: From when one strips off its outer casing [ḥaluko]. When the words were stated before R&#x27; Yehuda ben Bava, he said: His daughter spoke better than he.&quot;</ab>
+</div>
+</body></text>
+</TEI>

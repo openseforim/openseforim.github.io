@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanina the son of R&#x27; Abbahu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717432.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717432.html"><head>R&#x27; Ḥanina the son of R&#x27; Abbahu</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי פסחים פ&quot;ג ה&quot;ז יסופר שאביו שלחו ללמוד בטבריא אתו וא&quot;ל שבנו עוסק בקבורת מתים, שלח ליה המבלי אין קברים בקיסרין שלחתיך לטבריא?</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Pesaḥim 3:7 it is recounted that his father sent him to study in Tiberias. They came and told him that his son was occupied with burying the dead. He sent to him: &quot;Is it because there are no graves in Caesarea that I sent you to Tiberias?&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וקיבל מאביו כקידושין לג: אמר [ר&#x27;] חזקיה א&quot;ל ר&#x27; חנינא בריה דר&#x27; אבהו א&quot;ר אבהו א&quot;ר אבדימי דמן חיפא חכם עובד עומד מלפניו ד&#x27; אמות, וכן ההוא בבכורים פ&quot;ג ה&quot;ה ושם איתא בפירוש ר&#x27; חזיקה, ובכתובות ספ&quot;ד ר&#x27; חנניה בריה דר&#x27; אבהו, ואית דאמרי לה בשם ר&#x27; אבהו קסרין ביהודה, וביבמות פ&quot;ד הי&quot;א אמר, אבא הוה ליה עובדא ושלח ושאל לר&#x27; חייא [בר אבא] ולר&#x27; יוסי (אסי) ולר&#x27; אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he received [traditions] from his father, as in Kiddushin 33b: &quot;[R&#x27;] Ḥizkiyah said: R&#x27; Ḥanina the son of R&#x27; Abbahu said to me: R&#x27; Abbahu said that R&#x27; Avdimi from Haifa said: When a sage passes by, one must stand up before him [at a distance of] four cubits.&quot; And likewise that [statement] is in Yerushalmi Bikkurim 3:5, and there it is stated explicitly &quot;R&#x27; Ḥizkiyah&quot;. And in Yerushalmi Ketubot at the end of chapter 4: &quot;R&#x27; Ḥananiah the son of R&#x27; Abbahu, and some say it in the name of R&#x27; Abbahu: Caesarea is in Judea.&quot; And in Yerushalmi Yevamot 4:11 he said: &quot;Father had a case, and he sent and asked R&#x27; Ḥiyya [bar Abba], R&#x27; Yosi (Assi), and R&#x27; Ammi.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">והיה דיין ביעור כדמשמע יבמות פ&quot;ב סה&quot;ד אתא עובדא קומי ר&#x27; חנינא בריה דר&#x27; אבהו אמר יסבון באתר דלא חכמין להון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he was a judge in his city [reading בעירו for ביעור], as is implied in Yerushalmi Yevamot 2, at the end of halakhah 4: &quot;A case came before R&#x27; Ḥanina the son of R&#x27; Abbahu; he said: Let them marry in a place where they are not known.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">דבריו מצינו ברכות פ&quot;ז ה&quot;ג שאמר במקהלת כתיב, ובתענית פ&quot;א ה&quot;א אמר בספרו של ר&quot;מ מצאו משא דומה משא דומי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">We find his statements in Yerushalmi Berakhot 7:3, where he said: &quot;It is written במקהלת [defective, without a vav].&quot; And in Yerushalmi Ta&#x27;anit 1:1 he said: &quot;In the scroll of R&#x27; Meir they found [written for] &#x27;The burden of Dumah&#x27; (משא דומה) — &#x27;The burden of Rome&#x27; (משא רומי) [text has דומי].&quot;</ab>
+<ab xml:id="s5" xml:lang="he">האומרים בשמו מצינו ר&#x27; אלעזר בר&#x27; יוסי (האמורא) כאיכ&quot;ר פ&quot;ג־ו שאמרו שם ר&quot;א בר&#x27; יוסי בש םר&#x27; חנניא בריה דר&#x27; אבהו מעשה באשה אחת בקיסרין שהוליכה את בנה אצל נחתום אחד ללמדו אומנות א&quot;ל ימתין אצלי חמש שנים ואני מלמדו חמש מאות מינין בחטה, ובקה&quot;ר חסר תיבת בר&#x27; יוסי, ובסה&quot;ד יפלפל ויאמר כי ר&quot;א בר יוסי זה הוא בן ר&#x27; יוסי בן חלפתא חתנא, א&quot;כ ר&#x27; חנניה זה בריה דר&#x27; אבהו הוא קדמון, ובמחילה מכבודו שלא ידע שבירושלמי ר&quot;א בר&#x27; יוסי הוא אמורא אחרון, והמקור המעשה מובא בנדרים ג: בע&quot;א מעט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Among those who report in his name we find R&#x27; Elazar the son of R&#x27; Yosi (the Amora), in Eikha Rabbah 3:6, where they said: R&#x27; Elazar the son of R&#x27; Yosi in the name of R&#x27; Ḥanania the son of R&#x27; Abbahu: &quot;There was an incident involving a certain woman in Caesarea who brought her son to a certain baker to teach him a trade. He said to her: &#x27;Let him stay with me for five years, and I will teach him five hundred kinds [of dishes made] with wheat.&#x27;&quot; And in Kohelet Rabbah the words &quot;the son of R&#x27; Yosi&quot; are missing. And in Seder HaDorot he debates at length and says that this R&#x27; Elazar the son of R&#x27; Yosi is the son of R&#x27; Yosi ben Ḥalafta the Tanna [printed חתנא, a scribal error for התנא]; if so, this R&#x27; Ḥanania the son of R&#x27; Abbahu is an early figure. And with all due respect to his honor, he did not know that in the Yerushalmi, R&#x27; Elazar the son of R&#x27; Yosi is a late Amora. And the source of the incident is brought in Nedarim 3b in a slightly different version [or: in Yerushalmi Nedarim 3:2].</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; ברכיה בשמו מדרש תהלים פ&quot;קיט־ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Berekhiah in his name: Midrash Tehillim 119:4.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; חזקיה בשמו בכורים פ&quot;ג ה&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Ḥizkiyah in his name: Yerushalmi Bikkurim 3:5.</ab>
+<ab xml:id="s8" xml:lang="he">ר&#x27; יוסי (בר&#x27; בון) בשמו יבמות פ&quot;ד ה&quot;יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">R&#x27; Yosi (bar R&#x27; Bun) in his name: Yerushalmi Yevamot 4:11.</ab>
+</div>
+</body></text>
+</TEI>

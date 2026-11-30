@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 498</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p498.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p498.html"><head>Page 498</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܲܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܒܐܓ̰ܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Baiju</ab>
+<ab xml:id="s3" xml:lang="syr">ܫܲܪܝܼ ܡܥܲܬܸܕ݂ ܠܹܗ ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">began to prepare an army for himself.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܫܲܕܲܪ ܚܲܕ݂ ܡ̣ܢ ܥܲܒ݂ܕܵܘ̈ܗܝ ܕܲܫܡܹܗ ܛܘܼܓ݂ܪ ܚܵܐܦܵܐ ܠܐܲܦܲܝ̈ ܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he sent one of his servants whose name was Toghrul-khapeh towards Melitene,</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܢܲܦܠܲܚ ܠܹܗ ܦܵܠܚܘܼܬܵܐ ܕܟ݂ܘܼܪ̈ܕܵܝܹܐ ܘܡܲܥܕܵܝܹ̈ܐ ܘܬ݂ܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">to organize for him an army of Kurds, Ma&#x27;addites, and Turkmens.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܗܵܘ̇ ܕܟܲܕ݂ ܐܸܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And when he arrived,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܸܙܲܠ̣ ܠܚܸܤܢܵܐ ܕܙܵܐܝܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">he went to Hisn Ziyad.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܫܲܕܲܪ ܐܲܝܼܬܲܝܼ ܡ̣ܢ ܡܲܕ݂ܢ̱ܚܵܐ ܬܪܹܝܢ ܪܵܘܪ̈ܒ݂ܵܢܹܐ ܟܘܼܪ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he sent and brought from the East two Kurdish chieftains:</ab>
+<ab xml:id="s9" xml:lang="syr">ܚܲܕ݂ ܫܲܪܵܦ̇ ܐܲܠܕܝܼܢ ܐܲܚܡܵܕ ܒܲܪ ܒܸܠܵܐܣ ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">one, Sharaf al-Din Ahmad bar Bilas, and he gave him Melitene;</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܐ̄ܚܪܹܢܵܐ ܫܲܪܵܦ̇ ܐܲܠ̄ܕܝܼܢ ܡܵܚܲܡܵܕ ܒܲܪ ܫܲܝܟ݂ ܥܵܕܝܼ ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܚܸܤܢܵܐ ܕܙܵܐܝܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and the other, Sharaf al-Din Muhammad bar Shaykh &#x27;Adi, and he gave him Hisn Ziyad.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܒܲܪ ܒܸܠܵܐܣ ܡ̇ܢ ܟܲܕ݂ ܐܸܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And when bar Bilas arrived,</ab>
+<ab xml:id="s12" xml:lang="syr">ܠܵܐ ܐܸܬ݂ܩܲܒܲܠ̣ ܡ̣ܢ ܡܝܼܠܝܼܛܝܼܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">he was not accepted by the people of Melitene,</ab>
+<ab xml:id="s13" xml:lang="syr">ܡܸܛܠ ܕܲܠܪܘܼܟ݁ܢ ܐܲܠ̄ܕܝܼܢ ܝܼܡ̣ܝܼܘ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">because they had sworn allegiance to Rukn al-Din.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܫܲܪܝܼ ܕܢܲܩܪܸܒ݂ ܥܲܡ ܒ̈ܢܲܝ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And he began to fight against the citizens.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܗܘܵܘ ܒܐܘܼܠܨܵܢܵܐ ܡܸܢܹܗ ܟܠܹܗ ܤܲܬ݂ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And they were in distress from him the whole winter;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܟܲܦܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and there was a famine,</ab>
+<ab xml:id="s17" xml:lang="syr">ܤܠܸܩ̣ ܓܹܝܪ ܩܦܝܼܙܵܐ ܚܲܕ݂ ܕܚܸܛ̈ܐ ܠܲܡܵܐܐ ܘܥܸܤܪܝܼܢ ܤܘܼ̈ܠܛܵܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">for one qafiz of wheat rose to one hundred and twenty sultanis.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܟܲܕ݂ ܠܵܐ ܬܘܼܒ݂ ܤܲܝܼܒ݁ܪܘܼܗܝ ܒ̈ܢܲܝ ܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And when the people of Melitene could endure him no longer,</ab>
+<ab xml:id="s19" xml:lang="syr">ܩܵܡ̣ܘ ܥܠܵܘܗܝ ܕܒܲܪ ܒܸܠܵܐܣ ܘܲܩܛܲܠܼܘ ܡ̣ܢ ܐ̄ܢܵܫܵܘ̈ܗܝ ܐܲܝܟ݂ ܬܠܵܬ݂ܡܵܐܐ ܓܲܒ݂ܪ̈ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">they rose up against this bar Bilas and killed about three hundred of his men.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܗ݀ܘ ܥ̣ܪܲܩ ܘܲܥ̣ܒܲܪ ܒܐܲܬ݂ܪܵܐ ܕܲܩܠܵܘܕܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And he fled and crossed over into the district of Claudia,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܵܘܼܩܸܕ݂ ܠܕܲܝܪܵܐ ܕܡܵܐܕܝܼܩ ܘܲܠܕܲܝܪܵܐ ܕܡܵܪܝ ܐܵܤܝܵܐ ܒܝܘܿܡ ܚܲܕ݂ܒ݁ܫܲܒܵܐ ܕܐܘܿܫܲܥܢܹ̈ܐ ܚܲܕ݂ ܒܢܝܼܤܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and set fire to the monastery of Madiq and the monastery of Mor Asya on Palm Sunday, the first of Nisan,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܚܲܪܒܵܐ ܪܲܒܵܐ ܒܹܗ ܒܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and wrought great devastation in that district,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܗܵܟ݂ܘܵܬ݂ ܒܐܲܬ݂ܪܵܐ ܕܓ݂ܘܼܒܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and likewise in the district of Gubos.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܬܪܲܨ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And from there he directed his way</ab>
+<ab xml:id="s25" xml:lang="syr">(ܒܐܘܼܪܚܵܐ ܕܐܵܡܹܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">on the road to Amid;</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܬܲܡܵܢ ܐܸܬ݁ܕܪܸܟ݂ ܡ̣ܢ ܡܵܪܵܐ ܕܡܲܝܦܸܪܩܵܛ ܘܐܸܬ݂ܩܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and there he was overtaken by the lord of Mayyafariqin and was killed.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܗܵܘ̇ ܐ̄ܚܪܹܢܵܐ ܒܲܪ ܫܲܝܟ݂ ܥܵܕܝܼ ܕܐܝܼܬܵܘܗܝ ܗ̄ܘ̣ܵܐ ܒܚܸܤܢܵܐ ܕܙܵܐܝܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And that other one, the son of Shaykh &#x27;Adi, who was in Hisn Ziyad,</ab>
+<ab xml:id="s28" xml:lang="syr">ܒܵܬܲܪ ܢܸܤܝ̈ܘܿܢܹܐ ܤܲܓ݁ܝ̈ܐܐ ܕܐܲܤܒܸ݁ܠ ܠܲܒ݂̈ܢܲܝ ܚܸܤܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">after many tribulations which he had made the people of the fortress endure,</ab>
+<ab xml:id="s29" xml:lang="syr">ܢ̣ܤܲܒ݂ ܢܸܫܵܘ̈ܗܝ (ܐܲܚܵܘ̈ܗܝ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">took his womenfolk (his brothers {OCR?})</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܲܫ̣ܩܸܠ ܠܘܼܩܒܲܠ ܩܲܡܵܚ ܕܢܸܡܛܸܐ ܠܥܘܼܕ݂ܪܵܢܵܐ ܕܥܹܙ ܐܲܠܕܝܼܢ ܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and set out towards Kemakh to go to the aid of Sultan &#x27;Izz al-Din;</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܬܲܡܵܢ ܐܲܕܪ̱ܟ݂ܘܼܗܝ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܐܲܢܓܘܼܪܲܟ݂ ܢܘܝܼܢ ܘܩܲܛ̣ܠܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and there the troops of Angurak Noyan overtook him and killed him.</ab>
+<ab xml:id="s32" xml:lang="syr">ܥܹܙ ܐܲܠܕܝܼܢ ܕ ܤܘܼܠܛܵܐܢ ܟܲܕ݂ ܫ̣ܡܲܥ ܠܚܲܪܬ݂ܵܐ ܒܝܼܫܬܵܐ ܕܲܗܘ݀ܵܬ݂ ܠܟ݂ܘܼܪ̈ܕܵܝܹܐ ܗܵܠܹܝܢ ܕܐܸܬ݂ܵܘ ܗ̄ܘ̣ܵܘ ܠܥܘܼܕ݂ܪܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Now Sultan &#x27;Izz al-Din, when he heard of the evil end that had befallen these Kurds who had come to his aid,</ab>
+<ab xml:id="s33" xml:lang="syr">ܫܲܕܲܪ ܪܲܒ݁ܚܲܝܠܵܐ ܠܡܝܼܠܝܼܛܝܼܢܝܼ ܠܐ̄ܢܵܫ ܕܡܸܬ݂ܩܪܸܐ ܥܵܠܝܼ ܒܲܗܵܐܕܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">sent as commander of the army to Melitene a man called &#x27;Ali Bahadur,</ab>
+<ab xml:id="s34" xml:lang="syr">ܓܲܒ݂ܪܵܐ ܟܪܸܐ ܩܵܘܡܬܵܐ ܘܲܙܥܘܿܪ ܟܡܵܝܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">a man of short stature and small size,</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܸܠܵܐ ܚܠܝܼܨܵܐ ܘܲܩܪܲܒ݂ܬ݂ܵܢܵܐ ܘܝܲܬ݁ܝܼܪ ܡܗܝܼܪܵܐ ܒܫܹܐܐܵܠܲܝ̈ (ܒܫܘ̈ܐܵܠܲܝ؟) ܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">yet stout, warlike, and very skilled in the matters of war.</ab>
+<ab xml:id="s36" xml:lang="syr">ܗܵܢܵܐ ܟܲܕ݂ ܐܸܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">When he arrived,</ab>
+<ab xml:id="s37" xml:lang="syr">ܩܲܒ݁ܠܼܘܼܗܝ ܡܝܼܠܝܼܛܝܼܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">the people of Melitene received him.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܗܘܵܐ ܡܸܢܹܗ ܥܘܼܕ݂ܪܵܢܵܐ ܠܲܒ̈ܢܲܝ ܡܕܝܼܢ̄ܬܵܐ ܘܠܲܐܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And from him came help to the citizens and to the district;</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܸܬ݂ܦܲܬܲܚ ܐܘܼܪ̈ܚܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and the roads were opened,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܗܘ݀ܵܘ ܡܵܝ̇ܪܝܼܢ ܚܸܛ̈ܐ ܡ̣ܢ ܟܠ ܕܘܼܟ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and they brought wheat from every place.</ab>
+<ab xml:id="s41" xml:lang="syr">ܒܗܵܘ̇ ܙܲܒ݂ܢܵܐ ܓܹܝܪ ܡܠܹܝܢ ܠ</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">For at that time they were full...</ab>
+</div>
+</body></text>
+</TEI>

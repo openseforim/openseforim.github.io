@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zeiri 1)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710699.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710699.html"><head>Zeiri 1)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; חייא כמפורש שבת קנו. כתיב אפינקסיה דזעירי אמרת קדם רבי ומנו ר&#x27; חייא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of R&#x27; Ḥiyya, as is explicitly stated in Shabbat 156a: &quot;It was written on the tablet of Zeiri: I said before my master — and who is that? R&#x27; Ḥiyya.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">והיה חבירו דרב כדמצינו מחלקותם ב&quot;ק ל:, גיטין כד:. והיה בא&quot;י גם אחרי שירד רב לבבל כחולין קו. כי סליק ר&#x27; אלעזר אשכחיה לזעירי אמר לו מי כאן תנא דאתנייה לרב כחל אחויה ליה ר&#x27; יצחק בר אבדימי, וכן הוא ב&quot;ב פז. אך שם איתא דאתנייה רב. וחולק עם ר&#x27; ינאי כמנחות ט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he was the colleague of Rav, as we find their disputes in Bava Kamma 30b, Gittin 24b. And he was in Eretz Yisrael even after Rav went down to Babylonia, as in Ḥullin 106a: &quot;When R&#x27; Elazar went up, he found Zeiri. He said to him: Is there a Tanna here who taught Rav the laws of the udder? He showed him R&#x27; Yitzḥak bar Avdimi.&quot; And so it is in Bava Batra 87a, except that there it states &quot;whom Rav taught.&quot; And he disputes with R&#x27; Yannai, as in Menaḥot 9b.</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו כלאים רפ&quot;ט ר&#x27; יוחנן בשם ר&#x27; זעירה ובל&quot;ס צ&quot;ל זעירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find in Yerushalmi Kilayim, start of chapter 9: &quot;R&#x27; Yoḥanan in the name of R&#x27; Zeira,&quot; and without doubt one must read &quot;Zeiri.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן מה שמצינו שבת פ&quot;ז רה&quot;ב, שבועות פ&quot;ב ה&quot;ד ר&#x27; בא בר ממל קומי ר&#x27; זעירא שם ג&quot;כ צ&quot;ל זעירי, כי ר&#x27; זעירא היה כתלמיד לר&#x27; אבא בר ממל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And similarly, that which we find in Yerushalmi Shabbat 7, start of halakhah 2, [and] Yerushalmi Shevuot 2:4: &quot;R&#x27; Ba bar Mamal before R&#x27; Zeira&quot; — there also one must read &quot;Zeiri,&quot; because R&#x27; Zeira was like a disciple to R&#x27; Abba bar Mamal.</ab>
+<ab xml:id="s5" xml:lang="he">ואח&quot;כ ירד לבבל כדמצינו ברכות כב. כי אתא זעירי אמר בטלוה לטבילותא. והרביץ תורה בבבל וכל גדולי תלמידי דרב ושמואל קבלו גם ממנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And afterward he went down to Babylonia, as we find in Berakhot 22a: &quot;When Zeiri came, he said: They have abolished the immersion.&quot; And he disseminated Torah in Babylonia, and all the great disciples of Rav and Shmuel received [traditions] from him as well.</ab>
+<ab xml:id="s6" xml:lang="he">רב יהודה אמר זעירי מנחות כא., ע&quot;ז סא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Yehuda said in the name of Zeiri: Menaḥot 21a, Avodah Zarah 61b.</ab>
+<ab xml:id="s7" xml:lang="he">רב גידל אמר זעירי מנחות כא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Rav Giddel said in the name of Zeiri: Menaḥot 21a.</ab>
+<ab xml:id="s8" xml:lang="he">רב אחא בר אשי תלמידו כיומא עז: א&quot;ר יצחק בב&quot;ח אנא חזיתיה לזעירי דאזל לגביה רב חייא בר אשי תלמידיה. ובשבת קט. קמ. דביתהו דזעירי עבדה לחייא בר אשי ולא אכל א&quot;ל לרבך עבדי ליה ואכל ואת לא אכלת?</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Aḥa bar Ashi [was] his disciple, as in Yoma 77b: R&#x27; Yitzḥak bar Bar Ḥana said: &quot;I saw Zeiri, that Rav Ḥiyya bar Ashi his disciple went to him.&quot; And in Shabbat 109a, 140a: &quot;The wife of Zeiri prepared [a dish] for Ḥiyya bar Ashi, and he did not eat it. She said to him: I prepared it for your master and he ate it, and you do not eat it?&quot;</ab>
+<ab xml:id="s9" xml:lang="he">רב חסדא אמר זעירי ברכות מג. לא. מט: ס:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Rav Ḥisda said in the name of Zeiri: Berakhot 43a, 31a, 49b, 60b.</ab>
+<ab xml:id="s10" xml:lang="he">ובכתובות יג. חולק עם רב אסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Ketubot 13a he disputes with Rav Assi.</ab>
+<ab xml:id="s11" xml:lang="he">ובירושלמי סנהדרין פ&quot;ו ה&quot;א ר&#x27; בא בר זבדא בעי קומי ר&#x27; זעירא נראה שצ&quot;ל קומי זעירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Yerushalmi Sanhedrin 6:1: &quot;R&#x27; Ba bar Zavda asked before R&#x27; Zeira&quot; — it appears that one must read &quot;before Zeiri.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">מקורותיו הפרטים מצינו ברכות יח: שפ&quot;א הפקיד זוזי גבי אושפזיכתיה, עד דאתא ואזיל לבי רב שכיבה אזל בתרה לחצר מות וכו&#x27;. ויען שהגמרא אקדמיה המעשה דזעירי לאבוה דשמואל משמע שקאי על זעירי הראשון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Of the events of his personal life, we find in Berakhot 18b that once he deposited money with his landlady; while he was coming and going to the house of the master, she died; he went after her to the courtyard of death [the cemetery], etc. And since the Gemara places the story of Zeiri before [that of] the father of Shmuel, it implies that it refers to the first Zeiri.</ab>
+<ab xml:id="s13" xml:lang="he">ובסנהדרין סז: יסופר שפ&quot;א איקלע לאלכסנדריא של מצרים זבן חמור כי מטא לאשקוייה פשר וקם גמלא דוסקניתא א&quot;ל אי לאו זעירי את לא הוה מהדרינן לך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Sanhedrin 67b it is recounted that once &quot;he happened to come to Alexandria of Egypt. He bought a donkey; when he came to give it water, [the spell] dissolved and it turned into a plank of bridge-wood. They said to him: Were you not Zeiri, we would not return [your money] to you.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Gamda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716890.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716890.html"><head>R&#x27; Ḥiyya bar Gamda</head>
+<ab xml:id="s1" xml:lang="he">היה בבלי ועלה לא&quot;י ככתובות קיב: כשבא לגבול א&quot;י מיגנדר בעפרה (מרוב חביבותיה לא&quot;י), ושם קיבל מכל גדולי הדור כדמצינו ר&quot;ח בר גמדא א&quot;ר יוסי בן שאול ר&quot;ה כד. ל., מו&quot;ק כב., כתובות קד., ואולי מה שאמר מגילה לא: מנה&quot;מ דאין מפסיקין אר&quot;ח בר גמדא אמר רבי אסי דא&quot;ק מוסר ה&#x27; בני אל תמאס, הוא ר&#x27; יוסי בן שאול שנקרא לפעמים ר&#x27; אסי ב&quot;ש כשבת נ., וגרסת דק&quot;ס ר&#x27; חייא בר גמדא א&quot;ר סימאי וזה יותר נכון. וירושלמי מגילה פ&quot;ד ה&quot;ח איתא המאמר אין מפסיקין בקללות א&quot;ר חייא בר גמדא אל תקוץ בתוכחתו אל תעשה קוצים קוצים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a Babylonian and ascended to Eretz Yisrael, as in Ketubot 112b: when he came to the border of Eretz Yisrael, he would roll in its dust (out of his great love for Eretz Yisrael). And there he received [traditions] from all the great men of the generation, as we find: R&#x27; Ḥiyya bar Gamda said in the name of R&#x27; Yosi ben Shaul in Rosh Hashanah 24a, 30a, Moed Katan 22a, Ketubot 104a. And perhaps what he said in Megillah 31b: &quot;From where are these matters derived that we do not interrupt [in the curses]? R&#x27; Ḥiyya bar Gamda said in the name of R&#x27; Assi: Because the verse says, &#x27;The chastisement of the Lord, my son, do not despise,&#x27;&quot; is R&#x27; Yosi ben Shaul, who is sometimes called R&#x27; Assi ben Shaul, as in Shabbat 50a; and the reading of Dikdukei Soferim is &quot;R&#x27; Ḥiyya bar Gamda said in the name of R&#x27; Simai,&quot; and this is more correct. And in Yerushalmi Megillah 4:8 the statement is found: &quot;We do not interrupt in the curses; R&#x27; Ḥiyya bar Gamda said: &#x27;Do not loathe [takotz] His rebuke&#x27;—do not make it into fragments [kotzim kotzim].&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן אמר רחב&quot;ג א&quot;ר יוסי בר חנינא כסוטה ז., ואמר נזרקה מפי חבורה שבת ג., פסחים סד. ופי&#x27; התוס&#x27; בשבת שם חבורה של תנאים, ומזה משמע קצת שעלה לא&quot;י בזמן רב שאז היו עוד חבורות של תנאים האחרונים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly, R&#x27; Ḥiyya bar Gamda said in the name of R&#x27; Yosi bar Ḥanina, as in Sotah 7a. And he said: &quot;It was cast from the mouth of the fellowship&quot; in Shabbat 3a, Pesaḥim 64a; and Tosafot in Shabbat there explained: &quot;a fellowship of Tannaim.&quot; And from this it is somewhat implied that he ascended to Eretz Yisrael in the time of Rav, for then there were still fellowships of the last Tannaim.</ab>
+</div>
+</body></text>
+</TEI>

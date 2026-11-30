@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar ben Matya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333756.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333756.html"><head>R&#x27; Elazar ben Matya</head>
+<ab xml:id="s1" xml:lang="he">(תנא נזכר במשנה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna mentioned in the Mishnah).</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה מגדולי תלמידי הדור דיבנה בשקלים רפ&quot;ה שביבנה היו ד&#x27; שידעו בע&#x27; לשון וא&quot;ה בן עזאי, בן זימא, בן חכינאי, ור&quot;א בן מתיא, ובמע&quot;ש פ&quot;ב ה&quot;ד אמרו, תלמידים לפני חכמים חנינא בן חכינאי ור&quot;א בר מתיא, אבל בסנהדרין יז: לא קא חשיב ליה, ובתוספתא ברכות פ&quot;ד מעשה בד&#x27; זקנים שהיו יושבין בבית שער של ר&#x27; יהושע וא&quot;ה אלעזר בן מתיא, חנינא בן חכינאי ושמעון ב&quot;ע ושמעון התימני והיו עוסקין במה ששנה להן ר&#x27; עקיבא ושם משמע ששימש גם לר&#x27; טרפון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was among the greatest disciples of the generation of Yavneh. In Yerushalmi Shekalim, start of chapter 5, [it is stated] that in Yavneh there were four who knew seventy languages, and these are they: Ben Azzai, Ben Zoma, Ben Ḥakhinai, and R&#x27; Elazar ben Matya. And in Yerushalmi Ma&#x27;aser Sheni 2:4 they said: &quot;[Who are those who discuss before the Sages?] Disciples before the Sages: Ḥanina ben Ḥakhinai and R&#x27; Elazar bar Matya.&quot; However, in Sanhedrin 17b he is not counted among them. And in Tosefta Berakhot chapter 4: &quot;An incident concerning four elders who were sitting in the gatehouse of R&#x27; Yehoshua, and these are they: Elazar ben Matya, Ḥanina ben Ḥakhinai, Shimon ben Azzai, and Shimon ha-Timni, and they were engaged in what R&#x27; Akiva had taught them.&quot; And there it is implied that he also served [as a disciple to] R&#x27; Tarfon.</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר במשנה יבמות פ&quot;י מ&quot;ג את זו דרש ר&quot;א בן מתיא ואשה גרושה מאישה ולא מאישה שאינו אישה, ובגמרא שם צד. אמר רב עליו הוה ליה למדרש מרגניתא ודרש ביה חספא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in the Mishnah, Yevamot 10:3: &quot;This did R&#x27; Elazar ben Matya expound: &#x27;And a woman divorced from her husband&#x27; [Leviticus 21:7]—and not from a man who is not her husband.&quot; And in the Gemara there, 94a, Rav said about him: &quot;He could have expounded a pearl, and he expounded a potsherd in it.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן נזכר בברייתא פסחים עט: חולק על חכמים וסובר שאין היחיד מכריע את הצבור לטומאה, ובסוטה לד. א&quot;ר יוסי, אבא חלפתא ור&quot;א בן מתיא וחנניה בן חכינאי עמדו על אותן אבנים שהקים יהושע בירדן, ובתוספתא סוטה פ&quot;ב ר&#x27; יהודה בן בתירא אומר משמו וצ&quot;ל שהוא רי&quot;בב השני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise he is mentioned in a baraita, Pesaḥim 79b, disagreeing with the Sages and holding that an individual does not tip the scale of the community to ritual impurity. And in Sotah 34a, R&#x27; Yose said: &quot;Abba Ḥalafta, R&#x27; Elazar ben Matya, and Ḥananiah ben Ḥakhinai stood upon those stones that Joshua set up in the Jordan.&quot; And in Tosefta Sotah chapter 2, R&#x27; Yehudah ben Beteira says in his name, and one must say that this is R&#x27; Yehudah ben Beteira the Second.</ab>
+<ab xml:id="s5" xml:lang="he">ומה שרוצה היוחסין לומר שהוא בן מתיא בן חרש לא צדק בזה לפי זמני הדורות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And what the Yuḥasin wishes to say, that he was the son of Matya ben Ḥeresh, is not correct in this according to the chronology of the generations.</ab>
+</div>
+</body></text>
+</TEI>

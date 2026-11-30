@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Eliyahu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333632.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333632.html"><head>Eliyahu</head>
+<ab xml:id="s1" xml:lang="he">נביא כל מקום שנזכר אליהו בש&quot;ס ונחלקם לשלשה חלקים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A prophet. [We have collected] every place where Eliyahu is mentioned in the Talmud, and we will divide them into three parts:</ab>
+<ab xml:id="s2" xml:lang="he">• מעשיות ממנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">• Stories about him.</ab>
+<ab xml:id="s3" xml:lang="he">• מאמריו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">• His statements.</ab>
+<ab xml:id="s4" xml:lang="he">• את אשר ידובר בו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">• That which is spoken concerning him.</ab>
+<ab xml:id="s5" xml:lang="he">ברכות ג. א&quot;ר יוסי פ&quot;א נכנסתי לחורבה אחת מחורבות ירושלים להתפלל בא אליהו ז&quot;ל ושמר לי על הפתח - וקרא לר&#x27; יוסי בני ור&#x27; יוסי למד ממנו ג&#x27; דברים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Berakhot 3a: R&#x27; Yosi said: &quot;Once I entered into one of the ruins of Jerusalem to pray. Eliyahu, of blessed memory, came and guarded the entrance for me&quot; — and he called R&#x27; Yosi &quot;my son,&quot; and R&#x27; Yosi learned three things from him.</ab>
+<ab xml:id="s6" xml:lang="he">ברכות ו: ההוא גברא דהוה מצלי אחורי ב&quot;הכנ - חלף אליהו חזייה אידמי ליה כטייעא א&quot;ל כדו בר קיימת קמי מרך, שלף ספסירא וקטליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Berakhot 6b: &quot;There was a certain man who was praying behind a synagogue&quot; — &quot;Eliyahu passed by, saw him, and appeared to him as an Arab merchant. He said to him: &#x27;Are you standing as if there are two powers before your Master?&#x27; He drew a sword and killed him.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ברכות נח. ר&#x27; שילא הלקה לאחד יען שבעל נכריה, ומסרו למלכות ושאלוהו מ&quot;ט הלקוהו א&quot;ל דבעל חמרתא א&quot;ל יש לך עדים - אתא אליהו אדמי כאינש ואסהיד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Berakhot 58a: R&#x27; Shila flogged a certain man because he had relations with a gentile woman, and the man informed on him to the government. They asked him, &quot;For what reason did you flog him?&quot; He said to him, &quot;Because he had relations with a she-donkey.&quot; He said to him, &quot;Do you have witnesses?&quot; — &quot;Eliyahu came, appeared as a man, and testified.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">שבת לג: כשנחבא רש&quot;בי ובנו במערה והיו שם יב&#x27; שנים אתא אליהו וקם אפתחא דמערה אמר מאן לודעיה לבר יוחי דמית קיסר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Shabbat 33b: When R&#x27; Shimon ben Yoḥai and his son hid in a cave and were there for twelve years, &quot;Eliyahu came and stood at the entrance of the cave and said: &#x27;Who will inform bar Yoḥai that the Caesar has died?&#x27;&quot;</ab>
+<ab xml:id="s9" xml:lang="he">שבת קט: רב שימי בר אשי בלע נחש אתא אליהו אידמי ליה כפרשא אוכליה כשותא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Shabbat 109b: Rav Shimi bar Ashi swallowed a snake. &quot;Eliyahu came, appeared to him as a horseman, fed him cuscuta, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">תענית כא. כששלחו את נחום איש גם זו למלך עם תיבת אבנים טובות ובאושפיזא החליפו בעפר, וכשהביא העפר לפני המלך בקשו להורגו אתא אליהו אידמי כחד מינייהו א&quot;ל דלמא הא עפרא מעפרא דאברהם אביהן וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Ta&#x27;anit 21a: When they sent Naḥum Ish Gam Zu to the king with a chest of precious stones, and at the inn they replaced them with earth, and when he brought the earth before the king they wanted to kill him, &quot;Eliyahu came, appeared as one of them, and said to them: &#x27;Perhaps this earth is from the earth of Avraham their father, etc.&#x27;&quot;</ab>
+<ab xml:id="s11" xml:lang="he">שם כב. רב ברוקא חוזאה הוה שכיח אליהו גביה ושאל לאליהו בשוקא אי איכא הכא אינש בן עו&quot;הב והראהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Ibid. 22a: &quot;Eliyahu used to frequently appear to Rav Beroka Ḥoza&#x27;ah,&quot; and he asked Eliyahu in the marketplace &quot;whether there was anyone here who was destined for the World to Come,&quot; and he showed him.</ab>
+<ab xml:id="s12" xml:lang="he">שם כד. רב יהודה כשהיה מתפלל אמטרא א&quot;ל לשמעיה שלוף לי מסאניי שלך ליה חד מסאנא כי מטא למישלף אחרינא אתא אליהו וא&quot;ל אמר הקב&quot;ה אי שלפת אחרינא מחריבנא לעלמא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Ibid. 24a: When Rav Yehudah was praying for rain, &quot;he said to his attendant: &#x27;Pull off my shoes.&#x27; He pulled off one shoe for him. When he reached to pull off the other, Eliyahu came and said to him: &#x27;The Holy One, blessed be He, said: If you pull off the other one, I will destroy the world.&#x27;&quot;</ab>
+<ab xml:id="s13" xml:lang="he">כתובות סא. אבוה בר איהי ומנימן בר איהי חד ספי (להמשרת) מכל מין וחד ספי מחד מינא מר משתעי אליהו בהדיה ומא לא משתעי. וכן רב מרי ורב פנחס בני רב חסדא מר קדים ספי ומר מאחר ספי, דקדים ספי משתעי אליהו בהדיה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Ketubot 61a: &quot;Avuh bar Ihi and Minyamin bar Ihi: one fed (the attendant) from every kind [of food] and one fed from one kind. With one of them Eliyahu conversed, and with the other he did not converse. And similarly, Rav Mari and Rav Pinḥas, the sons of Rav Ḥisda: one fed [his attendant] early and one fed late. With the one who fed early, Eliyahu conversed, etc.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">שם קו. רב ענן הוה רגיל אליהו דאתא גביה דהיה מתני ליה סדר דאליהו וכעס עליו אליהו ולא אתא יתיב בתעניתא ובעי רחמי ואתא, אך היה מפחד ממנו ועבד תיבה ויתיה קמיה - והיינו דאמרי&#x27; סדר דאליהו רבה וסדר דאליהו זוטא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Ibid. 106a: &quot;Eliyahu used to regularly come to Rav Anan, and would teach him Seder d&#x27;Eliyahu.&quot; And Eliyahu became angry with him and did not come. &quot;He sat in a fast and begged for mercy, and he came; however, he was afraid of him, so he made a box and sat before him — and that is why we say Seder d&#x27;Eliyahu Rabbah and Seder d&#x27;Eliyahu Zuta.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">נדרים ג. כשהיה לן ר&quot;ע עם אשתו בת כלבא שבוע בבית התבן אתא אליהו אידמי להון כאינש וקא קרי אבבא ושאל מהן אך יוכלו ליתן לו מעט תבן שילדה אשתו ואין לו שום דבר להניח תחת מראשותיה, וכדי לנחם את ר&quot;ע עשה זאת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Nedarim 50a [text reads 3a]: When R&#x27; Akiva was lodging with his wife, the daughter of Kalba Savua, in the straw-shed, &quot;Eliyahu came, appeared to them as a man, and cried out at the door,&quot; and asked them if they could give him a little straw, as his wife had given birth and he had nothing to place beneath her head; and he did this in order to comfort R&#x27; Akiva.</ab>
+<ab xml:id="s16" xml:lang="he">קידושין מ. רב כהנא הוה קא מזבין דיקולי תבעתיה מטרוניתא אמר לה איזיל איקשוט נפשאי סליק וקא נפיל מאיגרא לארעא אתא אליהו קבליהו א&quot;ל אטרחתן ד&#x27; מאה פרסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Kiddushin 40a: &quot;Rav Kahana was selling baskets. A matron propositioned him. He said to her: &#x27;I will go and adorn myself.&#x27; He went up and threw himself from the roof to the ground. Eliyahu came and caught him. He said to him: &#x27;You have troubled me four hundred parasangs.&#x27;&quot;</ab>
+<ab xml:id="s17" xml:lang="he">ב&quot;מ פד. ר&#x27; ישמעאל בר&quot;י היה ממונה מן המלכות לתפוס גנבי פגע ביה אליהו א&quot;ל אד מתי אתה מוסר עמו של אלהינו להריגה? - וא&quot;ל שיברח ללודקיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Bava Metzia 84a: R&#x27; Yishmael ben R&#x27; Yosi was appointed by the government to catch thieves. &quot;Eliyahu met him and said to him: &#x27;Until when will you hand over the people of our God for execution?&#x27;&quot; — and he told him to flee to Laodicea.</ab>
+<ab xml:id="s18" xml:lang="he">שם פה: שריפא אליהו לעיניה דההוא צורבא מרבנן. ושם מובא מעשה נורא שאליהו היה שכיח במתיבתא דרבי, פ&quot;א נתאחר מלבא וכשבא שאלו רבי למה נתאחר וגילה לו סוד איך שיוכלו להביא משיח שר&#x27; חייא ובניו יתפללו, וגזר רבי תעניתא וירדו ר&quot;ח ובניו להתפלל וכשאמר משיב הרוח נשב זיקא, מוריד הגשם אתא מטרא, כי מטא למימר מחיה המתים רגש עלמא אמרי ברקיע מאן גלי רזיא בעלמא, אמרי אליהו אתייחו לאליהו מחיותו שיתין פולסי דנורא אתא אידמי לה כדובא דנורא על בינייהו וטרדינהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Ibid. 85b: That Eliyahu healed the eye of a certain young rabbinic scholar. And there a wondrous story is brought that Eliyahu was frequently at the academy of Rabbi [R&#x27; Yehuda HaNasi]. Once he was delayed in coming, and when he came, Rabbi asked him why he was delayed. And he revealed to him a secret of how they could bring the Messiah: that R&#x27; Ḥiyya and his sons should pray. &quot;And Rabbi decreed a fast, and R&#x27; Ḥiyya and his sons went down to pray. When he said &#x27;Who causes the wind to blow,&#x27; a wind blew; &#x27;Who causes the rain to fall,&#x27; rain came; when he reached to say &#x27;Who revives the dead,&#x27; the world trembled. They said in Heaven: &#x27;Who revealed the secret in the world?&#x27; They said: &#x27;Eliyahu.&#x27; They brought Eliyahu and struck him with sixty lashes of fire. He came, appeared to them as a fiery bear, entered among them, and disrupted them.&quot;</ab>
+<ab xml:id="s19" xml:lang="he">שם קיד. רבה בר אבוה מצא לאליהו שקאי בבית הקברות של עכ&quot;ום א&quot;ל לאו כהן הוא מר - א&quot;ל לא מתני מר טהרות - עייליה לג&quot;ע וכו&#x27;. ובירושלמי תרומות פ&quot;א ה&quot;ד איתא המעשה שחסיד אחד שאלו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Ibid. [Bava Metzia] 114a: Rabbah bar Avuha found Elijah standing in a cemetery of gentiles. He said to him: &quot;Is not the master a priest?&quot; - He said to him: &quot;Has not the master studied the order of Tohorot?&quot; - He brought him into the Garden of Eden, etc. And in Yerushalmi Terumot 1:4 there is the story that a certain pious man asked him, etc.</ab>
+<ab xml:id="s20" xml:lang="he">ב&quot;ב ז: ההוא חסידא דהוה רגיל אליהו דהוה משתעי בהדיה עבד בית שער ולא אישתעי בהדיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Bava Batra 7b: &quot;There was a certain pious man with whom Eliyahu used to regularly converse. He made a gatehouse, and he no longer conversed with him.&quot;</ab>
+<ab xml:id="s21" xml:lang="he">סנהדרין צח. ר&#x27; יהושע בן לוי אשכחיה לאליהו דהוי קיימי אפתחא דמערתא דרש&quot;בי, א&quot;ל אתינא לעלמא דאתי? א&quot;ל אם ירצה אדון הזה (הקב&quot;ה) א&quot;ל אימת אתי משיח וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Sanhedrin 98a: &quot;R&#x27; Yehoshua ben Levi found Eliyahu standing at the entrance of the cave of R&#x27; Shimon ben Yoḥai. He said to him: &#x27;Will I come to the World to Come?&#x27; He said to him: &#x27;If this Master (the Holy One, blessed be He) desires.&#x27; He said to him: &#x27;When will the Messiah come?&#x27; etc.&quot;</ab>
+<ab xml:id="s22" xml:lang="he">ובכתובות עז: מכריז אליהו פנו מקום לבר ליואי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And in Ketubot 77b: &quot;Eliyahu proclaims: &#x27;Make room for bar Livai!&#x27;&quot;</ab>
+<ab xml:id="s23" xml:lang="he">וב&quot;ר פ&quot;לה-ב אליהו ז&quot;ל ורי&quot;בל הוון יתבין תנין בחדא מטון שמועה מן דרש&quot;בי אמרי הא מרא דשמעתא ניעול ונישייליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And in Bereishit Rabbah 35:2: &quot;Eliyahu, of blessed memory, and R&#x27; Yehoshua ben Levi were sitting and studying together. They reached a teaching of R&#x27; Shimon ben Yoḥai. They said: &#x27;Here is the master of the teaching; let us go in and ask him.&#x27;&quot;</ab>
+<ab xml:id="s24" xml:lang="he">מכות יא. ההוא גברא דאכליה ארי ברחוק ג&#x27; פרסי מיניא דרי&quot;בל ולא אשתעי אליהו בהדיה ג&#x27; יומי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Makkot 11a: &quot;There was a certain man whom a lion devoured at a distance of three parasangs from R&#x27; Yehoshua ben Levi, and Eliyahu did not converse with him for three days.&quot;</ab>
+<ab xml:id="s25" xml:lang="he">ובירושלמי תרומות ספ&quot;ח עולא בר קישב תבעתיה מלכותא ערק ללוד לגביא רי&quot;בל ורי&quot;בל מסרו למלכות ולא נראה אליו אליהו וצם כמה תעניתא ואיתגלי ליה א&quot;ל ולמסירת אני נגלה? א&quot;ל ולא משנה עשיתי? א&quot;ל וזו משנת חסידים?</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in Yerushalmi Terumot, at the end of chapter 8: &quot;Ulla bar Koshev was wanted by the government. He fled to Lod, to R&#x27; Yehoshua ben Levi,&quot; and R&#x27; Yehoshua ben Levi handed him over to the government, and Eliyahu did not appear to him. &quot;And he fasted several fasts, and he revealed himself to him. He said to him: &#x27;Do I reveal myself to informers?&#x27; He said to him: &#x27;Did I not act according to a Mishnah?&#x27; He said to him: &#x27;And is this a Mishnah for the pious?&#x27;&quot;</ab>
+<ab xml:id="s26" xml:lang="he">ובדמאי פ&quot;ב ה&quot;א המעשה שהיה עם רי&quot;בל ואליהו, ובפד&quot;כ קלו. שאליהו הראה לרי&quot;בל האבנים טובות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And in [Yerushalmi] Demai 2:1: The story that occurred with R&#x27; Yehoshua ben Levi and Eliyahu. And in Pesikta de-Rav Kahana 136a: That Eliyahu showed R&#x27; Yehoshua ben Levi the precious stones.</ab>
+<ab xml:id="s27" xml:lang="he">ע&quot;ז יז: שר&#x27; אלעזר בן פרטא נתפס למלכות וע&quot;י אליהו ניצל מהם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Avodah Zarah 17b: That R&#x27; Elazar ben Perata was seized by the government, and through Eliyahu he was saved from them.</ab>
+<ab xml:id="s28" xml:lang="he">שם יח: ר&quot;מ כשברח מפני המלכות ונתנו צו לתפסו, יומא חד מצאו אותו אתא אליהו אידמי כזונה חבקתו לר&quot;מ ועי&quot;ז ניצל מהן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Ibid. 18b: When R&#x27; Meir fled from the government and they issued an order to catch him, one day they found him. &quot;Eliyahu came, appeared as a harlot, and embraced R&#x27; Meir,&quot; and through this he was saved from them.</ab>
+<ab xml:id="s29" xml:lang="he">כלאים פ&quot;ט ה&quot;ג, רבי כעם על ר&quot;ח ונהג נזיפותא ל&#x27; יום ולרבי היה לו כאב שינים ואתא אליהו בדמות ר&quot;ח וריפא שן רבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Yerushalmi Kilayim 9:3: Rabbi [R&#x27; Yehuda HaNasi] was angry with R&#x27; Ḥiyya, and R&#x27; Ḥiyya observed a state of rebuke for thirty days. And Rabbi had a toothache, and Eliyahu came in the likeness of R&#x27; Ḥiyya and healed Rabbi&#x27;s tooth.</ab>
+<ab xml:id="s30" xml:lang="he">תנחומא בראשית-כז מעשה בחסיד אחד שנזדמנה לו שירה בדמות אשה - עד שנזדמן לו אליהו ז&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Midrash Tanḥuma Bereishit 27: A story of a certain pious man whom a demoness [text reads שירה, scribal error for שידה] encountered in the likeness of a woman — until Eliyahu, of blessed memory, encountered him.</ab>
+<ab xml:id="s31" xml:lang="he">מאמריו היקרים</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">His Precious Statements</ab>
+<ab xml:id="s32" xml:lang="he">ברכות כט: א&quot;ל אליהו לרב יהודה אחוה דרב סלא חסידא לא תרתח - לא תרוי ולא תחטי, וכשאתה יוצא לדרך המלך בקונך צא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Berakhot 29b: &quot;Eliyahu said to Rav Yehudah the brother of Rav Salla the Pious: &#x27;Do not get angry [and you will not sin]; do not get drunk and you will not sin; and when you set out on a journey, consult with your Creator and go forth.&#x27;&quot;</ab>
+<ab xml:id="s33" xml:lang="he">יומא יט: א&quot;ל אליהו אמריתו אמאי לא אתי משיח והא האידנא יוהכ&quot;פ ואבעול וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Yoma 19b: &quot;Eliyahu said to them: &#x27;You say: Why has the Messiah not come? Yet today is Yom Kippur, and how many virgins wereRavished, etc.&#x27;&quot;</ab>
+<ab xml:id="s34" xml:lang="he">מגילה טו: אשכחיה רבה בר אבוה לאליהו א&quot;ל כמאן חזיא אסתר - א&quot;ל ככולהו תנאי וככולהו אמוראי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Megillah 15b: &quot;Rabbah bar Avuha found Eliyahu. He said to him: &#x27;In accordance with whom did Esther see [fit to invite Haman]?&#x27; — He said to him: &#x27;In accordance with all the Tannaim and in accordance with all the Amoraim.&#x27;&quot;</ab>
+<ab xml:id="s35" xml:lang="he">חגיגה ט: א&quot;ל אליהו לבר הי ואמרי לה לר&quot;א - חזר הקב&quot;ה על כל מדות טובות ליתן לישראל ולא מצא אלא עניות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Ḥagigah 9b: &quot;Eliyahu said to Bar He He, and some say to R&#x27; Elazar: &#x27;The Holy One, blessed be He, went through all the good qualities to give to Israel, and found only poverty.&#x27;&quot;</ab>
+<ab xml:id="s36" xml:lang="he">שם טו: אשכחיה רבה בר שילא לאליהו א&quot;ל מאי קא עביד הקב&quot;ה א&quot;ל קרמא שמעתא מפומייהו דרבנן ומפומיה דר&quot;מ לא קאמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Ibid. 15b: &quot;Rabbah bar Shila found Eliyahu. He said to him: &#x27;What is the Holy One, blessed be He, doing?&#x27; He said to him: &#x27;He states legal traditions from the mouths of all the rabbis, and from the mouth of R&#x27; Meir He does not state, etc.&#x27;&quot;</ab>
+<ab xml:id="s37" xml:lang="he">יבמות סג. אשכחיה ר&#x27; יוסי לאליהו ושאלו במה אשה עזרתו לאדם א&quot;ל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Yevamot 63a: R&#x27; Yosi found Eliyahu and asked him in what way a wife is a helpmate to a man. He said to him, etc.</ab>
+<ab xml:id="s38" xml:lang="he">גיטין ו. אשכחיה ר&#x27; אביתר לאליהו א&quot;ל מאי קא עביד הקב&quot;ה א&quot;ל קא עסיק בפלגש בגבעה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">Gittin 6b [text reads 6a]: &quot;R&#x27; Evyatar found Eliyahu. He said to him: &#x27;What is the Holy One, blessed be He, doing?&#x27; He said to him: &#x27;He is occupied with [the passage of] the concubine in Gibeah.&#x27;&quot;</ab>
+<ab xml:id="s39" xml:lang="he">שם ע. א&quot;ל אליהו לר&#x27; נתן אכול שליש ושתה שליש והנח שליש לכשתכעוס תעמוד על מילואך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Ibid. 70a: &quot;Eliyahu said to R&#x27; Natan: &#x27;Eat a third, drink a third, and leave a third, so that when you become angry, you will stand at your fullness.&#x27;&quot;</ab>
+<ab xml:id="s40" xml:lang="he">ב&quot;מ נט: אשכחיה ר&#x27; נתן לאליהו א&quot;ל מאי קא עביד הקב&quot;ה בההיא שעתא (במחלוקת דתנור של עכנאי) א&quot;ל קא חייך ואמר נצחוני בני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Bava Metzia 59b: &quot;R&#x27; Natan found Eliyahu. He said to him: &#x27;What was the Holy One, blessed be He, doing at that hour (during the dispute over the oven of Akhnai)?&#x27; He said to him: &#x27;He was smiling and saying: My sons have defeated Me.&#x27;&quot;</ab>
+<ab xml:id="s41" xml:lang="he">סנהדרין סג: אליהו הצדיק היה מחזר על תפוחי רעב שבירושלים פ&quot;א מצא תינוק - א&quot;ל אמור שמע ישראל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Sanhedrin 63b [in standard editions Yoma 19b / Sanhedrin 64a]: &quot;Eliyahu the righteous used to go around among those swollen with hunger in Jerusalem. Once he found a child — he said to him: &#x27;Recite Shema Yisrael,&#x27; etc.&quot;</ab>
+<ab xml:id="s42" xml:lang="he">שם צז: א&quot;ל אליהו לרב יהודה אחוה דרב סלא חסידא אין העולם פחות מפ&quot;ה יובלות וביובל האחרון בן דוד בא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Ibid. 97b: &quot;Eliyahu said to Rav Yehudah the brother of Rav Salla the Pious: &#x27;The world will endure for no less than eighty-five Jubilees, and in the last Jubilee the son of David will come.&#x27;&quot;</ab>
+<ab xml:id="s43" xml:lang="he">סוף סנהדרין דרש ר&#x27; יוסי בציפורי אבא אליהו קפדן הוה איקפד ולא אתא לגביה ג&#x27; ימים וכשבא ושאלו למה לא אתא מר א&quot;ל קפדן קרית לי? א&quot;ל הא דקמן דקפיד מר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">At the end of Sanhedrin [113a]: &quot;R&#x27; Yosi expounded in Sepphoris: &#x27;Father Eliyahu was strict.&#x27; He took offense and did not come to him for three days. When he came and he asked him: &#x27;Why did the master not come?&#x27; he said to him: &#x27;You called me strict!&#x27; He said to him: &#x27;Behold, it is before us that the master took offense!&#x27;&quot;</ab>
+<ab xml:id="s44" xml:lang="he">ובלשון תנא דבי אליהו מצינו שבת יג. מעשה בתלמיד אחד ששני הרבה - ומת בחצי ימיו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And with the phrasing &quot;The school of Eliyahu taught&quot; (Tanna debei Eliyahu) we find in Shabbat 13a: &quot;A story of a certain student who studied much — and died in the middle of his days, etc.&quot;</ab>
+<ab xml:id="s45" xml:lang="he">פסחים צד: תד&quot;א א&quot;נ אומר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Pesaḥim 94b: &quot;The school of Eliyahu taught: R&#x27; Natan [text reads א&quot;נ, likely scribal error for ר&quot;נ or אבא שאול] says, etc.&quot;</ab>
+<ab xml:id="s46" xml:lang="he">שם קיב. תד&quot;א אע&quot;פ שאמר ר&quot;ע עשה שבתך חול וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">Ibid. 112a: &quot;The school of Eliyahu taught: Even though R&#x27; Akiva said: &#x27;Make your Shabbat like a weekday,&#x27; etc.&quot;</ab>
+<ab xml:id="s47" xml:lang="he">קידושין פ. תד&quot;א נשים דעתן קלות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Kiddushin 80b [text reads 80a]: &quot;The school of Eliyahu taught: Women are of light mind.&quot;</ab>
+<ab xml:id="s48" xml:lang="he">סנהדרין צז. תד&quot;א ששת אלפים שני הוי עלמא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">Sanhedrin 97a: &quot;The school of Eliyahu taught: The world is to exist for six thousand years, etc.&quot;</ab>
+<ab xml:id="s49" xml:lang="he">שם צב. תד&quot;א צדיקים שעתיד הקב&quot;ה להחיותן אינן חוזרין לעפרן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Ibid. 92a: &quot;The school of Eliyahu taught: The righteous whom the Holy One, blessed be He, is destined to revive will not return to their dust.&quot;</ab>
+<ab xml:id="s50" xml:lang="he">ע&quot;ז ה: תד&quot;א לעולם ישים אדם עצמו על ד&quot;ת כשור לעול וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">Avodah Zarah 5b: &quot;The school of Eliyahu taught: A person should always place himself upon words of Torah like an ox to the yoke, etc.&quot;</ab>
+<ab xml:id="s51" xml:lang="he">סוף נדה תד&quot;א כל השונה הלכות בכל יום מובטח לו שהוא בן עה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">At the end of Niddah [73a]: &quot;The school of Eliyahu taught: Whoever studies halakhot every day is assured that he is destined for the World to Come.&quot;</ab>
+<ab xml:id="s52" xml:lang="he">ובמ&quot;ר פ&quot;ד-כ אליהו אומר כל המרבה כבוד שמים וכו&#x27; והוא מתד&quot;א רבה פ&quot;יג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">And in Bamidbar Rabbah 4:20: &quot;Eliyahu says: Whoever increases the honor of Heaven, etc.&quot; — and it is from Tanna debei Eliyahu Rabbah, chapter 13.</ab>
+<ab xml:id="s53" xml:lang="he">וברכות פ&quot;ט ה&quot;ב מצינו שאליהו שאל לר&#x27; נהוראי זועות ושרצים למה נבראו. ובדו&quot;ר פסוק אני מלאה שאלו אליהו מה דין דכתיב ושחרים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">And in Yerushalmi Berakhot 9:2 we find that Eliyahu asked R&#x27; Nehorai why earthquakes and creeping things were created. And in Devarim Rabbah [or Eikhah Rabbah], on the verse &quot;She that was full of people&quot; [Lamentations 1:1], they asked Eliyahu: &quot;What is this that is written: &#x27;And blackones&#x27; [?], etc.&quot;</ab>
+<ab xml:id="s54" xml:lang="he">מאמרים אשר ידובר אודות אליהו</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">Statements Spoken Concerning Eliyahu</ab>
+<ab xml:id="s55" xml:lang="he">ברכות ד: אליהו בארבע (פריחות פורח את כל העולם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">Berakhot 4b: &quot;Eliyahu [flies across the entire world] in four (flights).&quot;</ab>
+<ab xml:id="s56" xml:lang="he">שם לא: אליהו הטיח דברים כלפי מעלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">Ibid. 31b: &quot;Eliyahu hurled words toward Heaven.&quot;</ab>
+<ab xml:id="s57" xml:lang="he">שם לה: לכשיבא אליהו ויאמר אי הוה קביעותא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">Ibid. 35b: &quot;When Eliyahu comes and says whether there was a fixed establishment, etc.&quot;</ab>
+<ab xml:id="s58" xml:lang="he">שבת נה. שבימיו תמו זכות אבות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">Shabbat 55a: That in his days the merit of the Patriarchs came to an end.</ab>
+<ab xml:id="s59" xml:lang="he">שם קח. אם יבא אליהו ויאמר - אי פסקה זוהמא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">Ibid. 108a: &quot;If Eliyahu comes and says&quot; — whether its filth has ceased.</ab>
+<ab xml:id="s60" xml:lang="he">פסחים לד. אם יבא אליהו ויטהרנה אין שומעין לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">Pesaḥim 34a: &quot;If Eliyahu comes and declares it pure, we do not listen to him.&quot;</ab>
+<ab xml:id="s61" xml:lang="he">פסחים ע: אם יבא אליהו ויאמר מפני מה לא חגגתם חגיגה בשבת וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">Pesaḥim 70b: &quot;If Eliyahu comes and says: &#x27;Why did you not offer the Ḥagigah offering on Shabbat?&#x27; etc.&quot;</ab>
+<ab xml:id="s62" xml:lang="he">יבמות לה: אם יבא אליהו ויאמר דהא לא איעברה מי משגח ביה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">Yevamot 35b: &quot;If Eliyahu comes and says that she has not conceived, who would pay attention to him?&quot;</ab>
+<ab xml:id="s63" xml:lang="he">שם קב. אם יבא אליהו ויאמר חולצין במנעול שומעין לו, אין חולצין בסנדל אין שומעין לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">Ibid. 102a: &quot;If Eliyahu comes and says: &#x27;One performs ḥalitzah with a shoe,&#x27; we listen to him; &#x27;One does not perform ḥalitzah with a sandal,&#x27; we do not listen to him.&quot;</ab>
+<ab xml:id="s64" xml:lang="he">גיטין מב: אם יבא אליהו ויאמר כחד מינייהו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">Gittin 42b: &quot;If Eliyahu comes and says in accordance with one of them, etc.&quot;</ab>
+<ab xml:id="s65" xml:lang="he">אדר&quot;נ פל&quot;ד-ר אם יבא אליהו ויאמר לי מ&quot;מ כתבת כך אומר אני לו כבר נקדתי עליהן וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">Avot de-Rabbi Natan 34:4: &quot;If Eliyahu comes and says to me, &#x27;Why did you write thus?&#x27;, I will say to him, &#x27;I have already placed dots over them,&#x27; etc.&quot;</ab>
+<ab xml:id="s66" xml:lang="he">יהי מונח עד שיבא אליהו ב&quot;מ ג., כט:, מנחות סג..</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">&quot;Let it lie until Eliyahu comes,&quot; Bava Metzia 3a, 29b, Menaḥot 63a.</ab>
+<ab xml:id="s67" xml:lang="he">ובסנהדרין מח. מותר המת לא יגע בהן עד שיבא אליהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">And in Sanhedrin 48a: &quot;The surplus [of funds collected] for the dead—one may not touch them until Eliyahu comes.&quot;</ab>
+<ab xml:id="s68" xml:lang="he">פסחים יג: אין אליהו בא לא בערבי שבתות ולא בע&quot;יוט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">Pesaḥim 13b: &quot;Eliyahu does not come either on the eves of Sabbaths or on the eves of Festivals.&quot;</ab>
+<ab xml:id="s69" xml:lang="he">פסחים נד. מערה שעמד בה משה ואליהו נבראת בע&quot;ש בי&quot;השמ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">Pesaḥim 54a: &quot;The cave in which Moshe and Eliyahu stood was created on the eve of the Sabbath at twilight.&quot;</ab>
+<ab xml:id="s70" xml:lang="he">סוכה ה. לא עלו משה ואליהו למרום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">Sukkah 5a: &quot;Moshe and Eliyahu did not ascend to on high.&quot;</ab>
+<ab xml:id="s71" xml:lang="he">שם נב: אליהו משמונה נסיכי אדם, אליהו חי הוא מו&quot;ק כו..</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">Ibid. 52b: &quot;Eliyahu is one of the eight princes among men&quot;; &quot;Eliyahu is alive,&quot; Moed Katan 26a.</ab>
+<ab xml:id="s72" xml:lang="he">תענית פ&quot;ד במשנה מי שענה לאליהו בהר הכרמל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">Taanit chapter 4 [probably chapter 2], in the Mishnah: &quot;He Who answered Elijah on Mount Carmel, etc.&quot;</ab>
+<ab xml:id="s73" xml:lang="he">מגילה יט: אלמלי נשתייר במערה שעמד בה משה ואליהא כמלא נקב - לא היו יכולין לעמוד מפני האורה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">Megillah 19b: &quot;Had there been left in the cave in which Moshe and Eliyahu stood [an opening] the size of a needle&#x27;s eye—they would not have been able to stand because of the light.&quot;</ab>
+<ab xml:id="s74" xml:lang="he">שקלים פ&quot;ג ה&quot;ג תח&quot;המ מביאה לידי אליהו ז&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">Yerushalmi Shekalim 3:3: &quot;The resurrection of the dead brings one to Eliyahu, of blessed memory.&quot;</ab>
+<ab xml:id="s75" xml:lang="he">קידושין ע. כל הנושא אשה שאינה הוגנת לו אליהו כופתו - ועל כולם אליהו כותב וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">Kiddushin 70a: &quot;Whoever marries a woman who is not fitting for him, Eliyahu binds him—and concerning all of them Eliyahu writes, etc.&quot;</ab>
+<ab xml:id="s76" xml:lang="he">שם עב: אי לאו דאמר ר&quot;י אמר שמואל הלכה כר&quot;י הוה אתי אליהו מפיק מינן ציוורני וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">Ibid. 72b: &quot;Were it not that Rav Yehudah said in the name of Shmuel that the halakhah is according to R&#x27; Yossi, Eliyahu would have come and sent us away bound in collars, etc.&quot;</ab>
+<ab xml:id="s77" xml:lang="he">ב&quot;ק ס: כלבים משחקים אליהו בא לעיר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">Bava Kamma 60b: &quot;When dogs play, Eliyahu has come to the city.&quot;</ab>
+<ab xml:id="s78" xml:lang="he">ב&quot;ב קכא: אליהו משבעה שקיפלו כל העולם ואליהו ראה את אחיה השילוני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">Bava Batra 121b: &quot;Eliyahu is one of the seven who spanned the entire world, and Eliyahu saw Aḥiyah the Shilonite.&quot;</ab>
+<ab xml:id="s79" xml:lang="he">אליהו זה פנחס ש&quot;השר פ&quot;ב, והיה כהן ב&quot;מ קיד..</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">&quot;Eliyahu is Pinḥas,&quot; Shir HaShirim Rabbah Chapter 2, and he was a priest, Bava Metzia 114a.</ab>
+<ab xml:id="s80" xml:lang="he">אליהו נגנז בשנה ב&#x27; לאחזיה ולא נראה עד שיבא משיח - ועכשיו הוה כותב מעשי כל הדורות ס&quot;ע רבה פ&quot;יז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">&quot;Eliyahu was hidden away in the second year of Aḥazyah and will not be seen until the Messiah comes—and now he writes down the deeds of all the generations,&quot; Seder Olam Rabbah Chapter 17.</ab>
+<ab xml:id="s81" xml:lang="he">עדיות ספ&quot;ח אין אליהו בא לטמא ולטהר - אלא לקרב וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">Eduyot end of Chapter 8: &quot;Eliyahu does not come to declare impure or to declare pure—rather to bring near, etc.&quot;</ab>
+<ab xml:id="s82" xml:lang="he">מנחות מה. פרשה זו אליהו עתיד לדורשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">Menaḥot 45a: &quot;This section Eliyahu is destined to expound.&quot;</ab>
+<ab xml:id="s83" xml:lang="he">ע&quot;ז פ&quot;א סה&quot;ב יום שנסתלק אליהו הועמד מלך ברומי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">Yerushalmi Avodah Zarah 1, end of halakhah 2: &quot;On the day that Eliyahu departed, a king was appointed in Rome.&quot;</ab>
+<ab xml:id="s84" xml:lang="he">ב&quot;ר פ&quot;עא-ט אליהו משבט גד - בנימין - מתושבי גלעד - מיושבי לשכת הגזית היה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">Bereishit Rabbah 71:9: &quot;Eliyahu was from the tribe of Gad—Binyamin—from the inhabitants of Gilad—he was from those who sat in the Chamber of Hewn Stone.&quot;</ab>
+<ab xml:id="s85" xml:lang="he">דרך ארץ זוטא פ&quot;א שנכנס חי לג&quot;ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">Derekh Eretz Zuta Chapter 1: That he entered alive into the Garden of Eden.</ab>
+<ab xml:id="s86" xml:lang="he">פדר&quot;א פ&quot;כט אין ישראל עושין ברית מילה עד שאליהו רואה בעיניו, וכן הוא בזהר בראשית צג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">Pirkei de-Rabbi Eliezer Chapter 29: &quot;Israel does not perform the covenant of circumcision until Eliyahu sees it with his eyes,&quot; and so it is in Zohar Bereishit 93a.</ab>
+<ab xml:id="s87" xml:lang="he">אס&quot;ר פ&quot;י-ט אליהו ז&quot;ל נדמה לחרבונה וכו&#x27;. אליהו לא הטריח לשום בריה שה&quot;שר פ&quot;ב פסוק סמכוני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">Esther Rabbah 10:9: &quot;Eliyahu, of blessed memory, appeared in the likeness of Ḥarbonah, etc.&quot; &quot;Eliyahu did not trouble any creature,&quot; Shir HaShirim Rabbah Chapter 2, on the verse &quot;Sustain me&quot; [2:5].</ab>
+<ab xml:id="s88" xml:lang="he">ובתוס&#x27; חולין ו. אמרו שכ&quot;מ שנזכר בש&quot;ס סבא הוא אליהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">And in Tosafot Ḥullin 6a they said that every place in the Talmud where &quot;a certain elder [sava]&quot; is mentioned, it is Eliyahu.</ab>
+<ab xml:id="s89" xml:lang="he">ובתו&quot;יוט סוף עדויות שתיבת תי&quot;קו הוא תשבי יתרץ קושיות ואבעיות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">And in Tosafot Yom Tov, end of Eduyot, that the word &quot;Teiku&quot; stands for: &quot;The Tishbite will resolve difficulties and inquiries.&quot;</ab>
+</div>
+</body></text>
+</TEI>

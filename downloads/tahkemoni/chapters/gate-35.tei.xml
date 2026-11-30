@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Thirty-Fifth Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-35.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-35.html"><head>The Thirty-Fifth Gate</head>
+<ab xml:id="s1" xml:lang="he">נאם הימן האזרחי: ויהי כאשר כבודי ננער,</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: When my glory was shaken off,</ab>
+<ab xml:id="s2" xml:lang="he">נכספתי לראות ארץ שנער.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">I longed to see the land of Shinar [Gen 11:2].</ab>
+<ab xml:id="s3" xml:lang="he">ושמתי מגמתי ללכת אליה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">I set my course to go there,</ab>
+<ab xml:id="s4" xml:lang="he">ושאפתי ריח אהליה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and panted for the scent of its tents;</ab>
+<ab xml:id="s5" xml:lang="he">ועוד אני בקצת הימים מתהלך בעיר מעריה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and some days later, as I was walking in one of its cities,</ab>
+<ab xml:id="s6" xml:lang="he">ואשא עיני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">I lifted up my eyes,</ab>
+<ab xml:id="s7" xml:lang="he">ואראה והנה חבר הקיני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and looked, and behold, Ḥever the Kenite.</ab>
+<ab xml:id="s8" xml:lang="he">וישמח לבי בראותו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">My heart was glad when I saw him,</ab>
+<ab xml:id="s9" xml:lang="he">ומהרתי לקראתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and I hurried to meet him.</ab>
+<ab xml:id="s10" xml:lang="he">ואמרתי לו: מי הביאך הלום,</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">I said to him: &quot;Who brought you here [Judg 18:3]?</ab>
+<ab xml:id="s11" xml:lang="he">יברכך אל עילום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">May the eternal God bless you.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">אמר: הנחש השיאני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">He said: &quot;The serpent beguiled me [Gen 3:13],</ab>
+<ab xml:id="s13" xml:lang="he">ועל כנפי נשרים נשאני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and bore me on eagles&#x27; wings [Exod 19:4]:</ab>
+<ab xml:id="s14" xml:lang="he">הוא הזמן המחריד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">that is Time, who makes men tremble,</ab>
+<ab xml:id="s15" xml:lang="he">ובין אחים יפריד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and parts brothers from each other.&quot;</ab>
+<ab xml:id="s16" xml:lang="he">אמרתי לו: מה לך פה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">I said to him: &quot;What have you here [Isa 22:16],</ab>
+<ab xml:id="s17" xml:lang="he">ולכתך איפה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and where are you going?&quot;</ab>
+<ab xml:id="s18" xml:lang="he">אמר: הייתי בארץ ספרד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">He said: &quot;I was in the land of Sefarad,</ab>
+<ab xml:id="s19" xml:lang="he">ובכל יום הייתי שומע על נפלאות עזרא קדוש ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and every day I heard of the wonders of Ezra, the holy one of the Lord.</ab>
+<ab xml:id="s20" xml:lang="he">דברים הפרידו רעיוני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">These things parted my thoughts,</ab>
+<ab xml:id="s21" xml:lang="he">והנידו שנת עיני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and drove the sleep from my eyes.</ab>
+<ab xml:id="s22" xml:lang="he">ויער אלהים רוחי לרכוב אניות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">God stirred up my spirit [Ezra 1:5] to ride on ships,</ab>
+<ab xml:id="s23" xml:lang="he">ולדרוך בציות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and to tread the dry places,</ab>
+<ab xml:id="s24" xml:lang="he">הררי נמרים ומעונות אריות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">the mountains of leopards and the dens of lions [Song 4:8],</ab>
+<ab xml:id="s25" xml:lang="he">ולעזוב נוה מולדתי משלח ונעזב,</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and to leave the home of my birth, forsaken and abandoned [Isa 27:10],</ab>
+<ab xml:id="s26" xml:lang="he">עד אכחן האמת מן הכזב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">until I could test the truth from the lie.</ab>
+<ab xml:id="s27" xml:lang="he">ויהי בעת ההיא וירד יהודה מאת אחיו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And it came to pass at that time that Judah went down from his brothers [Gen 38:1],</ab>
+<ab xml:id="s28" xml:lang="he">ונתן בלב הים ארחיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and set his paths in the heart of the sea,</ab>
+<ab xml:id="s29" xml:lang="he">ועבר במדבר בערבה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and crossed the wilderness, the desert plain,</ab>
+<ab xml:id="s30" xml:lang="he">הנותן בים דרך ובמים עזים נתיבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">by Him who makes a way in the sea and a path in the mighty waters [Isa 43:16].</ab>
+<ab xml:id="s31" xml:lang="he">וכאשר נמלטתי כצבי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And when I had escaped like a gazelle [Prov 6:5],</ab>
+<ab xml:id="s32" xml:lang="he">והגעתי לארץ הצבי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and reached the land of beauty [Dan 11:16],</ab>
+<ab xml:id="s33" xml:lang="he">התדפקו השמועות על דלתי לבבי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">the reports knocked at the doors of my heart [Judg 19:22],</ab>
+<ab xml:id="s34" xml:lang="he">והתרוצצו ילדי המזמות במעי מחשבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and the children of my schemes struggled together in the womb of my thoughts [Gen 25:22].</ab>
+<ab xml:id="s35" xml:lang="he">כי שמעתי רבים אומרים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">For I heard many saying,</ab>
+<ab xml:id="s36" xml:lang="he">ונפלאות מספרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and telling wonders;</ab>
+<ab xml:id="s37" xml:lang="he">והסכימו הלשונות יחד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">all the tongues agreed together,</ab>
+<ab xml:id="s38" xml:lang="he">ונועדו פה אחד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and met with one mouth [1 Kgs 22:13]:</ab>
+<ab xml:id="s39" xml:lang="he">והקול נשמע כי יש בין ארץ כשדים ושושן הבירה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">the word was heard that between the land of the Chaldeans and Shushan the capital [Esth 1:2]</ab>
+<ab xml:id="s40" xml:lang="he">מקום נקרא שמו (נהר) סמרא,</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">there is a place called the (river) Samarra,</ab>
+<ab xml:id="s41" xml:lang="he">ובלשון קדש אהוא נקרא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and in the holy tongue it is called Ahava [Ezra 8:15].</ab>
+<ab xml:id="s42" xml:lang="he">ורחוק משם כפי שלש פרסאות היה מתחלה קבר אדונינו עזרא עליו השלום מראשית בנין בית שני, שיבנה בימותינו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">About three parasangs from there was at first the grave of our lord Ezra, peace be upon him, from the beginning of the building of the Second Temple (may it be built in our days),</ab>
+<ab xml:id="s43" xml:lang="he">עד תם אלף ושלש מאות שנה לגלותנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">until the end of one thousand three hundred years of our exile.</ab>
+<ab xml:id="s44" xml:lang="he">ויהי כי ארכו לו שם הימים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when the days grew long for him there [Gen 26:8],</ab>
+<ab xml:id="s45" xml:lang="he">חרב מקומו ונשאר משמים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">his place was ruined and left desolate.</ab>
+<ab xml:id="s46" xml:lang="he">ונשארה הארץ ההיא ארץ ציה ושאיה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">That land became a land of drought and desolation [Isa 24:12],</ab>
+<ab xml:id="s47" xml:lang="he">ושכנו בה בנות יענה ואיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and ostriches and kites dwelt in it [Isa 34:13].</ab>
+<ab xml:id="s48" xml:lang="he">ויהי שם כמרגלית בארץ טמונה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">It lay there like a pearl hidden in the earth,</ab>
+<ab xml:id="s49" xml:lang="he">ובמחשכים צפונה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and stored away in dark places.</ab>
+<ab xml:id="s50" xml:lang="he">ושמענו מפי רב בני אדם כי זה מאה וששים שנה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">We heard from many people that a hundred and sixty years ago,</ab>
+<ab xml:id="s51" xml:lang="he">הוגד בחלום לרועה מקנה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">it was told in a dream to a herdsman of cattle [Gen 46:32],</ab>
+<ab xml:id="s52" xml:lang="he">כי שם מלאך ה&#x27; חונה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">that there the angel of the Lord encamps [Ps 34:8].</ab>
+<ab xml:id="s53" xml:lang="he">ובא אליו החלום פעם ושתים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">The dream came to him once and twice [Neh 13:20],</ab>
+<ab xml:id="s54" xml:lang="he">ונתנו לו אות כי היה עור באחת מעיניו, ונפקחו לו עינים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">and they gave him a sign, for he was blind in one of his eyes: his eyes were opened.</ab>
+<ab xml:id="s55" xml:lang="he">ועל השנות החלום אליו פעמים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">And because the dream came to him again and again,</ab>
+<ab xml:id="s56" xml:lang="he">אסף הרועה כל אנשי מקומו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">the herdsman gathered all the men of his place,</ab>
+<ab xml:id="s57" xml:lang="he">ויגד להם את חלומו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">and told them his dream.</ab>
+<ab xml:id="s58" xml:lang="he">ויאמר: שמעו נא כל המוני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">He said: &quot;Hear now, all my multitude,</ab>
+<ab xml:id="s59" xml:lang="he">אשר הוגד לי בחזיוני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">what was told me in my vision:</ab>
+<ab xml:id="s60" xml:lang="he">כי זה קבר נביא אדני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">that this is the grave of a prophet of the Lord.</ab>
+<ab xml:id="s61" xml:lang="he">ואם לא תאמינו בהגיוני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">And if you do not believe my words,</ab>
+<ab xml:id="s62" xml:lang="he">ראו נא כי אורו עיני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">see now how my eyes have brightened [1 Sam 14:29].&quot;</ab>
+<ab xml:id="s63" xml:lang="he">וכאשר הזהירם פעם אחר פעם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">And when he had warned them time after time,</ab>
+<ab xml:id="s64" xml:lang="he">ויאמן העם ויכרו ויחפרו במקום ההוא וימצאו ארון ברזל סגור ועליו כתיבה סתומה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">the people believed, and they dug and delved in that place, and found an iron coffin, closed, and on it a sealed inscription,</ab>
+<ab xml:id="s65" xml:lang="he">בטבעת קדושים חתומה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">sealed with the ring of holy ones [Esth 8:8].</ab>
+<ab xml:id="s66" xml:lang="he">ואמרו חכמיהם זאת כתיבת לשון הקדש,</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">Their sages said: &quot;This is a writing in the holy tongue;</ab>
+<ab xml:id="s67" xml:lang="he">לא יקראנה כי אם איש מעם הקדש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">none can read it but a man of the holy people.&quot;</ab>
+<ab xml:id="s68" xml:lang="he">ויביאו איש יהודי לקרוא כתבו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">They brought a Jew to read its writing,</ab>
+<ab xml:id="s69" xml:lang="he">וימצא כתוב בו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">and he found written in it</ab>
+<ab xml:id="s70" xml:lang="he">כי הוא קבר עזרא הכהן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">that this is the grave of Ezra the priest,</ab>
+<ab xml:id="s71" xml:lang="he">ועליו שמו חקוק ושם אבותיו עד אהרן הכהן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">and on it his name was engraved, and the names of his fathers up to Aaron the priest.</ab>
+<ab xml:id="s72" xml:lang="he">ויפול פחד ה&#x27; על העם ויקחוהו ויביאוהו דרך גבולו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">The fear of the Lord fell on the people [1 Sam 11:7], and they took him and brought him by way of his border</ab>
+<ab xml:id="s73" xml:lang="he">אל המקום אשר הכין לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">to the place that he had prepared for him.</ab>
+<ab xml:id="s74" xml:lang="he">ומאז ועתה יעלה על קברו בקצת הלילות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">And from then until now, on some nights there rises over his grave</ab>
+<ab xml:id="s75" xml:lang="he">אור מבקע אפלות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">a light that splits the darkness.</ab>
+<ab xml:id="s76" xml:lang="he">ובו יאמינו העמים כי כבוד ה&#x27; זרח עליו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">By it the peoples believe that the glory of the Lord has shone upon him [Isa 60:1],</ab>
+<ab xml:id="s77" xml:lang="he">ונהרו כל הגוים אליו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">and all the nations stream to him [Isa 2:2].</ab>
+<ab xml:id="s78" xml:lang="he">וסביביו קברים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">Around him are graves</ab>
+<ab xml:id="s79" xml:lang="he">לשבעת צדיקים ישרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">of seven upright righteous men.</ab>
+<ab xml:id="s80" xml:lang="he">ובקצת הלילות יעלו עליהם אורים נוצצים משמי ערץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">On some nights there rise over them sparkling lights from the terrible heavens,</ab>
+<ab xml:id="s81" xml:lang="he">ולשונם תהלך בארץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">and their tongue walks through the earth [Ps 73:9].</ab>
+<ab xml:id="s82" xml:lang="he">אמר המגיד: וכשמעי אלה המאמרים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">The narrator said: When I heard these sayings,</ab>
+<ab xml:id="s83" xml:lang="he">חשבתים שקרים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">I thought them lies,</ab>
+<ab xml:id="s84" xml:lang="he">ולא האמנתי לדברים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">and did not believe the words,</ab>
+<ab xml:id="s85" xml:lang="he">עד אשר באתי ותראינה עיני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">until I came and my eyes saw it [1 Kgs 10:7];</ab>
+<ab xml:id="s86" xml:lang="he">ואז האמינו רעיוני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">then my thoughts believed,</ab>
+<ab xml:id="s87" xml:lang="he">וידעתי כי בקרבנו אדני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">and I knew that the Lord is in our midst [Exod 17:7].</ab>
+<ab xml:id="s88" xml:lang="he">ומקדם הייתי אומר בלבי איך נשאר ליהודים שם ושאר בגלותם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">Before that I used to say in my heart: How has there remained to the Jews in their exile any name or remnant [Isa 14:22]?</ab>
+<ab xml:id="s89" xml:lang="he">והלא מיום חרב אריאל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">For since the day Ariel [Isa 29:1] was destroyed,</ab>
+<ab xml:id="s90" xml:lang="he">גלה כבוד מישראל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">glory has departed from Israel [1 Sam 4:21].</ab>
+<ab xml:id="s91" xml:lang="he">ועל כן אמרתי אם יש לדבר הזה עקר ותמימות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">So I said: If there is any root and truth to this thing,</ab>
+<ab xml:id="s92" xml:lang="he">אלכה ואראנו בטרם אמות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">I will go and see it before I die [Gen 45:28].</ab>
+<ab xml:id="s93" xml:lang="he">ואשנס מתני,</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">I girded up my loins [1 Kgs 18:46]</ab>
+<ab xml:id="s94" xml:lang="he">ללכת אל המקום אשר בחר ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">to go to the place that the Lord had chosen [Deut 12:5].</ab>
+<ab xml:id="s95" xml:lang="he">והלכתי מארץ אל ארץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">I went from land to land,</ab>
+<ab xml:id="s96" xml:lang="he">והגדוד יפרצני פרץ על פני פרץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">and the troop broke me with breach upon breach [Job 16:14],</ab>
+<ab xml:id="s97" xml:lang="he">עד באתי למעמד עזרא קדוש ה&#x27;,</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">until I came to the station of Ezra, the holy one of the Lord,</ab>
+<ab xml:id="s98" xml:lang="he">והשתחויתי על קברו לפני ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">and bowed down on his grave before the Lord.</ab>
+<ab xml:id="s99" xml:lang="he">ובקצת הלילות יצאתי עם קהל גדול לראות אורו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">On one of the nights I went out with a great company to see his light,</ab>
+<ab xml:id="s100" xml:lang="he">ולהתבונן זיו יקרו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">and to gaze on the radiance of his glory.</ab>
+<ab xml:id="s101" xml:lang="he">וכאשר ראינוהו בעינינו לא האמנתי כי אמרתי אולי שוכני הכפרים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">When we saw it with our eyes I did not believe, for I said: Perhaps the dwellers in the villages,</ab>
+<ab xml:id="s102" xml:lang="he">והגוים אשר סביבות הערים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">and the gentiles around the towns,</ab>
+<ab xml:id="s103" xml:lang="he">רוצים להתל בנו ולרמות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">want to mock us and deceive,</ab>
+<ab xml:id="s104" xml:lang="he">וידליקו לעינינו מדורות רמות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">and have kindled high bonfires before our eyes.</ab>
+<ab xml:id="s105" xml:lang="he">ואתנה לבי ואראה כי אורות האש היא אדומה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">But I gave my mind to it, and saw that the light of fire is red,</ab>
+<ab xml:id="s106" xml:lang="he">ואור הכבוד ברה כחמה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">while the light of the Glory is clear as the sun [Song 6:10].</ab>
+<ab xml:id="s107" xml:lang="he">ועוד העידו לי אנשים כי הלכו בלילה רב המון,</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">Men also testified to me that they went by night, a great crowd,</ab>
+<ab xml:id="s108" xml:lang="he">עדי הקבר הקדמון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">to the ancient grave,</ab>
+<ab xml:id="s109" xml:lang="he">ועמדו שם שעה גדולה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">and stood there a long hour,</ab>
+<ab xml:id="s110" xml:lang="he">עד ראו אור באפלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">until they saw a light in the darkness;</ab>
+<ab xml:id="s111" xml:lang="he">כי הוא עולה משם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">for it rises from there,</ab>
+<ab xml:id="s112" xml:lang="he">ושואף זורח הוא שם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">and panting it shines there [Eccl 1:5].</ab>
+<ab xml:id="s113" xml:lang="he">ומקצת הפריצים והמינים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">Some of the lawless and the heretics,</ab>
+<ab xml:id="s114" xml:lang="he">אשר באל אינם מאמינים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">who do not believe in God,</ab>
+<ab xml:id="s115" xml:lang="he">יאמרו כי הארץ ההיא האל כל שוכניה הברית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">say that in that land all its dwellers broke the covenant,</ab>
+<ab xml:id="s116" xml:lang="he">ונהפכו נחליה לזפת ועפרה לגפרית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">and its streams are turned into pitch and its dust into brimstone [Isa 34:9],</ab>
+<ab xml:id="s117" xml:lang="he">ובעת ישרף הגפרית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">and when the brimstone burns,</ab>
+<ab xml:id="s118" xml:lang="he">יעלה ממנו להב כלשון זהורית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">a flame like a scarlet tongue rises from it.</ab>
+<ab xml:id="s119" xml:lang="he">וזאת שמה ושערורית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">But this is an appalling and horrible thing [Jer 5:30]:</ab>
+<ab xml:id="s120" xml:lang="he">לא יאמין בה כי אם רשע ופושע ועובר ברית,</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">none will believe it but a wicked man, a sinner, a breaker of the covenant.</ab>
+<ab xml:id="s121" xml:lang="he">כי להב הגפרית בעלותו לא יתעלם קדרותו,</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">For the flame of brimstone, as it rises, cannot hide its gloom,</ab>
+<ab xml:id="s122" xml:lang="he">בעבור כי עשן השחרות סביב אורתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">because the smoke of blackness is around its light;</ab>
+<ab xml:id="s123" xml:lang="he">ואין לו אור מזהיר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">it has no gleaming light,</ab>
+<ab xml:id="s124" xml:lang="he">ולא נגה זך ובהיר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">no pure and clear brightness.</ab>
+<ab xml:id="s125" xml:lang="he">וזאת האורה זכה וברה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">But this light is pure and clear,</ab>
+<ab xml:id="s126" xml:lang="he">והיא בחשך מאירה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">and shines in the darkness;</ab>
+<ab xml:id="s127" xml:lang="he">וימין ושמאל מרקדת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">it dances right and left,</ab>
+<ab xml:id="s128" xml:lang="he">ועולה ויורדת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">rises and falls.</ab>
+<ab xml:id="s129" xml:lang="he">ולהב הגפרית עולה בכבדות ושפלות,</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">The flame of brimstone rises heavily and low,</ab>
+<ab xml:id="s130" xml:lang="he">ואור הכבוד עולה במהירות וקלות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">but the light of the Glory rises swiftly and lightly.</ab>
+<ab xml:id="s131" xml:lang="he">ועוד ראיתי אות אמת ונורא,</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">And I saw another sign, true and awesome,</ab>
+<ab xml:id="s132" xml:lang="he">אשר לא יוכל להכזיבהו כל נברא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">that no creature can belie:</ab>
+<ab xml:id="s133" xml:lang="he">כי ראיתי האור העולה למראה עינים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">I saw the light rising before our eyes</ab>
+<ab xml:id="s134" xml:lang="he">ירוץ מצד מערב למזרח על פני השמים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">run from the west to the east across the face of the sky,</ab>
+<ab xml:id="s135" xml:lang="he">עד מקום קבר עזרא עליו השלום,</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">up to the place of the grave of Ezra, peace be upon him;</ab>
+<ab xml:id="s136" xml:lang="he">וזאת אות נאמן ובהיר ככוכבי נגהים,</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">and this is a sure sign, clear as the shining stars,</ab>
+<ab xml:id="s137" xml:lang="he">כי אינו ממעשה בני אדם רק מעשה אלהים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">that it is no work of men but the work of God.</ab>
+<ab xml:id="s138" xml:lang="he">וכאשר חקרתי וחתרתי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">And when I had searched and delved,</ab>
+<ab xml:id="s139" xml:lang="he">ולבי תרתי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">and sought out with my heart [Eccl 2:3],</ab>
+<ab xml:id="s140" xml:lang="he">ואל האמת נגעתי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">and touched the truth,</ab>
+<ab xml:id="s141" xml:lang="he">אז האמנתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">then I believed.</ab>
+<ab xml:id="s142" xml:lang="he">ואברך את ה&#x27; אשר לא השבית לנו גואל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">I blessed the Lord, who has not left us without a redeemer [Ruth 4:14],</ab>
+<ab xml:id="s143" xml:lang="he">והשאיר פליטה לעמו ישראל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">and has left a remnant to His people Israel [Gen 45:7].</ab>
+<ab xml:id="s144" xml:lang="he">ואשא משלי ואומר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">And I took up my parable and said:</ab>
+<ab xml:id="s145" xml:lang="he">שבה שכינה אל ירושלים אז נפתחו לי שערי שמים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">The Shekhinah has returned to Jerusalem; then the gates of heaven opened to me [Gen 28:17].</ab>
+<ab xml:id="s146" xml:lang="he">או פגעו בי מחנה האל ואם זה בית אלהים או נוה כהנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">Or has the camp of God met me [Gen 32:2–3]? Or is this the house of God [Gen 28:17], or a dwelling of priests?</ab>
+<ab xml:id="s147" xml:lang="he">או זה מאור עזרא אדונינו אשר עורים באורו פקחו עינים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">Or is this the light of Ezra our lord, by whose light the blind have had their eyes opened [Isa 35:5]?</ab>
+<ab xml:id="s148" xml:lang="he">כי ידעו גוים ויאמינוהו הכי שכן כבוד אל בין בני אפרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">For the nations knew, and believed it: has the glory of God come to dwell among the sons of Ephraim?</ab>
+<ab xml:id="s149" xml:lang="he">זהר אשר יאיר חשכים לי אבל יחפיר פני חמה לשבעתים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">A brightness that lights my darkness, yet it makes the face of the sun ashamed [Isa 24:23] sevenfold [Isa 30:26].</ab>
+<ab xml:id="s150" xml:lang="he">זהר אשר הפיץ כנפיו על פני ארץ ומידו לרום קרנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">A brightness that spread its wings over the face of the earth, with rays to the height from its hand [Hab 3:4].</ab>
+<ab xml:id="s151" xml:lang="he">זהר אשר לא לבשה שמש עדי עד שאלה מנהו כסות עינים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">A brightness: the sun has put on no ornament until it borrowed from it a covering of the eyes [Gen 20:16].</ab>
+<ab xml:id="s152" xml:lang="he">אדום עלי ירוק עלי צהוב בא- לו המאורים נזרעו כלאים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">Red, then green, then yellow: in these lights mixed kinds are sown [Deut 22:9].</ab>
+<ab xml:id="s153" xml:lang="he">ירד מטר דמעי סביב קברו עדי כמעט שאפוהו יאורי מים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">The rain of my tears fell around his grave, until the rivers of water had nearly swallowed it up.</ab>
+<ab xml:id="s154" xml:lang="he">וזאת השירה, ממחצב הנעם גזורה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">And this song, hewn from the quarry of delight,</ab>
+<ab xml:id="s155" xml:lang="he">עשיתיה בקבר יחזקאל אדונינו הנביא עליו השלום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">I made at the grave of Ezekiel our lord, the prophet, peace be upon him.</ab>
+<ab xml:id="s156" xml:lang="he">קבר נביא האמת אשריו ואשריך שלום בחילך ושלום מעבדיך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">Grave of the prophet of truth, happy is he and happy are you; peace be within your walls [Ps 122:7], and peace upon your works.</ab>
+<ab xml:id="s157" xml:lang="he">אתה כגוף רק יחזקאל הוא לבד נפשך או את בשחק ובן בוזי מאוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">You are like the body; only Ezekiel is your soul; or you are in heaven, and the son of Buzi [Ezek 1:3] is your light.</ab>
+<ab xml:id="s158" xml:lang="he">יומם בני איש ישחרוך ובלילה יתדפקו מלאכי אל על שעריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">By day the sons of men seek you out, and by night the angels of God knock at your gates.</ab>
+<ab xml:id="s159" xml:lang="he">כי השכינה שכנה לך עדי נתנה ספה בספך והדרה כהדריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">For the Shekhinah has dwelt with you, until she has set her threshold by your threshold, and her splendor like your splendor.</ab>
+<ab xml:id="s160" xml:lang="he">קברך צרור מור ואם יסתיר אנוש זכרך נכר דרור בשמך מתוך צרוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">Your grave is a bundle of myrrh [Song 1:13]; and if men hide your memory, your flowing myrrh [Exod 30:23] is known by its scent from within your bundles.</ab>
+<ab xml:id="s161" xml:lang="he">אומר לדורך עפר ארצך ואדמתך של נעליך ושק מדרך אשוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">I say to whoever treads your dust and your soil: Put off your shoes [Exod 3:5], and kiss the path of your steps.</ab>
+<ab xml:id="s162" xml:lang="he">יתפארו המלכים עת אשר ירדו ממרכבותם ללחך את עפריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">Kings take pride when they come down from their chariots to lick your dust [Isa 49:23].</ab>
+<ab xml:id="s163" xml:lang="he">נמר הלא עם גדי ירבץ סביבך עדי פה חסמו מטרוף טרף כפיריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">Does not the leopard lie down with the kid [Isa 11:6] around you, so that your young lions have muzzled their mouths from tearing prey?</ab>
+<ab xml:id="s164" xml:lang="he">גוים אשר כחשו באל ולא ידעו בורא יעידון ויכירו יקריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">Nations who denied God and did not know the Creator bear witness and acknowledge your worth.</ab>
+<ab xml:id="s165" xml:lang="he">כהן ונביא היש מעלה כמעלתך אתה כמלך ויראת אל כתריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">Priest and prophet: is there a rank like your rank? You are like a king, and the fear of God is your crown.</ab>
+<ab xml:id="s166" xml:lang="he">הלב אשר השכינה בו תהי קדוש וברוך בפי מקהל בחיריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">The heart in which the Shekhinah is is holy and blessed in the mouth of the assembly of your chosen ones.</ab>
+<ab xml:id="s167" xml:lang="he">מוצא דבר אל ומעין לתעודה ומ- קור לנבואה יהי ברוך מקורך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">Source of the word of God, fountain of testimony, spring of prophecy: blessed be your fountain [Prov 5:18].</ab>
+<ab xml:id="s168" xml:lang="he">חשן אמונה עלי לוח לבבך ובו סודות אלהים בתמיך ואוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">A breastplate of faith is on the tablet of your heart, and in it are the secrets of God, in your Thummim and your Urim [Deut 33:8].</ab>
+<ab xml:id="s169" xml:lang="he">זיו הקדשה עלי מצחך כמו ציץ ושם דברי אלהים ממלאים בטוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">The radiance of holiness on your forehead is like the frontlet [Exod 28:36], and there the words of God are set in your rows.</ab>
+<ab xml:id="s170" xml:lang="he">כל עת לשון הנבואה היא תסיחך בה- קיץ גם במראות ואם תישן תעירך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">At all times the tongue of prophecy talks with you when you awake [Prov 6:22], in visions too, and if you sleep it wakes you.</ab>
+<ab xml:id="s171" xml:lang="he">אשרי אדמה נשאתך בחיים ואש- רי בית מלונך בעת נוחך בקברך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">Happy the soil that bore you in life, and happy the house of your lodging, when you rest in your grave.</ab>
+<ab xml:id="s172" xml:lang="he">אשרי חסידה ילדתך ואומנות אמ- נוך בחיקם והוריך טהוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">Happy the pious woman who bore you, and the nurses who nursed you in their bosom, and your parents, your pure ones.</ab>
+<ab xml:id="s173" xml:lang="he">נפשך בכס יה וזיו הודו סביב קברך תשכון דבירו והוא ישכון דביריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">Your soul is by the throne of Yah [Exod 17:16], and the radiance of His majesty is around your grave: it dwells in His sanctuary, and He dwells in yours.</ab>
+<ab xml:id="s174" xml:lang="he">כי מלאכי יוצרך התחברו בך בא- לו את אחיהם והם כלם חבריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">For the angels of your Maker joined you, as if you were their brother, and they are all your companions.</ab>
+<ab xml:id="s175" xml:lang="he">לו נכתבו מחמדיך ורב צדקך קצרו מרומים היות מקצת ספריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">If your precious deeds and your great righteousness were written down, the heavens would be too short to be a part of your books.</ab>
+<ab xml:id="s176" xml:lang="he">קדוש הדומך וגם קדוש מקומך וס- ביב לך קדשה וכל רע לא יגורך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">Holy is your silent dust, and holy your place, and all around you is holiness, and no evil sojourns with you [Ps 5:5].</ab>
+<ab xml:id="s177" xml:lang="he">לולי ימין אל אשר תרחיב מקום נוחך צרו אדמות להכיל את הדריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">Were it not for God&#x27;s right hand, which widens the place of your rest, the lands would be too narrow to contain your splendors.</ab>
+<ab xml:id="s178" xml:lang="he">המותה שולטה על כל בני איש ופג- ריהם תבלה ולא שלטה בפגריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">Death rules over all the sons of men, and their bodies it wears out, but it has not ruled over your body.</ab>
+<ab xml:id="s179" xml:lang="he">מיום עלות נפשך לא נס הדר לחך יבלו הררים ולא יבלו יצוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">Since the day your soul went up, your vigor has not fled [Deut 34:7]; mountains wear out, but your limbs do not wear out.</ab>
+<ab xml:id="s180" xml:lang="he">נגלה במראות לך מלאך אלהים במר- כבה וחיות יעופון מעבריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">In visions the angel of God appeared to you in the chariot, and living creatures flew at your sides [Ezek 1:5].</ab>
+<ab xml:id="s181" xml:lang="he">ודמות פניהם פני אדם ואריה לי[מין גם] שמאל שור ומאחור נשריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">The likeness of their faces: a man&#x27;s face, and a lion on the right, [also] an ox on the left, and behind, your eagles [Ezek 1:10].</ab>
+<ab xml:id="s182" xml:lang="he">באת במראות אלהיך לבקעה אשר מלאה עצמות והם גזע גבריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">In visions of your God you came to a valley that was full of bones [Ezek 37:1], and they were the stock of your men.</ab>
+<ab xml:id="s183" xml:lang="he">ויצוך אל להחיותם ברוח דבר פיך וחיו בעת יצא דבריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">God commanded you to give them life by the breath of the word of your mouth, and they lived when your words went out.</ab>
+<ab xml:id="s184" xml:lang="he">ויהי למופת ואותת כי יחיה אל- הים הרפאים בקומך מעפריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">And it was a sign and a token [Ezek 24:24] that God will give life to the shades [Isa 26:19] when you rise from your dust.</ab>
+<ab xml:id="s185" xml:lang="he">גם עוד יחדש שמי שחק ויעלו ישי- נים משאול יום עלותך מקברך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">He will yet renew the heavens, and the sleepers [Dan 12:2] will come up from Sheol on the day you come up from your grave.</ab>
+<ab xml:id="s186" xml:lang="he">מסוף ספרד ונוף צפון ומירכתי המערב ילכו עורים לאורך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">From the end of Sefarad, the land of the north, and the far corners of the west, the blind will walk by your light.</ab>
+<ab xml:id="s187" xml:lang="he">אם נכספו הנפשים אל נוה אוהבים נפשי מאד כלתה לנוה מגורך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">If souls long for the home of their loved ones, my soul longs, it faints [Ps 84:3], for the home where you dwell.</ab>
+<ab xml:id="s188" xml:lang="he">אחלי ואגור ימי חיי בביתך ואש- רי איש תקרב וישכון בחצריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">O that I might dwell all the days of my life in your house! Happy the man whom you bring near, to dwell in your courts [Ps 65:5].</ab>
+<ab xml:id="s189" xml:lang="he">עבד לך מספרד בא להשתחות יסוב סביבך והיא דלת לציריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">A servant of yours came from Sefarad to bow down; he turns around you as a door turns on its hinges [Prov 26:14].</ab>
+<ab xml:id="s190" xml:lang="he">אם נחלקה אהבתך על בני עמך לי פי שנים כמו בנך בכורך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">If your love is shared among the sons of your people, give me a double portion, like your firstborn son [Deut 21:17].</ab>
+<ab xml:id="s191" xml:lang="he">וימשכוני עבותות אהבתי לך ויקשרוני אהבי באסיריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">The cords of my love for you draw me [Hos 11:4], and my loves bind me among your prisoners.</ab>
+<ab xml:id="s192" xml:lang="he">רשפי אהבים לבבי בעדך שרפו כפתיל נערת ולא המסו אסוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">The fiery flashes of love [Song 8:6] burned my heart for you like a strand of tow [Judg 16:9], yet your bonds did not melt [Judg 15:14].</ab>
+<ab xml:id="s193" xml:lang="he">שפעת דמעי בדם תארם ובנהר כבר לולי קדשתך אדמו נהריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">The flood of my tears is red as blood, and in the river Chebar [Ezek 1:1] your streams would have reddened, were it not for your holiness.</ab>
+<ab xml:id="s194" xml:lang="he">אין לי תשורה אשר תאות לך רק להמ- תיק את לשוני בצוף שמך וזכרך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">I have no gift to bring you, but only to sweeten my tongue with the honey [Prov 16:24] of your name and your memory.</ab>
+<ab xml:id="s195" xml:lang="he">יעמד אלי עבדך יום יעמד נגדך גדל זכותך וצדקתך וישריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">Let your servant stand by me on the day he stands before you: the greatness of your merit, your righteousness, and your uprightness.</ab>
+<ab xml:id="s196" xml:lang="he">והיה למליץ לאל צור יוצרך בעדו אולי ירפא מזור לב עם מזוריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">And may he be an advocate for him before God, the Rock your Maker; perhaps He will heal the wound of the heart along with your healed ones.</ab>
+<ab xml:id="s197" xml:lang="he">מקצה ארצות בקול יצעק ויקרא לך קבר נביא האמת אשריו ואשריך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">From the ends of the lands he will cry aloud and call to you: &quot;Grave of the prophet of truth, happy is he and happy are you!&quot;</ab>
+</div>
+</body></text>
+</TEI>

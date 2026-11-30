@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 536</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p536.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p536.html"><head>Page 536</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܒܲܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܕܒܲܪ ܥܸܒܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">686 ܕܬܛܵܬܵܪ̈ܝܹܐ ܒܚܸܤܢܵܐ ܕܕܲܒܵܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">[686] of the Tatars in the Fortress of the Bear (Hisn al-Dabb).</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܟ݂ܠ ܝܵܘܡܵܐ ܡܫܲܕܲܪ ܗ̄ܘܵܐ ܐܝܼܙܓ݂ܲܕܵܐ ܘܐܵܡܲܪ ܠܬ݂ܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And every day he would send an envoy and say to the Tatars:</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܲܚܙܵܘ ܘܐܸܬ݁ܬ݁ܥܝܼܪܘ ܡ̣ܢ ܫܸܢܲܬ݂ܟ݂ܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">&quot;Watch and wake up from your sleep,</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܗܵܐ ܩ̣ܪܸܒ݂ ܡܸܨܵܪܵܝܵܐ ܥܲܡ ܚܲܝܠܵܐ ܤܲܓ݁ܝܵܐܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">for behold, the Egyptian has approached with a great force.&quot;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܬܘܼܒ݂ ܡܕܲܓܲܠ ܗ̄ܘ̣ܐ ܦܲܪܘܵܐܢܵܐ ܘܐܵܡܲܪ ܗ̄ܘ̣ܵܐ ܠܬ݂ܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in this way, again, the Parwana lied and would say to the Tatars:</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܐܝܼܩܹܐ ܤܵܐܹܡ ܥܠܲܝܟ݁ܘܿܢ ܛܲܝܒ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">&quot;Leo is doing you a favor,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܚܠܵܦ ܡܹܐܟ݂ܠܵܐ ܘܡܲܫܬ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and instead of food and drink,</ab>
+<ab xml:id="s9" xml:lang="syr">ܛܸܒܹ̈ܐ ܡܫܲܕܲܪ ܠܟ݂ܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">he is sending you news!&quot;</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܥܲܠܗܵܕܹܐ ܠܵܐ ܡܗܲܝܡܢܝܼܢ ܗ̄ܘ̣ܘ ܠܡܸܠܲܬ݂ ܡܲܠܟܵܐ ܠܹܐܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And on account of this, they did not believe King Leo&#x27;s word.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܗ݀ܘ ܦܲܪܘܵܐܢܵܐ ܟܠ ܝܵܘܡܵܐ ܫܵܪܘܼܬܵܐ ܥܵܒܹܕ݂ ܗ̄ܘ̣ܵܐ ܠܗܘܿܢ ܘܡܲܪܘܸܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And that Parwana would prepare a feast for them every day and get them drunk,</ab>
+<ab xml:id="s12" xml:lang="syr">ܥܕܲܡܵܐ ܠܝܘܿܡ ܥܪܘܼܒ݂ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">until Friday,</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܬܲܥܤܲܪ ܒܢܝܼܤܵܢ ܕܝܠܵܗ̇ ܕܲܫܢܲܬ݂ .ܐܢܦܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">the sixteenth of Nisan of that same year 1588</ab>
+<ab xml:id="s14" xml:lang="syr">158a ܕܝܵܘܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">[158a] of the Greeks,</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܒܹܗ̇ ܨܦܲܚܼܘ ܡܸܨܪܵܝܹܐ ܥܲܠ ܡܘܼ̈ܓ݂ܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">on which the Egyptians attacked the Mongols</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܫܟܲܚܼܘ ܐܸܢܘܿܢ ܕܲܪܘܹܝܢ ܘܲܡܕܵܘܕܝܼܢ ܡ̣ܢ ܚܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and found them drunk and stupefied with wine.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܠܡܲܚܤܸܢ ܐܸܬ݂ܡ̣ܨܝܼ ܟܠܚܲܕ݂ ܡܸܢܵܗܘܿܢ ܠܡܸܪܟܲܒ݂ ܩܘܼܤܝܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And with difficulty was each one of them able to mount his steed.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܡܸܛܠ ܕܠܲܝܬ݁ ܒܵܢܵܡܘܿܤܗܘܿܢ ܕܢܸܥ̱ܪܩܘܼܢ ܩܕܵܡ ܕܢܸܦ̮ܲܓܲܥܘܼܢ ܲܒ݂ܥܸܠܕܲܵܒ݂ܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And because it was not in their law to flee before engaging the enemy,</ab>
+<ab xml:id="s19" xml:lang="syr">ܦܓܲܥܼܘ ܒܡܸܨܪܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">they engaged the Egyptians</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܒܲܪܘ ܩܕܵܡܲܝܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and were broken before them.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܲܬ݂ܒ݂ܵܪܬܵܐ ܗܵܕܐ ܐܸܬ݂ܩܲܛܸܠܘ ܬܪܹܝܢ ܪܹ̈ܫܹܐ ܪܵܘܼܪ̈ܒܹܐ ܕܬ݂ܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in this defeat, two great Tatar chiefs were killed:</ab>
+<ab xml:id="s22" xml:lang="syr">ܚܲܕ݂ ܡ̇ܢ ܛܘܿܓ݂ܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">one, indeed, was Toghu,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܐ̄ܚܪܹܢܵܐ ܬܘܼܕܵܐܢ ܐܲܬ݂ܠܹܝܛܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and the other was Tudan the champion (athlete).</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܟܲܕ݂ ܬܵܠܵܬ݂݂ܵܐ ܐܲܠܦܲܝ̈ܐ ܐܝܼܒ݁ܪ̈ܝܹܐ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܘ ܥܲܡ ܬܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And although there were three thousand Iberians (Georgians) with the Tatars,</ab>
+<ab xml:id="s25" xml:lang="syr">ܬܪܹܝܢ ܐܲܠܦܲܝ̈ܐ ܐܸܬ݂ܩ̣ܛܸܠܘ ܒܵܬܲܪ ܚܘܼܡܤܵܢܵܐ ܪܲܒܵܐ ܕܚܵܘܝܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">two thousand were killed after the great endurance they showed,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܠܤܲܓ݁ܝܹ̈ܐܐ ܡ̣ܢ ܡܸܨܪ̈ܵܝܹܐ ܐܲܪܡ̣ܝܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and they struck down many of the Egyptians;</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܚܲܕ݂ ܐܲܠܦܵܐ ܡ̣ܢ ܐܝܼܒܹܪܵܝܹܐ ܐܸܬ݂ܦܲܨܝܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and one thousand of the Iberians escaped.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘ̇ܡ̣ܢ ܡܘ̈ܓ݂ܠܵܝܹܐ ܐܲܝܵ ܚܲܡܫܵܐ ܐܲܠܦܲܝ̈ܵܐ ܢܦܲܠܼܘ ܒܲܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And of the Mongols, about five thousand fell in battle.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܦܲܪܘܵܐܢܵܐ ܟܲܕ݂ ܚ̣ܙܵܐ ܠܬ݂ܵܬܵܪ̈ܵܝܹܐ ܕܡܸܬ݁ܬܲܒܪܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And when the Parwana saw that the Tatars were broken,</ab>
+<ab xml:id="s30" xml:lang="syr">ܲܤܲܒ݂ ܠܤܘܼܠܛܵܐܢ ܘܲܥܲܪܲܩ ܠܚܸܤܢܵܐ ܕܕܵܘܩܝܼܵܐ (ܕܕ݂ܘܼܩܝܼܗ؟).</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">he took the Sultan and fled to the fortress of Dawqiya (Duqiyyah?).</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒ݂ܘܼܢܕܘܼܩܕܵܐܪ ܡܵܪܵܐ ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And Bunduqdar, the lord of Egypt,</ab>
+<ab xml:id="s32" xml:lang="syr">ܐܸܙܲܠ̣ ܢܩܲܫ̣ ܡܲܫܟܢܵܘ̈ܗܝ ܥܲܠ ܓܹܢ̄ܒ݂ ܩܹܤܲܪܝܵܐ ܒܕ݂ܘܼܟ݁ܬ݂ܵܐ ܕܡܸܬ݂ܩܲܪܝܵܐ ܟܲܝܟܘܼܒܵܐܕ (ܟܲܝܩܘܼܒܵܐܕ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">went and pitched his tents near Caesarea in a place called Kayqubad,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܦܵܫ̣ ܬܲܡܵܢ ܚܲܡܸܫܬܲܥܤܲܪ ܝܵܘ̈ܡܵܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and he remained there fifteen days.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܥܲܠ̣ ܐܵܦ ܠܩܹܤܲܪܝܵܐ ܚܕܵܐ ܙܒܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And he also entered Caesarea once</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܝܼܬܲܒ݂ ܥܲܠ ܟܘܼܪܤܝܵܐ ܕܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and sat upon the throne of the Sultan.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܠܐ̄ܢܵܫ ܡ̣ܢ ܥܲܡܡܵܝܹ̈ܐ ܠܵܐ ܐܲܗܲܪ ܐܵܦܠܵܐ ܒܲܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And he did not harm any of the common people, nor did he plunder;</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܸܠܵܐ ܟܠܡܸܕܲܡ ܒܲܕܲܡܲܝܵܐ ܢܵܤ̇ܒ݁ܝܼܢ ܗ̄ܘ̣ܵܘ ܒ̈ܢܲܝ ܦܵܠܚܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">rather, his soldiers took everything at a fair price,</ab>
+<ab xml:id="s38" xml:lang="syr">ܥܕܲܡܵܐ ܕܐܵܦ ܟܸܤܬܵܐ ܠܪ̈ܲܟ݂ܫܗܘܿܢ ܡܸܙܒܲܢ ܙܵܒܲܢܝܼܢ ܗ̄ܘܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">to the point that they even bought fodder for their horses.</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܵܡܲܪ ܗ̄ܘ̣ܐ ܓܹܝܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">For he said:</ab>
+<ab xml:id="s40" xml:lang="syr">ܠܵܘ ܡܸܛܠ ܕܐܲܚܪܸܒ݂ ܠܗܵܢܵܐ ܐܲܬ݂ܪܵܐ ܐܸܬ݂ܝ̇ܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">&quot;I have not come to destroy this land,</ab>
+<ab xml:id="s41" xml:lang="syr">ܐܸܠܵܐ ܕܲܐܚܲܪܲܪ ܡܵܪܵܗ̇ (ܡܵܪܹܗ؟) ܡ̣ܢ ܥܲܒ݂ܕܘܼܬ݂ܵܐ ܕܬ݂ܵܬܵܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">but to free its lord from the servitude of the Tatars.&quot;</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܲܒܵܐܩܵܐ ܕܹܝܢ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Now Abaqa, the King of Kings,</ab>
+<ab xml:id="s43" xml:lang="syr">ܫܸܚܕܵܐ ܕܫܲܡ̣ܥܹܗ ܠܛܸܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">as soon as he heard the news,</ab>
+<ab xml:id="s44" xml:lang="syr">ܪܲܢܸܫ̣ ܚܲܝ̈ܠܵܘܵܬ݂ܐ ܕܲܡܛܲܝܒ݂ܝܼܢ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">marshaled the forces that were prepared,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܤܵܡ̣ ܐܲܦܵܘ̈ܗܝ ܠܘܼܩܒܲܠ ܒܹܝ̄ܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and set his face toward the territory of the Romans.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܟܲܕ݂ ܝܼܕܲܥ̣ ܒܘܼܢܕܘܼܩܕܵܐܪ ܕܠܵܐ ܡܨܸܐ ܚܲܝܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And when Bunduqdar knew that his army was not able [to withstand him],</ab>
+<ab xml:id="s47" xml:lang="syr">ܦܲܩ̣ ܡ̣ܢ ܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">he departed from the territory of the Romans</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܕܒܲܪ ܥܲܡܹܗ ܠܤܵܒ݂ܬ݂ܵܐ ܐܸܡܹܗ ܕܦܲܪܘܵܐܢܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and took with him the old woman, the mother of the Parwana,</ab>
+</div>
+</body></text>
+</TEI>

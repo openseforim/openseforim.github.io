@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Avimi bar Pappi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333283.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333283.html"><head>Avimi bar Pappi</head>
+<ab xml:id="s1" xml:lang="he">היה חבירו דרב נחמן ועולא, ככתובות נג., ע&quot;ז נג: יתיב ר&quot;נ ועולא ואבימי ב&quot;פ ויתיב רב חייא בר אמי גבייהו, וכירושלמי כתובות פ&quot;ד הי&quot;ג ר&quot;ז שאל לר&quot;נ בר יעקב ולר&#x27; אבימי בר פפי, ושם פ&quot;ו ה&quot;ו גרס ר&#x27; אמי ב&quot;פ והיא היא, ובכתובות מג. א&quot;ל אבימי ב&quot;פ לר&quot;ז שקור אמרה, וכן הוא בירושלמי שם פ&quot;ד ה&quot;ב וה&quot;יג ר&quot;ז שלח לר&quot;נ בר יעקב ולר&#x27; אימי בר פפי - א&quot;ל שקור אמרה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the colleague of Rav Naḥman and Ulla, as in Ketubot 53a [and] Avodah Zarah 53b: &quot;Rav Naḥman and Ulla and Avimi bar Pappi were sitting, and Rav Ḥiyya bar Ami was sitting with them&quot;; and as in Yerushalmi Ketubot 4:13: &quot;R&#x27; Zeira asked Rav Naḥman bar Yaakov and R&#x27; Avimi bar Pappi&quot;; and there in 6:6 the reading is &quot;R&#x27; Ami bar Pappi&quot;, and they are one and the same. And in Ketubot 43a: &quot;Avimi bar Pappi said to R&#x27; Zeira: Shakor said it&quot;; and so it is in Yerushalmi there 4:2 and 4:13: &quot;R&#x27; Zeira sent to Rav Naḥman bar Yaakov and to R&#x27; Imi bar Pappi — they said to him: Shakor said it.&quot;</ab>
+</div>
+</body></text>
+</TEI>

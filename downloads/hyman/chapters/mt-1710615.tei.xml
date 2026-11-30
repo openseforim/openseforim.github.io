@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Mar Zutra Zuta</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710615.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710615.html"><head>Mar Zutra Zuta</head>
+<ab xml:id="s1" xml:lang="he">כן מובא ביוחסין דרש מר זוטרא זוטא משמיה דמר זוטרא רבה ואמרוה רבנן קמיה דר&quot;פ וכתב בסה&quot;ד לא מצאתי, ובאמת מביא הסה&quot;ד בעצמו בשורה הקודמת בערך מר זוטרא רבה בשבת נ. וביצה ח. והיה לו להיוחסין הגרסא כן או שקראו זוטא יען שדרש משמיה דמ&quot;ז רבה, ולכן אינו מביא היוחסין מר זוטרא רבה לערך בפ&quot;ע, ובסה&quot;ד חלקן לשנים עלי חנם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">So it is brought in the Yuḥasin: &quot;Mar Zutra Zuta expounded in the name of Mar Zutra Rabbah, and the Rabbis stated it before Rav Papa.&quot; And in Seder HaDorot he wrote: &quot;I have not found [this].&quot; Yet in truth, the Seder HaDorot itself brings [this] in the preceding line in the entry for Mar Zutra Rabbah in Shabbat 50a and Beitzah 8a. And the Yuḥasin had the reading thus, or he called him &quot;Zuta&quot; [the Younger] because he expounded in the name of Mar Zutra Rabbah [the Elder], and therefore the Yuḥasin does not bring Mar Zutra Rabbah as a separate entry, whereas in Seder HaDorot he divided them into two for no reason.</ab>
+</div>
+</body></text>
+</TEI>

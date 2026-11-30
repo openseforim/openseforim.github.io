@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Aivu, Father of Rav</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333576.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333576.html"><head>Aivu, Father of Rav</head>
+<ab xml:id="s1" xml:lang="he">הוא היה אחד מן החמשה בנים בני אבא בר אחא בר סלא מכפרי כמפורש סנהדרין ה. ולפי דעת רש&quot;י בפסחים ס. נשא את &quot;אימא&quot; אחות ר&#x27; חייא אחיו מן האם לאשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was one of the five sons, the children of Abba bar Aḥa bar Sala from Kafri, as is explicitly stated in Sanhedrin 5a. And according to the opinion of Rashi in Pesaḥim 60a, he married &quot;Imma,&quot; the sister of R&#x27; Ḥiyya, his maternal brother, as a wife.</ab>
+<ab xml:id="s2" xml:lang="he">ולא נזכר ממנו שום הלכה זולת סוכה מד. אמר איבו הוה קאימנא קמיה דר&quot;א בר&#x27; צדוק ואמר שם משמו ופירש&quot;י איבו אביו של רב וכבר בארנו בערך רב שזה איבו הוא נכד רב וצ&quot;ל שם ר&#x27; אלעזר בר יצחק כגרסת דק&quot;ס שם אות ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And no halakhah is mentioned in his name except for Sukkah 44a: &quot;Aivu said: I was standing before R&#x27; Elazar b. R&#x27; Tzadok,&quot; and he stated [a ruling] there in his name, and Rashi explained: &quot;Aivu, the father of Rav.&quot; However, we have already explained in the entry on Rav that this Aivu is the grandson of Rav, and one must read there &quot;R&#x27; Elazar bar Yitzḥak,&quot; according to the version of Dikdukei Soferim there, letter 9.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Karna</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334149.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334149.html"><head>Karna</head>
+<ab xml:id="s1" xml:lang="he">הוא היה חבירו דשמואל כשבת קח. שמואל וקרנא הוו יתבי אגודא דנהר מלכא - א&quot;ל שמואל גברא רבה קאתי ממערבא וחייש במעיה - זיל תהי ליה אקנקניה, אזל אשכחית לרב ושאלו קרנא כמה שאלות והקניטו א&quot;ל מה שמך א&quot;ל קרנא, א&quot;ל יהא רעוא דתיפוק ליה קרנא בעיניה, וב&quot;ב פט. איתא שנענש ע&quot;י שמואל ופירשב&quot;ם דהא והא גרמא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the colleague of Shmuel, as in Shabbat 108a: &quot;Shmuel and Karna were sitting on the bank of the Malka River — Shmuel said to him, &#x27;A great man is coming from the West [Eretz Yisrael] and he is suffering in his bowels — go examine his jar [his Torah knowledge].&#x27; He went and found Rav,&quot; and Karna asked him several questions and provoked him. &quot;He [Rav] said to him, &#x27;What is your name?&#x27; He said to him, &#x27;Karna.&#x27; He said to him, &#x27;May it be [God&#x27;s] will that a horn (karna) sprout in his eye.&#x27;&quot; And in Bava Batra 89a it is stated that he was punished on account of Shmuel, and Rashbam explained that both this and that caused it.</ab>
+<ab xml:id="s2" xml:lang="he">ובקידושין מד: מחלוקת שמואל וקרנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Kiddushin 44b there is a dispute between Shmuel and Karna.</ab>
+<ab xml:id="s3" xml:lang="he">ובירושלמי ב&quot;ב צ&quot;ה ה&quot;ה כשתפס ריש גלותא את רב וחבשיה, על גרנא והוציאו לחפשי, ושם נקרא בשם רב קרנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Bava Batra 5:5 [the Hebrew text has a printing error צ&quot;ה for פ&quot;ה], when the Exilarch seized Rav and imprisoned him, Karna went up and released him to freedom, and there he is called by the name Rav Karna.</ab>
+<ab xml:id="s4" xml:lang="he">ובסנהדרין יז: אמרו דייני גולה קרנא, היינו שהוא ושמואל היו דיינים בנהרדעא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Sanhedrin 17b they said: &quot;&#x27;The judges of the Exile&#x27; — [this refers to] Karna,&quot; meaning that he and Shmuel were judges in Nehardea.</ab>
+<ab xml:id="s5" xml:lang="he">והוא חיבר ברייתות כב&quot;ק מז: תני רב יהודה בר סימון בנזקין דבי קרנא, ובסנהדרין ל. תני רב אידי בר אבין בנזקין דבי קרנא, (ופי&#x27; הר&quot;ח והערוך במס&#x27; דנזיקין משנה חצונה שהיה שונה אותה קרנא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he compiled baraitot, as in Bava Kamma 47b: &quot;Rav Yehuda bar Simon taught in [the collection of] Nezikin of the school of Karna,&quot; and in Sanhedrin 30a: &quot;Rav Idi bar Avin taught in [the collection of] Nezikin of the school of Karna&quot; (and Rabbenu Ḥananel and the Arukh explained: in the tractate of Nezikin, an external Mishnah [baraita] that Karna used to teach).</ab>
+<ab xml:id="s6" xml:lang="he">וכן מצינו ב&quot;ק ד. דתני קרנא ד&#x27; אבות נזיקין ואדם אחד מהן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And likewise we find in Bava Kamma 4a: &quot;As Karna taught: There are four primary categories of damage, and Man is one of them.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">וב&quot;ק פ&quot;ח ה&quot;ו תני רב קרנא לבעיטא אחת. ושם פ&quot;ט ה&quot;ב תני רב קרנא אפילו גזל עגל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Yerushalmi Bava Kamma 8:6: &quot;Rav Karna taught: For one kick.&quot; And there in 9:2: &quot;Rav Karna taught: Even if he stole a calf, etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ונזכר כתובות קיא., קידושין מד. אמר קרנא דברים בגו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he is mentioned in Ketubot 111a; Kiddushin 44a [44b]: &quot;Karna said: There are matters within [there is a hidden reason in this matter].&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Reuven ben Itztrovali</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709728.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709728.html"><head>R&#x27; Reuven ben Itztrovali</head>
+<ab xml:id="s1" xml:lang="he">גדול הדור בזמן רש&quot;בי, כמעילה יז. שפ&quot;א גזרה המלכות שלא ישמרו את השבת ושלא ימולו את בניהם וכו&#x27; הלך ר&#x27; ראובן בן איצטרובלי וסיפר קומי והלך וישב עמהם וע&quot;י חכמתו נתבטלה הגזירה, ואח&quot;כ הכירוהו שהוא יהודי וגזרו שנית, ושלחו את רש&quot;בי ור&quot;א בר&#x27; יוסי לרומי לבטל הגזירות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the greatest of his generation in the time of R&#x27; Shimon bar Yoḥai, as in Me&#x27;ilah 17a: that once the [Roman] government decreed that they should not observe the Shabbat and should not circumcise their sons, etc. R&#x27; Reuven ben Itztrovali went and cut his hair in the Roman fashion [komi] and went and sat with them, and through his wisdom the decree was annulled. Afterwards they recognized that he was a Jew and decreed a second time, and they sent R&#x27; Shimon bar Yoḥai and R&#x27; Elazar bar R&#x27; Yosi to Rome to annul the decrees.</ab>
+<ab xml:id="s2" xml:lang="he">ונשאר לנו ממנו ב&#x27; מאמרים יקרים, במו&quot;ק יח: אמר רב משמו מן התורה מן הנביאים ומן הכתובים שמה&#x27; אשה לאיש, ועוד אמר שם משמו אין אדם נחשד בדבר אא&quot;כ עשאו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Two precious sayings remain to us from him, in Moed Katan 18b: Rav said in his name: &quot;From the Torah, from the Prophets, and from the Writings [it is derived] that a wife is [destined] for a man from the Lord.&quot; And he further said there in his name: &quot;A person is not suspected of a matter unless he did it, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובירושלמי כלאים פ&quot;ט סה&quot;ד יסופר ששני בני ר&#x27; ראובן איסטרובילוס תלמידי דרבי הואי, ורבי ראה שמ&quot;המ מסתכל בהון וחרק בשיניו, אמר (רבי) יגלו לדרומא שמא הגלות מכפרת וכשבאו לשם מתו (כי רגלוי דבר נש וכו&#x27;).</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Kilayim, chapter 9, end of halakhah 4, it is recounted that the two sons of R&#x27; Reuven Istrovilos were disciples of R&#x27; Yehuda HaNasi, and R&#x27; Yehuda HaNasi saw that the Angel of Death was looking at them and grinding his teeth. He (R&#x27; Yehuda HaNasi) said: &quot;Let them be exiled to the South, perhaps exile atones.&quot; And when they came there, they died (for a person&#x27;s feet, etc. [lead him to the place where he is destined to die]).</ab>
+</div>
+</body></text>
+</TEI>

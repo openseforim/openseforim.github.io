@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna the son of R&#x27; Yirmeyah bar Abba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710527.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710527.html"><head>Rav Huna the son of R&#x27; Yirmeyah bar Abba</head>
+<ab xml:id="s1" xml:lang="he">לא נזכר בשום מקום להלכה אך ברכות כו. אמר רב מרי בריה דרב הונא בריה דרב ירמיה בר אבא ושם לא. איתא מרי בר בריה דר&quot;ה בריה דריב&quot;א וצ&quot;ל בריה דר&quot;ה, ואפשר שמה שאמרו פסחים מג. רב הונא בר ירמיה אמר מאי שמן המור סטרכת ורב ירמיה ב&quot;א אמר וכו&#x27; הוא ר&quot;ה בריה ונזכר קודם אביו יען כי הגמרא מביא ראיה לר&quot;י בר אבא מברייתא אח&quot;כ לכן נזכר אביו באחרונה, ויש שרוצים לומר שסתם ר&quot;ה היה בריה דר&#x27; ירמיה בר אבא וטעות הוא בידם כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is not mentioned anywhere regarding halakhah, except in Berakhot 26a: &quot;Rav Mari the son of Rav Huna the son of Rav Yirmeyah bar Abba said,&quot; and there on 31a it states: &quot;Mari the son of the son of Rav Huna the son of Rav Yirmeyah bar Abba,&quot; and one must read: &quot;the son of Rav Huna.&quot; And it is possible that what they said in Pesaḥim 43a: &quot;Rav Huna bar Yirmeyah said: What is &#x27;oil of myrrh&#x27;? Stacte; and Rav Yirmeyah bar Abba said, etc.,&quot; refers to Rav Huna his son, and he is mentioned before his father because the Gemara brings a proof for R&#x27; Yirmeyah bar Abba from a baraita afterward, and therefore his father is mentioned last. And there are some who wish to say that the unspecified Rav Huna was the son of R&#x27; Yirmeyah bar Abba, and this is an error on their part, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

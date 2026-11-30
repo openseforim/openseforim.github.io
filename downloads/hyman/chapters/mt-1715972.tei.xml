@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon ben Nanas (a Tanna of the Mishnah) or simply Ben Nanas.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715972.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715972.html"><head>R&#x27; Shimon ben Nanas (a Tanna of the Mishnah) or simply Ben Nanas.</head>
+<ab xml:id="s1" xml:lang="he">‫הלכותיו מצינו בכורים פ״ג מ״ט ר״ש בן ננס אומר מעטרין את הבכורים חוץ מז׳ המינים, רע״א אין מעטרין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His halakhot are found in Bikkurim 3:9: &quot;R&#x27; Shimon ben Nanas says: One may decorate the first-fruits with [anything] except the seven species; R&#x27; Akiva says: One may not decorate [them]&quot; [except with the seven species].</ab>
+<ab xml:id="s2" xml:lang="he">ובשבת פ״טז מ״ה אמר פורסין עור וכו׳.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Shabbat 16:5 he said: &quot;One may spread a hide, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובעירובין פ״י מ״טו מהיכן מוציאין אותו — דברי ר״ש בן ננס, ר״ע אומר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Eruvin 10:15: &quot;[The bolt] is removed from it [entirely] — the words of R&#x27; Shimon ben Nanas; R&#x27; Akiva says, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובכתובות פ״י מ״ה בן ננס אומר וכי מפני שהיא אחרונה נשכרת, אלא אף היא לא תפרע אלא בשבועה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Ketubot 10:5: &quot;Ben Nanas says: Is it because she is the last that she profits? Rather, she too may not collect except with an oath.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובגיטין פ״ח מ״י גט קרח הכל משלימין עליו דברי בן ננס ורע״א וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Gittin 8:10: &quot;A &#x27;bald&#x27; bill of divorce, anyone may complete it — the words of Ben Nanas; and R&#x27; Akiva says, etc.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">וב״ב פ״ז מ״ג מדה בחבל אני מוכר לך — דברי בן ננס. (ובאיכ״ר פ״א פ׳ ומרוב עבודה אמרו בההיא דתנן דברי בן ננס בסימניו ובמצריו, ונתחבר ע״פ טעות ב׳ משניות ביחד).</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Bava Batra 7:3: &quot;&#x27;[A field] measured by the rope I sell to you&#x27; — the words of Ben Nanas.&quot; (And in Eikhah Rabbah, chapter 1, on the verse &quot;and from the abundance of servitude,&quot; they said regarding that which we learned in the Mishnah: &quot;the words of Ben Nanas: &#x27;by its signs and by its boundaries,&#x27;&quot; and two mishnayot were mistakenly joined together).</ab>
+<ab xml:id="s7" xml:lang="he">ושם ספ״י ערב היוצא לאחר חיתום שטרות מעשה בא לפני ר&#x27; ישמעאל — ‫ א״ל בן ננס אינו גובה — א״ל למה? א״ל הרי החונק וכו&#x27;, א״ר ישמעאל -‬ הרוצה שיעסוק בדיני ממונות ישמש את בן ננס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And there at the end of chapter 10 [Bava Batra 10:8]: &quot;A guarantor who appears below the signatures of the documents — a case came before R&#x27; Yishmael — Ben Nanas said to him: He collects nothing — He said to him: Why? He said to him: Behold, if one was strangling, etc. R&#x27; Yishmael said — One who wishes to engage in monetary laws should serve [as a disciple to] Ben Nanas.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ובשבועות פ״ז מ״ה הלכתו הנודע אמר בן ננס כיצד אלו ואלו באין לידי שבועת שוא אלא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Shevuot 7:5 is his well-known halakhah: &quot;Ben Nanas said: How could both these and those come to a vain oath? Rather, etc.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ובמנחות פ״ד מ״ג הלחם מעכב את הכבשים — דברי ר״ע, אר״ש בן ננס לא כי — אר״ש הלכה כבן ננס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in Menahot 4:3: &quot;The bread is indispensable for the lambs — the words of R&#x27; Akiva; R&#x27; Shimon ben Nanas said: Not so — R&#x27; Shimon said: The halakhah is according to Ben Nanas.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">וכן נזכר כתובות צ: מתו אחת בחייו‬ ‫— בן ננס אומר — רע״א כבר קפצה נחלה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And likewise he is mentioned in Ketubot 90b: &quot;If they died, one in his lifetime — Ben Nanas says — R&#x27; Akiva says: The inheritance has already leaped, etc.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ובספרא אמור אר״ע מי מכריע א״ל בן ננס אני אכריע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Sifra, Emor: &quot;R&#x27; Akiva said: Who will decide [between the opinions]? Ben Nanas said to him: I will decide.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ובתוספתא סוף מקואות מחלוקת ר״ע ורי״הג, סייע בן ננס לר״ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in the Tosefta, at the end of Mikvaot, in a dispute between R&#x27; Akiva and R&#x27; Yose ha-Gelili, Ben Nanas supported R&#x27; Akiva.</ab>
+<ab xml:id="s13" xml:lang="he">ובשמחות פ״יב מחלוקת ר״ע ושמעון בן ננס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Semahot, chapter 12, there is a dispute between R&#x27; Akiva and Shimon ben Nanas.</ab>
+<ab xml:id="s14" xml:lang="he">ודעת הרמ״בם בהקדמתו לזרעים שהוא מהחמשה הדנין לפני חכמים הנזכרין בסנהדרין יז:, וכן הוא שם בפי׳ ר״ח, אבל רש״י מפרש שהוא שמעון התימני, והצדק אתו כי מכל המקומות שהבאנו לעיל משמע שהיה כמו חבר לר״ע ולר&#x27; ישמעאל ולא תלמידם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And the opinion of the Rambam in his Introduction to Zeraim is that he is one of the five &quot;who argue before the Sages&quot; mentioned in Sanhedrin 17b, and so it is there in the commentary of Rabbenu Hananel; however, Rashi explains that it is Shimon ha-Timni, and justice is with him, for from all the places that we have brought above it is implied that he was like a colleague to R&#x27; Akiva and to R&#x27; Yishmael, and not their disciple.</ab>
+<ab xml:id="s15" xml:lang="he">ולא נמצא שום דבר מחייו הפרטי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And nothing of his private life is found.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Hyrcanus and Aristobulus His Brother</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710569.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710569.html"><head>Hyrcanus and Aristobulus His Brother</head>
+<ab xml:id="s1" xml:lang="he">בני ינאי המלך ואמם היא האשה הגדולה הנודעת בשם שלציון המלכה אחות שמעון בן שטח אשר ימי מלכה היו הימים היותר מאושרים לישראל בכל ימי בנין בית שני, וכשמתה התחילו לריב שני בניה עבור המלוכה והמה מסרו בעצמם את עם ישראל להגבור פומפיוס שר צבא רומי והביאו חורבן על העם. ונזכרו סוטה מט: ת&quot;ר כשצרו מלכי בית חשמונאי זע&quot;ז היה הורקנוס מבחוץ ואריסטובלוס מבפנים בכל יום ויום היו משלשלין דינרין בקופה ומעלים להם תמידים. היה שם זקן אחד שהיה מכיר בחכמת יונית א&quot;ל כ&quot;ז שעוסקין בעבודה אין נמסרים בידכם. למחר — העלו להם חזיר כיון שהגיע לחצי חומה נעץ צפרניו בחומה ונזדעזה א&quot;י ארבע מאות פרסה, והכונה שאז נמסרה כל א&quot;י בידי החזרים. ורש&quot;י בלשונו הקדוש יאמר בשיר השירים ספ&quot;ו על הפסוק &quot;לא ידעתי נפשי שמתני מרכבות עמי נדיב&quot; (שיר השירים ו, יב) שמחלוקת שגבר במלכי חשמונאי הורקנוס ואריסתובלוס עד שהיה מביא אחד מהן את מלכות לרומי ונעשה לו עבד, ואחריתו היה שהורדוס הרגו כשהיה זקן יותר משמנים שנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The sons of King Yannai, and their mother was the great woman known by the name Queen Shelzion [Salome Alexandra], the sister of Shimon ben Shetaḥ, whose days of reign were the happiest days for Israel in all the days of the Second Temple. When she died, her two sons began to quarrel over the kingship, and they themselves handed the people of Israel over to the mighty Pompey, the commander of the Roman army, and brought destruction upon the people. They are mentioned in Sotah 49b: &quot;Our Rabbis taught: When the kings of the Hasmonean house besieged one another, Hyrcanus was on the outside and Aristobulus was on the inside. Every single day they would lower dinars in a basket, and haul up for them [lambs for] the daily offerings. There was an elder there who was conversant in Greek wisdom. He said to them: &#x27;So long as they engage in the [Temple] service, they will not be delivered into your hands.&#x27; On the morrow—they hauled up a pig for them. When it reached halfway up the wall, it dug its hooves into the wall, and Eretz Yisrael quaked four hundred parasangs.&quot; The intention is that at that time all of Eretz Yisrael was handed over into the hands of the pigs. And Rashi, in his holy language, says on Song of Songs at the end of chapter 6, on the verse &quot;Before I knew it, my soul set me upon the chariots of my noble people&quot; (Song of Songs 6:12), that a dispute prevailed among the Hasmonean kings, Hyrcanus and Aristobulus, until one of them brought the kingdom [of] Rome and became a servant to him; and his end was that Herod killed him when he was an old man of more than eighty years.</ab>
+</div>
+</body></text>
+</TEI>

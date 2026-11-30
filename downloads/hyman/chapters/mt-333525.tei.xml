@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa bar Rav Katina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333525.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333525.html"><head>Rav Aḥa bar Rav Katina</head>
+<ab xml:id="s1" xml:lang="he">ביבמות סו. יספר מעשה באשה אחת חציה שפחה וכו&#x27;, והמאמר נשנה גיטין לח. ע&quot;ש רב חנינא בר רב קטינא, ושם מג: ע&quot;ש רב הונא בר קטינא, ונזכר זבחים נג..</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yevamot 66a he relates an incident regarding &quot;a certain woman who was half bondwoman, etc.&quot; And this statement is taught in Gittin 38a in the name of Rav Ḥanina bar Rav Katina, and there on 43b in the name of Rav Huna bar Katina. And he is mentioned in Zevaḥim 53a.</ab>
+</div>
+</body></text>
+</TEI>

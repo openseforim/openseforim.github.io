@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 469</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p469.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p469.html"><head>Page 469</head>
+<ab xml:id="s1" xml:lang="syr">ܢܘܼܒܵܠܵܐ ܝ̄ܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The eighteenth dynasty</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܪܒ݂ܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">of the Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܬܲܡܘܼܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">of Tammuz.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܪܹ̈ܫܲܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܘܡܲܩܪ̈ܒ݂ܵܢܹܐ ܕܐܸܫ݂ܬ݁ܟܲܚܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And the generals and warriors who were found in it,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܝܟ݂ ܬܪܹܝܢ ܐܲܠܦܲܝ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">about two thousand,</ab>
+<ab xml:id="s6" xml:lang="syr">ܥܲܪܛܸܠܵܐܝܼܬ݂ ܐܸܫ̣ܬܲܕܲܪܘ ܠܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܓܵܘܵܝܹ̈ܐ ܕܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">were sent stripped to the interior regions of the country of the Romans.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒܹܗ ܒܚܸܤܢܵܐ ܕܐܘܼܪܗܵܝ ܐܸܫ̣ܬ݁ܟܲܚܘ ܡܠܘܿܐܵܐ ܪܲܒܵܐ ܕܲܗܒ݂ܵܐ ܘܤܹܐܡܵܐ ܘܤܲܪ̈ܓܹܐ ܘܲܦܓ݂ܘܼ̈ܕܹܐ ܘܡܵܐܢܲܝ̈ ܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in the citadel of Edessa itself was found a great store of gold and silver, and saddles and bridles, and weapons of war,</ab>
+<ab xml:id="s8" xml:lang="syr">ܕܲܫܒܲܩ̣ ܗ̄ܘ̣ܵܐ ܒܵܗ̇ ܟܵܐܡܹܠ ܟܲܕ݂ ܗ̣ܦܲܟ݂ ܡ̣ܢ ܐܲܒ݁ܠܲܤܬܲܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">which al-Kamil had left in it when he returned from Ablastein.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܗ݀ܘ ܤܘܼܠܛܵܐܢ ܚܲܤ̣ܢܵܗ̇ ܡܸܢܕܪܹܫ ܠܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And that Sultan fortified Edessa again,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܫܒܲܩ̣ ܒܵܗ̇ ܡܲܩܪ̈ܒ݂ܵܢܹܐ ܘܐܲܪ̈ܕ݂ܟ݂ܠܹܐ ܘܢܲܓܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and left in it warriors, architects, and carpenters,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܗܵܟ݂ܘܵܬ݂ ܒܚܵܪܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and likewise in Harran,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ ܠܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and returned to the land of the Romans.</ab>
+<ab xml:id="s13" xml:lang="syr">ܟܵܐܡܹܠ ܕܹܝܢ ܟܲܕ݂ ܫܡܲܥ̣ ܠܓ݂ܘܼܢܚܵܐ ܕܲܗ̣ܘܵܐ ܒܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Now al-Kamil, when he heard of the disaster that had occurred in Edessa,</ab>
+<ab xml:id="s14" xml:lang="syr">ܢܦܲܩ̣ ܡ̣ܢ ܡܸܨܪܹܝܢ ܒܚܲܝܠܵܐ ܪܲܒܵܐ ܘܐܸܬ݂ܵܐ ܥܲܠ ܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">went out from Egypt with a great army and came against Edessa,</ab>
+<ab xml:id="s15" xml:lang="syr">ܒܵܬܲܪ ܐܲܪܒ݁ܥܵܐ ܝܲܪ̈ܚܹܐ ܕܫܲܢ̣ܝܼ ܗ̄ܘ̣ܵܐ ܡܸܢܵܗ̇ ܚܲܝܠܵܐ ܕܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">four months after the army of the Romans had departed from it.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܒ݂ܚܹܐܦܵܐ ܩܲܫܝܵܐ ܐܲܚ̣ܪܸܒ݂ ܠܦܘܼܪܟ݁ܵܤܵܐ ܪܲܒܵܐ ܕܚܸܤܢܵܐ ܕܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And with fierce assault he destroyed the great rampart of the citadel of Edessa,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܠܪܵܘܪ̈ܒ݂ܵܢܹܐ ܘܡܲܩܪ̈ܒ݂ܵܢܹܐ ܘܐܘܼ̈ܡܵܢܹܐ ܕܐܸܫܟܲܚ̣ ܒܵܗ̇ ܥܲܠ ܓܲܡ̈ܠܹܐ ܐܲܛ̣ܥܸܢ ܐܸܢܘܿܢ ܘܫܲܕܲܪ ܠܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and the nobles, warriors, and craftsmen whom he found in it, he loaded onto camels and sent to Egypt.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܗܵܕܹܐ ܗܘܵܬ݂ ܚܲܤܝܼܪܘܼܬ݂ ܥܠܲܠܬ݂ܵܐ ܒܒܹܝܬ ܪ̈ܗܘܿܡܵܝܹܐ ܘܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in this same year there was a scarcity of crops in the land of the Romans and in Mesopotamia,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܝܼܒܸܫܼܘ ܟܲܪ̈ܡܹܐ ܘܐܝܼܠܵܢܹ̈ܐ ܒܝܲܕ݂ ܤܲܬ݂ܘܵܐ ܩܲܫܝܵܐ ܕܲܗܘ݀ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and the vineyards and trees dried up by reason of the harsh winter that occurred.</ab>
+<ab xml:id="s20" xml:lang="syr">ܡ̣ܢ ܓܹܝܪ ܬܸܫܪܝܼܢ ܐ̄ܚܪܵܝ ܘܲܥܕܲܡܵܐ ܠܟܸܤܐܹܗ ܕܲܫܒ݂ܵܛ ܐܲܓ݂ܠܸܕ݂ ܦܪܵܬ݂ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">For from Latter Tishri until the middle of Shebat the great Euphrates froze over,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܠܵܐ ܢܚܸܬ݂ ܡܸܛܪܵܐ ܒܬܸܕܐܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and no rain fell in the spring.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܢܡܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And in the year one thousand five hundred and forty-seven</ab>
+<ab xml:id="s23" xml:lang="syr">1547 ܕܝܵܘ̈ܢܵܝܹܐ ܫܲܕܲܪ ܤܘܼܠܛܵܐܢ ܥܲܠܵܐ ܐܲܠ̄ܕܝܼܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܤܲܓ݁ܝܹ̈ܐ ܥܲܠ ܐܵܡܹܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">1547 of the Greeks, Sultan Ala al-Din sent many forces against Amid,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ܘ ܥܠܹܝܗ̇ ܝܲܪ̈ܚܹܐ ܐܲܪܒ݁ܥܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and they fought against it for four months,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܠܵܐ ܐܸܬ݂ܡ̣ܨܝܼܘ ܕܢܸܟ݂ܒ݁ܫܘܼܢܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and were not able to capture it;</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܸܠܵܐ ܒܲܙܘ ܘܐܲܚܲܪܸܒ݂ܼܘ ܠܐܲܬ݂ܪܵܗ̇ ܘܲܗ̣ܦܲܟ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">rather they plundered and ravaged its territory and returned.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܕܛܲܝ̈ܝܹ̈ܐ ܐܸܙܲܠ̣ ܡܵܠܸܟ݁ ܢܵܐܨܪ ܕܵܐܘܘܼܕ ܒܲܪ ܡܘܼܥܲܛܵܡ ܒܲܪ ܥܵܐܕܸܠ ܡܵܪܵܐ ܕܟܲܪܵܟ݂ ܠܒܲܓ݂ܕܵܐܕ ܠܘܵܬ݂ ܟܵܠܝܼܦܵܗܵ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And in the year six hundred and thirty-three of the Arabs, al-Malik al-Nasir Dawud, son of al-Mu&#x27;azzam, son of al-Adil, the lord of Karak, went to Baghdad to the Caliph,</ab>
+<ab xml:id="s28" xml:lang="syr">ܠܡܸܩܒܲܠ ܥܲܠ ܕܵܕܵܘ̈ܗܝ ܟܵܐܡܹܠ ܘܐܲܫܪܵܦܵ ܕܲܚܛܲܦܘ ܡܸܢܹܗ ܕܲܪܡܤܘܿܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">to complain about his uncles al-Kamil and al-Ashraf, who had snatched Damascus from him.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܬܘܼܒ݂ ܐܵܦ ܪܘܼܟܿܢ ܐܲܠܕܝܼܢ ܡܵܠܹܟ݂ ܨܵܐܠܹܚ ܐܸܤܡܵܐܥܹܝܠ ܒܲܪ ܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܡܵܪܵܐ ܕܡܵܘܨܸܠ ܐܸܙܲܠ̣ ܠܒܲܓ݂ܕܵܐܕ ܒܬܸܫܡܸܫܬܵܐ ܕܟ݂ܲܠܝܼܦܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And in this year also Rukn al-Din al-Malik al-Salih Ismail, son of Badr al-Din, the lord of Mosul, went to Baghdad in the service of the Caliph.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܡܛ̣ܵܘ ܬܵܬܵܪ̈ܵܝܹܐ ܠܐܲܪܒܹܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And at this time the Tatars arrived at Erbil,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܬ݂ܵܘ ܠܢܝܼܢܘܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and from there they came to Nineveh,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܫ̣ܪܵܘ ܥܲܠ ܪܓܸܠܬܵܐ ܕܡܲܝ̈ܵܐ ܕܟܲܪܡܠܝܼܫ ܩܪܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and encamped by the watercourse of the village of Karamlish.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܥ̣ܪܲܩܘ ܒܢܹܝ̈ܗ̇ ܘܥܲܠܼܘ ܠܥܹܕܬܵܐ ܕܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And its inhabitants fled and entered the church that was in it.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܟܲܒ݂ܫܼܘܼܗ̇ ܬܵܬܵܪ̈ܵܝܹܐ ܠܥܹܕܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And the Tatars captured the church,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܬ݂ܪܹܝܢ ܪ̈ܵܘܪܒ݂ܵܢܹܐ ܥܲܠ ܬܪ̈ܲܝܗܘܿܢ ܬܲܪ̈ܥܹܝܗ̇ ܝܼܬܸܒ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and two chieftains sat at its two doors.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܚܲܕ݂ ܡܸܢܗܘܿܢ ܐܲܚ̣ܝܼ ܘܚܲܪܲܪ ܠܗܵܢܘܿܢ ܕܲܒ݂ܬܲܪܥܹܗ ܢܦܲܩܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And one of them spared and released those who went out by his door,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܗܵܘ̇ ܐ̄ܚܪܹܢܵܐ ܒܦܘܼܡܵܐ ܕܤܲܝܦܵܐ ܚ̣ܪܲܒ݂ ܠܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ ܘܲܛܠܵܝܹ̈ܐ ܕܲܒ݂ܬܲܪܥܹܗ ܢܦܲܩܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">while the other destroyed with the edge of the sword the men, women, and children who went out by his door.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܥ̣ܒܲܪܘ ܠܐܲܬ݂ܪܵܐ ܕܫܝܼܓ݂ܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And from there they passed to the region of Sinjar,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܨܦܲܚܼܘ ܥܲܠ ܫܝܵܪܬܵܐ ܪܲܒ݁ܬ݂ܵܐ 80</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and fell upon a great caravan</ab>
+</div>
+</body></text>
+</TEI>

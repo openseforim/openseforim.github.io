@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥadvoi bar Ami</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333568.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333568.html"><head>Rav Aḥadvoi bar Ami</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב ששת כב&quot;ב ט: השיב לו בבדיחותא וחלש דעתיה דרב ששת ונעשה רב אחדבוי אלם ובאת אמו דרב ששת וצווחה קמיה בנה ובעי רחמי ואיתסי כן הוא לפרש&quot;י, ור&quot;נ מפרש שאמו דרב אחדבוי ב&quot;א שהיתה מינקת דרב ששת באת שיתפלל על בנה, ועבור זה קראוהו עולא מגשש ארחתיה דאמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Rav Sheshet, as in Bava Batra 9b: He answered him jestingly, and Rav Sheshet took offense, and Rav Aḥadvoi became mute. Then the mother of Rav Sheshet came and cried out before her son, and he prayed for mercy and he was healed. Thus it is according to the commentary of Rashi; and Rabbenu Nissim explains that the mother of Rav Aḥadvoi bar Ami, who was the wet-nurse of Rav Sheshet, came so that he would pray for her son, and because of this they called him &quot;Ulla who feels out the paths of his mother.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן סנהדרין נה. בעי מרב ששת - א&quot;ל קבסתן (צערתני). ומה שאמרו שם אמר רב אשי מאי תיבעי &quot;לך&quot; הוא ט&quot;ס וצ&quot;ל &quot;ליה&quot;. ובנדה רב אחדבוי ב&quot;א א&quot;ר ששת. ובחולין קיג. בעי מרב וצ&quot;ל מרב ששת כגרסת דק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly in Sanhedrin 55a: He inquired of Rav Sheshet — he said to him: &quot;You have disgusted us&quot; (you have distressed me). And regarding what they said there, &quot;Rav Ashi said: Why was this a question &#x27;to you,&#x27;&quot; it is a scribal error, and one must read &quot;to him.&quot; And in Niddah [33a, 37b]: Rav Aḥadvoi bar Ami said in the name of Rav Sheshet. And in Ḥullin 113a: He inquired of Rav, and one must read &quot;of Rav Sheshet,&quot; as in the version of Dikdukei Soferim.</ab>
+<ab xml:id="s3" xml:lang="he">וכן רמי לרב חסדא כפסחים עה., מתקיף על דברי רב חסדא חולין ע: ונזכר שבת פג: (ורב יוסף מקשה עליו), גיטין נ.,קידושין סח:, ב&quot;מ צא., זבחים צז., חולין קיד:, בכורות לט., מעילה יג., ואמו נזכרה עוד שבת קט: שעשתה רפואה לאחד. ומה שמצינו תמורה ל: אמר רב אחדבוי בר אמי אמר רב, המאמר הזה מובא ע&quot;ז לד: אמר רב אחדבוי אמר רב ופירש&quot;י שם חכם, ואם היה בר אמי לא היה צריך רש&quot;י לכתוב על אמורא ידוע, אבל צ&quot;ל כגרסת דק&quot;ס בר אבין או בר מתנה, וב&quot;ב ט. אמר רבא אישתעי לי עולא מגשש ארחתיה דאימיה משמיה דר&quot;א מאי דכתיב וילבש צדקה כשריון וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly he posed a contradiction to Rav Ḥisda, as in Pesaḥim 75a; he objected to the words of Rav Ḥisda in Ḥullin 70b; and he is mentioned in Shabbat 83b (and Rav Yosef raises a difficulty against him), Gittin 50a, Kiddushin 68b, Bava Metzia 91a, Zevaḥim 97a, Ḥullin 114b, Bekhorot 39a, Me&#x27;ilah 13a; and his mother is mentioned further in Shabbat 109b as having made a remedy for someone. And as for what we find in Temurah 30b, &quot;Rav Aḥadvoi bar Ami said in the name of Rav,&quot; this statement is brought in Avodah Zarah 34b as &quot;Rav Aḥadvoi said in the name of Rav,&quot; and Rashi explained there: &quot;the name of a sage.&quot; Now if he were bar Ami, Rashi would not have needed to write [this] about a well-known Amora; rather, one must read as in the version of Dikdukei Soferim: &quot;bar Avin&quot; or &quot;bar Matanah.&quot; And in Bava Batra 9a: Rava said: &quot;Ulla who feels out the paths of his mother&quot; recounted to me in the name of R&#x27; Eleazar: What is that which is written, &quot;And He put on righteousness as a coat of mail,&quot; etc.</ab>
+</div>
+</body></text>
+</TEI>

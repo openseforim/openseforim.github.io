@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Ḥalifa Karoya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716955.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716955.html"><head>Abba Ḥalifa Karoya</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ג קכג. בעי מר&#x27; חייא בר אבא, ובמע&quot;ש פ&quot;ד ה&quot;א תני אבא בר חליפיי בר קריי בד&quot;א בודאי – ר&#x27; חייא בר ווא הוה ברומי וחמתון מפרקין – אמר מאן דהורי לן חילפרי בר קיריי, (ואפשר שהוא שם עיר). ובמד&#x27; תהלים הישן פ&quot;כ רבן גמליאל (הוא בנו של ר&quot;י נשיאה השני), הלך אצל אבא חלפא בן קרוייה שיתפלל עליו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Batra 123a he inquired of R&#x27; Ḥiyya bar Abba, and in Yerushalmi Maaser Sheni 4:1: &quot;Abba bar Ḥalifai bar Keray taught: &#x27;In what case does this apply? In a case of certainty&#x27; — R&#x27; Ḥiyya bar Va was in Rome and saw them redeeming — he said: &#x27;Who instructed them? Ḥilpari bar Kiray&#x27;&quot; (and it is possible that it is the name of a city). And in the old Midrash Tehillim, chapter 20, Rabban Gamliel (he is the son of R&#x27; Yehuda Nesi&#x27;ah II) went to Abba Ḥalifa ben Keroyah so that he would pray for him.</ab>
+</div>
+</body></text>
+</TEI>

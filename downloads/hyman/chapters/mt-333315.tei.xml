@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ravin (R&#x27; Avin) the son of Rav Naḥman</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333315.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333315.html"><head>Ravin (R&#x27; Avin) the son of Rav Naḥman</head>
+<ab xml:id="s1" xml:lang="he">הוא היה תלמידו הגדול דרב יהודה כב&quot;ב קז. מתני ליה רב יהודה לרבין (ר&#x27; אבין בר ר&quot;נ, דק&quot;ס) ושם להלן א&quot;ל רב יהודה רבין אחי כמה פעמים. וכן מצינו יבמות קט: שהקשה לרב ששת, ובמנחות כו: לגרסת דק&quot;ס א&quot;ל רב חסדא לרבין בר&quot;נ אסברא לך, וגרסא שלנו רב יהודה לרבא ב&quot;י, וביבמות פד: מתיב ורבא מתרץ דבריו, ונזכר ב&quot;ב צד: תני רבין בר&quot;נ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the senior disciple of Rav Yehuda, as in Bava Batra 107a: &quot;Rav Yehuda taught Ravin (R&#x27; Avin bar Rav Naḥman, Dikdukei Soferim),&quot; and there further on Rav Yehuda said to him: &quot;Ravin my brother&quot; several times. And similarly we find in Yevamot 109b that he raised a difficulty to Rav Sheshet; and in Menaḥot 26b, according to the reading of Dikdukei Soferim: &quot;Rav Ḥisda said to Ravin bar Rav Naḥman: I will explain it to you,&quot; while our reading is &quot;Rav Yehuda to Rava bar Yosef&quot;; and in Yevamot 84b he objects and Rava resolves his words; and he is mentioned in Bava Batra 94b: &quot;Ravin bar Rav Naḥman taught a baraita.&quot;</ab>
+</div>
+</body></text>
+</TEI>

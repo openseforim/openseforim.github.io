@@ -16,7 +16,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 SITE = "https://openseforim.org"
 SRC_LANGS = {"he", "la", "de", "syr", "ar"}
 SRC_CLASSES = {"he", "heb", "syr", "de"}
-JUNK = ".ptool, .anchor, a.self, .scanlink, .fix, .scanimg, .ln, .sn, .warn, button, script, style, .n"
+JUNK = ".ptool, .anchor, a.self, .scanlink, .fix, .scanimg, .ln, .sn, .warn, button, script, style, .n, .fnback"
 
 
 def plain(s):
@@ -129,7 +129,8 @@ def collect(slug, site):
         us = units(soup)
         if us:
             rel = f.relative_to(site).as_posix()
-            chapters.append({"title": h1(soup), "url": f"{SITE}/{slug}/{rel}", "units": us})
+            chapters.append({"title": h1(soup), "url": f"{SITE}/{slug}/{rel}", "units": us,
+                             "file": rel[:-5].replace("/", "-")})
     return chapters
 
 
@@ -389,6 +390,18 @@ def main():
     write_txt(w, chs, out / f"{base}.txt")
     write_tei(w, chs, out / f"{base}.tei.xml")
     write_epub(w, chs, out / f"{base}.epub", slug)
+    # one chapter (one page of the reader) as plain text and TEI: chapters/<page>.txt, read by /assets/os.js
+    cdir = out / "chapters"
+    cdir.mkdir(exist_ok=True)
+    keep = set()
+    for c in chs:
+        cw = dict(w, title=f"{plain(w['title'])}: {c['title']}", url=c["url"])
+        write_txt(cw, [c], cdir / f"{c['file']}.txt")
+        write_tei(cw, [c], cdir / f"{c['file']}.tei.xml")
+        keep |= {f"{c['file']}.txt", f"{c['file']}.tei.xml"}
+    for old in cdir.glob("*"):
+        if old.name not in keep:
+            old.unlink()
     n = sum(len(c["units"]) for c in chs)
     sizes = ", ".join(f"{p.name} {p.stat().st_size // 1024} KB" for p in sorted(out.glob(f"{base}.*")))
     print(f"export {slug}: {len(chs)} chapters, {n} units; {sizes}", flush=True)

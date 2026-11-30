@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 259</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p259.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p259.html"><head>Page 259</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ ܝܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The eighteenth cycle.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܪ̈ܒ݂ܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܡܤܝܼܦܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">The sword-bearer {OCR?}.</ab>
+<ab xml:id="s4" xml:lang="syr">ܬܲܢ̣ܝܼ ܚܲܕ݂ ܡ̣ܢ ܦܲܪ̈ܵܫܹܐ ܬܘܼܪ̈ܟܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">One of the Turkish horsemen related:</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܥܸܒܲܪܸܬ݂ ܥܲܠ ܬܲܪܥܵܐ ܚܲܕ݂ ܒܡܘܼܚܲܘܵܠ ܩܪܝܼܬ݂ܵܐ ܕܥܲܠ ܓܹܢ̄ܒ݂ ܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">&quot;I passed by a door in Muhawwal, a village beside Baghdad,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܗܵܐ ܫܒܲܪܬ݂ܵܐ ܥܲܠ ܬܲܪܥܵܐ ܕܒ݂ܵܟܲܝܵܐ ܘܐܵܡܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and behold, a young girl was at the door, weeping and saying:</ab>
+<ab xml:id="s7" xml:lang="syr">ܡܲܢܘܼ ܢܦܲܨܝܢܝ ܡ̣ܢ ܡܵܘܬܵܐ ܘܢܸܤܒܲܢܝ؟ ܕܗܵܐ ܥܲܠ̣ ܒܒܲܝܬܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">&#x27;Who will rescue me from death and take me? For lo, it has entered our house</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܩ̣ܛܲܠ ܓܐܵܒ݂ܝ ܘܠܹܐܡܝ ܘܿܠܲܐܚܲܝ ܘܠܲܐܚ̈ܘܵܬܹܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and killed my father, my mother, my brothers, and my sisters.&#x27;</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܟܲܕ݂ ܥܸܠܲܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And when I entered,</ab>
+<ab xml:id="s10" xml:lang="syr">ܬܸܫܥܵܐ ܡܝܼ̈ܬܹܐ ܡܢܹܝܬ݂ ܒܹܗ ܒܒܲܝܬܵܐ ܗܵܘ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">I counted nine dead in that house.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܕ݂ܚܠܹܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And I was afraid,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܫܸܒ݂ܩܹܲܬ݂ ܘܥܸܪܩ̇ܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and I left and fled.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܟܲܕ݂ ܓܵܠܼܘ ܪ̈ܲܚܡܲܝ ܥܲܠ ܛܠܝܼܬ݂ܵܐ ܗܵܝ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And when my compassion was stirred for that girl,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܗܸܦܵܟܹ݁ܬ݂ ܕܐܸܤܒ݂ܝܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and I turned back to take her,</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܸܫܟܲܚܵܬܵܗ̇ ܕܲܢܦܝܼܠܵܐ ܥܲܠ ܚܲܕ݂ܝܵܐ ܕܐܸܡܵܗ̇ ܘܡܲܐܝܼܬ݂ܵܐ (ܘܡܲܚܼܬ݂ܵܐ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">I found her fallen upon her mother&#x27;s chest, dead (and struck down?).&quot;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܒ݂ܥܸܤܪܝܼܢ ܘܫܲܒ݂ܥܵܐ ܒܐܝܼܠܘܿܠ ܕܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ .ܐܫܨܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And on the twenty-seventh of Elul of this year, which is the year 1396,</ab>
+<ab xml:id="s17" xml:lang="syr">1306 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">1396 of the Greeks,</ab>
+<ab xml:id="s18" xml:lang="syr">(1085 ܕܡܵܪܲܢ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">(1085 of our Lord?),</ab>
+<ab xml:id="s19" xml:lang="syr">ܢܸܫ̣ܒܲܬ݀ ܪܘܼܚܵܐ ܐܘܼܟܵܡܬܵܐ ܒܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">a black wind blew in Baghdad,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܚܲܫܸܟ݂ ܐܵܐܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and the air grew dark.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܪܝܼܡ ܚܸܠܵܐ ܥܲܒ݁ܝܼܛܵܐ ܒܹܝܬ݂ ܐܲܪܥܵܐ ܠܲܫܡܲܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And thick sand was lifted up between earth and heaven,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܗܘܵܐ ܪܵܕܹܐ ܐܲܝܟ݂ ܛܘܼܪܵܐ ܪܲܒܵܐ ܒܐܵܬ݂ܝܼܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and it moved like a great mountain through the ether.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܡ̣ܝܼܬܼܘ ܤܲܓ݁ܝ̈ܐܹܐ ܡ̣ܢ ܒܢܲܝ̈ܢܵܫܵܐ ܘܲܒ݂ܥܝܼܪܵܐ ܐܵܦ ܚܲܝܘܲܬ݂ ܫܸܢܵܐ ܒܕܲܒ݂ܪܵܐ (ܒܡܲܕ݂ܒ݁ܪܵܐ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And many of the human beings and cattle died, and even wild beasts in the wilderness (desert).</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܥܲܠܼܘ ܡܝܼ̈ܡܤܹܐ ܠܒܲܠܵܢܵܤ̈:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And scoundrels entered the baths</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܚܛܲܦ݂ܘ ܠܒ݂ܘ̈ܫܲܝܗܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and snatched their clothes,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒܲܙܘ ܐܵܦ ܠܫܘ̈ܩܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and they also plundered the markets.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܛ̣ܒܲܥ ܐܸܠܦܹ̈ܐ ܤܲܓ݁ܝܼ̈ܐܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And it sank many ships.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܥܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And in the year 479,</ab>
+<ab xml:id="s29" xml:lang="syr">479 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">479 of the Arabs [AH]:</ab>
+<ab xml:id="s30" xml:lang="syr">ܗܘ݀ܵܐ ܩܪܵܒ݂ܵܐ ܒܹܝܬ݂ ܐܲܡܝܼܪܵܐ ܐܲܪܬܘܼܩ ܒܵܓ̇ ܠܤܘܼܠܲܝܡܵܐܢ ܒܲܪ ܩܲܬܠܲܡܝܼܫ ܡܵܪܵܗ̇ ܕܐܲܢܛܝܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">A battle took place between the Emir Artuq Beg and Suleiman ibn Qutalmish, the master of Antioch.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܛܸܠ ܗ݀ܘ ܤܘܼܠܲܝܡܵܐܢ ܤܘܼܠܛܵܐܢ) ܒܹܗ ܒܲܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And he, Suleiman the Sultan, was killed in that battle.</ab>
+<ab xml:id="s32" xml:lang="syr">ܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">It is said</ab>
+<ab xml:id="s33" xml:lang="syr">ܕܟܲܕ݂ ܚ̣ܙܵܐ ܕܐܸܬ݁ܬ݁ܒܲܪ ܓܲܒܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">that when he saw his side was defeated,</ab>
+<ab xml:id="s34" xml:lang="syr">ܗ݀ܘ ܩܛܲܠ̣ ܢܲܦ̮ܫܹܗ ܒܤܲܟ݁ܝܼܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">he killed himself with a knife.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܐܸܫ̣ܬ݁ܟܲܚ ܟܲܕ݂ ܪܡܸܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And thus he was found lying,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܤܲܟ݁ܝܼܢܵܐ ܕܲܩܒ݂ܝܼܥܵܐ ܫܟܲܪܤܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">with the knife fixed in his belly.</ab>
+<ab xml:id="s37" xml:lang="syr">ܤܘܼܠܛܵܐܢ ܕܹܝܢ ܟܲܕ݂ ܫܡܲܥ̣ ܕܐܸܬ݂ܩ̣ܛܸܠ ܤܘܼܠܲܝܡܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Now the Sultan, when he heard that Suleiman was killed,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܲܫ̣ܩܸܠ ܡ̣ܢ ܟ݂ܘܿܪܵܐܤܵܐܢ ܠܤܘܼܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">set out from Khorasan for Syria.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܲܡܝܼܪܵܐ ܐܲܪܬܘܼܩ ܐܸܙܲܠ̣ ܠܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And the Emir Artuq went to Jerusalem,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܤܵܡ̣ ܢܵܫܘܼܬܹܗ ܘܗܵܠܹܝܢ ܕܝܼܠܹܗ ܒܒ݂ܘܼܪܓܵܐ ܕܕܵܘܝܼܕ݂ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and placed his family and his belongings in the Tower of David the King,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܸܬ݂ܚܲܤܲܢ ܬܲܡܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and fortified himself there.</ab>
+<ab xml:id="s42" xml:lang="syr">ܤܘܼܠܛܵܐܢ ܕܹܝܢ ܟܲܕ݂ ܡܛ̣ܵܐ ܠܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Now the Sultan, when he reached Edessa—</ab>
+<ab xml:id="s43" xml:lang="syr">ܗܵܝ̇ ܕܥܲܡ ܦܝܼܠܲܪܕܘܿܣ ܗ̄ܘܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">which was held by Philaretos—</ab>
+<ab xml:id="s44" xml:lang="syr">ܦܫܝܼܩܵܐܝܼܬ݂ ܐܲܫܠܡ̣ܘܼܗ̇ ܒܢܹܝܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">its inhabitants readily surrendered it.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܗ݀ܘ ܦܝܼܠܲܪܕܘܿܣ ܡܸܛܠ ܕܐܲܪܓܸܫ̣ ܗ̄ܘ̣ܵܐ ܒܤܸܢ̱ܐ̱ܬ݂ܗܘܿܢ ܕܐܘܼܪ̈ܗܵܝܹܐ ܕܠܹܗ (ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And Philaretos himself, because he had perceived the hatred of the Edessenes toward him,</ab>
+<ab xml:id="s46" xml:lang="syr">ܐܸܙܲܠ̣ ܗ̄ܘ̣̣ܵܐ ܠܟ݂ܘܿܪܵܐܤܵܐܢ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">had gone to Khorasan to the Sultan.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܟܲܕ݂ ܤܘܼܠܛܵܐܢ ܒܐܘܼܪܚܵܐ ܐ̄ܚܪܹܬ݂ܵܐ ܐܸܬ݂ܵܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And since the Sultan had come by another route,</ab>
+<ab xml:id="s48" xml:lang="syr">ܠܵܐ ܦܓܲܥ̣ ܒܹܗ ܒܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">he did not meet him in Persia.</ab>
+<ab xml:id="s49" xml:lang="syr">ܐܸܠܵܐ ܗܦܲܟ݂ ܐܸܬ݂ܵܐ ܐܲܕ݂ܪܟܹܗ ܒܒܹܝܬ݂ ܢܲܗܪܼ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Instead, he turned back, came, and overtook him in Mesopotamia,</ab>
+<ab xml:id="s50" xml:lang="syr">ܒܵܬܲܪ ܕܢܲܤ̣ܒܵܗ̇ ܗ̄ܘܵܐ ܠܐܘܼܪܗܵܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">after he had taken Edessa.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܐܸܫ̣ܬܵܘܕܝܼ ܕܢܸܬܲܠ ܡܲܕܲܐܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And he promised to pay tribute,</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܢܲܟ݂ܪܸܙ ܠܟ݂ܵܠܝܼܦܵܗ ܘܲܠܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and to proclaim the Caliph and the Sultan.</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܐܲܗܓܲܪ ܥܲܠ ܐܝܼܕ݂ܵܘ̈ܗܝ ܕܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">And he converted to Islam at the hands of the Sultan,</ab>
+<ab xml:id="s54" xml:lang="syr">ܘܐܸܬ݂ܓ̇ܙܲܪ ܘܐܸܬ݂ܟ݁ܪܲܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">and was circumcised and fell ill,</ab>
+<ab xml:id="s55" xml:lang="syr">ܘܪܵܕܹܐ ܗ̄ܘܵܐ ܥܲܡ ܡܲܫܪܝܼܬ݂ܵܐ ܕܤܘܼܠܛܵܐܢ ܒܡܲܫ̈ܩܠܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">and he traveled with the Sultan&#x27;s camp on litters.</ab>
+<ab xml:id="s56" xml:lang="syr">ܘܡܸܛܠ ܕܤܵܢܹܝܢ ܗ̄ܘܼ̣ܵܘ ܠܹܗ ܐܘܼܪ̈ܗܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">And because the Edessenes hated him,</ab>
+</div>
+</body></text>
+</TEI>

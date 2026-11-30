@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Boethus (or Baiythus) b. Zonin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379280.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379280.html"><head>Boethus (or Baiythus) b. Zonin</head>
+<ab xml:id="s1" xml:lang="he">כאן נבאר כל יחוס המשפחה הגדולה הזאת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Here we shall explain the entire lineage of this great family.</ab>
+<ab xml:id="s2" xml:lang="he">אבי המשפחה היה נקרא בשם זונין והיה ממונה של ר&quot;ג דיבנה כפסחים מט. תניא ראב&quot;צ אומר - ובא זונין ממונה של ר&quot;ג וכו&#x27;, (ואין זה זונין החזן), ובנו בייתוס היה אדם גדול ועשיר ומושבו היה בלוד כתוספתא סוף פסחים מעשה בר&quot;ג וזקנים שהיו מסובין בבית ביתוס בן זונין בלוד, ור&#x27; יהודה סיפר ממנו מעשיות כפסחים לז. אמר רבי יהודה (כצ&quot;ל ולא רב יהודה כי המקור הוא בתוספתא שם פ&quot;ב ה&quot;יב) דבר זה שאל בייתוס בן זונין לחכמים (ובירושלמי שם פ&quot;ב סה&quot;ד ששאל לר&quot;ג וחכמים ביבנה) מ&quot;ט אמרו אין עושין סריקין המצויירין בפסח - א&quot;ל יאמרו כל הסריקין אסורין וסריקי בייתוס מותרין?, ובמגילה כז: וב&quot;מ סג. א&quot;ר יהודה מעשה בבייתוס בן זונין שעשה שדהו מכר ע&quot;פ ר&quot;א בן עזריה, וכן ב&quot;ב יג: א&quot;ר יהודה (כצ&quot;ל ולא רב יהודה כי הוא ברייתא) מעשה בבייתוס בן זונין שהיו לו ח&#x27; נביאים מודבקין כאחד ע&quot;פ רא&quot;בע, ובתוספתא שבת פ&quot;ד ה&quot;ג א&quot;ר יהודה מעשה בבייתוס בן זונין שהיו ממלאין לו כלי של צונן מע&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The father of the family was called by the name Zonin, and he was the appointee of Rabban Gamliel of Yavneh, as in Pesaḥim 49a: It was taught: R&#x27; Elazar b. Tzadok says, &quot;... and Zonin, the appointee of Rabban Gamliel, came, etc.&quot; (and this is not Zonin the ḥazzan). And his son Boethus was a great and wealthy man, and his residence was in Lod, as in the Tosefta at the end of Pesaḥim: &quot;An incident concerning Rabban Gamliel and the elders, who were reclining in the house of Boethus b. Zonin in Lod.&quot; And R&#x27; Yehuda recounted stories about him, as in Pesaḥim 37a: R&#x27; Yehuda said (so one must read, and not Rav Yehuda, for the source is in Tosefta Pesaḥim 2:12): &quot;This matter Boethus b. Zonin asked of the Sages (and in Yerushalmi Pesaḥim 2, end of halakhah 4, that he asked Rabban Gamliel and the Sages in Yavneh): &#x27;For what reason did they say one may not make figured matzot on Pesaḥ?&#x27; ... They said to him, &#x27;People will say all figured matzot are forbidden and the figured matzot of Boethus are permitted?&#x27;&quot; And in Megillah 27b and Bava Metzia 63a: R&#x27; Yehuda said: &quot;An incident concerning Boethus b. Zonin, who made his field a sale in accordance with the ruling of R&#x27; Elazar b. Azariah.&quot; And likewise in Bava Batra 13b: R&#x27; Yehuda said (so one must read, and not Rav Yehuda, for it is a baraita): &quot;An incident concerning Boethus b. Zonin, who had eight [books of the] Prophets fastened together as one in accordance with the ruling of R&#x27; Elazar b. Azariah.&quot; And in Tosefta Shabbat 4:3: R&#x27; Yehuda said: &quot;An incident concerning Boethus b. Zonin, that they used to fill a vessel of cold water for him on the eve of Shabbat.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן נזכר במשנה ב&quot;מ פ&quot;ה מ&quot;ג, ע&quot;ז פ&quot;ה מ&quot;ב מעשה בבייתוס ב&quot;ז שהביא גרוגרות בספינה - ושאל לחכמים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise he is mentioned in Mishnah Bava Metzia 5:3, [and] Avodah Zarah 5:2: &quot;An incident concerning Boethus b. Zonin, who brought dried figs in a ship ... and he asked the Sages, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובנו זונין היה זקן הדור בימי רבי כב&quot;ב קסד: א&quot;ל זונין לרבי כך מנהגה של אומה זו (ושם הכונה על רבי רבינו הקדוש שמקשה שם מרבי על רבי), ובשבת פא. זונין על לבי מדרשא א&quot;ל רבותי אבנים של בי&quot;הכ שיעורן בכמה, ומע&quot;ש רפ&quot;ה זונא שאל לרבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And his son Zonin was an elder of the generation in the days of Rabbi, as in Bava Batra 164b: &quot;Zonin said to Rabbi: Thus is the custom of this nation&quot; (and there the intention is Rabbi, Rabbenu ha-Kadosh, as it raises a difficulty there from [one statement of] Rabbi against [another statement of] Rabbi). And in Shabbat 81a: &quot;Zonin entered the study hall [and] said to them: My masters, what is the requisite size for stones of the privy?&quot; And in Yerushalmi Ma&#x27;aser Sheni, start of chapter 5: &quot;Zona asked Rabbi.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובנו בייתוס היה תלמידו דרבי כשבת פ&quot;ח ה&quot;ו בייתוס בן זונין היה יושב ושונה לפני רבי, ועיין ערך זונא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And his son Boethus was a disciple of Rabbi, as in Yerushalmi Shabbat 8:6: &quot;Boethus b. Zonin was sitting and learning before Rabbi&quot;; and see the entry Zona.</ab>
+<ab xml:id="s6" xml:lang="he">ויען שמצינו פסחים נז. שבית בייתוס היו כהנים לכן מביא היוחסין שנראה לו שגם בייתוס בן זונין היה כהן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And because we find in Pesaḥim 57a that the House of Boethus were priests, therefore the Yuḥasin brings that it appears to him that Boethus b. Zonin was also a priest.</ab>
+</div>
+</body></text>
+</TEI>

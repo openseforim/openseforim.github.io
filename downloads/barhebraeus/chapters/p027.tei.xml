@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 27</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p027.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p027.html"><head>Page 27</head>
+<ab xml:id="s1" xml:lang="syr">ܢܘܼܒܵܠܵܐ .ܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Fourth Discourse.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܟܲܠܕܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Kings of the Chaldeans.</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܲܒ̇ ܚܲܝܠܹܗ ܐܵܘܩܸܕ݂ ܠܗܲܝܟ݁ܠܵܐ ܘܠܲܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">who, in his might, burned the Temple and the city,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܐ ܠܨܕܲܩܝܵܐ ܘܥ݂ܵܘܲܪ ܥܲܝܢܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and took Zedekiah captive and blinded his eyes,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܝܗ̄ܘܼ̈ܕܵܝܹܐ ܓܲܠܼܘܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and carried all the Jews into exile,</ab>
+<ab xml:id="s6" xml:lang="syr">ܤܛܲܪ ܡ̣ܢ ܕܲܠܝܼ̈ܠܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">except for the poor.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒܸܛ̣ܠܲܬܸ ܡܲܠܟ݁ܘܼܬܵܐ ܕܲܝܗܘܼܕܵܐ ܗܵܝ̇ ܕܐܲܨܠܼܚܲܬ݀ ܒܵܬܲܪ ܒܘܼܛܵܠ ܡܲܠܟ݁ܘܼܬܵܐ ܕܲܒ̈ܢܲܝ ܝܼܤܪܵܝܹܠ ܫ̈ܢܲܝܵܐ ܡܵܐܐ ܘܚܲܡܫܝܼܢ ܘܚܲܡܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And the kingdom of Judah ceased, which had survived after the cessation of the kingdom of the children of Israel for one hundred and fifty-five years.</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܸܪܲܡܝܵܐ ܕܝܢ ܟܲܕ݂ ܝܼܕܲܥ̣ ܝܲܩܕܵܢܹܗ ܕܗܲܝܟ݁ܠܵܐ ܛܲܫ̣ܝܼ ܒܲܡܥܲܪܬ݂݂ܵܐ ܠܡܲܫܟ݁ܢܵܐ ܕܤܵܗܕܘܼܬܵܐ ܘܲܠܩܹܒ݂ܘܿܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Now Jeremiah, when he knew of the burning of the Temple, hid in a cave the Tabernacle of the Testimony and the Ark,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐ̄ܢܵܫ ܠܵܐ ܝܼܕܲܥ ܠܕ݂ܘܼܟ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and no one knew the place.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܩܠܝܡܝܼܣ ܡ̣ܢ ܝܲܩܕܵܢܵܐ ܡܢܵܐ ܫ̈ܢܲܝܵܐ ܫܲܒ݂ܥܝܼܢ ܕܲܫܒ݂ܝܼܬ݂ܵܐ ܥܕܲܡܵܐ ܠܲܫܢܲܬ݂ ܬܲܪܬܲܝܢ ܕܕܲܪܝܵܘܵܫ ܒܲܪ ܐܸܫܬܵܤܵܦ (ܐܘܼܫܬܵܤܵܦ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And Clement counted the seventy years of the captivity from the burning until the second year of Darius son of Hystaspes (Ustasp).</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܤܵܗ̇ܕܝܼܢ ܚܲܓ݁ܝܼ ܘܲܙܟܲܪܝܵܐ ܢܒ̈ܝܹܐ ܕܐܸܡܲܪܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And Haggai and Zechariah the prophets bear witness, who said:</ab>
+<ab xml:id="s12" xml:lang="syr">ܡܵܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">&quot;Lord,</ab>
+<ab xml:id="s13" xml:lang="syr">ܥܕܲܡܵܐ ܠܐܸܡܲܬ݂ܝ ܠܵܐ ܡܪܲܚܸܡ ܐܲܢ̄ܬ ܥܲܠ ܐܘܿܪܸܫܠܸܡ ܘܥܲܠ ܡܕܝܼܢܵܬ݂ܵܐ ܕܲܝܗܘܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">how long will You have no mercy on Jerusalem and on the cities of Judah,</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܲܪܓܸܙܬ݁ ܥܠܲܝܗܹܝܢ ܗܵܐ ܫܲܒ݂ܥܝܼܢ ܫܢܝ̈ܢ؟ ܘܗܵܟܲܢܵܐ ܐܵܦ ܐܹܘܤܒ݁ܝܼܘܿܣ ܘܐܲܢܕܪܘܿܢܝܼܩܘܿܣ ܡܸܬ݂ܪܲܥܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">against which You have been indignant these seventy years?&quot; And Eusebius and Andronicus also consider it thus.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܐ̄ܚܪ̈ܵܢܹܐ ܡ̣ܢ ܫܢܲܬ݂ ܬܠܵܬ݂ ܕܐܸܠܝ̈ܵܩܝܼܡ ܥܕܲܡܵܐ ܠܲܫܢܲܬ݂ ܬܫܲܥܸܤܪܹ̈ܐ ܕܟ݂ܘܼܪܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And others [count it] from the third year of Jehoiakim until the nineteenth year of Cyrus.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܕܵܢܝܼܐܹܝܠ ܢܒ݂ܝܼܵܐ ܡ̣ܢ ܫܢܲܬ݂ ܬܠܵܬܲܥܸܤܪܹ̈ܐ ܕܝܘܿܫܝܼܵܐ ܐܵܘܟܹܝܬ݂ ܡ̣ܢ ܫܘܼܪܵܝ ܢܒ݂ܝܼܘܼܬܹܗ ܕܐܲܪܲܡܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And Daniel the prophet [counts it] from the thirteenth year of Josiah, that is, from the beginning of the prophecy of Jeremiah.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܲܦܪܝܼܩܝܵܢܘܿܣ ܡ̣ܢ ܫܘܼܪܵܝ ܨܕܲܩܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And Africanus [counts it] from the beginning of Zedekiah.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܘ̈ܝܵܢ ܕܹܝܢ ܫ̈ܢܲܝܵܐ ܕܡܲܠܟܹ̈ܐ ܥܸܤܪܝܼܢ ܘܲܬ݂ܠܵܬ݂ܵܐ ܥܕܲܡܵܐ ܠܝܲܩܕܵܢܵܐ ܚܲܡܸܫܡܵܐܐ ܘܥܸܤܪܝܼܢ ܘܚܲܡܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Now the years of the twenty-three kings down to the burning were five hundred and twenty-five,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܡ̣ܢ ܐܵܕܵܡ ܐܲܪܒ݁ܥܵܐ ܐܲܠܦܝ̈ܢ ܘܚܲܡܸܫܡܵܐܐ ܘܫܸܬ݁ܬܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and from Adam, four thousand five hundred and sixteen.</ab>
+<ab xml:id="s20" xml:lang="syr">ܫܢܲܝ̈ܐ ܥܸܤܪܝܼܢ ܘܐܲܪܒܲܥ ܒܵܬܲܪ ܕܐܵܘܩܸܕ݂ ܠܗܲܝܟ݁ܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">[He reigned] twenty-four years after he burned the Temple</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒܲܛܸܠ ܡܲܠܟ݁ܘܼܬܵܐ ܕܲܝܗܘܼ̈ܕܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and brought to an end the kingdom of the Jews.</ab>
+<ab xml:id="s22" xml:lang="syr">ܩܕܵܡ ܓܹܝܪ ܗܵܟܲܢ ܬܫܲܥܸܤܪܹ̈ܐ ܫܢܝ̈ܢ ܐ̄ܚܪܵܢܝܵܢ ܐܲܡܠܸܟ݂ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">For prior to this, he had reigned another nineteen years,</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܲܝܟܲܢܵܐ ܕܢܸܗܘ̈ܝܵܢ ܟܠܗܹܝܢ ܫܢܲܝ̈ ܡܲܠܟ݁ܘܼܬܹܗ ܐܲܪܒ݁ܥܝܼܢ ܘܲܬ݂ܠܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">so that all the years of his reign were forty-three.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܡ̣ܢ ܒܵܬܲܪ ܝܲܩܕܵܢ ܗܲܝܪܠܵܐ ܬܘܼܒ݂ ܤܠܸܩ̣ ܢܒ݂ܘܼܟܲܕ݂ܢܵܨ̇ܪ ܕܚܲܡܸܫ ܙܲܒ̈ܢܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And after the burning of the Temple {OCR: ܗܲܝܪܠܵܐ for ܗܲܝܟܠܵܐ}, Nebuchadnezzar went up again for a fifth time,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܲܠ ܨܘܿܪ ܘܲܓ݂ܫܲܪ ܟܹ̈ܐܦܹܐ ܒܝܲܡܵܐ ܥܕܲܡܵܐ ܠܘܵܬ݂ܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and waged war against Tyre, and constructed a causeway of stones in the sea out to it.</ab>
+<ab xml:id="s26" xml:lang="syr">ܒܢܲܝ̈ ܨܘܿܪ ܕܝܹܢ ܟܲܕ݂ ܙܵܥܼܘ ܫ̣ܕܵܘ ܟܠܡܸܕܸܡ ܒܝܲܡܵܐ ܘܲܥܪܲܩܼܘ ܒܐܸܠܦܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Then the people of Tyre, being terrified, cast everything into the sea and fled in ships;</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܪܟܘܼܗܝ ܠܚܝܼܪܵܡ ܘܩܲܛ̣ܠܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and they seized Hiram and killed him.</ab>
+<ab xml:id="s28" xml:lang="syr">ܚ̣ܝܵܐ (ܗܘ݀ܵܐ؟ ܕܹܝܢ ܫ̈ܢܲܝܵܐ ܚܲܡܸܫܡܵܐܐ ܟܠܹܗ ܙܲܒ݂ܢܵܐ ܕܡܲܠܟܹ̈ܐ ܕܲܝܗܘܼܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Now he had lived {OCR: ܚ̣ܝܵܐ (ܗܘ݀ܵܐ؟)} five hundred years, throughout the entire period of the kings of Judah.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܸܬ݂ܝܲܗܒܲܬ݀ ܐܲܪܥܵܐ ܕܡܸܨܪܹܝܢ ܠܚܲܝܠܹܗ ܕܲܢܒ݂ܘܼܟܲܕ݂ܢܵܨܲܪ</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And the land of Egypt was given over to the army of Nebuchadnezzar,</ab>
+</div>
+</body></text>
+</TEI>

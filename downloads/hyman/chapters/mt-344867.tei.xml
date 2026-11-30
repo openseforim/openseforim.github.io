@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Simon bar Zavdi or Zevid</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344867.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344867.html"><head>R&#x27; Simon bar Zavdi or Zevid</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; אילא כפסחים פ&quot;ח ה&quot;ו תנא קומי ר&#x27; הילא, ובסוכה פ&quot;ב ה&quot;ח מתיב קומי ר&#x27; אילא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of R&#x27; Ila, as in Yerushalmi Pesaḥim 8:6, where he taught a baraita before R&#x27; Hila, and in Yerushalmi Sukkah 2:8, where he raised an objection before R&#x27; Ila.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו שבעי קומי ר&#x27; יוסי (ר&#x27; אסי) כשביעית פ&quot;ב ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly we find that he asked a question before R&#x27; Yosi (R&#x27; Assi), as in Yerushalmi Shevi&#x27;it 2:8.</ab>
+<ab xml:id="s3" xml:lang="he">ולמד עם בני דר&#x27; יוסה כשבת פ&quot;ז ה&quot;א ע&quot;פ עדות ר&#x27; חזקיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he studied with the sons of R&#x27; Yosa, as in Yerushalmi Shabbat 7:1, according to the testimony of R&#x27; Ḥizkiyah.</ab>
+<ab xml:id="s4" xml:lang="he">וחולק עם ר&#x27; שמואל בר נחמני כפסחים רפ&quot;ט, נדרים פ&quot;ו ה&quot;יג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he disagrees with R&#x27; Shmuel bar Naḥmani, as in Yerushalmi Pesaḥim, start of chapter 9, [and] Yerushalmi Nedarim 6:13.</ab>
+<ab xml:id="s5" xml:lang="he">וכן נזכר פסחים פ&quot;ט ה&quot;ט שאמר גולגלתו שן ארנן היבוסי מצאו תחת המזבח, ובסוטה פ&quot;ז ה&quot;ה אמר ויאות אין תימי אבני המלון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly he is mentioned in Yerushalmi Pesaḥim 9:9, where he said, &quot;They found the skull of Arnan the Jebusite under the altar,&quot; and in Yerushalmi Sotah 7:5 he said, &quot;And it is right, if you say [they were] the stones of the lodging place.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">האומרים בשמו מצינו ר&#x27; חזקיה, ר&#x27; יונה, ר&#x27; פנחם כקה&quot;ר רפ&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Those who report in his name, we find: R&#x27; Ḥizkiyah, R&#x27; Yonah, [and] R&#x27; Pinḥas, as in Kohelet Rabbah, start of chapter 2.</ab>
+<ab xml:id="s7" xml:lang="he">ונפטר על פני רבו ר&#x27; אילא כברכות פ&quot;ב ה&quot;ח והוריות פ&quot;ג ה&quot;ה כך דמך ר&#x27; סימון בר זביד עאל ר&#x27; ליא (ובב&quot;ר פ&quot;צא-ט איתא ר&#x27; אלעא, ובקה&quot;ר פ&quot;ה-יא איתא ר&#x27; אילא והוא שם אחד כידוע) ואפטר עלוי - אנו אבדנו את ר&#x27; סימון מי מביא לנו תמורתנו. וכן הספידו ר&#x27; לוי ואמר שבטים מציאה מצאו ויצא לכם אנו שאבדנו את ר&quot;ס בר זביד אע&quot;כו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And he passed away during the lifetime of his teacher R&#x27; Ila, as in Yerushalmi Berakhot 2:8 and Yerushalmi Horayot 3:5: &quot;When R&#x27; Simon bar Zevid passed away, R&#x27; Liya (and in Bereishit Rabbah 91:9 it is stated R&#x27; Il&#x27;a, and in Kohelet Rabbah 5:11 it is stated R&#x27; Ila, and it is one name, as is known) went in and eulogized him: &#x27;...We have lost R&#x27; Simon, who will bring us his replacement?&#x27;&quot; And similarly R&#x27; Levi eulogized him and said, &quot;When the tribes found a lost object, &#x27;and their heart went out&#x27; [Genesis 42:28]; we who have lost R&#x27; Simon bar Zevid, how much more so!&quot;</ab>
+</div>
+</body></text>
+</TEI>

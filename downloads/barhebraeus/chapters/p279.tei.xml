@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 279</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p279.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p279.html"><head>Page 279</head>
+<ab xml:id="s1" xml:lang="syr">ܘܼܒܵܠܵܐ ܙܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The seventeenth dynasty,</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܪ̈ܒܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the Arab kings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܩܕܵܡ ܬܘܼܪ̈ܟܵܝܹܐ ܠܵܐ ܤܵܟ݂ ܐܸܬ݂ܡ̣ܨܝܼܘ ܠܲܡܥܲܙܵܝܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Before the Turks, they were completely unable to hold out,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܸܠܵܐ ܠܐܲܬ݂ܪ̈ܵܘܵܬ݂ܗܘܿܢ ܓܵܘ̈ܝܹ̈ܐ ܥܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">but entered into their own interior lands.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܦܵܫܼܘ ܐܲܪ̈ܡܢܵܝܹܐ ܗܵܢ̇ܘܿܢ ܕܡ̣ܢ ܝܵܘ̈ܢܵܝܹܐ ܡܫܲܠܛܝܼܢ ܗ̄ܘܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And there remained those Armenians who had been appointed rulers by the Greeks,</ab>
+<ab xml:id="s6" xml:lang="syr">ܟܲܕ݂ ܡܸܬ݂ܚܲܤܢܝܼܢ ܒܛܘܼܪܹ̈ܐ ܘܲܒ݂ܕ݂ܘ̈ܟ݁ܝܵܬ݂ܵܐ ܡܪ̈ܝܼܕܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">fortifying themselves in mountains and rugged places.</ab>
+<ab xml:id="s7" xml:lang="syr">ܒܩܝܼܠܝܼܩܝܼܵܐ ܡ̇ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">In Cilicia, indeed,</ab>
+<ab xml:id="s8" xml:lang="syr">ܬܪܹܝܢ ܐܲܚܹ̈ܐ ܒܢܲܝ̈ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܒܲܪ ܪܘܼܦܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">[were] the two brothers, the sons of Constantine son of Roupen;</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܓܲܪܓܲܪ ܘܒܹܝܬ݂ ܒܘܼܠܵܐ ܡܝܼܟ݂ܵܐܹܝܠ ܘܐܘܿܗܲܢܢܲܝܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and in Gargar and Beth Bola, Michael and Johannes;</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܒ݂ܟ݂ܝܼܫܘܼܡ ܘܲܒܪܲܥܒܵܐܢ ܘܒܹܝܬ݂ ܚܸܤ̈ܢܹܐ ܘܲܒ݂ܩܲܠܥܵܗ ܪܗܘܿܡܵܝܬܵܐ ܕܟ݂ܘܿܓ݂ ܟܘܿܓ݂؟) ܒܵܐܤܹܝܠ ܐܵܘܟܹܝܬ݂ ܓܲܢܵܒ݂ܵܐ ܘܵܐܤܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and in Kaysum, and in Ra&#x27;ban, and in Beth Hesne, and in the Roman Fortress, Kogh (or Kog?) Basil, that is, Basil the Thief;</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܵܦ ܒܟ݂ܘܿܪܵܐ ܕܲܫܡܝܼܫܵܛ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܘܬܲܒܬܘܼܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and also in the district of Samosata, Constantine and Tabtug;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܵܦ ܒܝܲܤܬܵܦܵܘܿܪ ܒܢܲܝ̈ ܤܲܢܒܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and also in Yastapor, the sons of Sanbel.</ab>
+<ab xml:id="s13" xml:lang="syr">ܗܵܠܹܝܢ ܤܘܼܪ̈ܚܹܵܐ ܐܸܢܘܿܢ ܕܲܢܩܸܦܼܘ ܠܟ݂ܘܿܓ݂ ܒ݂ܵܐܤܹܝܠ ܘܕ݂ܓܵܐ ܒ݂ܵܐܤܹܝܠ ܐܵܘܟܹܝܬ݂ ܫܲܒ݂ܪܵܐ ܒܲܐܤܹܝܠ ܕܗ݀ܘܼ ܪܲܒ݁ܝܵܬܹܗ ܐܲܢ̄ܬܲܬ݂ ܟܘܿܓ݂ ܒ݂ܵܐܤܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">These were the territories that adhered to Kogh Basil, and to Dgha Basil, that is, the child Basil, whom the wife of Kogh Basil had brought up.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܟ݂ܘܼܪܬܝܼܓ (ܘܟ̰ܘܼܪܕܝܼܟ؟ ܡܕܲܒ݁ܪܵܢܵܗ̇ ܗ̣̄ܘ ܕܗܵܕܹܐ ܐܲܢ̄ܬ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Kurtig (or Kurdik?) was the administrator of this woman.</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܵܢܵܐ ܓܲܒ݂ܪܵܐ ܗ̄ܘ̣ܵܐ ܒܝܼܫܵܐ ܘܤܵܐܢܵܐ ܕܤܘܼܪ̈ܚܹܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">This was an evil man and a hater of the Syrians.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘ݀ܘ ܓܹܝܪ ܢ̣ܤܲܒ݂ ܠܕܲܝܪܵܐ ܤܘܼܡܵܩܬܵܐ ܕܨܝܕ݂ ܟܝܼܫܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">For he seized the Red Monastery, which is near Kaysum,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܝܲܗ̣ܒܵܗ̇ ܠܲܟ݂ܪܝܼܟܘܿܪܝܘܿܣ (ܓܪܝܼܓ݂ܘܿܪܝܼܘܿܣ؟) ܩܵܬ݂ܘܿܠܝܼܩܵܐ ܕܐܲܪ̈ܡܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and gave it to Khrikorios (Grigorios?), Catholicos of the Armenians.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܠܚܲܡܸܫ ܕܲܝܪ̈ܵܬ݂ܵܐ ܙܘܼܒ݂ ܕܒܹܝܬ݂ ܩ̈ܢܲܝܵܐ ܕܲܒ݂ܛܘܼܪܵܐ ܕܙܲܒܵܪ ܩܘܼܪ̈ܝܵܐ ܥ̣ܒܲܕ݂ ܐܸܢܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And the five monasteries of the house of the Qenaye, which are in the mountain of Zabar, he turned into villages.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܚܸܤܢܵܐ ܬܘܼܒ݂ ܕܥܲܪܢܝܼܫ ܕܲܝܪܵܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And the fortress also of &#x27;Arnish had been a monastery,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟ݂ܘܼܪܬܝܼܓ ܛ̣ܪܲܕ ܠܕܲܝܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and Kurtig expelled the monks,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܤܵܡ̣ ܒܹܗ ܦܵܠܚܹ̈ܐ ܘܡܲܛܲܪܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and placed in it soldiers and a garrison.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܐܸܫ̣ܬܲܢܲܕ݂ ܒܕܲܝܪ̈ܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And he tormented the monks,</ab>
+<ab xml:id="s23" xml:lang="syr">ܟܲܕ݂ ܬܵܒܲܥ ܗ̄ܘ̣ܵܐ ܡܸܢܗܘܿܢ ܬܪܹܝܢ ܐܲܠܦܲܝ̈ܵܐ ܕܝܢܵܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">demanding from them two thousand dinars.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܥܲܠ ܟܝܼܫܘܼܡ ܬܲܪܬܹܝܢ ܫܢܝ̈ܢ ܐܲܩ̣ܪܸܒ݂ ܬܲܢܩܪܲܝܕ ܡܲܠܟܵܐ ܕܐܲܢܛܝܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And Tancred, king of Antioch, fought against Kaysum for two years,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܠܡܲܚܣܸܢ ܐܸܬ݂ܡ̣ܨܝܼ ܕܢܸܟ݂ܒ݁ܫܝܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and was scarcely able to conquer it.</ab>
+<ab xml:id="s26" xml:lang="syr">ܡܸܛܠ ܕܤܲܓ݁ܝܼ ܨܢܝܼܥ ܗ̄ܘܵܐ ܗ݀ܘܼ ܟܘܼܪܬܝܼܓ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Because this Kurtig was very crafty,</ab>
+<ab xml:id="s27" xml:lang="syr">ܠܵܐ ܤܵܟ݂ ܡܸܫܟ݁ܚܝܼܢ ܗ̄ܘ̣ܵܘ ܦܪ̈ܲܢܓܵܝܹܐ ܠܡܸܚܤܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">the Franks were completely unable to overcome him,</ab>
+<ab xml:id="s28" xml:lang="syr">ܥܕܲܡܵܐ ܕܐܸܬ݂ܦܲܪܲܤܘ ܘܝܲܗ̄ܒ݂ܘ ܠܹܗ ܐܲܢ̄ܬ݁ܬ݂݂ܵܐ ܦܪܲܢܓܵܝܬܵܐ ܐܲܝܟ݂ ܕܐܵܦ ܦܠܸܫ̈ܬܵܝܹܐ ܠܫܸܡܫܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">until they devised a scheme and gave him a Frankish woman, just as the Philistines also [did] to Samson;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܗ݀ܝ ܦܪܲܢܓܵܝܬܵܐ ܕܲܫܡܵܗ̇ ܩܵܠܵܐܡܵܪܝܼ ܒܤܲܡܵܐ ܩܛܲܠ̣ܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and that Frankish woman, whose name was Calamaria, killed him with poison.</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܲܢ̄ܬ݁ܬܹܗ ܕܹܝܢ ܕܟ݂ܘܿܓ݂ ܒ݂ܵܐܤܹܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Now, the wife of Kogh Basil,</ab>
+<ab xml:id="s31" xml:lang="syr">ܟܲܕ݂ ܚ̣ܙܵܬܸ ܠܚܲܝܠܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܕܥܲܠܼܘ ܠܐܲܬ݂ܪܵܗ̇ ܘܡܲܚܪܒ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">when she saw the army of the Turks who had entered her country and were devastating [it],</ab>
+<ab xml:id="s32" xml:lang="syr">ܫܲܕܪܲܬ݀ ܠܘܵܬ݂ ܐܲܡܝܼܪܵܐ ܕܚܲܒܘܼܪܵܐ ܐܵܩܤܸܢܩܘܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">sent to Aqsunqur, the emir of Khabur,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܫܬܵܘܕܝܲܬ݀ ܠܹܗ ܚܘܼܒܵܐ ܘܥܘܼܕܪܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and promised him love and assistance.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܫܲܕܲܪ ܠܘܵܬ݂ܵܗ̇ ܝܼܙܓܲܕܵܐ ܠܐ̄ܢܵܫ ܕܲܫܡܹܗ ܤܸܢܩܘܼܪ ܕܪܵܐܙ ܐܵܘܟܹܝܬ݂ ܐܲܪܝܼܟ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And he sent an envoy to her, a man named Sunqur Draz, that is, &#x27;the Long&#x27;.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܝܸܬ݂ܒܲܬ݀ ܥܲܠ ܟܘܼܪܤܝܵܐ ܕܡܲܠܟ݁ܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And she sat upon a royal throne,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܲܩ݂ܝܼܡܲܬ݀ ܚܕܵܪܹ̈ܝܗ̇ ܠܐܲܡ̈ܗܵܬ݂ܵܐ ܛܲܓ̈ܝܵܬ݂ܵܗ̇ ܟܲܕ݂ ܡܨܲܒ̈ܬ݂ܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and stationed around her her noble handmaidens, adornment-clad.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܟܲܕ݂ ܥܲܠ̣ ܠܘܵܬ݂ܵܗ̇ ܤܸܢܩܘܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And when Sunqur entered to her,</ab>
+<ab xml:id="s38" xml:lang="syr">ܤܵܡܲܬ݀ ܠܹܗ ܟܘܼܪܤܝܵܐ ܩܕ݂ܵܡܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">she set a throne for him before her,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܬܲܢ̣ܝܲܬ݀ ܥܲܡܹܗ ܥܪܝܼܡܵܐܝܼܬ݂ ܡܸܠܲܝ̈ ܡܘܼܟܵܟ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and spoke with him craftily words of humility.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܟܲܕ݂ ܬܘܼܪ̈ܟܵܝܹܐ ܕܥܲܡ ܤܸܢܩܘܼܪ ܠܒܲܪ ܫܪܹܝܢ ܗ̄ܘ̣ܵܘ ܒܝܵܪ̈ܝܼܥܵܬ݂ܵܐ ܐܸܡ̣ܪܲܬ݀ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And while the Turks who were with Sunqur were encamped outside in tents, she said to him,</ab>
+<ab xml:id="s41" xml:lang="syr">ܦܩܘܿܕ݂ ܠܐܢܵܫܲܝ̈ܟ݂ ܕܢܸܥܠܘܼܢ ܠܲܡܕܝܼܢ̄ܬܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">&quot;Order your men to enter into the city,</ab>
+</div>
+</body></text>
+</TEI>

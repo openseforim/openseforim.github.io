@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon ben Pazi.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716042.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716042.html"><head>R&#x27; Shimon ben Pazi.</head>
+<ab xml:id="s1" xml:lang="he">הנה דעת התוס׳ ב״ב קמט. ד״ה רב מרי שפזי הוא שם אשה בת ר&#x27; חייא כיבמות סה:, וכן מובא בהר&quot;ש סוף אהלות. אבל מצינו מנילה יג. (לגרסת ע&quot;י ודק״ס) אר״ש בן פזי כי הוה פתח ״אבא פזי״ ברה״י וכו&#x27;, ובערכין טז: בעא מיניה‬ ר״ש בן פזי מר׳ פזי תוכחה לשמה וכו׳ ‫(לגרסת שיטה מקובצת), ומזה אנו רואין בבירור שהוא שם איש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Now, the opinion of Tosafot in Bava Batra 149a, s.v. &quot;Rav Mari&quot;, is that Pazi is the name of a woman, the daughter of R&#x27; Ḥiyya, as in Yevamot 65b, and so it is brought in the commentary of R&#x27; Shimshon of Sens at the end of Ohalot. However, we find in Megillah 13a (according to the reading of Ein Yaakov and Dikdukei Soferim): R&#x27; Shimon ben Pazi said, &quot;When &#x27;my father Pazi&#x27; would open [his discourse] on the Book of Chronicles, etc.&quot; And in Arakhin 16b: R&#x27; Shimon ben Pazi inquired of R&#x27; Pazi, &quot;Rebuke for the sake of Heaven, etc.&quot; (according to the reading of Shitah Mekubetzet). From this we see clearly that it is the name of a man.</ab>
+<ab xml:id="s2" xml:lang="he">וכבר בארתי בערך ר&#x27; יהודה בריה דר״ש בן פזי שאבי המשפחה ר׳ פזי היה דר בעיר לוד והיה עוד בזמן רבי‪ ,‬ובנו ר׳ שמעון היה תלמיד מובהק לרי״בל שהיה ג״כ בלוד וכדמצינו תמיד אר״ש בן פזי ארי״בל כברכות לד., שבת מ. עה. קה: קיח., פסחים כו., סוכה לח: מגילה יג., ביצה יד: כז., מו״ק ג:, נדרים עו: פז., ע״ז לה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And I have already explained in the entry on R&#x27; Yehuda the son of R&#x27; Shimon ben Pazi that the patriarch of the family, R&#x27; Pazi, lived in the city of Lod and was still [alive] in the time of R&#x27; Yehuda HaNasi, and his son R&#x27; Shimon was a primary disciple of R&#x27; Yehoshua ben Levi, who was also in Lod, as we always find: &quot;R&#x27; Shimon ben Pazi said that R&#x27; Yehoshua ben Levi said,&quot; as in Berakhot 34a; Shabbat 40a, 75a, 105b, 118a; Pesaḥim 26a; Sukkah 38b; Megillah 13a; Beitzah 14b, 27a; Moed Katan 3b; Nedarim 76b, 87a; Avodah Zarah 35a.</ab>
+<ab xml:id="s3" xml:lang="he">וכן כתובות נז. כי אתא רב דימי‬ אר״ש בן פזי ארי״בל, ושם נז. קד: כי אתא רבין אר״ש בן פזי ארי״בל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly in Ketubot 57a: &quot;When Rav Dimi came [to Babylonia], he said that R&#x27; Shimon ben Pazi said that R&#x27; Yehoshua ben Levi said&quot;; and there on 57a [and] 104b: &quot;When Ravin came [to Babylonia], he said that R&#x27; Shimon ben Pazi said that R&#x27; Yehoshua ben Levi said.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וקבל מריב״ל דרכי אגדה כברכות י. שאמרו רב שימי בר עוקבא ואמרי לה מר עוקבא (אין זה מר עוקבא ריש גלותא) הוה שכיח קמיה דר״ש בן פזי והוה מסדר (ר״ש בן פזי) אגדתא קמיה דרי״בל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he received from R&#x27; Yehoshua ben Levi the methods of aggadah, as in Berakhot 10a, where they said: Rav Shimi bar Ukva, and some say Mar Ukva (this is not Mar Ukva the Exilarch), was frequently before R&#x27; Shimon ben Pazi, and he (R&#x27; Shimon ben Pazi) would arrange aggadahs before R&#x27; Yehoshua ben Levi.</ab>
+<ab xml:id="s5" xml:lang="he">וכן מצינו שאמר בשם בר קפרא (שהיה ג״כ בררום) בזבחים סא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly we find that he spoke in the name of Bar Kappara (who was also in the South [of Eretz Yisrael]) in Zevaḥim 61b.</ab>
+<ab xml:id="s6" xml:lang="he">וכל דבריו מצינו אך באגדה והיה בקי גדול במקרא כברכות מה. שאמר מנין שאין המתרגם רשאי להגביה קולו יותר מן הקורא שנאמר וכו&#x27;. ושם סא. וייצר אוי לי מיוצרי ואוי לי מיצרי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And all of his statements are found only in aggadah, and he was a great expert in Scripture, as in Berakhot 45a, where he said: &quot;From where [do we know] that the translator is not permitted to raise his voice louder than the reader? For it is said, etc.&quot; And there on 61a: &quot;[&#x27;And the Lord God] formed (vayyitzer)&#x27; [written with two yods]—&#x27;Woe to me from my Creator (yotzri), and woe to me from my [evil] inclination (yitzri).&#x27;&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ומו״ק ה. רמז לציון קברות מן התורה מנין ת״ל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Moed Katan 5a: &quot;From where is there an allusion in the Torah to the marking of graves? The verse teaches, etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">וביבמות יג. מ״ט דב״ש דכתיב לא תהיה אשת המת וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Yevamot 13a: &quot;What is the reason of Beit Shammai? Because it is written: &#x27;The wife of the dead shall not be, etc.&#x27;&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ובסוטה מא: דרש שמותר להחניף לרשעים בע״הז שנאמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in Sotah 41b he expounded that &quot;it is permitted to flatter the wicked in this world, for it is said, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">‫ובע״ז יח: דרש הפסוק אשרי האיש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Avodah Zarah 18b he expounded the verse &quot;Praiseworthy is the man.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">חבריו היו ר&#x27; אבהו ור׳ יצחק נפחא כביצה לח., ור׳ יצחק בר נחמני שחולקין תמיד כמגילה כג., סנהדרין י:, שבועות טז:, ור״נ בר יצחק נתן כלל שכ״מ שמצינו (סתם) שמעון הוא ר״ש בן פזי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">His colleagues were R&#x27; Abbahu and R&#x27; Yitzḥak Nappaḥa, as in Beitzah 38a, and R&#x27; Yitzḥak bar Naḥmani, who always dispute, as in Megillah 23a, Sanhedrin 10b, [and] Shevuot 16b; and Rav Naḥman bar Yitzḥak gave a rule that wherever we find an (unspecified) Shimon [there], it is R&#x27; Shimon ben Pazi,</ab>
+<ab xml:id="s12" xml:lang="he">והניח אחריו בן גדול הנודע בשם ר&#x27; יהודה כברכות ט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and he left behind a great son known by the name of R&#x27; Yehuda, as in Berakhot 9b.</ab>
+</div>
+</body></text>
+</TEI>

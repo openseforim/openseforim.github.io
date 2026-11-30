@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar ben Dama</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333725.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333725.html"><head>R&#x27; Elazar ben Dama</head>
+<ab xml:id="s1" xml:lang="he">בן אחותו של ר&#x27; ישמעאל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The son of R&#x27; Yishmael&#x27;s sister.</ab>
+<ab xml:id="s2" xml:lang="he">בבבלי נזכר אך בשם בן דמא, אבל בירושלמי נזכר בשם ר&#x27; אלעזר ב&quot;ד הוא היה גדול הדור עוד בימי דודו ר&#x27; ישמעאל כמנחות צט: שאל בן דמא בן אחותו של ר&#x27; ישמעאל את ר&#x27; ישמעאל כגון אני שלמדתי כל התורה כולה, מהו ללמוד חכמת יונית - ולא התירו, ובתוספתא שבועות פ&quot;ג שאל לר&#x27; ישמעאל בדין עדות וקראו, בן דמא בני, וברכות נו: שאל מר&#x27; ישמעאל ראיתי בחלומי שני לחיי שנשרו א&quot;ל שני גדודי רומי יעצו עליך רעה ומתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In the Bavli he is mentioned only by the name Ben Dama, but in the Yerushalmi he is mentioned by the name R&#x27; Elazar ben Dama. He was the greatest of the generation already in the days of his uncle R&#x27; Yishmael, as in Menaḥot 99b: Ben Dama the son of R&#x27; Yishmael&#x27;s sister asked R&#x27; Yishmael, &quot;Someone such as I, who have learned the entire Torah, what is the law regarding studying Greek wisdom?&quot; — and he did not permit it to him. And in Tosefta Shevuot chapter 3 he asked R&#x27; Yishmael regarding the law of testimony, and he called him, &quot;Ben Dama, my son.&quot; And in Berakhot 56b he asked R&#x27; Yishmael, &quot;I saw in my dream that both my jaws fell off.&quot; He said to him, &quot;Two Roman troop-commanders plotted evil against you and have died.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וסיבת מיתתו יסופר ע&quot;ז כז: מעשה בבן דמא (בירושלמי שבת ספי&quot;ד וע&quot;ז פ&quot;ב סה&quot;ב איתא ר&#x27; אלעזר בן דמא) בן אחותו של ר&quot;י שהכישו נחש ובא יעקב איש כפר סכניא (בירושלמי שם איש כפר סנא בשם ישו ב&quot;פ) לרפאותו ולא הנחו ר&#x27; ישמעאל, א&quot;ל ישמעאל אחי הניח לו ואני אביא מקרא מן התורה שהוא מותר ולא הספיק לגמור את הדבר עד שיצתה נשמתו ומת, קרא עליו ר&#x27; ישמעאל אשריך בן דמא שגופך טהור ויצתה נשמתך בטהרה ולא עברת על דברי חבירך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And the cause of his death is recounted in Avodah Zarah 27b: &quot;It happened with Ben Dama (in Yerushalmi Shabbat, end of chapter 14, and Yerushalmi Avodah Zarah chapter 2, end of halakhah 2, it reads R&#x27; Elazar ben Dama) the son of R&#x27; Yishmael&#x27;s sister that a snake bit him, and Yaakov a man of Kefar Sekhania (in the Yerushalmi there, &#x27;a man of Kefar Sama in the name of Yeshu ben Pandera&#x27;) came to heal him, and R&#x27; Yishmael did not let him. He said to him, &#x27;Yishmael my brother, let him, and I will bring a verse from the Torah that it is permitted.&#x27; And he did not manage to finish the matter before his soul departed and he died. R&#x27; Yishmael proclaimed over him, &#x27;Happy are you, Ben Dama, that your body is pure and your soul departed in purity, and you did not transgress the words of your colleagues.&#x27;&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובס&#x27; היכלות רבתי פ&quot;ד שר&quot;א בן דמא היה מהרוגי מלכות, ונראה כי הוא ט&quot;ס וצ&quot;ל ר&#x27; יהודה בן דמא, עיין ערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Sefer Heikhalot Rabbati chapter 4 [it is stated] that R&#x27; Elazar ben Dama was one of the Ten Martyrs killed by the [Roman] government, and it appears that it is a scribal error and one must read R&#x27; Yehuda ben Dama; see his entry.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Bibi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379128.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379128.html"><head>Rav Bibi</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב נחמן כב&quot;מ כג: שבעי מר&quot;נ, וב&quot;ב לו: הקשה לר&quot;ג, ובחגיגה כב:, יבמות יב: תני קמיה דר&quot;נ, וברכות ו: א&quot;ל רב ביבי לר&quot;נ בר יצחק צ&quot;ל לר&quot;נ או שצ&quot;ל בר יעקב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Rav Naḥman, as in Bava Metzia 23b, where he asked a question of Rav Naḥman; and in Bava Batra 36b, where he raised a difficulty against Rav Naḥman; and in Ḥagigah 22b and Yevamot 12b, where he recited a baraita before Rav Naḥman; and in Berakhot 6b: &quot;Rav Bibi said to Rav Naḥman bar Yitzḥak&quot;—one must read &quot;to Rav Naḥman&quot;, or one must read &quot;[Rav Bibi] bar Yaakov&quot;.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו רב ביבי אמר רב יהודה כעירובין כג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise we find &quot;Rav Bibi said [in the name of] Rav Yehudah&quot;, as in Eruvin 23b.</ab>
+<ab xml:id="s3" xml:lang="he">והיה חבירו ושושבינו דרב יוסף כקידושין פא. שפ&quot;א איקלע לבי רב יוסף בתר דכריך ריפתא א&quot;ל שקולי דרגא מתותי ביבי - שרב ביבי שישבינתיה הואי, ובמגילה יח: אמר רב יוסף נקוט דרב ביבי בידך, וחולק שם עם רב כהנא (תלמידו דרב) בדברי רב ושמואל, וביעורובין עה: אמר רב יוסף תני רבי - אמר להו רב ביבי לא תציתו ליה אנא אמריתא ניהלה ומשמיה דרב אדא בר אהבה וכו&#x27;, וביקידושין עו: שאושפזיכניה דרב אדא בר אהבה ורב ביבי קמנצי אודות איזה התמנות העיר אתו לקמיה דרב יוסף - ורב יוסף רצה לפסול את האושפזיכנא דרב אדא ב&quot;א יען שהיה גר, אך ע&quot;י רב אדא ב&quot;א פסק רב יוסף ואמר, רב ביבי דגברא רבה הוא ליעיין במילי דשמיא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he was the colleague and close friend [shoshvin] of Rav Yosef, as in Kiddushin 81a, where once he happened to come to the house of Rav Yosef, [and] after they ate bread, [Rav Yosef] said to them, &quot;Remove the ladder from beneath Bibi&quot;—for Rav Bibi was his close friend. And in Megillah 18b, Rav Yosef said: &quot;Hold the [statement] of Rav Bibi in your hand&quot;, and there he disagrees with Rav Kahana (the disciple of Rav) regarding the words of Rav and Shmuel. And in Eruvin 75b: Rav Yosef said, &quot;R&#x27; Yehuda HaNasi taught&quot;—Rav Bibi said to them, &quot;Do not listen to him, I said it to him, and in the name of Rav Adda bar Ahavah, etc.&quot; And in Kiddushin 76b, where the host of Rav Adda bar Ahavah and Rav Bibi were quarreling about some municipal appointment, they came before Rav Yosef—and Rav Yosef wanted to disqualify the host of Rav Adda bar Ahavah because he was a convert, but on account of Rav Adda bar Ahavah, Rav Yosef ruled and said: &quot;Rav Bibi, who is a great man, let him attend to heavenly matters [i.e., religious affairs], etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובשבת פ: מצינו שהיה לו בת, טפלה אבד אבר שקל בה ד&#x27; מאה זוזי - אר&quot;נ רב ביבי דשתי שיכדא בעיין בנתיה טפלא, ור&quot;פ היה כמו תלמידו כנדה כז. יתיב ר&quot;פ אחורי דרב ביבי קמיה דרב המנונא (תלמיד חבר דרב חסדא) - אחיכו עליה - אר&quot;פ אפילו כי הא מלתא לימא אינש ולא נשתוק קמיה רביה. (ואין זה רבי ביבי הנזכר בירושלמי תלמידו דר&#x27; יוחנן ואשר נקרא בבבלי גם בשם סתם רב ביבי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Shabbat 80b we find that he had a daughter; he applied [lime] to her limb by limb [to remove hair] and took four hundred zuz for her [as her ketubah]—Rav Naḥman said, &quot;Rav Bibi, who drinks beer, his daughters need [such] paste.&quot; And Rav Pappa was like his disciple, as in Niddah 27a: Rav Pappa sat behind Rav Bibi before Rav Hamnuna (the disciple-colleague of Rav Ḥisda)—they laughed at him—Rav Pappa said, &quot;Even such a thing a person should say and not be silent before his master.&quot; (And this is not Rabbi Bibi mentioned in the Yerushalmi, the disciple of R&#x27; Yoḥanan, who is also called in the Bavli simply by the name Rav Bibi).</ab>
+<ab xml:id="s5" xml:lang="he">ויצחק ריש גלותא היה בר אחתיה דרב ביבי כיבמות קטו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And Yitzḥak the Exilarch was the son of Rav Bibi&#x27;s sister, as in Yevamot 115b.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Avimi (One of the great Amoraim of Babylonia in the second generation)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333279.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333279.html"><head>Avimi (One of the great Amoraim of Babylonia in the second generation)</head>
+<ab xml:id="s1" xml:lang="he">מי היו רבותיו ואבותיו לא נמצא בשום מקום, ואך זאת ידוע לנו שהיה רבו דרב חסדא כמנחות ז. שאמר רב חסדא קולפי טאבי בלעי מאבימי. וכן מצינו רב חסדא אמר אבימי כסוכה טז:, כתובות עא: ק:, גיטין כו:, סוטה ט., ב&quot;ק יג:, סנהדרין מו. פא:, זבחים כו. כז., מנחות עז:, בכורות מד., הקשה לו רב חסדא ע&quot;ז יד:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Who his teachers and ancestors were is not found anywhere, and only this is known to us: that he was the teacher of Rav Ḥisda, as in Menaḥot 7a, where Rav Ḥisda said, &quot;I swallowed many good blows from Avimi.&quot; And similarly we find &quot;Rav Ḥisda said [in the name of] Avimi,&quot; as in Sukkah 16b, Ketubot 71b, 100b, Gittin 26b, Sotah 9a, Bava Kamma 13b, Sanhedrin 46a, 81b, Zevaḥim 26a, 27a, Menaḥot 77b, Bekhorot 44a. Rav Ḥisda raised a difficulty to him [in] Avodah Zarah 14b.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו מר יהודה אמר אבימי כחולין מח. (וכן צ&quot;ל בעירובין כד. ושם איתא בטעות רב יהודה, דק&quot;ס), ובשבת נז: רב יהודה משמיה דאביי נראה שצ&quot;ל מר יהודה משמיה דאבימי, וכן עולא בר מנשיא אמר בשמו כגיטין עט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly we find &quot;Mar Yehudah said [in the name of] Avimi,&quot; as in Ḥullin 48a (and so one must read in Eruvin 24a, where it states in error &quot;Rav Yehudah,&quot; Dikdukei Soferim), and in Shabbat 57b, &quot;Rav Yehudah in the name of Abaye,&quot; it appears that one must read &quot;Mar Yehudah in the name of Avimi.&quot; And similarly Ulla bar Menashya reported in his name, as in Gittin 79a.</ab>
+<ab xml:id="s3" xml:lang="he">וכפי הנראה שלעת זקנתו, או שחלה ושכח תלמודו, בא לרב חסדא תלמידיה לאדוכוריה גמריה, כמנחות ז. ופגע בר&quot;נ ושקיל וטרי עמו, וב&quot;ק יב. א&quot;ל ר&quot;נ לרבא דתני אבימי וכן נזכר עירובין נח:, מו&quot;ק ה:, ובנדרים מז., בעי אבימי אך שם צ&quot;ל בעי אביי, כגרסת הרא&quot;ש שאח&quot;כ אמר רבא ת&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And as it appears, in his old age, or when he fell ill and forgot his learning, he came to Rav Ḥisda his student &quot;to remind him of his tradition,&quot; as in Menaḥot 7a, and he met Rav Naḥman and engaged in halakhic give-and-take with him. And in Bava Kamma 12a, Rav Naḥman said to Rava, &quot;As Avimi taught.&quot; And similarly he is mentioned [in] Eruvin 58b, Moed Katan 5b. And in Nedarim 47a, &quot;Avimi asked,&quot; however there one must read &quot;Abaye asked,&quot; according to the version of the Rosh, for afterwards Rava said, &quot;Come and hear.&quot;</ab>
+</div>
+</body></text>
+</TEI>

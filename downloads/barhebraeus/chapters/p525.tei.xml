@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 525</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p525.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p525.html"><head>Page 525</head>
+<ab xml:id="s1" xml:lang="syr">ܘܒܠܐ ܙܫܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Page 525. {OCR?}</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܡܠܚ̈ܐ ܗܘ̈ܢ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Arab kings. {OCR?}</ab>
+<ab xml:id="s3" xml:lang="syr">ܒܝܵܘ̈ܡܵܬ݂ܵܐ ܕܨܵܘܡܵܐ ܕܐܲܪܒ݁ܥܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">During the days of the fast of the Forty Days,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܸܚܲܕ݂ ܡܵܪܝ ܕܸܢܚܵܐ ܩܵܬ݂ܘܿܠܝܼܩܵܐ ܕܢܸܤܛܘܿܪ̈ܝܵܢܹܐ ܠܐ̄ܢܵܫ ܬܲܓܪܝܼܬܵܢܵܝܵܐ ܕܡ̣ܢ ܢܘܼܓ݂ܪܵܐ ܕܲܫ̈ܢܲܝܵܐ ܐܲܗ̣ܓܲܪ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Mar Denha, the Catholicus of the Nestorians, seized a man of Tikrit who had become a Muslim {lit. Hagarene} for a long time,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܨܒ݂ܵܐ ܕܲܢܛܲܒ݁ܥܝܼܘܼܗܝ ܒܕܸܩܠܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and intended to drown him in the Tigris.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܫ̣ܡܲܥܘ ܥܲܡ̈ܡܵܝܹܐ ܕܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And the common people {or Muslims} of Baghdad heard [of it],</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܪܵܘܒܵܐ ܪܲܒܵܐ ܥ̣ܒܲܕ݂ܘ ܥܲܠ ܥܲܠܵܐ ܐܲܠܕܝܼܢ ܨܵܐܚܹܒ ܐܲܠ̄ܕܝܼܘܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and made a great riot against ‘Ala al-Din, the Sahib al-Diwan.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܫܲܕܲܪ ܠܘܵܬ݂ ܩܵܬ݂ܘܿܠܝܼܩܵܐ ܙܲܒ̈ܲܢܵܬܵܐ ܪܵܘܼܪ̈ܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he sent to the Catholicus several times [through] noble men,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܥܵܐ ܡܸܢܹܗ ܠܲܩܢܘܿܡܵܐ ܗܵܘ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and demanded that individual from him.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܟܲܕ݂ ܠܵܐ ܨܒ݂ܵܐ ܠܡܸܬܲܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And when he was unwilling to give [him] up,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܸܬ݂ܒܲܥ̣ܪܲܪܘ ܥܲܡ̈ܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">the common people became infuriated,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܵܘܼܚܸܕ݂ (ܘܐܵܘܼܚܸܕ݂ܘ؟) ܢܘܼܪܵܐ ܒܲܦܪ̈ܘܼܤܬ݁ܕܲܝ ܬܲܪ̈ܥܹܐ ܕܩܸܠܵܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and set fire to the porticoes of the doors of the cell {or residence},</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܸܤ̣ܬܲܠܲܩܘ ܒܐܸܤܹ̈ܐ ܕܢܸܩܛܠܘܼܢܵܝܗܝ ܠܩܵܬ݂ܘܿܠܝܼܩܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and climbed up the walls to kill the Catholicus.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܫ̣ܡܲܥ ܨܵܐܚܹܒ ܐܲܠ̄ܕܝܼܘܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And the Sahib al-Diwan heard,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܫܲܕܲܪ ܢܲܤ̣ܒܹ݁ܗ ܠܕ݂ܵܪܬܹܗ ܡ̣ܢ ܓܲܒܵܐ ܕܡܲܝ̈ܵܐ ܟܲܤܝܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and sent and took him to his court secretly from the water side,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܫܵܘܼܙܒܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and rescued him.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܫܲܕܲܪ ܩܲܬ݂ܘܿܠܝܼܩܵܐ ܘܲܩ̣ܒܲܠ ܒܐܵܪܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And the Catholicus sent and complained at the Ordu {royal camp},</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܐܝܼ̈ܙܓܲܕܹܐ ܘܢܲܤ̣ܒ݁ܘܼܗܝ ܘܐܸܙܲܠ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and emissaries came and took him, and he went.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܟܲܕ݂ ܩܒܲܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And when he complained,</ab>
+<ab xml:id="s20" xml:lang="syr">ܠܵܐ ܐ̄ܢܵܫ ܫܡܲܥ̣ ܒܩܵܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">no one listened to his voice.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܫܒܲܩ ܐܸܬܵܐ ܠܐܲܪܒܲܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And leaving, he came to Arbela,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܫܲܪܝܼ ܕܢܸܒ݂ܢܸܐ ܥܹܕܬܵܐ ܒܚܸܤܢܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and began to build a church in its fortress,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܗܘܵܐ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and remained in it.</ab>
+<ab xml:id="s24" xml:lang="syr">ܡܸܛܠ ܡܲܫܩܠܵܐ ܕܐܲܢܛܝܘܿܟ݂ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Concerning the capture of Antioch.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܚܙܝܼܪܵܢ ܕܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in June of this year,</ab>
+<ab xml:id="s26" xml:lang="syr">ܫܲܕܲܪ ܒܘܼܢܕܘܼܩܕܵܐܪ ܡܵܪܵܐ ܕܡܸܨܪܹܝܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܥܲܠ ܐܲܢܛܝܘܿܟ݂ܝܵܐ ܕܲܒ݁ܬ݂ܵܐ ܕܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Bunduqdar, the ruler of Egypt, sent forces against Antioch, the capital {lit. great city} of Syria,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܢܲܤܒ݁ܘܼܗ̇ ܒܤܲܝܦܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and they took it by the sword,</ab>
+<ab xml:id="s28" xml:lang="syr">ܡܸܛܠ ܕܠܲܝܬ݁ ܗ̄ܘܵܐ ܒܵܗ̇ ܚܲܝܠܵܐ ܕܤܵܦܹ̇ܩ ܠܲܢܛܘܼܪܬܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">because there was not in it a force sufficient for its defense,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܵܦܠܵܐ ܗܵܢܘܿܢ ܕܒ݂ܵܗ̇ ܐܸܬ݂ܒܲܝܲܢܼܘ ܕܢܲܫܠܡܘܼܢܵܗ̇ ܒܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">nor did those who were in it have the sense to surrender it peacefully.</ab>
+<ab xml:id="s30" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܥܲܠܼܘ ܒܵܗ̇ ܡܸܨܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">For this reason the Egyptians entered it,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܩܛܲܠܼܘ ܟܠܗܘܿܢ ܓܲܒ݂ܪܹ̈ܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and killed all its men,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ܘ ܓܹ̈ܕܵܬ݂ܵܗ̇ ܡܫܲܡ̈ܗܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and destroyed its famous churches {or walls?},</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܘ ܢܸܫܹ̈ܐ ܘܲܒ̈ܢܲܝܵܐ ܘܲܒ݂̈ܢܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and took captive the women and sons and daughters,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܫܲܒ݂ܩ̣ܘܼܗ̇ ܨܵܕܝܼܬ݂ܵܐ ܘܲܫܗܝܼܬ݂ܵܐ ܥܕܲܡܵܐ ܠܝܵܘܡܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and left it desolate and ruined unto this day.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܒ݂ܩܲܝܛܵܐ ܕܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܐܸܬ݁ܬ݁ܚܸܕ݂ ܡܵܪܝ ܚܲܤܝܵܐ ܕܗ݀ܘ ܚܢܵܢܝܼܫܘܿܥ ܐܲܦܸܤܩܘܿܦܵܐ ܕܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And in the summer of this year, the holy Mar, that Hananisho‘, bishop of the Island {Jazirat Ibn ‘Umar}, was seized,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܢܦܲܩ̣ ܦܘܼܩܕܵܢܵܐ ܕܢܸܬ݂ܩܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and the command went forth that he should be killed.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܩܲܛܠܘܼܗܝ ܠܵܘ ܒܤܲܝܦܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And they killed him, not with the sword,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܸܠܵܐ ܒܡܸܗܓܵܐ(ܒܡܲܓܵܤܵܐ؟ ܟܲܕ݂ ܓܢܸܐ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">but while he was reclining {or sleeping} on a couch {OCR?},</ab>
+<ab xml:id="s39" xml:lang="syr">ܬܠܵܘ ܟܹܐܦܵܐ ܪܲܒ݁ܬ݂ܵܐ ܘܲܡܚܵܐܘܼܗܝ ܒܪܹܫܹܗ ܡ̣ܢ ܒܸܤܬ݁ܪܹܗ ܘܐܲܡܝܼܬ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">they suspended a great stone and struck him on his head from behind him and killed him.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܦܤܲܩܼܘ ܪܹܫܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And they cut off his head,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܬ݂ܠܵܐܘܼܗܝ ܠܥܸܠ ܡ̣ܢ ܬܲܪܥܵܐ ܕܓܵܙܲܪܬܵܐ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and hung it above the gate of the city of the Island {Jazirah}.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܗܵܕܹܐ ܚܲܪܬ݂ܵܐ ܒܝܼܫܬܵܐ ܗܘ݀ܵܬ݂ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And this evil end befell him,</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܐܲܥܸܠ̣ ܢܲܦ̮ܫܹܗ ܒܤܘܼܥܪܵܢܹܐ ܥܵܠܡܵܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">because he involved himself in worldly affairs,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܨܒ݂ܵܐ ܠܡܸܗܘܵܐ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and desired to become a king,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܸܬ݂ܩܲܛܪ̈ܓ݂ ܬܘܼܒ݂ ܒܲܙܢܲܝ̈ܐ ܫܟ݂ܝܼܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and he was further accused of shameful fornications.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܫܲܕܲܪ ܡܸܨܪܵܝܵܐ ܠܡܵܪܹܐ ܐܲܓ݂ܪܵܐ ܠܹܐܘܿܢ ܒܲܪ ܡܲܠܟܵܐ ܗܲܝܬܘܼܡ ܠܘܵܬ݂ ܐܲܒ݂ܘܼܗܝ ܒܐܝܼܩܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And at that time, the Egyptian [ruler] sent the worthy {lit. possessor of reward} Lord Leo, son of King Hethum, to his father with honor,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܥܲܠ̣ ܠܩܝܼܠܝܼܩܝܼܵܐ ܒܬܲܡܘܼܙ ܝܲܪܚܵܐ ܕܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and he entered Cilicia in the month of Tammuz of this year,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܒܘܼܝܵܐܵܐ ܠܐܲܒ݂ܘܼܗܝ ܘܲܠܟ݂ܠܗܘܿܢ ܟܪܸ̈ܤܛܝܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and there was comfort to his father and to all the Christians.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܸܙܲܠ̣ ܡܲܠܟܵܐ ܗܲܝܬܘܼܡ ܠܤܸܓ݂ܕܬ݂݂ܵܐ ܕܲܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And King Hethum went to Baghdad to do homage to the King of Kings,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܩܲܒܸ݁ܠ̣ ܛܲܝܒ݁ܘܼܬ݂ܵܐ ܚܠܵܦ ܦܘܼܪܩܵܢ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and offered thanks for the deliverance of his son.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And he received</ab>
+</div>
+</body></text>
+</TEI>

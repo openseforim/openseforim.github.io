@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Runya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710092.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710092.html"><head>Runya</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;מ צג: יסופר שאיבו אפקיד כיתנא בי רוניא אזל שבו (שם גנב) שמטיה מיניה – אתא לגמיה דר&quot;נ חייביה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Metzia 93b it is recounted that &quot;Aivu deposited flax in the house of Runya. Shabu&quot; (the name of a thief) &quot;went and snatched it from him – he came before Rav Naḥman, who held him liable.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ושם קט. רוניא שתלא דרבינא הוה אפסיד, סלקיה אתא לקמיה דרבא א&quot;ל חזי מר מאי קעביד לי א&quot;ל שפיר עביד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there on 109a: &quot;Runya was the planter of Ravina. He caused a loss, so he dismissed him. He came before Rava and said to him: &#x27;See, Master, what he is doing to me.&#x27; He said to him: &#x27;He acted properly.&#x27;&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;ב ה. רוניא אקפיה רבינא מד&#x27; רוחותיו – אתא לקמיה דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bava Batra 5a: &quot;[Regarding] Runya, Ravina surrounded him [with fields] on his four sides – he came before Rava.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ואין אנו צריכין לומר ששני רוניא הוו או שהאריך ימים, כי המעשה היה בסוף ימי ר&quot;נ, ורבינא היה תלמידו דרבא ורבא היה תלמידו המובהק דר&quot;נ, או אפשר שהוא ר&quot;נ בר יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And we do not need to say that there were two [men named] Runya or that he lived a long life, for the incident took place at the end of the days of Rav Naḥman, and Ravina was the disciple of Rava and Rava was the foremost disciple of Rav Naḥman; or it is possible that he was Rav Naḥman bar Yitzḥak.</ab>
+</div>
+</body></text>
+</TEI>

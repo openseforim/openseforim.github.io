@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava) bar Mari</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709866.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709866.html"><head>Rabbah (or Rava) bar Mari</head>
+<ab xml:id="s1" xml:lang="he">כפי הנראה היה בר א&quot;י, ואפשר שזכה עוד לראות את ר&#x27; יוחנן כמו&quot;ק כח:, סנהדרין קא. שאמר הכי א&quot;ר יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Apparently he was a native of Eretz Yisrael, and it is possible that he still merited to see R&#x27; Yoḥanan, as in Moed Katan 28b [and] Sanhedrin 101a, where he said, &quot;Thus said R&#x27; Yoḥanan.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן ברכות מב: מד. אמר רבה ב&quot;מ ארי&quot;בל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly in Berakhot 42b [and] 44a: Rabbah bar Mari said that R&#x27; Yehoshua ben Levi said.</ab>
+<ab xml:id="s3" xml:lang="he">וביומא עח. יספר מטפחת היה לרי&quot;בל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yoma 78a he relates: &quot;R&#x27; Yehoshua ben Levi had a kerchief, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובסוכה לב: תני משום רי&quot;בז שתי תמרות יש בגיא בן הינם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Sukkah 32b he taught in the name of Rabban Yoḥanan ben Zakkai: &quot;There are two palm trees in the Valley of Ben Hinnom, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וכן מצינו תמיד הלשון אמרי במערבא משמיה דרבה בר מרי כיומא פו:, סנהדרין ק., זבחים צ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly we always find the expression, &quot;They say in the West [Eretz Yisrael] in the name of Rabbah bar Mari,&quot; as in Yoma 86b, Sanhedrin 100a, [and] Zevaḥim 90b.</ab>
+<ab xml:id="s6" xml:lang="he">ואח&quot;כ ירד לבבל כיומא עח. כי אתא רבה בר מרי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And afterwards he went down to Babylonia, as in Yoma 78a: &quot;When Rabbah bar Mari came, etc.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ורבא קבל ממנו הרבה כמו&quot;ק כח: ששאלו רבא כתיב בצדקיהו בשלום תמות וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And Rava received much [teaching] from him, as in Moed Katan 28b, where Rava asked him: &quot;It is written concerning Zedekiah, &#x27;You shall die in peace,&#x27; etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">וביבמות סב: שאלו רבא מנא הא מלתא דאמור רבנן בני בנים הרי הן כבנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Yevamot 62b Rava asked him: &quot;From where is this matter that the Rabbis said: &#x27;Grandchildren are like children&#x27;?&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ושם סג: שאלו כתיב וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And there on 63b he asked him: &quot;It is written, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">וב&quot;ק צב. צב: צג. שאלו רבא מנא הא מלתא דאמרי אינשי והוא השיב לו מקור מפסוק או ממשנה וברייתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Bava Kamma 92a, 92b, [and] 93a, Rava asked him: &quot;From where is this matter that people say [as a proverb]?&quot; and he replied to him with a source from a verse or from a Mishnah and Baraita.</ab>
+<ab xml:id="s11" xml:lang="he">וכן סנהדרין קג: שאלו רבא מפני מה לא מנו את יהויקים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And similarly in Sanhedrin 103b Rava asked him: &quot;Why did they not count Jehoiakim?&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ושם קא. שאלו ר&#x27; אבא כתיב כל המחלה – א&quot;ל הכי א&quot;ר יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And there on 101a R&#x27; Abba asked him: &quot;It is written, &#x27;Every sickness&#x27;&quot;—he said to him, &quot;Thus said R&#x27; Yoḥanan.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">ורב דימי כשבא לבבל הביא מדרשותיו בסנהדרין ק. שא&quot;ל רב דימי לאביי הכי אמרי במערבא משמיה דרבא בר מרי עתיד הקב&quot;ה ליתן לכל צדיק וצדיק ש&quot;י עולמות שנא&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And Rav Dimi, when he came to Babylonia, brought some of his homilies, in Sanhedrin 100a, where Rav Dimi said to Abaye: &quot;Thus they say in the West [Eretz Yisrael] in the name of Rava bar Mari: In the future, the Holy One, blessed be He, will give to each and every righteous person three hundred and ten worlds, as it is said, [etc.].&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובעירובין פו. דרש רבא ב&quot;מ ישב עולם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Eruvin 86a Rava bar Mari expounded: &quot;&#x27;May he abide forever,&#x27; etc.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">וכולם המה באגדה חוץ מזבחים צ: שאמר חטאת ע&quot;ז חסר א&#x27; לחטת כתיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And all of them are in aggadah, except for Zevaḥim 90b, where he said [regarding] a sin-offering of idolatry: &quot;It is lacking an alef; &#x27;for a sin-offering&#x27; (le-ḥatat) is written.&quot;</ab>
+</div>
+</body></text>
+</TEI>

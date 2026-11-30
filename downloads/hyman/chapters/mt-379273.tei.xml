@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Court of the Sadducees</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379273.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379273.html"><head>The Court of the Sadducees</head>
+<ab xml:id="s1" xml:lang="he">כל ימי משך זמן הסנהדרין מיום שעלה עזרא מגולה עד חורבן הבית היו תמיד כל הסנהדרין מחסידי וגדולי ישראל, זולת לעת זקנת יוחנן כה&quot;ג שנעשה צדוקי ונהפך לשונאי הפרושים אז היו הסנהדרין מכת הצדוקים עד שבא שמעון בן שטח וברוב חכמתו הבריחם אחד אחד כי הראה לכל שהמה בורים ועמי הארץ, ובפעם השניה קודם החורבן שאז התחברו הכה&quot;ג הרשעים וע&quot;י נחרבה הבית וישראל גלו מעל אדמתם ולולא הקים ה&#x27; לנו מושיע את רי&quot;בז אז היתה ח&quot;וש כליה על כל העם, וכבר הארכתי בארוכה בערך שמעון בן שטח ובערך רא&quot;ברצ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Throughout the entire duration of the Sanhedrin, from the day Ezra ascended from the exile until the destruction of the Temple, the entire Sanhedrinalways consisted of the pious and great men of Israel, except for the time of the old age of Yoḥanan the High Priest, when he became a Sadducee and turned into one of the haters of the Pharisees; then the Sanhedrin was from the sect of the Sadducees, until Shimon b. Shataḥ came and in his great wisdom drove them away one by one, for he showed to all that they were boors and ignoramuses. And a second time, prior to the destruction [of the Temple], when the wicked High Priests banded together, and through them the Temple was destroyed and Israel was exiled from their land; and had the Lord not raised up for us a savior, R&#x27; Yoḥanan b. Zakkai, there would then have been, Heaven forbid, annihilation upon the entire nation. And I have already elaborated at length in the entry on Shimon b. Shataḥ and in the entry on R&#x27; Elazar b. R&#x27; Tzadok.</ab>
+</div>
+</body></text>
+</TEI>

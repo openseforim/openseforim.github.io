@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zuga of Ḥadyab [Adiabene]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710598.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710598.html"><head>Zuga of Ḥadyab [Adiabene]</head>
+<ab xml:id="s1" xml:lang="he">נדה כא: ופרש&quot;י שני ת&quot;ח מאותו מקום, ובתוס&#x27; פי&#x27; מערוך זוזא שם חכם, ובדמאי פ&quot;ב ה&quot;א א&quot;ר מנא אזלת לקיסרין - שאלית לר&#x27; יצחק בר אלעזר וא&quot;ל כך נהג זוגא - ר&#x27; יצחק בן אלעזר בשם זוגא דקיסרין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Niddah 21b. And Rashi explained [it as] two Torah scholars from that place; and in Tosafot they explained from the Arukh [that] Zuza is the name of a sage. And in Yerushalmi Demai 2:1: &quot;R&#x27; Mana said: I went to Caesarea — I asked R&#x27; Yitzḥak bar Elazar, and he said to me: Thus Zuga practiced — R&#x27; Yitzḥak ben Elazar in the name of Zuga of Caesarea.&quot;</ab>
+</div>
+</body></text>
+</TEI>

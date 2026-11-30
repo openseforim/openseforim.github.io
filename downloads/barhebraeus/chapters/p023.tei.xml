@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 23</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p023.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p023.html"><head>Page 23</head>
+<ab xml:id="s1" xml:lang="syr">2 ܒܐ ܕܝܼܤܪܵܝܹܠ ܐܲܝܼܬ݁ܝܼ ܠܪܵܨܵܢ ܡܲܠܟܵܐ ܕܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">[Pekah] of Israel brought Rezin, king of Syria,</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܲܤܠܸܩ̣ ܥܲܠ ܝܼܗܘܼܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and went up against Judah,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܚ̣ܪܲܒ݂ ܬܲܪܬܲܥܸܤܪܹ̈ܐ ܪܸܒ݁ܘܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and slaughtered one hundred and twenty thousand.</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܵܚܵܙ ܕܝܢ ܡܲܠܟܵܐ ܕܐܘܿܪܸܫܠܸܡ ܫܲܕܲܪ ܠܘܵܬ݂ ܬܲܓ݂ܠܲܬ݂ܦܲܠܤܲܪ ܡܲܠܟܵܐ ܕܐܵܬ݂ܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Ahaz, however, the king of Jerusalem, sent to Tiglath-pileser, king of Assyria,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܩܲܛܠܹܗ ܠܪܵܨܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and he came and killed Rezin,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܲܠ ܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and waged war against Damascus,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܐ ܠܐܲܕ݂ܘܿܡܵܝܹ̈ܐ (ܠܐ̄ܪ̈ܵܡܵܝܹܐ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and took the Edomites (the Arameans?) captive,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܢܤܲܒ݂ ܡܸܢܗܘܿܢ ܟܸܤܦܵܐ ܤܲܓ݁ܝܼܵܐܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and took much silver from them,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܫܲܢ̣ܝܼ ܠܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and departed to his country.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܲܪܬܹܝܢ ܕܐܵܚܵܙ ܡ̣ܪܲܕ݂ ܗܘܿܫܲܥ ܥܲܠ ܦܩܲܚ ܘܩܲܛ̣ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in the second year of Ahaz, Hoshea rebelled against Pekah and killed him,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܝܼܤܪܵܝܹܠ ܫ̈ܢܲܝܵܐ ܬܫܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and reigned over Israel nine years.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܡܵܢܹܐ ܕܐܵܚܵܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in the eighth year of Ahaz,</ab>
+<ab xml:id="s13" xml:lang="syr">ܤܠܸܩ̣ ܫܲܠܡܵܢܸܥܤܲܪ ܡܲܠܟܵܐ ܕܐܵܬ݂ܘܿܪ ܥܲܠ ܝܼܤܪܵܝܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Shalmaneser, king of Assyria, went up against Israel,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܸܫܬܲܥܒܲܕ݂ ܠܹܗ ܗܘܿܫܲܥ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and Hoshea became subject to him,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܝܲܗ̣̄ܒ݂ ܠܹܗ ܡܲܕܲܐܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and gave him tribute.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܒ݂ܵܬ݁ܪܟܸܢ ܡ̣ܪܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And afterwards he rebelled,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܫܲܕܲܪ ܠܘܵܬ݂ ܐܵܕܲܪܡܠܸܟ݂ ܟܘܼܫܵܝܵܐ ܕܥܵܡܲܪ ܗ̄ܘ̣ܵܐ ܒܐܝܼܓ݂ܘܼܦܛܘܿܣ ܕܢܹܐܬܸܐ ܠܥܘܼܕ݂ܪܵܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and sent to Adrammelech the Ethiopian, who was dwelling in Egypt, to come to his aid.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܫܲܠܡܵܢܸܥܤܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And when Shalmaneser heard,</ab>
+<ab xml:id="s19" xml:lang="syr">ܤܠܸܩ ܬܘܼܒ݂ ܥܲܠ ܫܵܡܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">he went up again against Samaria,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܫ̣ܪܵܐ ܥܠܹܝܗ̇ ܬܠܵܬ݂ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and encamped against it for three years,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܒ݂ܫܵܗ̇ ܘܓܲܠܘܝܼ ܠܲܒܲܢܲܝ ܝܼܤܪܵܝܹܠ ܠܒ݂ܵܒܹܠ ܥܸܤܪܵܐ ܫܲܒ݂ܛܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and conquered it, and exiled the children of Israel to Babylon—the ten tribes.</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܵܢܵܘ ܓܹܝܪ ܫܸܒ݂ܝܵܐ ܩܲܕ݂ܡܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">For this was the first captivity.</ab>
+<ab xml:id="s23" xml:lang="syr">ܡ̣ܢ ܐܵܕܵܡ ܓܹܝܪ ܥܕܲܡܵܐ ܠܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ ܚܕܲܥܸܤܪܹ̈ܐ ܕܐܵܚܵܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Now from Adam until this year, which is the eleventh year of Ahaz,</ab>
+<ab xml:id="s24" xml:lang="syr">ܐܲܪܒ݁ܥܵܐ ܐܲܠܦܝ̈ܢ ܘܲܫܒܲܥܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">was four thousand seven hundred and thirty [years].</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܵܚܵܙ ܕܹܝܢ ܐܲܚܸܬ݂ ܝܲܡܵܐ ܕܲܢܚܵܫܵܐ ܡ̣ܢ ܬܵܘܪܹ̈ܐ ܕܲܢܚܵܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Now Ahaz took down the Sea of bronze from the bronze oxen,</ab>
+<ab xml:id="s26" xml:lang="syr">ܗܵܘ̇ ܕܬܲܩܸܢ ܗ̄ܘ̣ܵܐ ܫܠܹܝܡܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">which Solomon had made.</ab>
+<ab xml:id="s27" xml:lang="syr">ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܐܸܬ݂ܒܲܢܝܲܬ݂ ܪܘܿܕܘܿܣ ܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">At this time the island of Rhodes was built,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܩܵܘܝܲܬ̤ ܫ̈ܢܲܝܵܐ ܐܲܠܦܵܐ ܘܐܲܪܒܲܥܡܵܐܐ ܘܚܲܡܸܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and it lasted one thousand four hundred and five years,</ab>
+<ab xml:id="s29" xml:lang="syr">ܥܕܲܡܵܐ ܕܥܲܩ̣ܪܘܼܗ̇ ܓܲܝ̈ܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">until the foreigners {OCR?} uprooted it.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܸܬ݂ܒܲܢܝܲܬ݀ ܬܘܼܒ݂ ܒܤܝܼܩܝܼܠܝܵܐ ܤܵܠܝܼܢܘܿܣ ܡܕܝܼܢ̄ܬܵܐ ܘܤܲܩܵܠܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And there were also built in Sicily the city of Selinus and Segesta {OCR?},</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܒ݂ܦܘܿܢܛܘܿܣ ܛܪܵܦܝܼܙܘܿܢܛܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and in Pontus, Trebizond,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܒ݂ܒ݂ܹܬ݂ܘܿܢܝܼܵܐ ܩܘܼܙܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and in Bithynia, Cyzicus,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒ݂ܐܝܼܛܵܠܝܵܐ ܩܵܠܘܿܢܘܿܢ ܘܠܘܼܩܵܢܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and in Italy, Croton and Lucania.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܒܲܥ ܕܐܵܚܵܙ ܐܲܡ̣ܠܸܟ݂ ܪܘܿܡܘܼܠܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And in the seventh year of Ahaz, Romulus became king,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܒܐܝܼܛܵܠܝܵܐ ܠܪܗܘܿܡܝܼ ܗܵܝ̇ ܪܲܒ݁ܬ݂ܵܐ ܘܲܛܒ݂ܝܼܒ݂ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and built in Italy Rome, that great and renowned [city],</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒ݂ܵܗ̇ ܥܡܲܪܲ ܥܕܲܡܵܐ ܠܗܵܕܹܐ ܓܹܝܪ ܠܵܛܝܼ̈ܢܝܹܐ ܡܸܬ݂ܩܪܹܝܢ ܗ̄ܘ̣ܵܘ ܡܲܠܟܹ̈ܐ ܕܐܝܼܛܵܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and dwelt in it. For until this [time] the kings of Italy were called Latins,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܡ̣ܢ ܗܵܐ ܡܸܟܵܐ ܪ̈ܗܘܿܡܵܝܹܐ ܐܵܘܟܹܝܬ݂ ܦܪ̈ܲܢܓܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and from here on, Romans, that is, Franks.</ab>
+<ab xml:id="s38" xml:lang="syr">ܒܵܬܲܪ ܐܵܢܵ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">After Ahaz,</ab>
+<ab xml:id="s39" xml:lang="syr">ܚܙܲܩܝܵܐ ܒܪܹܗ ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܲܬ݂ܫܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Hezekiah his son [reigned] twenty-nine years.</ab>
+<ab xml:id="s40" xml:lang="syr">ܟܲܕ݂ ܐܲܪܥܵܐ ܕܫܵܡܪܹܝܢ ܘܟ݂ܠܹܗ ܫܘܼܠܛܵܢܵܐ ܕܝܼܤܲܪ̈ܠܵܝܹܐ ܒܐܝܼ̈ܕܲܝ ܐܵܬ݂ܘܿܪ̈ܵܝܹܐ ܡܫܲܥܒܲܕ݂ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">While the land of Samaria and the whole dominion of the Israelites were subjugated by the Assyrians,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܚܹܙܲܩܝܵܐ ܦܵܫ̣ ܒܲܠܚܘܿܕܵܘܗܝ ܕܡܲܡܠܸܟ݂ ܥܲܠ ܝܼܗܘܼܕܵܐ ܒܐܘܿܪܸܫܠܸܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Hezekiah alone remained reigning over Judah in Jerusalem.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܡܵܢܹܐ ܕܚܹܙܲܩܝܵܐ ܫܲܕܲܪ ܫܲܠܡܵܢܸܥܤܲܪ ܐܵܬ݂ܘܿܪܵܝܵܐ ܓܲܒ݂ܪܹ̈ܐ ܠܡܸܛܲܪ ܐܲܪܥܵܐ ܕܲܝܗܘܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And in the eighth year of Hezekiah, Shalmaneser the Assyrian sent men to guard the land of Judah.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܡܸܛܠ ܕܫܲܠܸܛ̣ ܥܠܲܝܗܘܿܢ ܡܵܪܝܵܐ ܐܲܪ̈ܝܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And because the Lord sent lions upon them,</ab>
+<ab xml:id="s44" xml:lang="syr">ܦ݂ܩܲܕ݂ ܫܲܠܡܵܢܸܥܤܲܪ ܕܢܸܛܪܘܼܢ ܕܝܼܢܵܐ ܕܐܲܠܵܗܵܗ̇ ܕܐܲܪܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">Shalmaneser commanded that they keep the law of the God of the land.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܫܲܕܲܪ ܠܗܘܿܢ ܟܵܗܢܵܐ ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܥܲܙܲܪܝܵܐ ܕܢܲܠܸܦ ܐܸܢܘܿܢ ܢܵܡܘܿܤܵܐ ܕܡܘܼܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And he sent them a certain priest named Azariah to teach them the Law of Moses;</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܟ݂ܬܲܒ݂ ܠܗܘܿܢ ܐܘܿܪܵܝܬܵܐ ܥܸܒ݂ܪܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and he wrote for them the Torah in Hebrew.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zeira I) (a Tanna of the Baraita)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710661.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710661.html"><head>Zeira I) (a Tanna of the Baraita)</head>
+<ab xml:id="s1" xml:lang="he">בסוטה כה. א&quot;ר יאשיה ג&#x27; דברים סח לי זעירא משום אנשי ירושלים, וכשבאתי אצל חבירי שבדרום וכו&#x27;, ובירושלמי שם פ&quot;ד ה&quot;ב איתא א&quot;ר יאשיה סח לי זעירא משום אנשי ירושלים, ובספרי תצא סח לי זעירא משום אנשי ירושלים וכשבאתי והרצתי לפני ר&#x27; יהודה בן בתירא וכו&#x27;, מזה אנו רואים שהיה קדמון. ומה שמצינו שקלים פ&quot;ג ה&quot;ב ר&#x27; זעירא שאל ר&#x27; יאשיה צ&quot;ל לר&#x27; הושעיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sotah 25a: R&#x27; Yoshiah said, &quot;Zeira told me three things in the name of the men of Jerusalem, and when I came to my colleagues in the South, etc.&quot; And in Yerushalmi Sotah 4:2 it is found: R&#x27; Yoshiah said, &quot;Zeira told me in the name of the men of Jerusalem.&quot; And in Sifrei Ki Tetze: &quot;Zeira told me in the name of the men of Jerusalem, and when I came and presented [them] before R&#x27; Yehuda ben Beteira, etc.&quot; From this we see that he was from an early period. And as for what we find in Yerushalmi Shekalim 3:2, &quot;R&#x27; Zeira asked R&#x27; Yoshiah,&quot; one must read &quot;to R&#x27; Hoshaiah.&quot;</ab>
+</div>
+</body></text>
+</TEI>

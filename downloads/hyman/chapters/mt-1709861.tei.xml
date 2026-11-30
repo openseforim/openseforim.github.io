@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava–R&#x27; Abba) bar Yirmiyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709861.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709861.html"><head>Rabbah (or Rava–R&#x27; Abba) bar Yirmiyah</head>
+<ab xml:id="s1" xml:lang="he">קרוב מאוד לומר שאביו הוא רב ירמיה בר אבא תלמיד חבר דרב, ובנו נקרא אבא ע&quot;ש זקנו, אבל לא מצינו בשום מקום שיאמר בשם אביו או שידבר עמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It is very plausible to say that his father was Rav Yirmiyah bar Abba, the disciple-colleague of Rav, and his son was named Abba after his grandfather; however, we do not find anywhere that he says [anything] in the name of his father or that he speaks with him.</ab>
+<ab xml:id="s2" xml:lang="he">ונקרא תמיד בבבלי בשם רבה או רבא, ואך בנדה יא: בשם ר&#x27; אבא ב&quot;י, ובירושלמי תמיד בשם אבא בר ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is always called in the Bavli by the name Rabbah or Rava, and only in Niddah 11b by the name R&#x27; Abba bar Yirmiyah, and in the Yerushalmi always by the name Abba bar Yirmiyah.</ab>
+<ab xml:id="s3" xml:lang="he">ואפשר שזכה עוד לראות את רב כע&quot;ז טז: שאמר משמיה דרב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">It is possible that he still merited to see Rav, as in Avodah Zarah 16b, where he said in the name of Rav.</ab>
+<ab xml:id="s4" xml:lang="he">וכן מצינו רבה בר ירמיה אמר שמואל כפסחים לו:, מו&quot;ק ד., גיטין עז., נדה יא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And similarly we find &quot;Rabbah bar Yirmiyah said [in the name of] Shmuel,&quot; as in Pesaḥim 36b, Moed Katan 4a, Gittin 77a, Niddah 11b.</ab>
+<ab xml:id="s5" xml:lang="he">וכן רבה ב&quot;י אמר רב חמא בר גוריא אמר רב כע&quot;ז טז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly &quot;Rabbah bar Yirmiyah said [in the name of] Rav Ḥama bar Gurya [who] said [in the name of] Rav,&quot; as in Avodah Zarah 16b.</ab>
+<ab xml:id="s6" xml:lang="he">ובירושלמי מגילה ספ&quot;ג אבא בר ירמיה ר&#x27; מתנה בשם שמואל, ב&quot;פ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Yerushalmi Megillah, end of chapter 3: &quot;Abba bar Yirmiyah, R&#x27; Mattanah in the name of Shmuel,&quot; twice.</ab>
+<ab xml:id="s7" xml:lang="he">ובערלה פ&quot;פ ה&quot;ג אבא בר ירמיה, כהנא בר ירמיה בשם שמואל, ובויק&quot;ר רפ&quot;לד אמר בשם ר&#x27; מאיר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Yerushalmi Orlah 80:3 [perhaps 2:3], &quot;Abba bar Yirmiyah, Kahana bar Yirmiyah in the name of Shmuel,&quot; and in Vayikra Rabbah, start of chapter 34, he said [a statement] in the name of R&#x27; Meir.</ab>
+<ab xml:id="s8" xml:lang="he">ובזמן רב ששת היה כבר מגדולי הדור כדמשמע ע&quot;ז נ: שאמר רב יוסף בר אבא איקלע רבה בר ירמיה לאתרין ואייתי מתניתא בידיה ולית נגר ובר נגר דיפרקינה, אמר רב ששת אנא לא נגר אנא ולא בר נגר אנא ופריקנא ליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">In the time of Rav Sheshet he was already among the great men of the generation, as is implied in Avodah Zarah 50b, where Rav Yosef bar Abba said: &quot;Rabbah bar Yirmiyah happened to come to our place and brought a baraita in his hand, and there is no scholar or son of a scholar who can resolve it. Rav Sheshet said: I am neither a scholar nor the son of a scholar, yet I can resolve it.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">מקומו היה בסורא ושם רבל ממנו ר&#x27; זירא הרבה הלכות (מקום ר&quot;ז היה בפומבדיתא כידוע אך היה הולך לפעמים לסורא) כע&quot;ז טז: אר&quot;ז כי אתאי לסורא אשכחתיה לרבה בר ירמיה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">His place was in Sura, and there R&#x27; Zeira received [the text has רבל, a typographical error for קבל] many halakhot from him (the place of R&#x27; Zeira was in Pumbedita, as is known, but he would go at times to Sura), as in Avodah Zarah 16b: R&#x27; Zeira said, &quot;When I came to Sura, I found Rabbah bar Yirmiyah, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">וכן ר&#x27; זירא אמר רבה בר ירמיה כברכות מג. (ושם רבא בר ירמיה), פסחים לו., מו&quot;ק ד., גיטין עד., כתובות קט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And similarly &quot;R&#x27; Zeira said [in the name of] Rabbah bar Yirmiyah,&quot; as in Berakhot 43a (and there it is Rava bar Yirmiyah), Pesaḥim 36a, Moed Katan 4a, Gittin 74a, Ketubot 109a.</ab>
+<ab xml:id="s11" xml:lang="he">ובירושלמי ברכות פ&quot;א ה&quot;א־ו. אר&quot;ז בשם ר&#x27; אבא בר ירמיה (ג&#x27; תכיפות הן והוא מימרא דרבא ברכות מג.) שם פ&quot;ב ה&quot;ג, פ&quot;ז ה&quot;א, תענית פ&quot;א ה&quot;ו, כתובות פ&quot;יג ה&quot;א, ב&quot;ר פ&quot;א ה&quot;א, מד&#x27; תהלים פ&quot;ד־ט, וכן נדה יא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Yerushalmi Berakhot 1:1 (6a): R&#x27; Zeira said in the name of R&#x27; Abba bar Yirmiyah (&quot;There are three juxtapositions,&quot; and this is the statement of Rava in Berakhot 43a), ibid. 2:3, 7:1, Yerushalmi Taanit 1:6, Yerushalmi Ketubot 13:1, Bereishit Rabbah 1:1, Midrash Tehillim 4:9, and similarly Niddah 11b.</ab>
+<ab xml:id="s12" xml:lang="he">וכן ר&#x27; אבא אמר בשמו כברכו תפ&quot;ה ה&quot;ב, ר&quot;ה פ&quot;ד ה&quot;ו, יבמות ספ&quot;ג, פ&quot;ד ה&quot;יא, פ&quot;ז ה&quot;ה, פ&quot;יא ה&quot;ז, ובכ&quot;מ נזכר בשם אבא בר ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And similarly R&#x27; Abba said in his name, as in Yerushalmi Berakhot 5:2, Yerushalmi Rosh Hashanah 4:6, Yerushalmi Yevamot end of chapter 3, 4:11, 7:5, 11:7, and in all [these] places he is mentioned by the name Abba bar Yirmiyah.</ab>
+<ab xml:id="s13" xml:lang="he">וכן ר&#x27; יונה בשמו כויק&quot;ר פ&quot;יא־ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And similarly R&#x27; Yonah [said] in his name, as in Vayikra Rabbah 11:2.</ab>
+<ab xml:id="s14" xml:lang="he">ולא מצינו שהלך לא&quot;י, אך כפי הנראה הובאו הלכותיו לא&quot;י ע&quot;י תלמידו ר&quot;ז. ומה שמצינו ע&quot;ז טז: א&quot;ר זירא א&quot;ר אסי אמר רבה בר ירמיה א&quot;ר חמא ב&quot;ג, נראה שהם שני דברים ר&quot;ז א&quot;ר אסי, ורבה בר ירמיה אר&quot;ח בר גיורא, ולא שר&#x27; אסי אמר בשמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">We do not find that he went to Eretz Yisrael, but as it appears, his halakhot were brought to Eretz Yisrael by his disciple R&#x27; Zeira. And as for what we find in Avodah Zarah 16b: &quot;R&#x27; Zeira said [in the name of] R&#x27; Assi [who] said [in the name of] Rabbah bar Yirmiyah [who] said [in the name of] Rav Ḥama bar Gurya,&quot; it appears that they are two [separate] statements: &quot;R&#x27; Zeira said [in the name of] R&#x27; Assi, and Rabbah bar Yirmiyah said [in the name of] Rav Ḥama bar Gurya,&quot; and not that R&#x27; Assi said in his name.</ab>
+</div>
+</body></text>
+</TEI>

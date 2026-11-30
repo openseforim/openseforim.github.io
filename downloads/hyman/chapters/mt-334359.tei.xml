@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Tavut Rishba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334359.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334359.html"><head>Tavut Rishba</head>
+<ab xml:id="s1" xml:lang="he">תלמיד שמואל כדמצינו שבת יז: קמו: טבות (או טבי) רישבא אמר שמואל, ובתענית י. כשבעו משמואל מאימת מזכירין טו&quot;מ א&quot;ל מכי מעיילי ציבי לבי טבות רישבא (ופרש&quot;י בשבת יז: פורס נשבין לצוד חיה ועוף. ובערוך ערך רישבא מביא בשם גאון שהיה ראש בית אב וזה נוטרקון ריש&quot;בא). ובמד&#x27; שמואל פ&quot;כה-ג מצינו טבות בשם שמואל ואולי הוא טבות רישבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A disciple of Shmuel, as we find in Shabbat 17b and 146b: &quot;Tavut (or Tavi) Rishba said in the name of Shmuel,&quot; and in Ta&#x27;anit 10a: when they asked of Shmuel, &quot;From when does one mention [the prayer for] dew and rain?&quot; he said to them, &quot;From when they bring wood into the house of Tavut Rishba&quot; (and Rashi explained on Shabbat 17b: one who spreads snares [nishbin] to trap beasts and birds; and in the Arukh, entry &quot;Rishba,&quot; he brings in the name of a Gaon that he was the head of a paternal house [rosh beit av], and this is an acronym for Rishba). And in Midrash Shmuel 25:3 we find &quot;Tavut in the name of Shmuel,&quot; and perhaps he is Tavut Rishba.</ab>
+</div>
+</body></text>
+</TEI>

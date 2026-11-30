@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: King Talmai [Ptolemy]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334449.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334449.html"><head>King Talmai [Ptolemy]</head>
+<ab xml:id="s1" xml:lang="he">(תלמי מלך גשור, שמואל ב&#x27; פ&quot;ג-ג)</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(Talmai king of Geshur, II Samuel 3:3)</ab>
+<ab xml:id="s2" xml:lang="he">במגילה ט. ומס&#x27; סופרים פ&quot;א ה&quot;ח יסופר שכנס עב&#x27; זקנים וא&quot;ל שיכתבו לו את תורת משה (להעתיקה ללשון יונית) וכולם הסכימו לדעה אחת ושינו בה יג&#x27; דברים שכתבו אלהים ברא בראשית, אעשה אדם, ויכל בשישי וישבות בשביעי וכו&#x27;, ובסוף מגילת תענית בשמונה בטבת נכתבה התורה בימי תלמי המלך בלשון יונית, והחושך בא לעולם ג&#x27; ימים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In Megillah 9a and Tractate Soferim 1:8 it is recounted that he gathered seventy-two elders and said to them that they should write for him the Torah of Moses (to translate it into the Greek language), and they all agreed with one accord and altered thirteen things in it, for they wrote: &quot;God created in the beginning,&quot; &quot;I will make man,&quot; &quot;And He finished on the sixth day and rested on the seventh day,&quot; etc. And at the end of Megillat Ta&#x27;anit: &quot;On the eighth of Tevet the Torah was written in the days of King Talmai in the Greek language, and darkness came upon the world for three days.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובקדמוניות היהודים פ&quot;ב יסופר שאחרי מות אלכסנדר מוקדון מלך תלמי זאטער ארבעים שנה, ואחריו מלך תלמי פליאדילפוס לט&#x27; שנה, והיה לו סוכן על אוצר ספריו איש יקר רוח בשם דימיטריוס איש פאליריוס, והוא יעץ למלך להעתיק עבורו ספרי התורה, וגם אוהבו הנאמן אריסטיוס עזרו לזה, ואז היה הכהן הגדול אלעזר אחי שמעון הצדיק, וכתב אליו המלך שישלח לו מבחירי חכמי ישראל להעתיק הס&quot;ת, ובמשך עב&#x27; יום כלו מלאכתם הגדולה, והמלך שמח מאוד ע&quot;ז וישלח מתנות יקרות לבית המקדש ולכ&quot;הג, והיטיב לכל ישראל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Antiquities of the Jews, Book 12 [chapter 2], it is recounted that after the death of Alexander of Macedon, Ptolemy Soter reigned for forty years, and after him reigned Ptolemy Philadelphus for thirty-nine years. And he had a steward over his treasury of books, a man of noble spirit by the name of Demetrius of Phalerum, and he advised the king to translate the books of the Torah for him, and his faithful friend Aristeas also assisted him in this. And at that time the High Priest was Eleazar, the brother of Shimon the Just, and the king wrote to him that he should send him from the choicest of the sages of Israel to translate the Torah scroll. And within seventy-two days they completed their great work, and the king rejoiced greatly over this, and he sent precious gifts to the Temple and to the High Priest, and did good to all Israel.</ab>
+<ab xml:id="s4" xml:lang="he">ובסופרים פ&quot;א ה&quot;ז מעשה בה&#x27; זקנים שכתבנו לתלמי המלך את התורה יוונית והיה היום קשה לישראל כיום שנעשה העגל שלא היתה התורה יכולה להתרגם כל צורכה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Soferim 1:7: &quot;There was an incident involving five elders who wrote the Torah in Greek for King Talmai, and that day was as harsh for Israel as the day on which the [Golden] Calf was made, because the Torah could not be translated adequately.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 135</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p135.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p135.html"><head>Page 135</head>
+<ab xml:id="s1" xml:lang="syr">ܘܒ̇ܠܐ ܝܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Yuhanan...</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܐܲܝܐ ܥܠܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">...kings {OCR?} against him.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܸܬ݂ܓܵܘܙܲܠ ܒܚܸܡܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he was inflamed with wrath,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܢܤܲܒ݂ ܐܸܓܲܪܬܵܐ ܡ̣ܢ ܟܲܠܝܼܦܵܗ ܠܘܵܬ݂ ܫܲܠܝܼܛܵܐ ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and he obtained a letter from the Caliph to the governor of Egypt,</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܲܢܫܲܕܲܪ ܠܹܗ ܓܲܪ̈ܡܹܐ ܕܢܸܤܛܘܿܪܝܘܿܣ ܒܲܓ݂ܠܘܼܤܩܡܵܐ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">to send him the bones of Nestorius in a casket to Baghdad,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܲܟ݂ܡ̇ܢ ܕܢܸܩܒ݁ܘܿܪ ܐܸܢܘܿܢ ܒܥܹܕܬܵܐ ܕܟ̈ܘܿܟܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">so that he might bury them in the Church of Kokhe.</ab>
+<ab xml:id="s7" xml:lang="syr">ܐ̄ܢܵܫ ܕܹܝܢ ܡ̣ܢ ܝܼܚܝܼܕܵܝܹܐ ܕܢܸܤܛܘܿܪ̈ܝܵܢܹܐ ܟܲܕ݂ ܨܒ݂ܵܐ ܕܢܲܥ̣ܒܲܪ ܚܸܤܕܵܐ ܡ̣ܢ ܒܢܲܝ̈ ܓܲܒܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Now a certain monk of the Nestorians, wishing to remove the reproach from their party,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܢܚܵܘܸܐ ܕܠܵܘ ܢܸܤܛܘܿܪܝܘܿܣ ܗ̄ܘ ܗܵܘ̇ ܕܡܸܬ݂ܒܲܙܲܚ ܘܿܡܸܬ݂ܪܓܸܡ ܡ̣ܢ ܝܲܥܩܘܿܒܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and to show that it was not Nestorius who was being mocked and stoned by the Jacobites,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܸܡܲܪܲ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">said:</ab>
+<ab xml:id="s10" xml:lang="syr">ܕܚܲܕ݂ ܡ̣ܢ ܫܠܝܼܚܹܐ ܩܲܕܝ̈ܫܹܐ ܐܸܡܲܪ ܠܝܼ ܒܚܸܠܡܵܐ ܕܠܸܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">&quot;One of the holy Apostles told me in a dream of the night</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܛܘܼܥܝܲܝ ܗ̄ܝ ܗܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">that this is an error,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܠܲܝܬ݁ ܐܸܢܘܿܢ ܬܲܡܵܢ ܓܲܪ̈ܡܵܘܗܝ ܕܢܸܤܛܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and the bones of Nestorius are not there,</ab>
+<ab xml:id="s13" xml:lang="syr">ܐܵܦܠܵܐ ܐ̄ܢܵܫ ܝܵܕܲܥ̇ ܩܲܒ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">nor does any man know his grave.&quot;</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܐܸܬ݁ܬܲܗܝܼ ܓܲܒ݂ܪܝܹܠ ܐܵܤܝܵܐ ܡ̣ܢ ܗܵܝ̇ ܕܢܲܝܬܸܐ ܠܓܲܪ̈ܡܹܐ ܡ̣ܢ ܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And thus Gabriel the physician was dissuaded from bringing the bones from Egypt.</ab>
+<ab xml:id="s15" xml:lang="syr">ܬܲܪ ܗ̇ܪܘܿܢ ܪܲܫܝܼܕ ܡܵܚܲܡܵܕ ܐܲܡܝܼܢ ܒܪܹܗ ܫ̈ܢܲܝܵܐ ܐܲܪܒܲܥ ܘܝܲܪ̈ܚܹܐ ܫܲܒ݂ܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">After {OCR?} Harun al-Rashid, his son Muhammad al-Amin [ruled] four years and seven months.</ab>
+<ab xml:id="s16" xml:lang="syr">ܗܵܢܵܐ ܒܲܛܸܠ̣ ܒܸܢܝܵܢܵܐ ܕܐܝܼܪܲܩܠܝܵܐ ܕܒ݂ܵܢܹ̈ܐ ܗ̄ܘ̣ܵܐ ܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">This [caliph] stopped the building of Herakleia, which his father had been building.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܲܤܸܩ ܠܓ݁ܲܪܹ̈ܐ ܡ̣ܢ ܩܵܠܘܿܢܝܼܩܘܿܣ ܓܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And he brought up the artisans from Callinicus to Baghdad,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܵܦ ܠܟܸܤܦܵܐ ܘܐ̄ܢܵܫܘܼܬ݂ܵܐ ܕܡܵܐܡܘܿܢ ܐܲܚܘܼܗܝ ܗܵܘ̇ ܕܐܲܡܠܸܟ݂ ܫܟ݂ܘܿܪܵܐܤܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and also the money and the household of his brother al-Ma&#x27;mun, whom he had made king over Khorasan.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܲܥܢܲܬ݂ .ܐܩܟܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And in the year 1121,</ab>
+<ab xml:id="s20" xml:lang="syr">(1121 ܠܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">(1121 of the Greeks,</ab>
+<ab xml:id="s21" xml:lang="syr">810 ܠܡܵܪܲܢ؟ ܫܲܪܝܼܘ ܕܢܸܬ݂ܓܲܪܘܿܢ ܒܲܚ̈ܕܵܕܹܐ ܐܲܡܝܼܢ ܘܡܵܐܡܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">810 of our Lord), al-Amin and al-Ma&#x27;mun began to quarrel with one another,</ab>
+<ab xml:id="s22" xml:lang="syr">ܟܲܕ݂ ܫܘܼܪܵܝܵܐ ܕܒ݂ܝܼܫܬܵܐ ܡ̣ܢ ܐܲܡܝܼܢ ܗܘ݀ܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">the beginning of the evil coming from al-Amin,</ab>
+<ab xml:id="s23" xml:lang="syr">ܡܸܛܠ ܕܲܦܚܸܙ ܗ̄ܘ̣ܵܐ ܘܐܵܤܘܿܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">because he was wanton and profligate,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܠܵܐ ܝܲܗ̣̄ܒ݂ ܠܐܲܚܘܼܗܝ ܟܸܤܦܵܐ ܕܫܲܟܸܢ ܠܹܗ ܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and did not give his brother the money that his father had bestowed upon him,</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܸܠܵܐ ܕܐܲܚܕܵܗ̇ ܠܘܵܬܹܗ ܠܟ݂ܠܵܗ̇ ܐܲܢܛܝܼܦܵܐܬܝܵܐ ܕܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">but seized for himself the whole allowance of his brother,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܫܲܕܲܪ ܐܲܦ ܒܵܬ݂ܪܹܗ ܨܢܝܼܥܵܐܝܼܬ݂ ܐܲܝܟܲܢܵܐ ܕܢܸܠܒ݁ܟ݂ܝܼܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and also sent after him cunningly in order to seize him.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܗܵܘ̇ ܟܲܕ݂ ܝܼܕܲܥ̣ ܢܸܟ݂ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And he, when he realized his deceit,</ab>
+<ab xml:id="s28" xml:lang="syr">ܠܵܐ ܐܸܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">did not come.</ab>
+<ab xml:id="s29" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܤܲܓ݁ܝ̈ܐܐ ܡܵܪ̈ܘܿܕܹܐ ܐܸܬ݂ܚ̣ܙܝܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Then many rebels appeared.</ab>
+<ab xml:id="s30" xml:lang="syr">ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܥܲܡܲܪ (ܥܘܿܡܲܪ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">A man whose name was Amr (or Umar?),</ab>
+<ab xml:id="s31" xml:lang="syr">ܕܡܸܛܠ ܩܸܛ̈ܠܹܐ ܕܲܥ̣ܒܲܕ݂ ܗ̄ܘ̣ܵܐ ܒܲܫܡܝܼܫܵܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">who on account of the murders he had committed in Samosata</ab>
+<ab xml:id="s32" xml:lang="syr">ܚܒ݂ܝܼܫ ܗ̄ܘ̣ܵܐ ܒܩܵܠܘܿܢܝܼܩܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">was imprisoned in Callinicus,</ab>
+<ab xml:id="s33" xml:lang="syr">ܩܛܲܠ ܠܢܵܛܘܿܪܵܐ ܕܒܹܝܬ݂ ܐܲܤܝܼܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">killed the keeper of the prison,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܥ̣ܪܲܩ ܠܲܫܡܝܼܫܵܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and fled to Samosata.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܩܲܛ̣ܠܹܗ ܠܐܲܡܝܼܪܵܐ ܕܲܒ݂ܥܸܠܬܹܗ ܚܒ݂ܝܼܫ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he killed the emir on whose account he had been imprisoned,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒܲܙ ܠܬܲܓܵܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and plundered the merchants,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܟܲܢܸܫ̣ ܠܹܗ ܚܲܝܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and gathered an army to himself,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܫܲܪܝܼ ܡܓܲܝܸܣ ܘܩܵܛܲܠ ܘܒ݂ܵܐܙ ܒܦܵܠܸܤܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and began raiding, killing, and plundering in Palestine,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܚܵܪܹܒ݂ ܐܵܦ ܠܚܲܝܠܵܐ ܕܐܸܬ݂݂ܵܐ ܥܠܵܘܗܝ ܥܲܡ ܤܘܼܠܲܝܡܵܐܢ ܪܹܫ ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and he also destroyed the army that came against him with Sulayman the general.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܡܵܪܘܿܕܵܐ ܐ̄ܚܪܹܢܵܐ ܕܒܲܐܪܡܵܢܝܼܵܐ ܕܲܫܡܹܗ ܢܵܐܨܸܪ ܐܸܬ݂ܵܐ ܓܘܵܬ݂ ܥܘܿܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And another rebel who was in Armenia, whose name was Nasr, came to Umar,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܸܬ݂ܚܲܒܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and joined with him,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܫܲܪܝܼܘ ܒܐܲܒ݂ܕܵܢܵܐ ܕܥܵܠܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and they began the destruction of the world.</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܲܡܝܼܢ ܕܝܢ ܫܲܕܲܪ ܠܥܵܠܝܼ ܪܹܫ ܚܲܝܠܵܐ ܥܲܡ ܬܠܵܬ݂ܝܼܢ ܐܲܠܦܲܝ̈ܐ ܥܲܠ ܐܲܚܘܼܗܝ ܡܵܐܡܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">Now al-Amin sent Ali the general with thirty thousand against his brother al-Ma&#x27;mun,</ab>
+<ab xml:id="s44" xml:lang="syr">ܡܵܐܡܘܿܢ ܕܹܝܢ ܫܲܕܲܪ ܠܛܵܐܗܹܪ ܪܹܫܚܲܝܠܵܐ ܥܲܡ ܐܲܪܒ݁ܥܵܐ ܐܲܠܦܲܝ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">while al-Ma&#x27;mun sent Tahir the general with four thousand.</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܦ݂ܓܲܥܘ ܒܲܚ̈ܕ݂ܵܕܹܐ ܥܲܠ ܢܲܗܪܵܐ ܕܒܲܠܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">And they met one another on the river of Balkh,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼ ܥܵܠܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and Ali was defeated,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܤܘܿܓܵܐ ܕܚܲܝ̈ܠܵܘܵܬܹܗ ܐܸܬ݂ܚܲܢܲܩܼܘ ܒܢܲܗܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and most of his forces were drowned in the river.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܩܟܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And in the year 1122,</ab>
+<ab xml:id="s49" xml:lang="syr">(11229 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">(1122 of the Greeks,</ab>
+<ab xml:id="s50" xml:lang="syr">811 ܠܡܵܪܲܢ؟) ܐܸܙܲܠ̣ ܢܝܼܩܝܼܦܘܿܪ ܡܲܠܟܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">811 of our Lord), Emperor Nikephoros went</ab>
+</div>
+</body></text>
+</TEI>

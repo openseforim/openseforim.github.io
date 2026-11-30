@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 450</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p450.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p450.html"><head>Page 450</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܫܲܐܠܹܗ ܐ̄ܪܵܙܵܢܵܐܝܼܬ݂ ܥܲܠ ܗܵܟܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he asked him secretly about this matter.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܗ݀ܘ ܓܠܵܐ ܠܹܗ ܥܲܠ ܤܲܡܝܘܼܬܹܗ ܕܟ݂ܵܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he revealed to him the blindness of the Caliph,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܕܲܐ̄ܢ̄ܬ݁ܬ݂ܵܐ ܕܐ̄ܢܵܫ (ܐ̄ܢܵܫ؟) ܐܝܼܬ݂ ܕܗܵܠܹܝܢ ܟܵܬܲܒܵܐ ܘܲܡܲܕܲܡܝܵܐ ܒܲܟ݂ܬ݂ܝܼܒ݂ܬܹܗ ܕܟ݂ܵܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and that there was a certain woman who wrote these things and imitated the Caliph&#x27;s handwriting,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܕܹܐܘܢܘܿܟ݂ܤܵܐ ܠܲܡ ܪܲܫܝܼܩ ܐܸܫ̣ܬ݁ܘܝܼ ܥܲܡܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and that a eunuch named Rashiq was in league with her,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܗܸܢ̣ܘܿܢ ܐܲܝܟ݂ ܪܲܓܲܬ݂ܗܘܿܢ ܟܵܬܲܒ݁ܝܼܢ ܒܸܠܥܵܕ݂ ܝܼܕܲܥܬ݂ܵܐ ܕܟ݂ܲܠܝܼܦܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and that they were writing whatever they pleased without the knowledge of the Caliph.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܫܲܪܝܼ ܡܲܗܡܸܐ ܗ݀ܘ ܘܲܙܝܼܪܵܐ ܒܡܘܼܠܵܝ ܦܘ̈ܩܕܵܢܹܐ ܕܡܸܬ݂ܦܲܩܕܝܼܢ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And from then on, that vizier began to neglect fulfilling the orders that were commanded of him.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܲܪܓ݁ܫܲܬ݀ ܗ݀ܝ ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܘܗ݀ܘ ܐܘܢܘܿܟ݂ܤܵܐ ܕܐܲܡܝܼܢ ܐܲܠܕܵܘܠܵܗ ܦܲܪܤ̣ܝܼ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And that woman and that eunuch realized that Amin al-Dawla had exposed them,</ab>
+<ab xml:id="s9" xml:lang="syr">ܟܲܕ݂ ܗ݀ܘ ܒܲܠܚܘܿܕܵܘܗܝ ܡ̣ܢ ܗܵܢܘܿܢ ܕܲܡܨܹܝܢ ܠܡܸܚܙܵܐ ܠܘܲܙܝܼܪܵܐ ܘܠܲܡܡܲܠܵܠܘܼ ܥܲܡܹܗ ܝܵܕܲܥ̇ ܗ̄ܘ̣ܵܐ ܠܐ̄ܪܵܙܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">since he alone of those who could see the vizier and speak with him knew the secret.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܐܲܥ̣ܒܸ݁ܕ݂ܘ ܒܲܬ݂ܪܹܝܢ ܐܲܚܝ̈ܢ ܕܡܸܬ݂ܝܲܕ݂ܥܝܼܢ ܒܲܒ̈ܢܲܝ ܩܲܡܪ ܐܲܠ̄ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Therefore, they suborned two brothers known as the Banu Qamar al-Din,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܟ݂ܡܸܢܼܘ ܠܹܗ ܠܐܵܤܝܵܐ ܒܚܲܕ݂ ܡ̣ܢ ܠܲܝ̈ܠܵܘܵܬ݂ܵܐ ܟܲܕ݂ ܢܲܦܝܼܩ ܡ̣ܢ ܕܵܪܬܵܐ ܕܟ݂ܵܠܝܼܦܵܗ ܘܐܵܙ̇ܠ ܠܒܲܝܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and they lay in ambush for the physician one night as he left the Caliph&#x27;s palace and was going home.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܫ̣ܘܲܪܘ ܥܠܵܘܗܝ ܘܲܡ̣ܚܵܐܘܼܗܝ ܬܲܪܬܹܝܢ ܤܲܟ݁ܝܼ̈ܢܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And they leaped upon him and stabbed him with two knives.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܟܲܕ݂ ܚ̣ܙܵܐ ܐܸܢܘܿܢ ܐܲܙܥܸܩ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And when he saw them, he shouted:</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܐܘܼܚܕܘܼܢ (ܐܲܚܘܿܕܘܼܢ) ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">&quot;Seize them,</ab>
+<ab xml:id="s15" xml:lang="syr">ܡܸܛܠ ܕܲܦܠܵܢ ܘܲܦܠܵܢ ܐܲܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">for they are so-and-so and so-and-so!&quot;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܫܡܲܥܼܘ ܗܵܢ̇ܘܿܢ ܒܝ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And those wicked men heard,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ܘ ܬܸܢܝܵܢܘܼܬ݂ ܘܩܲܛܲܠܘܼܗܝ ܡܫܲܡܠܝܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and they turned back again and killed him completely.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܡ̣ܚܵܘ ܐܵܦ ܠܗܵܘ̇ ܕܲܛܥܝܼܢ ܗ̄ܘ̣ܵܐ ܥܲܡܹܗ ܦܘܼܢܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And they also struck the one who was carrying a lantern with him;</ab>
+<ab xml:id="s19" xml:lang="syr">ܡܚܼܵܐܘܼܗܝ ܒܤܲܟ݁ܝܼܢܵܐ ܬܘܼܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">they struck him with a knife as well.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܒܹܗ ܒܥܸܕܵܢܵܐ ܐܸܫ̣ܬܲܓ݂ܫܲܬ݀ ܡܕܝܼܢ̄ܬܵܐ ܘܕܵܪܬܵܐ ܕܟ݂ܵܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And at that very moment, the city and the palace of the Caliph were thrown into commotion,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݁ܛ̣ܥܸܢ ܘ݀ܘ ܡܢܵܚܵܐ ܘܐܸܬ݁ܬܵܘܒܲܠ̣ ܠܒܲܝܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and that deceased man was carried and brought to his house,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܒܲܪ ܬܲܡܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he was buried there.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܸܫܥܵܐ ܝܲܪ̈ܚܹܐ ܐܵܘܒ݁ܠܼܘܼܗܝ ܠܥܹܕܬܵܐ ܕܡܵܪܝ ܬܐܘܿܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And after nine months, they carried him to the Church of Mar Thomas,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܩܲܒ݂ܪܘܼܗܝ ܥܲܡ ܐܲܒ݂ܵܗܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and buried him with his fathers.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܹܗ ܒܠܸܠܝܵܐ ܕܐܸܬ݂ܩܛܸܠ ܗ݀ܘ ܡܫܲܒ݁ܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And on the very night that illustrious man was killed,</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܸܬ݁ܬ݁ܚܸܕ݂ܘ ܐܵܦ ܬܪ̈ܲܝܗܘܿܢ ܩܵܛܘܿܠܵܘ̈ܗܝ ܓܝܼ̈ܛܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">both of his vile killers were also captured.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܸܬ݂ܦܪܸܬ݂ ܓܘܵܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And their bellies were ripped open,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܙܕܩܸܦܼܘ ܒܵܗ̇ ܒܕ݂ܘܼܟܬ݂ܵܐ ܕܩܲܛܠܘܼܗܝ ܠܲܡܢܵܚܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and they were impaled in the very place where they had killed the deceased man.</ab>
+<ab xml:id="s29" xml:lang="syr">ܫܒܲܩ ܕܹܝܢ ܗ݀ܘ ܡܢܵܚܵܐ ܬܠܵܬ݂ܵܐ ܒܢܲܝ̈ܐ ܡܝܲܩܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Now that deceased man left three honored sons:</ab>
+<ab xml:id="s30" xml:lang="syr">ܫܲܡܣ ܐܲܠܕܵܘܠܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Shams al-Dawla,</ab>
+<ab xml:id="s31" xml:lang="syr">ܦܲܟ݂ܪ ܐܲܠ̄ܕܵܘܠܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Fakhr al-Dawla,</ab>
+<ab xml:id="s32" xml:lang="syr">ܬܵܐܓ̰ ܐܲܠܕܵܘܠܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and Taj al-Dawla,</ab>
+<ab xml:id="s33" xml:lang="syr">ܗܵܢܘܿܢ ܕܐܵܦ ܗܸܢ̣ܘܿܢ ܠܐܝܼܩܵܪܹ̈ܐ ܪܵܘܪ̈ܒܹܐ ܫܛܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">who themselves also attained great honors,</ab>
+<ab xml:id="s34" xml:lang="syr">ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܗܵܘ̇ ܪܲܒܵܐ ܫܲܡܣ ܐܲܠܕܵܘܠܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">especially the eldest, Shams al-Dawla.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And in this same year,</ab>
+<ab xml:id="s36" xml:lang="syr">ܕܗܝ ܫܢܲܬ݂ ܝܬܪܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">which is the year 1528 [of the Greeks],</ab>
+<ab xml:id="s37" xml:lang="syr">618 ܕܛܲܝ̈ܝܹ̈ܐ ܡܝܼܬ݂ ܓ̰ܲܠܵܐܠ ܐܲܠܕܝܼܢ ܚܲܤܵܢ ܪܹܫܵܐ ܕܐܸܤܡܵܥܠܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">618 of the Arabs, Jalal al-Din Hasan, the head of the Ismailis, died,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܩܵܡ̣ ܒܵܬ݂ܪܹܗ ܒܪܹܗ ܥܲܠܵܐ ܐܲܠ̄ܕܝܼܢ ܡܵܚܲܡܵܕ ܟܲܕ݂ ܐܝܼܬ݂ܵܘܗܝ ܒܲܪ ܬܫܲܥ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and his son Ala al-Din Muhammad succeeded him, being nine years old.</ab>
+<ab xml:id="s39" xml:lang="syr">ܗܵܢܵܐ ܓܹܝܪ ܥܲܡ ܛܠܵܝܹ̈ܐ ܙܥܘܿܪܹ̈ܐ ܒܢܲܝ̈ ܩܵܘܡܬܹܗ ܒܐܸܫܬܲܥ̱ܢܝܵܐ ܘܬܲܪܒ݁ܝܼܬ݂ܵܐ ܕܐܸܡܪܹ̈ܐ ܘܲܟ݂ܪܘܼܟ݂ܝܵܐ ܕܥܲܡ ܓܲܡ̈ܠܹܐ ܐܸܬ݂ܪܲܒ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">For he had grown up with small boys of his own age in play, rearing sheep, and wandering with camels,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܠܟ݂ܠܹܗ ܕܘܼܒܵܪ ܐܘܼܚܕܵܢܹܗ ܠܢܸܫܹ̈ܐ ܐܲܫ̣ܪܸܟ݂ (ܫܲܪܸܒ݂).</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and he surrendered {or: entrusted} the entire administration of his realm to women.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܚܲܡܸܫ ܫܢܝ̈ܢ ܕܐܲܡ̣ܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And after five years of his reign,</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܵܤܝܵܐ ܐ̄ܢܵܫ ܕܐܝܼܬ݂ ܗ̄ܘ̣̣ܵܐ ܠܘܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">a certain physician who was among them,</ab>
+<ab xml:id="s43" xml:lang="syr">ܒܸܠܥܵܕ݂ ܟܘܼܪܗܵܢܵܐ ܡܸܕܲܡ ܕܬ݂ܵܒܲܥ ܒܘܼܨܵܪ ܕܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">without any illness requiring bloodletting,</ab>
+<ab xml:id="s44" xml:lang="syr">ܬܪܲܥ̣</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">opened [a vein]</ab>
+</div>
+</body></text>
+</TEI>

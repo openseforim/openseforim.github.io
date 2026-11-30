@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Oshaya Ze&#x27;ira of the Collegium</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333463.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333463.html"><head>Oshaya Ze&#x27;ira of the Collegium</head>
+<ab xml:id="s1" xml:lang="he">בתענית כד. יסופר דבי נשיאה גזיר תענית ולא אתא מטרא תני להו אושעיא זעירא דמן חבריא - כלה שעיניה יפות אין כל גופא צריכה בדיקה, אתו עבדיה דריש גלותא - וקמצערי ליה, אמרו להם בני העיר שגם לנו הוא מחרף ומצער אבל ראינו שכל מה שעושה הוא עושה לש&quot;ש ולכן אנן שבקינן ליה, וכן אתם שבוקו ליה, (ופר&quot;שי יען שהיה צעיר שבישיבה, וקרו ליה כן משום שהיה שם אושעיא אחר.) ובחולין לא. אמר רבא - דתני אושעיא זעירא דמן חבריא - הוא תני לה והוא אמר לה הלכה כר&#x27; נתן, (ופר&quot;שי צעיר הישיבה ולי נראה אושעיא זעירא היה נקרא, דמן חבריא שמבני הישיבה, ובתוס&#x27; אבימי דמן חבריא). ובנדה כו. מצינו תניא ר&#x27; אושעיא זעירא דמן חבריא, וצ&quot;ל תני אושעיא, וקרוב מאוד לומר שהוא רב אושעיא השני ויען שהיה אך חבר ולא נסמך לכן קראוהו כן, וכן היה דרך רב אושעיא להביא ברייתות וכמובא בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Ta&#x27;anit 24a it is recounted that the house of the Nasi decreed a fast and rain did not come. Oshaya Ze&#x27;ira of the Collegium taught them: &quot;A bride whose eyes are beautiful, her entire body does not require inspection.&quot; The servants of the Exilarch came and were harassing him. The townspeople said to them that he also insults and distresses us, &quot;but since we saw that everything he does, he does for the sake of Heaven, therefore we leave him alone; and so too you, leave him alone.&quot; (And Rashi explained: because he was the youngest in the yeshiva, and they called him thus because there was another Oshaya there.) And in Ḥullin 31a: Rava said — &quot;for Oshaya Ze&#x27;ira of the Collegium taught [a baraita] — he taught it and he said concerning it: the halakhah is in accordance with R&#x27; Natan.&quot; (And Rashi explained: &quot;the youngest of the yeshiva; and to me it appears that he was called Oshaya Ze&#x27;ira, &#x27;of the Collegium&#x27; meaning from the members of the yeshiva,&quot; and in Tosafot: Avimi of the Collegium). And in Niddah 26a we find: &quot;It was taught in a baraita: R&#x27; Oshaya Ze&#x27;ira of the Collegium,&quot; and one must read: &quot;Oshaya taught.&quot; And it is very plausible to say that he is Rav Oshaya the second, and because he was only a colleague [ḥaver] and was not ordained, therefore they called him thus; and such was the way of Rav Oshaya to cite baraitot, as is brought in his entry.</ab>
+</div>
+</body></text>
+</TEI>

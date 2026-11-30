@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba of Caesarea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333144.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333144.html"><head>R&#x27; Abba of Caesarea</head>
+<ab xml:id="s1" xml:lang="he">נזכר תענית טו:, אבל גירסת הרי&quot;ף ודק&quot;ס שם ר&#x27; אדא, ובמו&quot;ק כ: תני קמיה דר&#x27; יוחנן לגרסת השאלתות ויחי ובהרא&quot;ש שם ודק&quot;ס, אבל גרסא שלנו ר&#x27; אדא דמן קיסרי, ובר&quot;ה פ&quot;ד ה&quot;ד ר&#x27; אבא דקיסרין בשם ר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Ta&#x27;anit 15b, but the reading of the Rif and Dikdukei Soferim there is R&#x27; Adda. And in Moed Katan 20b, &quot;he taught [a baraita] before R&#x27; Yoḥanan,&quot; according to the reading of the She&#x27;iltot, Vayeḥi, and in the Rosh there and Dikdukei Soferim, but our reading is R&#x27; Adda of Caesarea. And in Yerushalmi Rosh Hashanah 4:4, [it states]: &quot;R&#x27; Abba of Caesarea in the name of R&#x27; Yoḥanan.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥizkiyah Ḥukuk</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710748.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710748.html"><head>R&#x27; Ḥizkiyah Ḥukuk</head>
+<ab xml:id="s1" xml:lang="he">נזכר סנהדרין פ&quot;ג סה&quot;ט. ונראה שהוא ט&quot;ס וז&quot;ל הירושלמי ר&#x27; הונא ר&#x27; פנחס ר&#x27; חזקיה חוקוק לא עלון בפירקא בההוא יומא, דחק ר&#x27; הונה ועאל ואשכח לר&#x27; ירמיה מצטער. ונראה שצ&quot;ל ר&#x27; חזקיה דחוק (ולא חוקוק) ולא עלון בפקרא, ור&quot;ה דחק ועל. וכן מצינו שלשתן כקידושין פ&quot;א ה&quot;ו וב&quot;מ רפ&quot;ד, והוא ר&#x27; חזקיה תלמידו דר&#x27; ירמיה. ובמבוא הירושלמי ישער שהסופר טעה וכתב ב&quot;פ חזקיה ומחזקיה השני נעשה תיבת חוקוק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Sanhedrin 3, end of halakhah 9. And it appears that it is a scribal error, and this is the wording of the Yerushalmi: &quot;R&#x27; Huna, R&#x27; Pinḥas, [and] R&#x27; Ḥizkiyah Ḥukuk did not enter the lecture on that day. R&#x27; Huna pressed his way in and entered, and he found R&#x27; Yirmiyah distressed.&quot; And it appears that one must read: &quot;R&#x27; Ḥizkiyah were pressed [for time]&quot; [daḥuk] (and not Ḥukuk), &quot;and they did not enter the lecture, and R&#x27; Huna pressed his way in and entered.&quot; And likewise we find the three of them in Yerushalmi Kiddushin 1:6 and Yerushalmi Bava Metzia, start of chapter 4, and he is R&#x27; Ḥizkiyah the student of R&#x27; Yirmiyah. And in the Mevo HaYerushalmi he conjectures that the scribe erred and wrote &quot;Ḥizkiyah&quot; twice, and from the second &quot;Ḥizkiyah&quot; the word &quot;Ḥukuk&quot; was formed.</ab>
+</div>
+</body></text>
+</TEI>

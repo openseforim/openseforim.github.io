@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya from Avel Arav</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716932.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716932.html"><head>R&#x27; Ḥiyya from Avel Arav</head>
+<ab xml:id="s1" xml:lang="he">בפסחים עב. והתני ר&#x27; חייא מאבל ערב א&quot;ר מאיר ופירש&quot;י שם מקום, אבל אין זה מרש&quot;י כי המה מוקפים כזה [] ובאמת המאמר בשבת קלז. ליתא תיבת מאבל ערב וכן ליתא בדק&quot;ס, ורבינו העיטור הלכות מילה מביא שצ&quot;ל &quot;מאיר ערב&quot; והוא סימן שר&#x27; מאיר אמר הדין שר&quot;א ור&quot;י לא נחלקו על שהיו לו ב&#x27; תינוקות למול, אחד &quot;ערב&quot; שבת, ויען כי שם עב: איתא א&quot;ר שמעון לא נחלקו וכו&#x27;, הניחו סימן שכאן אמר ר&#x27; מאיר כן, אבל בשבת קלז. ליתא הסימן כי שם לא שייך הסימן הזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Pesaḥim 72a: &quot;Did not R&#x27; Ḥiyya from Avel Arav teach: R&#x27; Meir said...&quot;, and Rashi explained [that it is] the name of a place; however, this is not from Rashi, because they [the words] are enclosed like this: []. And in truth, [in] the statement in Shabbat 137a, the words &quot;from Avel Arav&quot; are not there, and likewise they are not in Dikdukei Soferim. And our master the Ittur, Laws of Circumcision, cites that one must read &quot;Meir Erev&quot; [eve], and it is a mnemonic that R&#x27; Meir stated the law that R&#x27; Eliezer and R&#x27; Yehoshua did not disagree concerning one who had two infants to circumcise, one on the &quot;eve&quot; of Shabbat; and because there on 72b it is found: &quot;R&#x27; Shimon said: They did not disagree, etc.&quot;, they placed a mnemonic that here R&#x27; Meir said so. However, in Shabbat 137a the mnemonic is not there, because there this mnemonic is not relevant.</ab>
+</div>
+</body></text>
+</TEI>

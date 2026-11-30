@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Kahana the son of Rav Ḥinena Saba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335937.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335937.html"><head>Rav Kahana the son of Rav Ḥinena Saba</head>
+<ab xml:id="s1" xml:lang="he">נזכר פסחים עו: תנ יפת שאפאה וכו&#x27;. ובסה&quot;ד מביא מיוחסין שהיה תלמיד שמואל, וכותב ע&quot;ז לא מצאתי, אבל בסה&quot;ד לא העתיק יפה כי ביחסין מביא אך רב כהנא בר חיננא תלמיד שמואל וקאי על רב חיננא אביו שהיה תלמיד שמואל כדרכו תמיד, וכדמצינו באמת רב חיננא בר כהנא שאמר תמיד בשם שמואל כמבואר בערכו, אבל רב כהנא בריה דרב חיננא סבא הוא אמורא אחר כי רב חיננא סבא היה תלמידו דר&#x27; אסי כפסחים עה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Pesaḥim 76b: he taught, &quot;A loaf that was baked, etc.&quot; And in Seder HaDorot he cites from Yuḥasin that he was a disciple of Shmuel, and he writes regarding this, &quot;I have not found [it].&quot; However, in Seder HaDorot he did not copy accurately, for in Yuḥasin he only brings &quot;Rav Kahana bar Ḥinena, a disciple of Shmuel,&quot; and it refers to Rav Ḥinena his father, that he was a disciple of Shmuel, as is always his [Yuḥasin&#x27;s] practice, and as we indeed find Rav Ḥinena bar Kahana who always spoke in the name of Shmuel, as is explained in his entry. However, Rav Kahana the son of Rav Ḥinena Saba is another Amora, for Rav Ḥinena Saba was the disciple of R&#x27; Assi, as in Pesaḥim 75a.</ab>
+<ab xml:id="s2" xml:lang="he">וביוחסין השלם מביא רב כהנא בר חיננא, רב כהנא בריה דרב חיננא סבא, והיה להיוחסין הגרסא בפסחים עו: כגרסת דק&quot;ס רב כהנא בריה דרב חיננא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yuḥasin HaShalem he brings &quot;Rav Kahana bar Ḥinena, Rav Kahana the son of Rav Ḥinena Saba,&quot; and the Yuḥasin had the reading in Pesaḥim 76b like the reading of Dikdukei Soferim: &quot;Rav Kahana the son of Rav Ḥinena.&quot;</ab>
+</div>
+</body></text>
+</TEI>

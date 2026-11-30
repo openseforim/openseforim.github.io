@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Ludwig Lewysohn, Die Zoologie des Talmuds: Contents</title>
+<author>Ludwig Lewysohn</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/lewysohn/contents.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Frankfurt am Main 1858 <ref target="https://archive.org/details/diezoologiedesta00lewyuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>OCR with the Hebrew checked against the scan; English translation with AI models. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/lewysohn/contents.html"><head>Contents</head>
+<ab xml:id="s1" xml:lang="de">Inhalt.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Contents.</ab>
+<ab xml:id="s2" xml:lang="de">Erste Abtheilung.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">First Part.</ab>
+<ab xml:id="s3" xml:lang="de">Seite
+Allgemeine Zoologie … 1</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Page
+General Zoology … 1</ab>
+<ab xml:id="s4" xml:lang="de">Zweite Abtheilung.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Second Part.</ab>
+<ab xml:id="s5" xml:lang="de">Specielle Zoologie.
+Erste Klasse. Säugethiere … 64
+Zweite Klasse. Vögel … 159
+Dritte Klasse. Amphibien … 218
+Vierte Klasse. Fische … 243
+Fünfte Klasse. Weichthiere … 279
+Sechste Klasse. Insecten … 285
+Siebente Klasse. Würmer … 334
+Achte Klasse. Zoophyten … 342</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Special Zoology.
+First Class. Mammals … 64
+Second Class. Birds … 159
+Third Class. Amphibians … 218
+Fourth Class. Fishes … 243
+Fifth Class. Molluscs … 279
+Sixth Class. Insects … 285
+Seventh Class. Worms … 334
+Eighth Class. Zoophytes … 342</ab>
+<ab xml:id="s6" xml:lang="de">Dritte Abtheilung.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Third Part.</ab>
+<ab xml:id="s7" xml:lang="de">Fabelhafte Thiere … 350
+Nachtrag … 358
+Anhang … 368
+Zusätze und Verbesserungen … 376</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Fabulous Animals … 350
+Supplement … 358
+Appendix … 368
+Additions and Corrections … 376</ab>
+</div>
+</body></text>
+</TEI>

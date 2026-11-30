@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Dostai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710142.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710142.html"><head>R&#x27; Dostai</head>
+<ab xml:id="s1" xml:lang="he">בפרקי דר&quot;א ספ&quot;לח יסופר שמלך בבל (סנחרב) שלח לר&#x27; דוסתאי ור&#x27; זכריה ללמוד עם הכותים והשמרונים תורת משה, ובל&quot;ס כן היה לר&quot;זל הקבלה שמה שכתוב במלכים ב. יז, ויבא אחד מהכהנים - ויהי מורה אותם, היה שמו דוסתאי או זכריה, ואחד מן המעתיקים כתב השני שמות הללו, ובא מעתיק אחר והוסיף תואר &quot;רבי&quot;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Pirkei de-Rabbi Eliezer, end of chapter 38, it is recounted that the king of Babylonia (Sennacherib) sent R&#x27; Dostai and R&#x27; Zekhariah to teach the Torah of Moses to the Cutheans and the Samaritans, and without doubt such was the tradition of our Sages of blessed memory that what is written in II Kings 17, &quot;Then one of the priests came — and he taught them,&quot; his name was Dostai or Zekhariah, and one of the copyists wrote these two names, and another copyist came and added the title &quot;Rabbi&quot;.</ab>
+<ab xml:id="s2" xml:lang="he">ר&#x27; דוסתאי</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">R&#x27; Dostai</ab>
+<ab xml:id="s3" xml:lang="he">נזכר ב&quot;ר פ&quot;יא-ח מחלוקת ר&#x27; ברכיה ר&#x27; דוסתאי ור&quot;ש בר נחמני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He is mentioned in Bereshit Rabbah 11:8 [in] a dispute of R&#x27; Berekhiah, R&#x27; Dostai, and R&#x27; Shimon bar Naḥmani.</ab>
+</div>
+</body></text>
+</TEI>

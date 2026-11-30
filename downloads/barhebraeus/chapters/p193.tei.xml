@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 193</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p193.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p193.html"><head>Page 193</head>
+<ab xml:id="s1" xml:lang="syr">ܘܒܵܠܵܐ ܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">and camels {OCR?}</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܹܐ ܐܲܪܒܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">full of loot {OCR?}.</ab>
+<ab xml:id="s3" xml:lang="syr">ܠܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">to Mosul,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܪ̈ܗܘܿܡܵܝܹܐ ܥܪܲܩܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and the Romans fled.</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܒ݁ܘܼܬܲܓ݂ܠܸܒ݁ ܕܹܝܢ ܛܵܒ̈ܵܬܵܐ ܤܲܓ݁ܝ̈ܐܬ݂ܵܐ ܚܲܘܝܼ ܠܕܘܿܡܲܤܛܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Then Abu Taghlib showed many kindnesses to the Domesticus,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܲܟ݂ܡ̇ܢ ܕܲܢܫܲܪܲܪ ܚܘܼܒܵܐ ܥܲܡ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">in order to confirm friendship with the Romans.</ab>
+<ab xml:id="s7" xml:lang="syr">ܓܕܲܫ̣ ܕܹܝܢ ܘܲܢ̣ܦܲܩ ܫܘܼܚܢܵܐ ܒܝܼܫܵܐ ܒܹܗ ܒܕ݂ܘܿܡܲܤܛܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Now it happened that a malignant ulcer broke out on that Domesticus,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܬܲܡܵܢ ܡܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he died there.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in this year,</ab>
+<ab xml:id="s10" xml:lang="syr">ܥܲܡܵܐ ܕܒܲܓ݂ܕܵܐܕ ܟܲܕ݂ ܫܡܲܥ̣ ܠܫܸܒ݂ܝܵܐ ܘܩܸܛܠܵܐ ܕܲܗܸܘܵܐ ܒܲܢܨܝܼܒ݂ܝܼܢ ܐܬܲܛܲܢܲܢܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">the people of Baghdad, when they heard of the captivity and slaughter that had occurred in Nisibis, became zealous,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܪܵܘܒܵܐ ܪܲܒܵܐ ܥܲܒܲܕ݂ (ܥܲܒܲܕ݂ܘ) ܥܲܠ ܟܲܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and made a great uproar against the Caliph,</ab>
+<ab xml:id="s12" xml:lang="syr">ܕܗ݀ܘ ܡܘܼܛܝܼܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">that is, al-Muti‘.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܒܲܙܲܚ̣ܘ ܒܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And they mocked him,</ab>
+<ab xml:id="s14" xml:lang="syr">ܐܲܟ݂ܡ̇ܢ ܕܡܲܗܡܸܐ ܡ̣ܢ ܬܲܟ݂ܬܘܼܫܵܐ ܕܥܲܠ ܐܲܦܲܝ̈ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">as one who was neglectful of the fight on behalf of the Arabs {Muslims},</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܲܪܡ̣ܝܼܘ ܐܵܦ ܓܹܐܪܹ̈ܐ ܒܕܵܪܬܹܗ ܘܲܒ݂ܥܲܒ݂ܕܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and they even shot arrows into his palace and at his servants.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܬܘܲܒ݂ ܐ̄ܢܵܫܵܝܼܢ ܡܫܲܡ̈ܗܹܐ ܠܘܵܬ݂ ܐܲܡܝܼܪܵܐ ܥܹܙ ܐܲܠܵܕܵܘܠܵܗ ܕܲܒ݂ܟ݂ܘܼܦܵܗ ܐܸܙܲܠ̣ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Moreover, some notable men went to the Emir ‘Izz al-Dawlah, who had gone to Kufa,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܓܲܪܓ݂ܘܼܗܝ ܕܲܢܫܲܕܲܪ ܚܲܝܠܵܐ ܠܘܼܩܒܲܠ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and incited him to send an army against the Romans.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܫܤܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in the year 363</ab>
+<ab xml:id="s19" xml:lang="syr">3ܘ3 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">[363] of the Arabs,</ab>
+<ab xml:id="s20" xml:lang="syr">ܡܘܼܛܝܼܥ ܡܲܠܟܵܐ ܕܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">al-Muti‘, king of the Arabs,</ab>
+<ab xml:id="s21" xml:lang="syr">ܐܵܘܟܹܝܬ݂ ܟܲܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">that is, the Caliph,</ab>
+<ab xml:id="s22" xml:lang="syr">ܓܕܲܫ̣ ܠܹܗ ܚܲܫܵܐ ܕܦܸܠܓܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">suffered a stroke of paralysis,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܝܼܩܲܪ ܠܸܫܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and his tongue became heavy,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܒ݂ܛܸܠ̣ ܙܵܘܥܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and his movement ceased.</ab>
+<ab xml:id="s25" xml:lang="syr">ܥܲܠܗܵܕܹܐ ܐܲܠ̣ܨܗ ܐ̄ܢܵܫ ܡ̣ܢ ܪܵܘܪܒ݂ܵܢܹܐ ܕܒܲܓ݂ܕܵܐܕ ܕܲܫܡܹܗ ܤܲܒܘܼܟܬܲܟܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Therefore, one of the magnates of Baghdad, whose name was Sabuktakin, forced him,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܫ̣ܪܵܐ ܢܲܦ̮ܫܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and he abdicated,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܫܠ̱ܡܵܗ̇ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ ܓܠܲܒ݂ܪܹܗ ܕܐܸܬ݂ܩ̣ܪܝܼ ܛܵܐܝܼܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and handed over the realm to his son, who was called al-Ta&#x27;i‘.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܡܝܼܬ݂ ܐܵܤܝܵܐ ܬܵܐܒܹܬ ܒܲܪ ܤܝܼܢܵܐܢ ܒܲܪ ܬܵܐܒ݂ܹܬ ܚܵܪܵܢܵܝܵܐ ܚܲܢܦܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And in this same year died the physician Thabit ibn Sinan ibn Thabit, the pagan of Harran.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܗ݀ܘ ܗܵܢܵܐ ܐܲܟ݂ܬܸܒ݂ ܠܡܲܟ݂ܬܲܒ݂ ܙܲܒ̈ܢܹܐ ܛܒ݂ܝܼܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And this man wrote the famous book of chronicles,</ab>
+<ab xml:id="s30" xml:lang="syr">ܡ̣ܢ ܫܢܲܬ݂ ܡܲܐܬܲܝܢ ܘܬܸܫܥܝܼܢ ܕܛܲܢܵܝܹ̈ܐ ܥܕܲܡܵܐ ܠܚܲܪܬܵܐ ܕܝܵܘ̈ܡܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">from the year two hundred and ninety of the Arabs down to the end of his days.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܠܘܼܠܵܐ ܗ݀ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And had it not been for him,</ab>
+<ab xml:id="s32" xml:lang="syr">ܤܘܿܓ݂̈ܵܐ ܕܤܘܼܥܪ̈ܵܢܹܐ ܕܡܲܠܟܹ̈ܐ ܛܲܝܵܝ̈ܐ ܛܥܹܝܢ ܗ̄ܘܵܘ ܘܲܢܫܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">most of the affairs of the Arab kings would have been lost and forgotten;</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܸܠܵܐ ܗ݀ܘ ܝܛܲܪ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">but he preserved them,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܸܬ݂ܝܲܒ݁ܲܓܠܘ ܨܹܝܕ݂ ܡܲܟ݂ܬ݁ܒ݂ܵܢܹ̈ܐ ܕܩܵܡ̣ܘ ܡ̣ܢ ܒܵܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and they were transmitted to the chroniclers who arose after him.</ab>
+<ab xml:id="s35" xml:lang="syr">ܒܵܬܲܪ ܡ ܓܲܐܝܼܥ ܒܐܹܗ ܫ̈ܢܲܝܵܐ ܫܒܲܥܸܤܿܪܹ̈ܐ ܘܝܲܪ̈ܚܹܐ ܬܸܫܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">After al-Muti‘, al-Ta&#x27;i‘ reigned over it {the realm} seventeen years and nine months.</ab>
+<ab xml:id="s36" xml:lang="syr">ܗܵܢܵܐ ܟܲܕ݂ ܐܲܡ̣ܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">When this man became king,</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܵܘܪܒܹܗ ܠܤܲܒܘܼܟܬܲܟܝܼܢ ܕܐܲܡ̣ܠ̱ܟܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">he magnified Sabuktakin, who had made him king,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܢܵܐܨܪ ܐܲܠ̄ܕܵܘܠܵܗ ܟܲܢܹܝܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and gave him the title of Nasir al-Dawlah.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܢ̱ܦܲܠ ܚܸܪܝܵܢܵܐ ܒܥܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And strife fell among the people,</ab>
+<ab xml:id="s40" xml:lang="syr">ܒܗܵܝ̇ ܕܛܲܝܵܝܹ̈ܐ ܤܘܼܢܲܗ ܘܿܬ݂ܘܼܪ̈ܟܵܝܹܐ ܥܲܡ ܤܲܒܘܼܟܬܲܟܝܼܢ ܗ݀ܘܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">because the Sunni Arabs and the Turks were with Sabuktakin,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܛܲܝܵܝܹ̈ܐ ܫܝܼܥܲܗ ܘܕܲܝܠܵܡܵܝܹ̈ܐ ܥܲܡ ܥܹܐ ܐܲܠܕܵܘܠܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">while the Shiite Arabs and the Daylamites were with ‘Izz al-Dawlah.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܤܲܓ݁ܝ̈ܐܹܐ ܐܸܬ݂ܩܲܛܲܠܼܘ ܫܲܡܨܲܥܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And many were killed in the midst {of the city},</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܕܵܪ̈ܵܬ݂ܵܐ ܪܵܘܪܒ݂ܵܬ݂ܐ ܐܸܬ݂ܟ݁ܒܸܫ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and great mansions were plundered.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܫ̄ܤܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And in the year 364</ab>
+<ab xml:id="s45" xml:lang="syr">4ܘ3 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">[364] of the Arabs,</ab>
+<ab xml:id="s46" xml:lang="syr">ܕܗܝ ܫܢܲܬ݂ .ܐܪܦܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">which is the year 1286</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܘ2ܐ ܕܝܵܘ̈ܢܵܝܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">[1286] of the Greeks</ab>
+<ab xml:id="s48" xml:lang="syr">(75ܘ ܕܡܵܪ̈ܲܢ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">([975] of our Lord),</ab>
+<ab xml:id="s49" xml:lang="syr">ܢܦܲܩ̣ ܐܝܼܘܲܢܝܼ ܐܝܼܘܲܐܢܢܝܼ؟ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܕܗܹܘ ܫܘܼܡܘܼܫܟ݁ܝܼܢ ܠܤܘܼܪܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">John (Ioannes), king of the Romans, that is, Tzimiskes, marched out to Syria,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ ܥܲܠ ܚܸܡܨ ܘܥܲܠ ܒܥܸܠܒܵܟ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and took control of Homs and Baalbek.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܟܲܕ݂ ܨܒ݂ܵܐ ܕܢܹܐܙܲܠ ܥܲܠ ܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And when he wished to march against Damascus,</ab>
+<ab xml:id="s52" xml:lang="syr">ܒܲܪ ܙܝܐܲܬ (ܙܵܘܐܲܬ) ܐ̄ܢܵܫ ܡ̣ܢ ܪܵܘܪܒ݂ܵܢܹܐ ܛܲܝܵܝܹ̈ܐ ܕܤܘܼܪܝܵܐ ܟܬܲܒ݂ ܠܘܿܬ݂ ܐܲܠܦܸܬܓܵܢ ܫܲܠܝܼܛܵܐ ܕܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">Ibn az-Zayyat, one of the Arab magnates of Syria, wrote to Alptakin, the ruler of Damascus,</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܡܲܠ̣ܟܹܗ ܕܠܵܐ ܢܕܲܠܩܒ݂ܝܼܘܗܝ ܠܡܲܠܟܵܐ ܕܪ̈ܵܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">and counseled him not to oppose the king of the Romans,</ab>
+</div>
+</body></text>
+</TEI>

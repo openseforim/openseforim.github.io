@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Adda II</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716880.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716880.html"><head>R&#x27; Ḥiyya bar Adda II</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; אחא כברכות פ&quot;ו סה&quot;א שאמר משמו, ובחלה פ&quot;א רה&quot;א ר&#x27; יהושע דרומיא בעי – אר&quot;ח בר אדא לא כן אמר ר&#x27; יוסי, ובפאה פ&quot;ח ה&quot;ג ארח&quot;בא למדת הדין נצרכה ואמר זה על דברי ר&#x27; יונה, וכן מצינו בכמה מקומות שאמר בשם ר&#x27; מנא כדמאי פ&quot;ב ה&quot;א, יומא פ&quot;ח ה&quot;ב, יבמות פ&quot;ז סה&quot;א פ&quot;ח סה&quot;א, ובשביעית פ&quot;ו ה&quot;א ר&quot;ה בעי מישרי – אתא לגביה דר&#x27; מנא – למחר קם עימיה ר&#x27; חייא בר אדא א&quot;ל יאות עבדת דלא חתמת דר&#x27; יונה אבוך הוה אמר וכו&#x27;, ור&#x27; מנא נתן לו בגד יקר וכפאו שיטול ממנו ככלאים פ&quot;ט ה&quot;א, ובשבת פ&quot;א ה&quot;א ר&#x27; מני בעי – א&quot;ל ר&quot;ח בר אדא ולא כן תני, ומזה אנו רואין שהיה כמו חבר לו אך יען שר&#x27; מני היה הריש לכן בעי ממנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of R&#x27; Aḥa, as in Yerushalmi Berakhot 6, at the end of halakhah 1, where he stated in his name; and in Yerushalmi Ḥallah 1, at the start of halakhah 1: &quot;R&#x27; Yehoshua Dromaya asked — R&#x27; Ḥiyya bar Adda said: Did not R&#x27; Yosi say thus?&quot;; and in Yerushalmi Peah 8:3: R&#x27; Ḥiyya bar Adda said, &quot;It was needed for the strict measure of the law,&quot; and he said this regarding the words of R&#x27; Yonah. And similarly, we find in several places that he stated in the name of R&#x27; Mana, as in Yerushalmi Demai 2:1, Yerushalmi Yoma 8:2, and Yerushalmi Yevamot 7, at the end of halakhah 1, [and] 8, at the end of halakhah 1. And in Yerushalmi Sheviit 6:1: &quot;Rav Huna wanted to permit — he came before R&#x27; Mana — the next day R&#x27; Ḥiyya bar Adda stood with him and said to him: You did well that you did not sign, for R&#x27; Yonah your father used to say, etc.&quot; And R&#x27; Mana gave him an expensive garment and compelled him to take it from him, as in Yerushalmi Kilayim 9:1. And in Yerushalmi Shabbat 1:1: &quot;R&#x27; Mani asked — R&#x27; Ḥiyya bar Adda said to him: And was it not taught thus?&quot; And from this we see that he was like a colleague to him, however, because R&#x27; Mani was the head [of the academy], therefore he asked of him.</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר ר&quot;ה פ&quot;א ה&quot;ח, ובהוריות פ&quot;ג סה&quot;ב, סנהדרין פ&quot;א ה&quot;ב שאמר מתניתא אמרה כן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly he is mentioned in Yerushalmi Rosh Hashanah 1:8, and in Yerushalmi Horayot 3, at the end of halakhah 2, [and] Yerushalmi Sanhedrin 1:2, where he said: &quot;The mishnah [or baraita] says so.&quot;</ab>
+</div>
+</body></text>
+</TEI>

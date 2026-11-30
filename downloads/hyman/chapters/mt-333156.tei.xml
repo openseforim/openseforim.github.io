@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Kohen Bardela</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333156.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333156.html"><head>Abba Kohen Bardela</head>
+<ab xml:id="s1" xml:lang="he">מתנאים האחרונים ונזכר ספרי דברים פ&quot;ב ואבא יוסי בן חנן (ובילקוט דברים רמ&quot;ז תשצ&quot;ט גרס בן חנניא) בשמו, וב&quot;מ י. י: אומר ר&quot;ל בשמו הדין הנודע שד&#x27; אמות של אדם קונות לו בכל מקום, ודין קטנה אין לה חצר ואין לה ד&#x27; אמות, ומשמע שם שהיה בזמן ר&#x27; ינאי רבו דר&#x27; יוחנן כי שם חולק ר&#x27; יוחנן משום ר&#x27; ינאי עם ר&quot;ל משום אבא כהן ברדלא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Among the last of the Tannaim, and he is mentioned in Sifrei Devarim section 2, and Abba Yosi ben Ḥanan (and in Yalkut Devarim, remez 799, it reads ben Ḥanina) [reports] in his name. And in Bava Metzia 10a and 10b, Resh Lakish states in his name the well-known law that &quot;a person&#x27;s four cubits acquire for him in every place,&quot; and the law that &quot;a minor girl has no courtyard and has no four cubits.&quot; And it is implied there that he lived in the time of R&#x27; Yannai, the teacher of R&#x27; Yoḥanan, for there R&#x27; Yoḥanan in the name of R&#x27; Yannai disagrees with Resh Lakish in the name of Abba Kohen Bardela.</ab>
+<ab xml:id="s2" xml:lang="he">ובפאה פ&quot;ד ה&quot;ב אומר רשב&quot;ל בשמו הדין אדם שזכה לחבירו במציאה, וב&quot;ב פ&quot;ח ה&quot;ג אומר בשמו בדין ירושה ושם בר דלויה והיא היא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Peah 4:2, Resh Lakish states in his name the law regarding a person who acquires a found object on behalf of his fellow; and in Yerushalmi Bava Batra 8:3 he states in his name regarding the law of inheritance, and there [he is called] Bar Delayah, and it is the very same.</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;ר פע&quot;ט-ט ר&quot;ה בשמו, ובש&quot;השר פ&quot;ד פ&#x27; יד-ו ר&#x27; אבין בשם ר&#x27; אבא כהן בן דליה, וא&quot;א לידע אם ברדלא הוא שם איש או שם עיר כדמצינו כלאים ספ&quot;ח, תרומות פ&quot;י ה&quot;ז, ר&quot;י בן פזי דבר דליה, ובעירובין פ&quot;ו ה&quot;ח אנשי ברדלייה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bereishit Rabbah 79:9, Rav Huna [states] in his name; and in Shir HaShirim Rabbah 4, on verse 14, section 6, R&#x27; Avin in the name of R&#x27; Abba Kohen ben Daliah. And it is impossible to know whether Bardela is the name of a man or the name of a city, as we find in Yerushalmi Kilayim end of chapter 8, and Yerushalmi Terumot 10:7: &quot;R&#x27; Yehuda ben Pazi of Bar Daliah,&quot; and in Yerushalmi Eruvin 6:8: &quot;the men of Bardelayah.&quot;</ab>
+</div>
+</body></text>
+</TEI>

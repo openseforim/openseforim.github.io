@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334429.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334429.html"><head>Rav Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">במו&quot;ק כה. אמר אנא חזיתיה לר&quot;ה דבעי למיתב אפורייה וכו&#x27;, אבל המאמר מובא מנחות לב: ושם רב חלבו וכן הוא ביוחסין ודק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Moed Katan 25a, he said: &quot;I saw Rav Huna when he wanted to sit on his bed, etc.,&quot; but the statement is cited in Menaḥot 32b and there [it reads] Rav Ḥelbo, and so it is in Yuḥasin and Dikdukei Soferim.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו שבת רפ&quot;ב ר&#x27; תחליפא שאל לרב חסדא לא כן אלפן רבי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find at the start of chapter 2 of Shabbat [20a]: R&#x27; Taḥlifa asked Rav Ḥisda: &quot;Did Master not teach us thus, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובע&quot;ז טו. רב תחליפא א&quot;ר שילא בר אבימי (או אבינא) משמיה דרב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Avodah Zarah 15a: Rav Taḥlifa said in the name of R&#x27; Shila bar Avimi (or Avina) in the name of Rav.</ab>
+<ab xml:id="s4" xml:lang="he">ובירושלמי פאה פ&quot;ד ה&quot;ז מחלוקת רב כהנא ור&#x27; תחליפא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Yerushalmi Peah 4:7 [there is] a dispute between Rav Kahana and R&#x27; Taḥlifa.</ab>
+</div>
+</body></text>
+</TEI>

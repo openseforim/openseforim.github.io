@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥanan bar Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717390.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717390.html"><head>Rav Ḥanan bar Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">בסנהדרין צז: שלח לרב יוסף מצאתי אדם אחד ובידו מגילה אחת – ואמר לחיילות של רומי נשכרתי ובין גינזי רומי מצאתיה וכתוב בה לאחד ד&#x27; אלפים ומאתים וצ&quot;א שנה לבריאתו של עולם העולם יתום וכו&#x27;. ובדק&quot;ס גרס רב ענן בר תחליפא, ובסה&quot;ד כיון הגרסא מדעתו. וזה הפעם האחת שנזכרה מנין בריאת העולם בש&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sanhedrin 97b, he sent to Rav Yosef: &quot;I found a certain man and in his hand was a certain scroll – and he said, &#x27;I was hired to the armies of Rome, and among the archives of Rome I found it&#x27; – and in it was written: &#x27;After [printed לאחד, read לאחר] 4,291 years from the creation of the world, the world will be orphaned, etc.&#x27;&quot; And in Dikdukei Soferim it reads &quot;Rav Anan bar Taḥlifa&quot;, and in Seder ha-Dorot he arrived at this reading on his own. And this is the one time that the era of the creation of the world is mentioned in the Talmud.</ab>
+</div>
+</body></text>
+</TEI>

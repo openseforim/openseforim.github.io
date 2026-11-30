@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 123</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p123.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p123.html"><head>Page 123</head>
+<ab xml:id="s1" xml:lang="syr">18 ܘܼܒܠܐ ܝܝ ܡܲܠܟܹܐ ܐܲܪܒܲܝ̈ܐ ܐܲܒ݁ܘܼܐ̄ܠܥܲܒܵܐܣ ܥܲܒ݁ܕܐܲܠܠܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The 18th dynasty: the Arab kings. Abu&#x27;l-Abbas Abdallah</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܕܪ ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܬܲܪܬܲܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and he lived twenty-two years.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܕܐܲܡ̣ܠܸܟ݂ ܐܲܒ݁ܘܼܓܲܥܦܵܪ ܕܐܝܼܬܹܝܗ̇ ܫܢܲܬ݂ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in the year in which Abu Ja&#x27;far began to reign, which was the year</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܤܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">1066</ab>
+<ab xml:id="s5" xml:lang="syr">1006 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">1066 of the Greeks,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܕܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and of the Arabs</ab>
+<ab xml:id="s7" xml:lang="syr">ܩܠܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">135,</ab>
+<ab xml:id="s8" xml:lang="syr">135:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">135,</ab>
+<ab xml:id="s9" xml:lang="syr">ܢܦܲܩ̣ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܥܠ ܩܵܠܘܿܢܝܼܩܵܠܵܐ (ܩܵܠܝܼܩܵܠܵܐ؟ ܕܗ݀ܝ ܐܲܪܙܵܢ ܐܲܠܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Constantine, king of the Romans, went out against Qaliqala (Qaliqala?, which is Erzerum),</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܟܲܒ݂ܫܲܵܗ̇ ܘܫܲܒ݂ܩܲܗ̇ ܨܵܕܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and he captured it and left it desolate,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܤܵܡ̣ ܡܲܛܲܪܬܵܐ ܒܚܸܤܢܵܐ ܟܲܐܡܲܟ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and he placed a garrison in the fortress of Kamakh.</ab>
+<ab xml:id="s12" xml:lang="syr">ܥܲܒ݁ܕܐܲܠܠܵܗ ܕܹܝܢ ܒܲܪ ܥܵܠܝܼ ܟܲܕ݂ ܫܡܲܥ̣ ܒܡܵܘܬܹܗ ܕܐܲܒ݁ܘܼܐ̄ܠܥܲܒܵܐܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Now Abdallah, son of Ali, when he heard of the death of Abu&#x27;l-Abbas,</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܲܪܝܼ ܡܸܬ݂ܟ݁ܪܸܟ݂ ܒܲܡܕܝܼܼ̈ܢܵܬ݂ܵܐ ܘܡܲܡ̇ܠܸܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">began to travel through the cities and make himself king.</ab>
+<ab xml:id="s14" xml:lang="syr">ܐܲܒ݁ܘܼܓܲܥܦܵܪ ܫܲܕܲܪ ܥܠܵܘܗܝ ܠܐܲܒ݁ܘܼܡܘܼܤܠܸܡ ܪܹܫ ܚܲܝܠܵܐ ܘܲܙܕܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Abu Ja&#x27;far sent against him Abu Muslim, the commander of the army, and put him to flight.</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܵܦ ܗ݀ܘ ܐܲܒ݁ܘܼܡܘܼܤܠܸܡ ܪܹܫ ܚܲܝܠܵܐ ܡ̣ܪܲܕ݂ ܥܲܠ ܐܲܒ݁ܘܼܓ̰ܲܥܦܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Then that same Abu Muslim, the commander of the army, rebelled against Abu Ja&#x27;far,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟ݂ܵܪܹܟ݂ ܗ̄ܘ̣ܵܐ ܒܲܡܕܝܼܢ̈ܵܬ݂ܵܐ ܕܢܸܚܛܘܿܦ ܡܲܠܟ݁ܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and went around the cities to seize the kingdom.</ab>
+<ab xml:id="s17" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܫܲܕܲܪ ܠܘܵܬܹܗ ܐܲܒ݁ܘܼܓܲܥܦܵܪ ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܥܝܼܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Then Abu Ja&#x27;far sent to him a man named Isa,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܫܲܕܠܹܗ ܘܐܲܝܼܬ݁ܝܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">who persuaded him and brought him.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܥܲܡ ܗܵܝ̇ ܕܥܲܠ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And as soon as he entered,</ab>
+<ab xml:id="s20" xml:lang="syr">ܪܡܲܙ ܐܲܒ݁ܘܼܓܲܥܦܵܪ ܘܐܸܬ݂ܩ̣ܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Abu Ja&#x27;far made a sign, and he was killed.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܬܸܩܢܲܬ݀ ܠܹܗ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And the kingdom of the Arabs was firmly established for him.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܦ̮ܩܲܕ݂ ܘܐܸܬ݂ܒܲܢܝܲܬ݀ ܡܝܼܠܝܼܛܝܼܢܝܼ ܐܲܝܟ݂ ܕܡ̣ܢ ܩܕܝܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And he commanded, and Melitene was rebuilt as formerly,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܤܵܡ̣ ܒܵܗ̇ ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and he stationed an army in it.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܬܘܼܒ݂ ܠܩܵܠܘܿܢܝܼܩܵܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And he also rebuilt Qaliqala,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܤܵܡ̣ ܒܵܗ̇ ܡܲܛܲܪܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and placed a garrison in it.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܲܫܢܲܬ݂ ܐܥܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And in the year 1071,</ab>
+<ab xml:id="s27" xml:lang="syr">ܗܵܢܵܐ ܐܸܫ̣ܬܲܥ̣ܒܲܕ݂ ܠܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">this [land] was subjugated to the Arabs:</ab>
+<ab xml:id="s28" xml:lang="syr">ܗܵܘ̇ ܕܡ̣ܢ ܓܲܪܒ݁ܝܵܐ ܝܲܡܵܐ ܕܩܲܤܦܝܼܵܐ ܡܬܲܚܸܡ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">that which from the north the Caspian Sea borders,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܡ̣ܢ ܡܲܕ݂ܢ̱ܚܵܐ ܓܘܼܪܓܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and from the east Gorgan,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܡ̣ܢ ܬܲܝܡܢܵܐ ܡܵܕܲܝ ܘܲܡܢܵܬ݂ܐ ܡ̣ܢ ܦܲܪܬܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and from the south Media and a portion of Parthia,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡ̣ܢ ܡܲܥ̱ܪܒ݂ܵܐ ܕܝ̈ܠܵܡܵܝܹܐ (ܕܝܼܠܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and from the west Daylam (Dylum,</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܝܼܠܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Deylam,</ab>
+<ab xml:id="s33" xml:lang="syr">ܪܘܼܕܒܲܪ؟ ܘܐܝܼܬ݂ ܒܹܗ ܚܲܡܸܫ ܡܕܝܼ̈ܢܵܢ ܒܫܘܼܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Rudbar?). And in it are five walled cities;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܤܒ݂ܝܼܣ ܒܛܘܼܪܹ̈ܐ ܘܲܒ݂ܲܥܵܒܹܐ ܘܡܲܪ̈ܓܹܐ ܘܢܲܚ̈ܠܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and it is dense with mountains, forests, meadows, and valleys,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܥܲܤܩܝܼܢ ܡܲܥܠܵܢܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and its entrances are difficult.</ab>
+<ab xml:id="s36" xml:lang="syr">ܐܘܼܪܟܹܗ ܕܹܝܢ ܡ̣ܢ ܡܲܕ݂ܢ̱ܚܵܐ ܠܡܲܥܪܒ݂ܵܐ ܦܲܪ̈ܤܚܹܐ ܐܲܪܒ݁̇ܥܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Its length from east to west is forty parasangs,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܦܬܵܝܹܗ ܡ̣ܢ ܓܲܪܒ݁ܝܵܐ ܠܬܲܝܡܢܵܐ ܥܸܤܪܝܼܢ ܦܲܪ̈ܤܚܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and its width from north to south is twenty parasangs.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐ̄ܥܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And in the year 1073</ab>
+<ab xml:id="s39" xml:lang="syr">1073 ܕܝܵܘܢܵܝܹ̈ܐ (762 ܠܡܵܪܲܢ؟) ܒܢܵܐ ܐܲܒ݁ܘܼܓܲܥܦܵܪ ܥܲܠ ܕܸܩܠܲܬ݂ ܡܕܝܼܢ̄ܬܵܐ ܠܥܸܠ ܡ̣ܢ ܩܛܝܼܤܦܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">1073 of the Greeks (762 of our Lord?), Abu Ja&#x27;far built a city on the Tigris above Ctesiphon,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܩܪܵܗ̇ ܒܲܓ݂ܕܵܐܕ ܡ̣ܢ ܫܸܡ ܨܲܠܡܵܐ ܕܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܒܕ݂ܘܼܟ݁ܬ݂ܵܐ ܗܵܝܵ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and called it Baghdad, after the name of an idol that was in that place;</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܝܼܬܸܒ݂ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and he resided in it.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܢ̄ܬܵܐ ܡ̣ܪܲܕ݂ ܥܠܵܘܗܝ ܡܵܚܲܡܵܕ ܐ̄ܢܵܫ ܡ̣ܢ ܒܢܲܝ̈ ܥܵܠܝܼ ܚܲܬ݂ܢܵܐ ܕܲܢܒ݂ܝܼܗܘܿܢ ܘܒܲܪ ܕܵܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And a year later, a certain Muhammad, from the descendants of Ali the son-in-law of their prophet and his cousin, rebelled against him;</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܐܸܬ݂ܢܲܓܕܲܬ̤ ܒܵܬ݂ܪܹܗ ܟܠܵܗ̇ ܛܲܝܵܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and all Arabdom was drawn after him.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܐܲܠ ܥܠܵܘܗܝ ܥܝܼܤܵܐ ܪܹܫ ܚܲܝܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And Isa, the commander of the army, went against him,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܩܲܛ̣ܠܹܗ ܒܝܲܬܪܸܒ݁ ܒܝܼܪ̈ܲܚ ܪܵܡܵܨܵܐܢ ܘܨܵܘܡܵܐ ܕܝܼܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and killed him in Yathrib during the month of Ramadan and their fast.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܡ̣ܪܲܕ ܐܸܒ݁ܪܵܗܝܼܡ ܐܲܚܘܼܗܝ ܕܗܵܢܵܐ ܒܒ݂ܘܿܨܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And Ibrahim, the brother of this man, also rebelled in Basra,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܐܵܦ ܗ݀ܘ ܐܸܬ݂ܩܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and he too was killed.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܢܦܲܩܼܘ ܟܲܙܵܪ̈ܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And in that year the Khazars went out,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܘ ܚܲܡܫܝܼܢ ܐܲܠܦܲܝ̈ܐ ܢܲܦ̮ܫ̈ܬ݂ܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and took fifty thousand souls captive.</ab>
+<ab xml:id="s50" xml:lang="syr">1071 ܟܒܲܫܼܘ ܛܲܝ̈ܝܹ̈ܐ ܠܐܲܦܪܝܼܩܝܼ. ܐܵܦ ܓܹܝܪ ܘܐܲܬ݂ܪܵܐ ܛܲܒܵܪܸܤܬܵܐܢ ܒܙܲܒ݂ܢܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">[In] 1071 the Arabs conquered Africa. For also the region of Tabaristan at this time</ab>
+</div>
+</body></text>
+</TEI>

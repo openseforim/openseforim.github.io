@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Eliezer ben Ḥalafta (Amora)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333729.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333729.html"><head>R&#x27; Eliezer ben Ḥalafta (Amora)</head>
+<ab xml:id="s1" xml:lang="he">נזכר ויק&quot;ר פכ&quot;ז-ד ר&#x27; אחא אומר בשמו, ובקה&quot;ר פ&quot;ג-טו גרס ר&#x27; אחא בשם ר&#x27; חלפתא. וגרסא הנכונה כדמובא אמור-יב ר&#x27; אחא בשם ר&#x27; שמואל בר נחמני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Vayikra Rabbah 27:4 [where] R&#x27; Aḥa speaks in his name, and in Kohelet Rabbah 3:15 the reading is R&#x27; Aḥa in the name of R&#x27; Ḥalafta. And the correct reading is as is brought in [Pesikta de-Rav Kahana] Emor 12: R&#x27; Aḥa in the name of R&#x27; Shmuel bar Naḥmani.</ab>
+</div>
+</body></text>
+</TEI>

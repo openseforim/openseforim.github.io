@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Dimi bar Abba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/383503.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/383503.html"><head>Rav Dimi bar Abba</head>
+<ab xml:id="s1" xml:lang="he">נזכר ברכות נג: אמר רב זביד ואיתימא רב דימי בר אבא מחלוקת בשכח במזיד ד&quot;ה יחזור למקומו ויברך, ובע&quot;ז טו: אמר כדרך שאסור למכור לעכ&quot;ום כך אוסר למכור לישראל החשוד למכור לעכ&quot;ום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Berakhot 53b: Rav Zevid said, and some say Rav Dimi bar Abba: &quot;The dispute applies when he forgot, [but] if he did so intentionally, everyone agrees that he must return to his place and recite the blessing&quot;; and in Avodah Zarah 15b he said: &quot;Just as it is forbidden to sell to a gentile, so is it forbidden to sell to an Israelite who is suspected of selling to a gentile.&quot;</ab>
+</div>
+</body></text>
+</TEI>

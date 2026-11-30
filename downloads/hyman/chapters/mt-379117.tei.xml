@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bati (or Ba&#x27;ati) bar Toviyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379117.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379117.html"><head>Bati (or Ba&#x27;ati) bar Toviyah</head>
+<ab xml:id="s1" xml:lang="he">בקידושין ע: הכריז רב יהודה בטי בר טוביא ברמות רוחא לא שקיל גיטא דחירותא, ובסוף ע&quot;ז יסופר שמר יהודה (וגרסת רש&quot;י ותוס&#x27; רב יהודה) ובאטי בר טובי הוו יתבי קמיה דשבור מלכא והביאו לפניהם אתרוגא פסק אכל, פסק ויהיב לבאטי בר טובי, הדר דצה (הסכין) עשר זימני בארעא ויהיב למר יהודה, א&quot;ל באטי ואנא לא בר ישראל? א&quot;ל אידכר מאי עבדת באורתא (ופרש&quot;י דרך פרסים למסור נשים לאכסנאים ור&quot;י לא קבלן, ובאטי קבלן, ובתוס&#x27; שם מפרש שלא חטא בזה שעדיין היה עבד קצת שמעוכב גט שחרור).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Kiddushin 70b, Rav Yehudah proclaimed: &quot;Bati bar Toviya, out of arrogance, did not take a writ of manumission.&quot; And at the end of Avodah Zarah [76b] it is recounted that Mar Yehudah (and the reading of Rashi and Tosafot is Rav Yehudah) and Ba&#x27;ati bar Tovi were sitting before King Shapur, and they brought a citron before them. &quot;He cut [a piece] and ate, cut [another piece] and gave it to Ba&#x27;ati bar Tovi. Then he stuck it&quot; (the knife) &quot;ten times into the ground, and [cut a piece and] gave it to Mar Yehudah. Ba&#x27;ati said to him: &#x27;And am I not a Jew?&#x27; He said to him: &#x27;Remember what you did last night&#x27;&quot; (and Rashi explained: It is the custom of the Persians to hand over women to guests, and Rav Yehudah did not accept them, whereas Ba&#x27;ati accepted them; and in Tosafot there it is explained that he did not sin in this, as he was still partially a slave who lacked a writ of manumission).</ab>
+</div>
+</body></text>
+</TEI>

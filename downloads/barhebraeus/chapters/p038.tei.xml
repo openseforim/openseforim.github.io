@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 38</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p038.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p038.html"><head>Page 38</head>
+<ab xml:id="s1" xml:lang="syr">ܡܸܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">36 ܓܠܲܫ̈ܒܲܝܵܐ ܕܲܝܗܘܼ̈ܕܵܝܹܐ ܕܲܒ݂ܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">38 the captives of the Jews who were in Egypt,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܫܲܕܲܪ ܩܘܼܪ̈ܒܵܢܹܐ ܠܐܸܠܝܼܥܵܙܲܪ ܪܲܒ݁ܟܵܗܢܹ̈ܐ ܘܲܬ݂ܒܲܥ̣ ܟܬ݂ܵܒܲܝ̈ ܩܘܼܕܫܵܐ ܘܲܡܦܲܫ̈ܩܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he sent offerings to Eleazar the high priest, and requested the Holy Scriptures and translators.</ab>
+<ab xml:id="s4" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܟܬܲܒ݂ ܐܸܢܘܿܢ ܠܲܟ݂ܬ݂ܵܒܹ̈ܐ ܒܕܲܗܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">He, then, wrote the Scriptures in gold,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܫܲܕܲܪ ܥܲܡ ܫܲܒ݂ܥܝܼܢ ܘܲܬ݂ܪܹܝܢ ܚܲܟ݁ܝ̈ܡܹܐ ܕܲܡܦܵܤܝܼܢ ܒܲܬ݂ܪ̈ܲܝܗܘܿܢ ܠܸܫܵܢܹ̈ܐ ܝܵܘܢܵܝܵܐ ܘܥܸܒ݂ܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and sent them with seventy-two wise men who were proficient in both languages, Greek and Hebrew,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܡ̣ܢ ܟܠ ܫܲܒ݂ܛܵܐ ܫܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">six from each tribe.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܗ݀ܘ ܡܲܠܟܵܐ ܐܵܘܬܸܒ݂ ܐܸܢܘܿܢ ܒܦܘܿܪܘܿ ܒܦܵܪܘܿ؟) ܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And the king settled them on the island of Pharos (Pharos?);</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܠܗܘܿܢ ܟܘܼܪ̈ܚܹܐ ܬܠܵܬ݂ܝܼܢ ܘܸܫܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he built for them thirty-six cells,</ab>
+<ab xml:id="s9" xml:lang="syr">ܠܟ݂ܠ ܬܪܹܝܢ ܚܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">one for every two,</ab>
+<ab xml:id="s10" xml:lang="syr">ܟܲܕ݂ ܙܲܗܲܪ ܐܸܢܘܿܢ ܕܡܸܕܸܡ ܠܵܐ ܢܫܲܚܠܦܘܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">while warning them that they should not alter anything.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܦܲܫܸܩܼܘ ܠܲܟ̈ܬܵܒܹܐ ܒܝܵܘ̈ܡܵܬܵܐ ܫܲܒ݂ܥܝܼܢ ܘܲܬ݂ܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And they translated the Scriptures in seventy-two days,</ab>
+<ab xml:id="s12" xml:lang="syr">ܟܠ ܬܪܹܝܢ ܠܟ݂ܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">each pair translating all of them.</ab>
+<ab xml:id="s13" xml:lang="syr">ܗ݀ܘܲܝ̈ ܬܠܵܬ݂ܝܼܢ ܘܫܸܬ݂ ܡܲܦ̈ܩܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">They were thirty-six translations,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܟܲܕ݂ ܬ݂ܦܲܚܲܡܘ ܥܲܡ ܚ̈ܕܵܕܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and when they were compared with one another,</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܸܫܬ݁ܟܲܚܘ ܕܫܵܠ̇ܡܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">they were found to agree,</ab>
+<ab xml:id="s16" xml:lang="syr">ܐܲܝܟ ܗܵܘ̇ ܕܚܲܕ݂ ܐܲܦܸܩ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">as though one person had translated them.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܤܵܡ ܐܸܢܘܿܢ ܡܲܠܟܵܐ ܒܒ݂ܝܼܒ݁ܠܝܼܘܿܬܝܼܩܝܼ ܕܝܼܠܹܗ ܒܐܵܠܹܟ݂ܤܲܢܕܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And the king placed them in his library in Alexandria.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܸܤܪܝܼܢ ܘܐܲܪܒܲܥ ܕܝܼܠܹܗ ܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܤܘܼܪܝܼܵܐ ܒܵܬܲܪ ܐܲܢܛܝܵܟ݂ܘܿܣ ܤܘܿܛܲܝܪ ܐܲܢܛܝܵܟ݂ܘܿܣ ܕܐܸܬ݂ܩܪܝܼ ܐܲܠܵܗܵܐ ܫ̈ܢܲܝܵܐ ܚܲܡܫܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in his twenty-fourth year, Antiochus, who was called God (Theos), reigned over Syria after Antiochus Soter for fifteen years.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ܝܼܢ ܘܐܲܪܒܲܥ ܕܝܼܠܹܗ ܡ̣ܪܲܕܘ ܦܲܪ̈ܬܘܵܝܹܐ ܐܵܘܟܹܝܬ݂ ܐܲܪ̈ܡܢܵܝܹܐ ܥܲܠ ܡܵܩܹ̈ܕ݂ܘܿܢܵܝܹܐ ܐܵܘܟܹܝܬ݂ ܝܵܘ̈ܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And in his thirty-fourth year, the Parthians, that is, the Persians {OCR?}, rebelled against the Macedonians, that is, the Greeks,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܲܩ̣ܝܼܡܘ ܠܗܘܿܢ ܡܲܠܟܵܐ ܕܲܫܡܹܗ ܐܲܪܫܵܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and they set up for themselves a king named Arsaces,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܡ̣ܢ ܗܵܝܕܲܝܢ ܐܸܬ݂ܩܪܝܼܘ ܐܲܪ̈ܫܵܩܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and from then on they were called Arsacids.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܪ̈ܗܘܿܡܵܝܹܐ ܥܕܲܡܵܐ ܠܐܲܪܒܲܥ ܪܸ̈ܒ݁ܘܵܬ݂ܵܐ ܩܲܛܸܠܼܘ ܡ̣ܢ ܓܲܠܠܵܝܹ̈ܐ ܘܩܲܐܠܵܝܹ̈ܐ (ܩܲܠܬܵܝܹ̈ܐ؟ lrc)).</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And at this time the Romans killed up to forty thousand of the Gauls and Celts (Galatians?).</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܪܘܿܕܘܿܣ ܘܟ݂ܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܲܚܕܵܪ̈ܝܗܘܿܢ ܐܸܬ݁ܬ݁ܙܝܼܥܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And Rhodes and all the regions around it were shaken,</ab>
+<ab xml:id="s24" xml:lang="syr">ܐܲܝܟ݂ ܕܐܵܦ ܩܘܿܠܘܿܤܘܿܣ ܪܲܒܵܐ ܢܦܲܠ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">so that even the great Colossus fell.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܲܠܸܨܘܼ ܬܘܼܒ݂ ܒܲܩܪܵܒ݂ܵܐ ܠܤܹܪܵܩܘܼܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And they also pressed Syracuse hard in war,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܲܚܪܸܒ݂ܘ ܐܵܦ ܠܩܵܦܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and they also destroyed Capua.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܤܝܼܩܝܼܠܝܼܵܐ ܐܸܫܬܲܥܒ݁ܕܲܬ݀ ܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And Sicily was subjugated to them,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܗܵܟ݂ܘܵܬ݂ ܡܕܝܼ̈ܢܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܬܵܐ ܒܐܝܼܒ݂ܪܝܼܵܐ (ܐܸܤܦܵܢܝܼܵܐ؟).</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and likewise many cities in Iberia (Spain?).</ab>
+<ab xml:id="s29" xml:lang="syr">ܒܵܬܲܪ ܦܛ ܝܼܠܵܕܲܠܦܘܿܣ ܦܛܘܿܠܘܿܡܹܐܘܿܣ ܐܘܼܪܓܵܛܝܼܣ ܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">After Philadelphus, Ptolemy Euergetes, that is,</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܘܼܡܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">the Benefactor,</ab>
+<ab xml:id="s31" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ ܘܫܸܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">twenty-six years.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܲܡ̣ܠܸܟ݂ ܒܤܘܼܪܝܵܐ ܤܹܠܵܘܩܘܿܣ ܩܵܠܘܿܢܝܼܩܘܿܣ ܫ̈ܢܲܝܵܐ ܥܸܤܪܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And in this same year, Seleucus Callinicus reigned in Syria for twenty years.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܠܩܵܠܘܿܢܝܼܩܘܿܣ ܕܗ݀ܝ ܪܲܩܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And he built Callinicus, which is Raqqa,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܠܩܲܪܩܝܼܤܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and Circesium.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܤܠܵܘܩܘܿܣ ܩܪܘܿܢܘܿܣ ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And after him, Seleucus Ceraunus, three years.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܐܲܢܛܝܵܟ݂ܘܿܣ ܪܲܒܵܐ ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂ܝܼܢ ܘܫܸܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And after him, Antiochus the Great, thirty-six years.</ab>
+<ab xml:id="s37" xml:lang="syr">ܚܘܼܢܝܵܐ ܕܹܝܢ ܪܹܫܟܵܗ̈ܢܹܐ ܟܲܕ݂ ܠܡܲܕܲܐܬ݂ܵܐ ܕܲܥܝܵܕܵܐ ܠܵܐ ܨܒ݂ܵܐ ܠܡܸܬܲܠ ܠܡܲܠܟܵܐ ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Now Onias the high priest, when he was not willing to give the customary tribute to the king of Egypt,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܸܬ݂ܚܲܡܲܬ݂ ܡܲܠܟܵܐ ܘܐܸܬ݂ܥܲܬܲܕ݂ ܠܲܡܓܲܡܵܪܘܼ ܠܲܝܗܘܼ̈ܕܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">the king became enraged and prepared to destroy the Jews.</ab>
+<ab xml:id="s39" xml:lang="syr">ܗܵܝܕܲܝܢ ܝܵܘܤܝܼܦܘܿܣ ܚܲܪ݁ܝܼܡܵܐ ܘܚܲܝܠܬ݂ܵܢܵܐ ܐܸܫܬܲܕܲܪܘ (ܐܸܫܬܲܕܲܪ؟ ܠܘܵܬܹܗ ܡ̣ܢ ܝܗ̄ܘܼ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Then Joseph, a shrewd and energetic man, was sent to him by the Jews,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܠܹܗ ܪܵܚ̇ܡܵܐ (ܪ̈ܲܚܡܹܐ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and he became his friend,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܲܢܝܼܚ ܪܘܼܓܹܙܹܗ ܘܲܫ̣ܩܲܠ ܡܸܢܹܗ ܕܐܘܼܪܵܓ݂ܵܛܝܼܣ ܐܵܦ ܫܘܼܠܛܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and appeased his anger, and also received authority from Euergetes.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܡ̣ܢ ܗܵܝܕܹܲܝܢ ܪܲܒ݁ ܚܲܝܠܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And from then on, a general</ab>
+</div>
+</body></text>
+</TEI>

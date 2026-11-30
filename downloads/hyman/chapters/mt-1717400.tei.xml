@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ḥinena</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717400.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717400.html"><head>Ḥinena</head>
+<ab xml:id="s1" xml:lang="he">אימי בר חיננא מגילה פ&quot;א הי&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Imi bar Ḥinena, Yerushalmi Megillah 1:11.</ab>
+<ab xml:id="s2" xml:lang="he">רב איקא בר חיננא שבת לט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Rav Ika bar Ḥinena, Shabbat 39b.</ab>
+<ab xml:id="s3" xml:lang="he">רב דימי בר חיננא עירובין סא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Rav Dimi bar Ḥinena, Eruvin 61a.</ab>
+<ab xml:id="s4" xml:lang="he">ר&quot;ה בר חיננא ברכות ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Rav Huna bar Ḥinena, Berakhot 30a.</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; חייא בר חיננא מנחות נג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Ḥiyya bar Ḥinena, Menaḥot 53b.</ab>
+<ab xml:id="s6" xml:lang="he">רב חנא בר חיננא פסחים קו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Ḥana bar Ḥinena, Pesaḥim 106b.</ab>
+<ab xml:id="s7" xml:lang="he">עולא בר חיננא סוכה לג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Ulla bar Ḥinena, Sukkah 33a.</ab>
+<ab xml:id="s8" xml:lang="he">רב עוקבא בר חיננא פסחים צא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Ukva bar Ḥinena, Pesaḥim 91a.</ab>
+<ab xml:id="s9" xml:lang="he">רבין בר חיננא פסחים קט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Ravin bar Ḥinena, Pesaḥim 109b.</ab>
+</div>
+</body></text>
+</TEI>

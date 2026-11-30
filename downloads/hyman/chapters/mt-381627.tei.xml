@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Gamliel of Kuntiyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381627.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381627.html"><head>Gamliel of Kuntiyah</head>
+<ab xml:id="s1" xml:lang="he">(שם מקום).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(Name of a place).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר נדרים ספ&quot;י שר&#x27; מנא סלק מישרי גדרא גמליאל דקונתיה ואח&quot;כ התיר לגמליאל בר בריה, ובסה&quot;ד העתיק בטעות ר&quot;ג בר בריה דר&#x27; מנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned at the end of chapter 10 of [Yerushalmi] Nedarim, that R&#x27; Mana went up to release the fence [vow] of Gamliel of Kuntiyah, and afterwards he released [a vow] for Gamliel his grandson; and in Seder HaDorot he copied erroneously &quot;Rabban Gamliel the grandson of R&#x27; Mana.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובמו&quot;ק פ&quot;ג ה&quot;ה יב: יסופר כשנפטר גמליאל דקונתיה קברוהו כורסאי (אנשי כורסאי) גבון, לבתר ג&#x27; יומין אימלכון מחזרא יתיה (לקברו במקומו) אתון ושאלון לר&#x27; סימון, ומזה מוכח שהיה בדור השני והשלישי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Moed Katan 3:5, 12b, it is recounted that when Gamliel of Kuntiyah passed away, &quot;the Kursians&quot; (the people of Kursi) &quot;buried him among themselves; after three days they reconsidered returning him&quot; (to bury him in his own place), &quot;and they came and asked R&#x27; Simon.&quot; From this it is proven that he lived in the second and third generations.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Kahana</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335925.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335925.html"><head>Rav Kahana</head>
+<ab xml:id="s1" xml:lang="he">כבר האריך בסה&quot;ד כמה ר&quot;כ הוי, ולאחר עיון רב נראה בבירור שלא פחות מן חמשה אמוראים היו בשם רב כהנא,</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Seder HaDorot has already discussed at length how many [sages named] Rav Kahana there were, and after much investigation it appears clearly that there were no fewer than five Amoraim by the name of Rav Kahana:</ab>
+<ab xml:id="s2" xml:lang="he">• תלמיד חבר דרב וחבר דרב אסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">• A disciple-colleague of Rav and a colleague of Rav Assi.</ab>
+<ab xml:id="s3" xml:lang="he">• תלמידו דרב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">• A disciple of Rav.</ab>
+<ab xml:id="s4" xml:lang="he">• ר&quot;כ תלמידו דרב יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">• Rav Kahana, a disciple of Rav Yehuda.</ab>
+<ab xml:id="s5" xml:lang="he">• תלמידו הגדול דרבא וממנו קבל רב אשי והיה הריש בפום נהרא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">• The great disciple of Rava, from whom Rav Ashi received [tradition], and who was the head [of the academy] in Pum Nahara.</ab>
+<ab xml:id="s6" xml:lang="he">• היה חבר רב אשי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">• [One who] was a colleague of Rav Ashi.</ab>
+<ab xml:id="s7" xml:lang="he">ונבארם אחד לאחד ע&quot;פ מקורים היותר נאמנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And we shall explain them one by one according to the most reliable sources.</ab>
+</div>
+</body></text>
+</TEI>

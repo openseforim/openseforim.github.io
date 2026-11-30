@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Ami</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716885.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716885.html"><head>R&#x27; Ḥiyya bar Ami</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דעולא שאמר תמיד משמיה כברכות ח., שבת יז: עט. קי., (ובגיטין כב. אר&quot;ח בר אסי משמיה דעולא וצ&quot;ל בר אמי) ב&quot;ב קסג., סנהדרין כו. [לגרסת דק&quot;ס] ע&quot;ז לז., ובע&quot;ז כג: יתיב ר&quot;נ ועולא ואבימי בר פפי ויתיב ר&quot;ח בר אמי גבייהו, ובחגיגה כה: ר&#x27; חייא בר אבא משמיה דעולא בית הפרס שנידש טהור גרסת התוס&#x27; בבכורות כט: ר&quot;ח בר אמי, ובערכין כח: אמר משמיה דחולפנא (או אולפנא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Ulla, in whose name he always reported, as in Berakhot 8a, Shabbat 17b, 79a, 110a, (and in Gittin 22a: &quot;R&#x27; Ḥiyya bar Asi said in the name of Ulla,&quot; and one must read: &quot;bar Ami&quot;), Bava Batra 163a, Sanhedrin 26a [according to the reading of Dikdukei Soferim], Avodah Zarah 37a; and in Avodah Zarah 23b: &quot;Rav Naḥman, Ulla, and Avimi bar Papi were sitting, and R&#x27; Ḥiyya bar Ami was sitting beside them&quot;; and in Ḥagigah 25b: &quot;R&#x27; Ḥiyya bar Abba [said] in the name of Ulla: A beit ha-peras [a field containing crushed bones from a plowed-over grave] that has been trodden down is ritually pure&quot;—the reading of Tosafot in Bekhorot 29b is &quot;R&#x27; Ḥiyya bar Ami&quot;; and in Arakhin 28b he reported in the name of Ḥulpana (or Ulpana).</ab>
+<ab xml:id="s2" xml:lang="he">וידוע המאמר שמובא על שמו בכמה מקומות אשתו ארוסה לא אונן ולא מיטמא לה וכו&#x27;, והמקור הוא בכתובות נג. שאמר לר&quot;נ ועולא ואבימי ב&quot;פ תנינא אשתו ארוסה וכו&#x27;, ומזה מובא בב&quot;מ יח. בלשון מדתני, וביבמות מג: בלשון והתני, ובסנהדרין כח: נפל טעות שגרס שם כדאמר רב חייא בר אמי משמיה דעולא וצ&quot;ל כדתני, וביבמות כט: חסר תיבת בר אמי, ובכתובות פט: מדתני ר&#x27; חייא בר אבין וצ&quot;ל בר אמי, ובסנהדרין מג: ר&#x27; חייא בר אשי א&quot;ר חסדא גרסת דק&quot;ס ר&#x27; חייא בר אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And well-known is the statement brought in his name in several places: &quot;For his betrothed wife, he neither enters the state of acute mourning [onen] nor defiles himself for her, etc.&quot; And the source is in Ketubot 53a, where he said to Rav Naḥman, Ulla, and Avimi bar Papi: &quot;I taught [a baraita]: For his betrothed wife, etc.&quot; And from this it is brought in Bava Metzia 18a with the phrasing &quot;from that which [R&#x27; Ḥiyya bar Ami] taught,&quot; and in Yevamot 43b with the phrasing &quot;and did not [R&#x27; Ḥiyya bar Ami] teach,&quot; and in Sanhedrin 28b an error crept in, for the reading there is &quot;as Rav Ḥiyya bar Ami said in the name of Ulla,&quot; and one must read &quot;as [Rav Ḥiyya bar Ami] taught,&quot; and in Yevamot 29b the words &quot;bar Ami&quot; are missing, and in Ketubot 89b: &quot;from that which R&#x27; Ḥiyya bar Avin taught,&quot; and one must read &quot;bar Ami&quot;; and in Sanhedrin 43b: &quot;R&#x27; Ḥiyya bar Ashi said that Rav Ḥisda said&quot;—the reading of Dikdukei Soferim is &quot;R&#x27; Ḥiyya bar Ami.&quot;</ab>
+</div>
+</body></text>
+</TEI>

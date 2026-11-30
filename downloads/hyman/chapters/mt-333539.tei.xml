@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa of Difta</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333539.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333539.html"><head>Rav Aḥa of Difta</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבינא כדמצינו תמיד שהקשה לרבינא כשבת קלט:, ביצה כא:, יבמות ח. נד:, נדרים כג. סו:, נזיר מב., גיטין עג., ב&quot;ק יד. כה: כו. צו. קטז:, ב&quot;מ ה: ז. ז: לה: נה. סה., ב&quot;ב קסט., סנהדרין טו. מב. נג. סא. סו:, זבחים ד. נח., מנחות ח:, חולין קט:, בכורות יט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Ravina, as we constantly find that he raised difficulties to Ravina, as in Shabbat 139b; Beitzah 21b; Yevamot 8a, 54b; Nedarim 23a, 66b; Nazir 42a; Gittin 73a; Bava Kamma 14a, 25b, 26a, 96a, 116b; Bava Metzia 5b, 7a, 7b, 35b, 55a, 65a; Bava Batra 169a; Sanhedrin 15a, 42a, 53a, 61a, 66b; Zevaḥim 4a, 58a; Menaḥot 8b; Ḥullin 109b; Bekhorot 19b.</ab>
+<ab xml:id="s2" xml:lang="he">והיה חבירו דמר בר רב אשי כברכות מה: יהודה בר מרימר ומר בר רב אשי ורב אחא מדיפתא כרכי ריפתא בהדי הדדי לא הוה בהו חד דהוה מופלג מחבירו לברוכי - אתו לקמיה דמרימר (מרימר מלך אחר רב אשי בסורא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he was the colleague of Mar bar Rav Ashi, as in Berakhot 45b: &quot;Yehudah bar Mareimar, Mar bar Rav Ashi, and Rav Aḥa of Difta ate bread together. None among them was more distinguished than his fellow to recite the blessing [for them]—they came before Mareimar&quot; (Mareimar reigned after Rav Ashi in Sura).</ab>
+<ab xml:id="s3" xml:lang="he">ונראה שמה שאמרו חולין מז. ההיא יתירתא דאתאי לקמיה דמרימר הוה יתיב רב אחא אבבא הוא רב אחא מדיפתי, וביוחסין ובסה&quot;ד כתבו וז&quot;ל רב אחא מדיפתא אמר לרבינא לפני רבא יבמות ח., ושגגה יצאה מהם כי דברי רבא לא קאי עליהם אך קאי לתרץ תיבת &quot;עלייהו&quot; אבל רב אחא מדיפתא, היה מאוחר הרבה כאשר פרשנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And it appears that what they said in Ḥullin 47a: &quot;A certain extra [lobe of a lung] that came before Mareimar, Rav Aḥa was sitting at the gate,&quot; refers to Rav Aḥa of Difti. And in Yuḥasin and in Seder HaDorot they wrote, and these are their words: &quot;Rav Aḥa of Difta said to Ravina before Rava, Yevamot 8a.&quot; And an error issued from them, because the words of Rava do not refer to them, but rather refer to resolving the word &quot;upon them&quot; (&#x27;alayhu); however, Rav Aḥa of Difta was much later, as we have explained.</ab>
+<ab xml:id="s4" xml:lang="he">וב&quot;ב יב: יסופר שרצו למנותו לרב אחא מדיפתא לריש מתיבתא במתא מחסיא, אך מר בר רב אשי הדימו וקרא אנפשיה כל המריעין לו לא במהרה מטיבין לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Bava Batra 12b it is recounted that they wanted to appoint Rav Aḥa of Difta as head of the academy in Mata Meḥasya, but Mar bar Rav Ashi forestalled him, and he applied to himself: &quot;Anyone to whom misfortune comes, good does not quickly come to him.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וכן אמר כן ב&quot;ק פ:, ובסדר עולם זוטא מביא שהיה החכם דריש גלותא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly he said thus in Bava Kamma 80b. And in Seder Olam Zuta it brings that he was the sage of the Exilarch.</ab>
+</div>
+</body></text>
+</TEI>

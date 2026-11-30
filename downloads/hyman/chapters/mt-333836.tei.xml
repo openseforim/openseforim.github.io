@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: &quot;They say in the school of Rav&quot; [Amrei Bei Rav]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333836.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333836.html"><head>&quot;They say in the school of Rav&quot; [Amrei Bei Rav]</head>
+<ab xml:id="s1" xml:lang="he">בסנהדרין יז: אמרו שכ&quot;מ שאמרו אמרי בי רב, הוא רב הונא ומקשי והאמר ר&quot;ה אמרי בי רב, אלא (הוא) רב המנונא. ובאמת שניהם צדקו כי כשנפטר רב נשארה ישיבת סורא בלי ריש מתיבתא מפני כבודו דשמואל שנשאר רבן של כל הגולה בנהרדעא וכל גדולי תלמידי דרב באו ללמוד לפני שמואל, אבל ישיבת סורא לא נתבטלה והיו שם קיבוץ חכמים אשר המנהל היה רב המנונא כמבואר בערכו, וכל ספיקותיהם שלחו לשמואל וכדמצינו גיטין סו: פט., ב&quot;ב קנב:, סנהדרין כד:, שבועות מו., שלחו ליה מבי רב לשמואל ילמדנו רבינו, וכשאמרו התלמידים הלכה משמיה דרב נאמר שבת פה., עירובין פט: צד:, יבמות פג., אמרי בי רב משמיה דרב, וזה ודאי נאמר מגדולי תלמידי דרב, כר&quot;ה שמלך אחרי פטירת שמואל. וכן מצינו ברכות ג. אמר רב אדא בר אהבה אמרי בי רב והוא היה מגדולי תלמידי דרב. אבל גם מצינו בזבחים פז. אמרי בי רב מ&quot;ט דרב חסדא ושם הכונה בבהמ&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sanhedrin 17b they said that wherever it is said &quot;They say in the school of Rav,&quot; it is Rav Huna; and they object: &quot;Did not Rav Huna say, &#x27;They say in the school of Rav&#x27;? Rather, (it is) Rav Hamnuna.&quot; And in truth both of them were right, for when Rav passed away the yeshiva of Sura remained without a head of the yeshiva out of respect for Shmuel, who remained the master of the entire Exile in Nehardea, and all the greatest disciples of Rav came to study before Shmuel. However, the yeshiva of Sura was not abolished, and there was a gathering of sages there whose director was Rav Hamnuna, as is explained in his entry, and they sent all their doubts to Shmuel, as we find in Gittin 66b, 89a, Bava Batra 152b, Sanhedrin 24b, Shevuot 46a: &quot;They sent to Shmuel from the school of Rav: Let our master teach us.&quot; And when the disciples stated a halakhah in the name of Rav, it is said—Shabbat 85a, Eruvin 89b, 94b, Yevamot 83a—&quot;They say in the school of Rav in the name of Rav,&quot; and this was certainly said by the greatest disciples of Rav, such as Rav Huna, who reigned after the passing of Shmuel. And so we find in Berakhot 3a: Rav Adda bar Ahavah said, &quot;They say in the school of Rav,&quot; and he was among the greatest disciples of Rav. However, we also find in Zevaḥim 87a: &quot;They say in the school of Rav: What is the reason of Rav Ḥisda?&quot; and there the intention is: in the house of study.</ab>
+</div>
+</body></text>
+</TEI>

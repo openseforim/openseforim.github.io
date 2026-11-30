@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Idi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333589.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333589.html"><head>R&#x27; Idi</head>
+<ab xml:id="s1" xml:lang="he">היה בבלי ועלה לא&quot;י בזמן ר&#x27; אמי, כב&quot;מ פ&quot;ה ה&quot;ב שאמר ר&#x27; אידי כד סלקת מגלותא (לא&quot;י) אשכחית עובדא קומי ר&#x27; אמי, ובבבל נראה שקיבל מרב חסדא כיבמות פי&quot;א סה&quot;ב ר&#x27; אידי אמר קומי ר&#x27; יוסי (ר&#x27; אסי) בשם ר&#x27; חסדא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a Babylonian and went up to Eretz Yisrael in the time of R&#x27; Ami, as in Yerushalmi Bava Metzia 5:2, where R&#x27; Idi said: &quot;When I went up from the Exile (to Eretz Yisrael) I found a case before R&#x27; Ami.&quot; And in Babylonia it appears that he received [traditions] from Rav Ḥisda, as in Yerushalmi Yevamot 11, end of halakhah 2: &quot;R&#x27; Idi said before R&#x27; Yosi (R&#x27; Assi) in the name of Rav Ḥisda.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וברכות פ&quot;א ה&quot;ב ר&#x27; אידי ורב המנונא ורב אדא בר אחא בשם רב, ובל&quot;ס הפשט שר&#x27; אידי אמר בשם רב המנונא כי קיבל ממנו בהיותו בבבל. וכן מה שמצינו תנחומא לך-א ר&#x27; אידי ר&quot;ה בשם ר&#x27; יוסי בר&#x27; יהודה בשם ר&#x27; שמואל הוא ט&quot;ס, וצ&quot;ל כבירושלמי ברכות פ&quot;ב ה&quot;א ר&#x27; חונה ר&#x27; אורי (וצ&quot;ל ר&#x27; אידי) רב יוסף בשם רב יהודה. וכדמצינו את ר&#x27; אידי עם ר&#x27; הונא שאמרו שניהם בשם רשב&quot;נ כתנחומא אמור-טו. ושם בראשית-לג אר&quot;ה בשמו, והוא ר&#x27; הונא השני, ושניהם עלו לא&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Berakhot 1:2: &quot;R&#x27; Idi and Rav Hamnuna and Rav Adda bar Aḥa in the name of Rav,&quot; and without doubt the plain meaning is that R&#x27; Idi said in the name of Rav Hamnuna, because he received [traditions] from him while he was in Babylonia. And similarly, what we find in Tanḥuma Lekh Lekha 1: &quot;R&#x27; Idi, R&#x27; Huna in the name of R&#x27; Yosi bar R&#x27; Yehuda in the name of R&#x27; Shmuel&quot; is a scribal error, and one must read as in Yerushalmi Berakhot 2:1: &quot;R&#x27; Ḥuna, R&#x27; Uri (and one must read R&#x27; Idi), Rav Yosef in the name of Rav Yehuda.&quot; And just as we find R&#x27; Idi with R&#x27; Huna, that both of them said in the name of R&#x27; Shmuel bar Naḥmani, as in Tanḥuma Emor 15. And there in Bereshit 33, R&#x27; Huna said in his name, and he is R&#x27; Huna the Second, and both of them went up to Eretz Yisrael.</ab>
+<ab xml:id="s3" xml:lang="he">ונזכר פסחים פ&quot;ט ה&quot;א, סוכה פ&quot;ב ה&quot;ח, ביצה פ&quot;ג ה&quot;ד, נדרים פ&quot;ו ה&quot;ח, סנהדרין פ&quot;א ה&quot;ב-ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is mentioned in Yerushalmi Pesaḥim 9:1, Yerushalmi Sukkah 2:8, Yerushalmi Beitzah 3:4, Yerushalmi Nedarim 6:8, Yerushalmi Sanhedrin 1:2-4.</ab>
+<ab xml:id="s4" xml:lang="he">האומרים בשמו מצינו רב משרשיה כר&quot;ה פ&quot;ד ה&quot;ח, ולר&#x27; בון בר חייא מתרץ קושייתו כביצה פ&quot;ג ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Of those who say in his name, we find Rav Mesharshiya, as in Yerushalmi Rosh Hashanah 4:8; and for R&#x27; Bun bar Ḥiyya he resolves his difficulty, as in Yerushalmi Beitzah 3:4.</ab>
+<ab xml:id="s5" xml:lang="he">וכפי הנראה ירד אח&quot;כ לבבל בזמן רבא וזה שמצינו נדרים ה:, קידושין מ., ב&quot;מ עה: אמר רבא, רב אידי אסברא לי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And as it appears, he went down afterwards to Babylonia in the time of Rava, and this is what we find in Nedarim 5b, Kiddushin 40a, Bava Metzia 75b: &quot;Rava said, Rav Idi explained it to me.&quot;</ab>
+</div>
+</body></text>
+</TEI>

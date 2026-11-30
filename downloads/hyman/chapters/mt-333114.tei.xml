@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Mimi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333114.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333114.html"><head>R&#x27; Abba bar Mimi</head>
+<ab xml:id="s1" xml:lang="he">נזכר לשבח שהש&quot;ר פ&quot;א פ&#x27; נאוו, בשעה שמייללין ההלכה אלו עם אלו כגון ר&#x27; אבא בר מימי וחבריו ולא נמצאו בשום מקום, ודעת הר&quot;ר ירוחם ליינער בסדה&quot;ד השלם שאפשר מה שאמרו ר&quot;ה לה. כי סליק ר&#x27; אבא מימי צ&quot;ל בר מימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned for praise in Shir HaShirim Rabbah, chapter 1, on the verse &quot;Comely are [thy cheeks]&quot; [Shir HaShirim 1:10]: &quot;At the time when they wail [recite] the halakhah with one another, such as R&#x27; Abba bar Mimi and his colleagues&quot;; and they are not found in any [other] place. And the opinion of Rabbi Yeruham Leiner in Seder HaDorot HaShalem is that it is possible that regarding what they said in Rosh Hashanah 35a, &quot;When R&#x27; Abba came up from the sea [mi-yama],&quot; one must read: &quot;bar Mimi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

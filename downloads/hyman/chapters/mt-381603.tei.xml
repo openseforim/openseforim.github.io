@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Giddal bar Binyamin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381603.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381603.html"><head>Rav Giddal bar Binyamin</head>
+<ab xml:id="s1" xml:lang="he">ובירושלמי בר מיניימין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">And in the Yerushalmi, bar Minyamin.</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה תלמיד רב כפסחים פ&quot;ח ה&quot;ח רב חייא בר יוסף גידל בר בנימין בשם רב, ובסוטה פ&quot;ו ה&quot;ד גרס בר מיניימין. וקרוב מאוד לומר שהוא הנקרא בבבלי גידל בר מניומי כב&quot;ב לט: גידל בר מניומי הוה ליה מחאה למחוי אשכח לר&quot;ה ולחייא בר רב ולרב חלקיה בר טובי ומחה קמייהו. ובירושלמי שם פ&quot;ג ה&quot;ג איתא המאמר בשם גידל בר מניימין, אבל א&quot;א לומר שרב גידל בר בנימין הוא רב גידל סתמא יען שמצינו פסחים כח: אמר רב גידל אמר רב אם זרק הורצה והמאמר הזה מובא בירושלמי שם פ&quot;ח ה&quot;ח בשם גידל בר בנימין בשם רב, יען כי ע&quot;פ עדות ר&quot;ג בר יצחק בפסחים קז. אמר אנא תנינא לה לא גידול בר מנשיא ולא גידול בר מניומא אלא גידול סתמא למאי נפ&quot;מ למירמא דידיה אדידיה, ובזה אנו רואים בבירור שסתם רב גידל אינו גידל בר מניומי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a disciple of Rav, as in Yerushalmi Pesaḥim 8:8, &quot;Rav Ḥiyya bar Yosef, Giddal bar Binyamin in the name of Rav,&quot; and in Yerushalmi Sotah 6:4 it reads &quot;bar Minyamin.&quot; And it is very plausible to say that he is the one called in the Bavli Giddal bar Minyomi, as in Bava Batra 39b: &quot;Giddal bar Minyomi had a protest to lodge [regarding land tenure]; he found Rav Huna and Ḥiyya bar Rav and Rav Ḥilkiyah bar Tovi and lodged the protest before them.&quot; And in the Yerushalmi there, 3:3, the statement appears in the name of Giddal bar Minyamin. However, it is impossible to say that Rav Giddal bar Binyamin is the unspecified Rav Giddal simply because we find in Pesaḥim 28b, &quot;Rav Giddal said that Rav said: If he sprinkled [the blood], it is accepted,&quot; and this statement is brought in the Yerushalmi there, 8:8, in the name of Giddal bar Binyamin in the name of Rav; because according to the testimony of Rav Gamda [or: Rav Giddal] bar Yitzḥak in Pesaḥim 107a, he said: &quot;I taught it: neither Giddul bar Menashya nor Giddul bar Minyoma, but rather Giddul unspecified. What is the practical difference? To contrast a statement of his with another statement of his.&quot; And through this we see clearly that the unspecified Rav Giddal is not Giddal bar Minyomi.</ab>
+<ab xml:id="s3" xml:lang="he">אבל גם זה ברור שכולם היו בזמן אחד והיו תלמידי דרב, ומצינו שקלים פ&quot;ד ה&quot;ג גידל בר בנימין בשם אסי. ובברכות מט. גידל בר מניומי הוה קאי קמיה דר&quot;נ, טעה ר&quot;נ (ולא הזכיר של ר&quot;ח) והדר לרישא א&quot;ל רב גידל ב&quot;מ מ&quot;ט עביד מר הכי? והאמר ר&quot;ה אמר רב וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">However, this too is clear, that they all lived at the same time and were disciples of Rav. And we find in Yerushalmi Shekalim 4:3, &quot;Giddal bar Binyamin in the name of Assi.&quot; And in Berakhot 49a: &quot;Giddal bar Minyomi was standing before Rav Naḥman. Rav Naḥman erred (and did not mention the prayer of Rosh Ḥodesh) and went back to the beginning. Rav Giddal bar Minyomi said to him: Why does the master do thus?Did not Rav Huna say that Rav said, etc.?&quot;</ab>
+</div>
+</body></text>
+</TEI>

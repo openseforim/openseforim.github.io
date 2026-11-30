@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 204</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p204.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p204.html"><head>Page 204</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܛܸܒܪ̈ܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">4 ܲܠܓܵܐ ܒܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">[... snow in Baghdad {OCR?}:</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܦܵܫ̣ ܥܲܠ ܐܲܦܹܝ̈ܗ̇ ܕܐܲܪܥܵܐ ܫܲܒ݁ܬ݂ܵܐ ܕܝܵܘ̈ܡܵܬ݂ܵܐ ܐܲܝܟ݂ ܕܪܵܥܵܐ ܘܲܕܪܵܥܵܐ ܘܦܸܠܓܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and it remained upon the surface of the earth for a week of days, about a cubit or a cubit and a half deep.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܒܟ݂ܠܵܗ̇ ܐܲܪܥܵܐ ܕܤܸܢܥܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And likewise in all the land of Shinar:</ab>
+<ab xml:id="s5" xml:lang="syr">ܒܒ݂ܵܨܪܵܐ ܟܹܝܬ݂ ܘܒܲܥܒܵܐܕܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">namely in Basra and in Abadan,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܡܲܗܪܘܼܒܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and Mahruban,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܓܲܢܵܐܒܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and Jannaba,</ab>
+<ab xml:id="s8" xml:lang="syr">ܡܸܕܲܡ ܕܠܵܐ ܬܘܼܒ݂ ܐܸܫ̣ܬ݁ܡܲܥ ܡ̣ܢ ܥܵܠܲܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">a thing which had never again been heard of from of old.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܗܘ݀ܵܐ ܤܲܒ݂ܥܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in this year there was a great abundance,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܸܙܕܲܒܲܢ ܟܘܿܪ ܚܸܛܹ̈ܐ ܒܲܬ݂ܪܸܥܤܲܪ ܕܝܼܢܵܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and a kor of wheat was sold for twelve dinars.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܗܘܵܐ ܪܸܥܠܵܐ ܩܲܫܝܵܐ ܒܲܡܕܝܼܢ̄ܬܵܐ ܕܝܼܢܵܘܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And there was a severe earthquake in the city of Dinawar,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ ܒܵܗ̇ ܤܘܿܓ݂ܵܐܐ ܕܕܵܪ̈ܵܬ݂݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and it destroyed many of the houses in it.</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܬܵܬܲܥܤܲܪ ܐܲܠܦܲܝ̈ܵܐ ܒܢܲܝ̈ܢܵܫܵܐ ܐܸܬ݁ܬܲܦܲܩܼܘ ܡ̣ܢ ܬܚܹܝܬ݂ ܥܲܦܪܵܐ ܘܐܸܬ݂ܩ̣ܒܲܪܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Sixteen thousand people were brought out from under the dust and buried,</ab>
+<ab xml:id="s14" xml:lang="syr">ܤܛܲܪ ܡ̣ܢ ܗܵܢ̇ܘܿܢ ܕܐܸܬ݂ܦܲܚ̣ܬܲܬ݀ ܐܲܪܥܵܐ ܘܒܸܠܥܲܬ݀ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">besides those whom the earth opened up and swallowed.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܢܸܫܒܲܬ݀ ܬܘܼܒ݂ ܪܘܼܚܵܐ ܐܘܼܟܵܡܬܵܐ ܩܫܝܼܬ݂ܵܐ ܒܬܲܓܪܝܼܬ ܘܲܒ݂ܕܲܩܘܼܩܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And again a fierce black wind blew in Tikrit and in Daquqa,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܲܚ̣ܪܒܲܬ݀ ܒܵܬܹ̈ܐ ܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and it destroyed many houses,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܥܲܩ̣ܪܲܬ݀ ܤܘܿܓ݂ܵܐܐ ܕܐܝܼܠܵܢܹ̈ܐ ܕܕ݂ܩ̈ܠܹܐ ܘܲܕ݂ܙܲܝ̈ܬܹܐ ܡ̣ܢ ܫܸܪ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and uprooted a great number of palm trees and olive trees from their roots;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܸܬ݁ܛܲܒܲܥ̣ ܤܦܝ̈ܢܵܬ݂ܵܐ ܪ̈ܵܘܪܒ݂ܵܬ݂ܵܐ ܒܝܲܡܵܐ ܕܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and large ships were sunk in the Sea of Persia.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܒ݂ܫܲܒ݂ܥܵܐ ܒܫܲܥܒܵܐܢ ܝܲܪܚܵܐ ܕܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And on the seventh of the month of Sha&#x27;ban of this year,</ab>
+<ab xml:id="s20" xml:lang="syr">ܡܝܼܬ݂ ܐܲܒ݁ܘܼܥܵܠܝܼ ܒܲܪ ܙܲܪܵܥܵܐ ܦܝܼܠܵܤܘܿܦܵܐ ܟܪܸܤܛܝܵܢܵܐ ܒܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Abu Ali bar Zara&#x27;a, the Christian philosopher, died in Baghdad.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܒܢܲܝ̈ ܐܘܼܡܬ݂ܵܐ ܡܸܕܲܡ ܡ̣ܢ ܐܸܡ̈ܘܵܬ݂ܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܓܵܘܵܝܹ̈ܐ ܒܡܲܕ݂ܢ̱ܚܵܐ ܕܡܸܬ݂ܩܲܪܝܵܐ ܟܹܪܝܼܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in the same year, the people of a certain nation from the tribes of the inner Turks in the East, which is called Keraite,</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܲܝܡܸܢܼܘ ܒܲܡܫܝܼܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">believed in Christ,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܸܬ݁ܬܲܠܼܡܲܕ݂ܘ ܘܲܥ̣ܡܲܕ݂ܘ ܒܬܸܕ݂ܸܡܘܼܪܬܵܐ ܕܐܸܤ̣ܬܲܥܪܲܬ݀ ܥܲܡ ܡܲܠܟ݁ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and were discipled and baptized through a miracle that was performed with their king.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܦ̣ܩܲܕ݂ ܚܵܐܟܹܡ ܟ݂ܲܠܝܼܦܵܗ ܕܡܸܨܪܹܝܢ (ܕܒܲܓ݂ܕܵܐܕ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And at this time, al-Hakim, the caliph of Egypt, ordered (in Baghdad {OCR?}),</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܸܬ݂ܗܓܸܡ ܗܲܝܟ݁ܠܵܐ ܕܲܩܝܵܡܬܵܐ ܕܒ݂ܐܘܿܪܸܫܠܸܡ ܡ̣ܢ ܫܸܪ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and the Church of the Resurrection in Jerusalem was demolished to the foundations,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܬ݂ܒ݁ܙܸܙ ܟܠܗܹܝܢ ܨܒܼ̈ܘܵܬ݂ܵܗ̇ (ܨܸܒ݂̈ܘܵܬܹܗ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and all its furnishings were plundered.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܚ̣ܪܸܒ݂ (ܘܲܚ̣ܪܲܒ݂) ܬܘܼܒ݂ ܐܲܠܦܲܝ̈ܵܐ ܕܥܹ̈ܕܵܬ݂݂ܵܐ ܕܒ݂ܐܘܼܚܕܵܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And he also destroyed thousands of churches that were in his realm.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܠܟ݂ܵܪ̈ܘܿܙܹܐ ܕܢܸܩܪܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And he ordered heralds to proclaim:</ab>
+<ab xml:id="s29" xml:lang="syr">ܕܟ݂ܠ ܢܪܸܤܛܝܵܢܵܐ ܕܥܵܐ̇ܲܠ ܒܬ݂ܵܘܕܝܼܬ݂ܵܐ ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">that every Christian {OCR: ܢܪܸܤܛܝܵܢܵܐ for ܟܪܸܤܛܝܵܢܵܐ} who enters the religion of the Arabs (Muslims)</ab>
+<ab xml:id="s30" xml:lang="syr">ܢܸܬ݂ܝܲܩܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">shall be honored;</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܕ݂ܠܵܐ ܥܵܐܹ̇ܠ ܢܸܨܛܲܥܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">but he who does not enter shall be humiliated,</ab>
+<ab xml:id="s32" xml:lang="syr">ܲܕ݂ ܬܵܠܹܐ ܒܨܵܘܪܹܗ ܨܠܝܼܒ݂ܵܐ ܡ̣ܢ ܠܥܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">hanging a cross around his neck on the outside.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܝܗܘܼ̈ܕܵܝܹܐ ܢܸܬ݂ܠܘܿܢ ܒܨܵܘܪ̈ܲܝܗܘܿܢ ܕܡܘܼܬ݂ ܪܹܫܵܐ ܕܥܸܓ݂ܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And the Jews shall hang around their necks the likeness of a calf&#x27;s head,</ab>
+<ab xml:id="s34" xml:lang="syr">ܟܹܐܡܲܬ݂ ܕܲܥ̣ܒܲܕ݂ܘ ܒܡܲܕܒ݁ܪܵܐ ܘܲܤܓܸܕܘ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">that is to say, which they made in the wilderness and worshipped.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܠܵܐ ܢܤܝܼܡܘܼܢ ܥܸܪ̈ܩܵܬܵܐ ܒܨܸܒ݂ܥܵܐ ܕܝܲܡܝܼܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And they shall not wear rings on the right hand finger,</ab>
+<ab xml:id="s36" xml:lang="syr">ܐܵܦܠܵܐ ܢܸܪܟ݁ܒ݂ܘܼܢ ܪ̈ܲܟ݂ܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">nor shall they ride horses,</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܸܠܵܐ ܟܘܼܕܲܢܘܵܬ݂ܵܐ ܘܚܸܡܪܵܐ ܒܤܲܪ̈ܓܹܐ ܫܚܝܼܡܹܐ ܘܒܹܝܬ݂ ܪܸ̈ܓ݂ܠܹܐ ܕܩܲܝܤܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">except mules and donkeys with plain saddles and wooden stirrups.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡ̇ܢ ܕܠܵܐ ܡܩܲܒܸ݁ܠ ܨܲܥܪܵܐ ܗܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And whoever does not accept this humilation,</ab>
+<ab xml:id="s39" xml:lang="syr">ܢܸܤܲܒ݂ ܟܠܡܸܕܲܡ ܕܐܝܼܬ݂ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">let him take whatever he has</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܢܹܐܙܲܠ ܠܐܲܬ݂ܪܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and go to the country of the Romans.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܟܲܕ݂ ܢܦܲܩ̣ ܦܘܼܩܕܵܢܵܐ ܗܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And when this decree went forth,</ab>
+<ab xml:id="s42" xml:lang="syr">ܤܲܓ݁ܝ̈ܐܹܐ ܐܸܙܲܠܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">many went away,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܕܲܠܝܼ̈ܠܹܐ ܟܦܲܪܼܘ ܒܬ݂ܵܘܕܝܼܬ݂ܵܐ ܕܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and a few denied the Christian faith.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܲܕܠܵܐ ܫܲܢܼܝܼܘ ܐܵܦܠܵܐ ܟܦܲܪܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And those who neither emigrated nor apostatized,</ab>
+<ab xml:id="s45" xml:lang="syr">ܬܠܼܵܘ ܨܠܝ̈ܒܹܐ ܕܕܲܗܒ݂ܵܐ ܘܲܕ݂ܤܹܐܡܵܐ ܒܨܵܘܪ̈ܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">hung crosses of gold and silver around their necks,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܥ݂ܒܲܕ݂ܘ ܠܗܘܿܢ ܤܲܪ̈ܓ݂ܐ ܒܡܵܐܢܹ̈ܐ ܪܹ̈ܫܵܝܹܐ ܕܲܡܓ݂ܵܘܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and made themselves saddles with superior, brightly colored cloths.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܚܵܐܟܹܡ ܘܐܸܬ݂ܚܲܡܲܬ݂ ܘܲܦ݂ܩܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And when al-Hakim heard this, he became enraged and commanded:</ab>
+<ab xml:id="s48" xml:lang="syr">ܕܟ݂ܠ ܟܪܸܤܛܝܵܢܵܐ ܕܠܵܐ ܬܵܠܹܐ ܒܨܵܘܪܹܗ</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">that every Christian who does not hang around his neck</ab>
+</div>
+</body></text>
+</TEI>

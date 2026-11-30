@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba (or Ba) the son of R&#x27; Pappi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333128.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333128.html"><head>R&#x27; Abba (or Ba) the son of R&#x27; Pappi</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי, והרוצים לומר שהוא בנו של רב פפי חתנו של ר&#x27; יצחק נפחא טעות הוא בידם כמו שבארנו שם שבימי רב פפי כבר נחרבו ישיבות א&quot;י ובאו כולם לבבל וא&quot;כ איך יהיה בנו בא&quot;י ונזכר אך בירושלמי, וזאת שנית שזה נזכר תמיד בשם &quot;רבי&quot; וחתנו דר&quot;י נפחא בשם &quot;רב&quot; אבל זה ר&#x27; אבא היה תלמידו דר&#x27; יוסי ב) כנדה פ&quot;ב סה&quot;ח שבעי ממנו, ובגיטין פ&quot;ה ה&quot;א הוא ור&#x27; יודן ור&#x27; מנא שקלי וטרי לפני ר&#x27; יוסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi. Those who wish to say that he was the son of Rav Pappi the son-in-law of R&#x27; Yitzḥak Nappaḥa are mistaken, as we explained there that in the days of Rav Pappi the academies of Eretz Yisrael had already been destroyed and they had all come to Babylonia; and if so, how could his son be in Eretz Yisrael and be mentioned only in the Yerushalmi? And secondly, this one is always mentioned with the title &quot;Rabbi,&quot; whereas the son-in-law of R&#x27; Yitzḥak Nappaḥa [is mentioned] with the title &quot;Rav.&quot; Rather, this R&#x27; Abba was the disciple of R&#x27; Yose II, as in Yerushalmi Niddah 2, end of halakhah 8, where he inquired of him; and in Yerushalmi Gittin 5:1 he and R&#x27; Yudan and R&#x27; Mana engaged in halakhic give-and-take before R&#x27; Yose.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו שאומר הלכה בשם ר&#x27; חמא בר חנינא כעירובין ספ&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">We find that he states a halakhah in the name of R&#x27; Ḥama bar Ḥanina, as in Yerushalmi Eruvin, end of chapter 7.</ab>
+<ab xml:id="s3" xml:lang="he">חביריו מצינו ר&#x27; אבא מרי כעירובין פ&quot;ג ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">[Among] his colleagues we find: R&#x27; Abba Mari, as in Yerushalmi Eruvin 3:3.</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; יודן כגיטין פ&quot;ה ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Yudan, as in Yerushalmi Gittin 5:1.</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; יצחק בר נחמן כעירובין פ&quot;ה ה&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Yitzḥak bar Naḥman, as in Yerushalmi Eruvin 5:7.</ab>
+<ab xml:id="s6" xml:lang="he">ור&#x27; מנא ב) מצינו שדן לפניו בהלכה כשבת רפ&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And R&#x27; Mana II we find discussing halakhah before him, as in Yerushalmi Shabbat, start of chapter 3.</ab>
+<ab xml:id="s7" xml:lang="he">ובעניני אגדה מצינו אותו תמיד ביחד עם ר&#x27; יהושע דסכנין בש&quot;ר לוי כברכות פ&quot;ד ה&quot;א, תענית פ&quot;ד ה&quot;א, יומא פ&quot;ד ה&quot;א, מגילה פ&quot;א הי&quot;א, מו&quot;ק פ&quot;ג ה&quot;ה, סוטה פ&quot;ב ה&quot;ב, וכמה פעמים במדרשים הנובעים מירושלמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">In matters of aggadah we always find him together with R&#x27; Yehoshua of Sikhnin in the name of R&#x27; Levi, as in Yerushalmi Berakhot 4:1, Yerushalmi Taanit 4:1, Yerushalmi Yoma 4:1, Yerushalmi Megillah 1:11, Yerushalmi Moed Katan 3:5, Yerushalmi Sotah 2:2, and several times in the midrashim that derive from the Yerushalmi.</ab>
+<ab xml:id="s8" xml:lang="he">ומצינו שהיה עבד לה אפטרה כסוטה פ&quot;א ה&quot;ז ופי&#x27; המפרשים שהוא ענין דרשה ברבים בשעת הפרידה מחברים או מכנסיה של חכמים כדמצינו ברכות יז. כי הוו מפטרי מהדדי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">We find that &quot;he made it into a farewell address [aftara],&quot; as in Yerushalmi Sotah 1:7; and the commentators explained that this is a matter of a public discourse at the time of parting from colleagues or from an assembly of sages, as we find in Berakhot 17a: &quot;When they took leave of one another.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">מאמריו מצינו מלבד מה שמובא לעיל. ברכות פ&quot;ב ה&quot;ג פ&quot;ו סה&quot;ה, בכורים רפ&quot;ב, עירובין רפ&quot;א ספ&quot;ב פ&quot;ג ה&quot;ג ה&quot;ז פ&quot;י ה&quot;ט, תענית פ&quot;ד ה&quot;א, מגילה פ&quot;ג ה&quot;ד, סוטה פ&quot;א ה&quot;ז, גיטין פ&quot;ה ה&quot;א, נדה פ&quot;ה סה&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">His statements we find, aside from what was cited above, [in]: Yerushalmi Berakhot 2:3, 6 end of halakhah 5; Yerushalmi Bikkurim, start of chapter 2; Yerushalmi Eruvin, start of chapter 1, end of chapter 2, 3:3, [3:]7, 10:9; Yerushalmi Taanit 4:1; Yerushalmi Megillah 3:4; Yerushalmi Sotah 1:7; Yerushalmi Gittin 5:1; Yerushalmi Niddah 5, end of halakhah 5.</ab>
+<ab xml:id="s10" xml:lang="he">האומרים בשמו מצינו אך בפד&quot;כ קסג. ר&#x27; אחא בר אבין בר בנימין, אבל בויק&quot;ר פי&quot;-ה גרסא אחרת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">[Among] those who state [traditions] in his name we find only in Pesikta de-Rav Kahana 163a: R&#x27; Aḥa bar Avin bar Binyamin; however, in Vayikra Rabbah 10:5 there is a different reading.</ab>
+</div>
+</body></text>
+</TEI>

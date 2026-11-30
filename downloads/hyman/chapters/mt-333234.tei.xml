@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abbahu</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333234.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333234.html"><head>R&#x27; Abbahu</head>
+<ab xml:id="s1" xml:lang="he">ביוחסין מביא וז&quot;ל רב אדא ורבא בר חנן אתו לגביה בפ&#x27; מקום שנהגו, ובסה&quot;ד כתב לא מצאתי, ובאמת הוא בפסחים נא. לגרסת דק&quot;ס, וברי&quot;ף שם גרס אתו וא&quot;ל לאבהו, וגרסת היוחסין היה לר&#x27; אבהו ומה שמובא ברי&quot;ף ובר&quot;ן שם לאבוה דשמואל הוא טעות הדפוס, אבל הגרסא הנכונה צ&quot;ל רב אויא סבא (שהיה תלמידו דר&quot;ה כביצה כא.) ורבה בר&quot;ה אתו וא&quot;ל לאבוה הוא רב הונא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yuḥasin he brings, and these are his words: &quot;Rav Adda and Rava bar Ḥanan came before him in the chapter *Makom she-Nahagu*,&quot; and in Seder ha-Dorot he wrote, &quot;I did not find it.&quot; And in truth it is in Pesaḥim 51a according to the reading of Dikdukei Soferim, and in the Rif there it reads &quot;they came and said to *abahu* [their father],&quot; and the reading of the Yuḥasin was &quot;to R&#x27; Abbahu.&quot; And what is brought in the Rif and in the Ran there, &quot;to the father of Shmuel,&quot; is a printing error; rather, the correct reading must be: Rav Avya Sava (who was the disciple of Rav Huna, as in Beitzah 21a) and Rabbah bar Rav Huna came and said to his father [le-avuh], who is Rav Huna.</ab>
+</div>
+</body></text>
+</TEI>

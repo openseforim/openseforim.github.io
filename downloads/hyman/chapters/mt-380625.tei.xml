@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Dalia</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380625.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380625.html"><head>Bar Dalia</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי עירובין פ&quot;ו ה&quot;ח אנשי בר דליה אינן מקפידין על פרוטתן, ומזה נראה שהוא שם מקום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Eruvin 6:8: &quot;The people of Bar Dalia are not particular about their perutahs,&quot; and from this it appears that it is the name of a place.</ab>
+<ab xml:id="s2" xml:lang="he">וברכות יד:, זבחים לג: א&quot;ר יוחנן תני ברדלא, ובכלאים פ&quot;א ה&quot;ו א&quot;ר יוחנן אייתיתי מן דבר דליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And [in] Berakhot 14b, Zevaḥim 33b: R&#x27; Yoḥanan said: &quot;Bardela taught,&quot; and in Yerushalmi Kilayim 1:6: R&#x27; Yoḥanan said: &quot;I brought [a teaching] from those of Bar Dalia.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו רב אחא ברדלאי סוכה כו., אבא כהן ברדלא ב&quot;מ י:, ובספר אהבת ציון וירושלים במס&#x27; כלאים שם האריך בזה שצ&quot;ל מן דבית לוי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find Rav Aḥa Bardela&#x27;i [in] Sukkah 26a, Abba Kohen Bardela [in] Bava Metzia 10b, and in the book Ahavat Tzion vi-Yerushalayim on Tractate Kilayim there, he elaborated on this that one must read: &quot;from those of the house of Levi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

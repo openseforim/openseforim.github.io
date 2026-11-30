@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 12</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p012.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p012.html"><head>Page 12</head>
+<ab xml:id="s1" xml:lang="syr">ܡܸܟ݂ܬ݁ܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܠܲܥܠܵܬ݂ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">for burnt offerings.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ܝܼܢ ܘܲܬ݂ܡܵܢܹܐ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in his thirty-eighth year,</ab>
+<ab xml:id="s4" xml:lang="syr">ܡܝܼܬܲܬ̤݀ ܤܲܪܵܐ ܐܸܡܹܗ ܒܲܪ̄ܬ݂ ܡܵܐܐ ܘܥܸܤܪܝܼܢ ܘܲܫܒܲܥ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Sarah his mother died, being one hundred and twenty-seven years old.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܚܕܵܐ ܫܲܢ̄ܬܵܐ ܢܲܤ̣ܒܵܗ̇ ܠܪܲܦܩܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And after one year, he took Rebekah.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܬ݁ܝܼܢ ܕܝܼܠܹܗ ܒܸܛܢܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in his sixtieth year she conceived;</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܸܙܲܠ̄ܬ݀ ܠܘܵܬ݂ ܡܲܠܟܝܼܙܕܹܩ ܠܡܸܫܐܲܠ ܠܡܵܪܝܵܐ ܥܲܠ ܒܲܛܢܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and she went to Melchizedek to inquire of the Lord concerning her conception.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܡܲܪ ܠܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And he said to her:</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܲܬ݂ܪܹܝܢ ܥܲܡܡܹ̈ܐ ܒܲܡܥܲܝ̈ܟ݁ܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&quot;Two nations are in your womb,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܥܲܡܵܐ ܡ̣ܢ ܥܲܡܵܐ ܢܹܐܪܲܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and one people shall be greater than the other people:&quot;</ab>
+<ab xml:id="s11" xml:lang="syr">ܥܹܤܘܿ ܕܗܘܼ ܐܲܕ݂ܘܿܡ ܕܡܸܢܹܗ ܐܲܕ݂ܘܿܡܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Esau, that is Edom, from whom are the Edomites,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܝܲܥܩܘܿܒ݂ ܕܡܸܢܹܗ ܝܼܤܲܪ̈ܠܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and Jacob, from whom are the Israelites.</ab>
+<ab xml:id="s13" xml:lang="syr">ܐܲܒ݂ܝܼܡܲܠܟ݂ ܗܘ݀ܵܐ ܪܵܚ̇ܡܵܐ ܠܲܕ݂ܒܹܝܬ݂ ܐܝܼܤܚܵܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Abimelech was a friend to the house of Isaac;</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܗܘܸܝܘܼ ܗܵܘ̇ ܕܒܲܫܢܲܬ݂ ܡܵܐܐ ܕܐܲܒ݂ܪܵܗܵܡ ܥܒܲܕ݂ ܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he was the one who, in the hundredth year of Abraham, made war.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܡܲܠܟܵܐ ܕܓ݂ܵܕ݂ܵܪ ܩܵܪܹܐ ܠܹܗ ܟܬ݂ܵܒ݂ܵܐ ܡ̣ܢ ܫܡܵܐ ܕܲܡܕܝܼܢ̄ܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And the king of Gerar, the Scripture calls him by the name of his city,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܗܵܪܟܵܐ ܕܲܦܠܸܫܬܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and here [the king] of the Philistines,</ab>
+<ab xml:id="s17" xml:lang="syr">ܡܸܛܠ ܥܲܡܵܐ ܤܲܓ݁ܝܼܵܐܐ ܕܐܲܡ̣ܠܸܟ݂ ܥܠܲܝܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">because of the vast people over whom he ruled.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܲܝ ܐܝܼܤܚܵܩ ܩܵܡ̣ ܡܲܠܟܵܐ ܕܚܲܡܫܵܐ ܠܐܵܬ݂ܘܿܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in the days of Isaac, the fifth king arose over the Assyrians,</ab>
+<ab xml:id="s19" xml:lang="syr">ܐܵܪܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Ares,</ab>
+<ab xml:id="s20" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܬܠܵܬ݂ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">[for] thirty years;</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܡܲܠܟܵܐ ܕܚܲܡܫܲܥܤܲܪ ܠܡܸܨܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and the fifteenth king over the Egyptians,</ab>
+<ab xml:id="s22" xml:lang="syr">ܤܹܛܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Setis,</ab>
+<ab xml:id="s23" xml:lang="syr">ܫ̈ܢܲܝܵܐ ܬܫܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">[for] nineteen years.</ab>
+<ab xml:id="s24" xml:lang="syr">ܗܵܢܵܘ ܡܲܠܟܵܐ ܩܲܕ݂ܡܵܝܵܐ ܕܗܵܢܘܿܢ ܐܲܪܒ݁ܥܵܐ ܡܲܠܟܹ̈ܐ ܕܐܬ݂ܩܪܝܼܘ ܪ̈ܵܥܵܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">This is the first king of those four kings who were called &quot;the Shepherds&quot;.</ab>
+<ab xml:id="s25" xml:lang="syr">ܒܲܪ ܬܡܵܢܐܝܼܢ ܘܬܲܪܬܹܝܢ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܠܹܘܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">At the age of eighty-two years, he fathered Levi.</ab>
+<ab xml:id="s26" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܡܵܐܐ ܘܐܲܪܒ݁ܥܝܼܢ ܘܲܫܒܲܥ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">All the years of his life were one hundred and forty-seven years.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܕ݂ ܐܝܼܬܵܘܗܝ ܒܲܪ ܫܲܒ݂ܥܝܼܢ ܘܲܫܒܲܥ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And when he was seventy-seven years old,</ab>
+<ab xml:id="s28" xml:lang="syr">ܒܲܪܟܹܗ ܐܝܼܤܚܵܩ ܘܫܲܕܪܹܗ ܠܚܵܪܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Isaac blessed him and sent him to Harran.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܤܲܪ ܕܠܹܘܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And in the tenth year of Levi,</ab>
+<ab xml:id="s30" xml:lang="syr">ܤܠܸܩ ܝܲܥܩܘܿܒ݂ ܠܘܵܬ݂ ܐܝܼܤܚܵܩ ܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Jacob went up to Isaac his father.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ ܕܠܹܘܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in the third year of Levi,</ab>
+<ab xml:id="s32" xml:lang="syr">ܐܸܬ݂ܝܼܠܸܕ݂ ܝܵܘܣܤܸܦ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Joseph was born.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܸܤܪܝܼܢ ܕܠܹܘܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And in the twentieth year of Levi,</ab>
+<ab xml:id="s34" xml:lang="syr">ܐܸܙܕܲܒܲܢ ܝܵܘܤܸܦ ܒܲܪ ܫܒܲܥܸܤܪܹ̈ܐ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Joseph was sold, being seventeen years old;</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܗܘ݀ܵܐ ܥܲܒ݂ܕܵܐ ܥܤܲܪ ܫܢܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and he was a servant for ten years,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܒ݂ܒܹܝܬ݂ ܐܲܤܝܼܪܹ̈ܐ ܬܠܵܬ݂ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and in prison for three years,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܩܕ݂ܵܡ ܦܸܪܥܘܿܢ ܬܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and before Pharaoh for thirty years,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܐܸܫ̣ܬܲܠܲܛ ܒܡܸܨܪܹܝܢ ܬܡܵܢܐܝܼܢ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and he ruled over Egypt for eighty years,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܡܝܼܬ݂ ܒܲܪ ܡܵܐܐ ܘܐܲܪܒ݁ܥܝܼܢ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and he died being one hundred and ten {one hundred and forty? OCR} years old.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܕܡܝܼܬ݂ ܕܹܝܢ ܐܝܼܤܚܵܩ ܐܸܓܲܪܘ ܒܢܲܝ̈ ܥܹܤܘܿ ܠܡܘܼܐܵܒ݂ ܘܲܠܥܲܡܘܿܢ ܘܠܵܐܪܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And after Isaac died, the sons of Esau hired Moab and Ammon and Aram,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܠܲܩܪܵܒ݂ܵܐ ܥܲܠ (ܥܲܡ) ܝܲܥܩܘܿܒ݂ ܘܲܒ݂ܢܵܘ̈ܗܝ ܒܚܸܒ݂ܪܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and they came to make war against {with} Jacob and his sons in Hebron.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܸܬ݂ܥܲܫܲܢ ܝܲܥܩܘܿܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And Jacob grew strong,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܡܚܼܵܝܗܝ ܠܥܹܤܘܿ ܒܓܹܐܪܵܐ ܘܩܲܛ̣ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and shot Esau with an arrow and killed him.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܒܲܪܘ ܒܢܲܝ̈ ܥܹܤܘܿ ܩܕ݂ܵܡ ܒܢܲܝ̈ ܝܲܥܩܘܿܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And the sons of Esau were routed before the sons of Jacob,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܡܥܲܕܪ̈ܵܢܲܝܗܘܿܢ ܛ̣ܪܲܩܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and their helpers fled {OCR?}.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܟܲܕ݂ ܗܘ݀ܵܐ ܝܲܥܩܘܿܒ݂ ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And when Jacob was one hundred and thirty years old,</ab>
+<ab xml:id="s47" xml:lang="syr">ܢܲܚܸܬ݂ ܠܡܸܨܪܹܝܢ ܒܲܫܢܲܬ݂ ܬܲܪܬܹܝܢ ܕܟܲܦܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">he went down to Egypt in the second year of the famine.</ab>
+<ab xml:id="s48" xml:lang="syr">ܒܵܬܲܪ ܝܲܥܩܘܿܒ݂ ܠܹܘܝܼ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">After Jacob, Levi his son.</ab>
+<ab xml:id="s49" xml:lang="syr">ܒܲܪ ܐܲܪܒ݁ܥܝܼܢ ܘܲܫܒܲܥ ܫܢܝܼ̈ܢ ܐܵܘܠܸܕ݂ ܠܩܵܗܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">At the age of forty-seven years, he fathered Kohath.</ab>
+<ab xml:id="s50" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܘܲܫܒܲܥ ܫܢܝܼܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">All the years of his life were one hundred and thirty-seven years.</ab>
+<ab xml:id="s51" xml:lang="syr">ܒܙܲܒ݂ܢܹܗ ܗܘܵܐ ܛܵܘܦܵܢܵܐ ܗܵܘ̇ ܕܲܒ݂ܝܵܘ̈ܡܲܝ ܐܵܓܘܿܓܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">In his time occurred the flood that was in the days of Ogyges,</ab>
+<ab xml:id="s52" xml:lang="syr">ܟܲܕ݂ ܒܹܝܠܘܿܣ ܡܲܡ̇ܠܸܟ݂ ܒܐܵܬ݂ܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">while Belos was reigning in Assyria;</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܐܸܬ݂ܒܲܢܝܲܬ݀ ܡܵܦܘܿܣ (ܡܲܡܦܲܝܼܣ؟) ܒܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">and Moph (Memphis?) was built in Egypt.</ab>
+<ab xml:id="s54" xml:lang="syr">ܘܐܲܪܟܝܼܤܛܘܼܬܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">And the archonship {OCR?}</ab>
+</div>
+</body></text>
+</TEI>

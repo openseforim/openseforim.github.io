@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Sheshakh</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381518.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381518.html"><head>Bar Sheshakh</head>
+<ab xml:id="s1" xml:lang="he">(עכו&quot;ם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(An idolater).</ab>
+<ab xml:id="s2" xml:lang="he">בע&quot;ז סה. רבא אמטי ליה קורבנא לבר שישך ביום אידם אמר ידענא ביה דלא פלח לעכו&quot;ם, אזל אשכחיה דיתיב עד צוראיה בוורדא וקיימן זונות ערומות קמיה א&quot;ל אית כלו כה&quot;ג לעלמא דאתי? א&quot;ל דידן עדיפי - ובתוך כך אתא שליח המלך שיבא תיכף למלך, כי נפיק ואזל א&quot;ל עינא בדעי למיחזר לכו בישותא תיפקע אמר אביי אמן, פקע עיניה דבר ששך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In Avodah Zarah 65a: &quot;Rava sent a gift to Bar Sheshakh on their festival day, saying: &#x27;I know of him that he does not worship idolatry.&#x27; He went and found him sitting up to his neck in roses, and naked prostitutes were standing before him. [Bar Sheshakh] said to him: &#x27;Do you [plural] have the like of this in the World to Come?&#x27; He said to him: &#x27;Ours is superior.&#x27;&quot; Meanwhile, the king&#x27;s messenger arrived [ordering] that he come immediately to the king. &quot;When he was going out to leave, [Bar Sheshakh] said to them: &#x27;May the eye that desires to see evil upon you burst!&#x27; Abaye [or rather, Rava] said: &#x27;Amen.&#x27; Bar Sheshakh&#x27;s eye burst.&quot;</ab>
+</div>
+</body></text>
+</TEI>

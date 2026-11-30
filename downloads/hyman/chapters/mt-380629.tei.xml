@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar He He</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380629.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380629.html"><head>Bar He He</head>
+<ab xml:id="s1" xml:lang="he">נזכר אבות ספ&quot;ה שאמר לפום צערא אגרא, ובתו&quot;יוט שם מביא בשם הרש&quot;בם מובא במדרש שמואל שבן בג בג ובן הא הא היו גרים וכדי להסתירם מן המלשינים שינו את שמם וכן כתבו התוס&#x27; חגיגה ט: ושם ששאל בר הי הי להלל מאי דכתיב ושבתם וראיתם בין עובד אלקים וכו&#x27;. ולפלא אם היה בימי הלל מפני מי היו מתייראין אם גרים היו הלא אז היתה הממשלה בידי ישראל בזמן הבית, ויותר נראה ששנים היו אחד בזמן התנאים אחר החורבן בזמן הגזירות והוא הנקרא בן הא הא, אבל בן הי הי ששאל להלל אין זה הלל התנא אך הלל נכד רבי אחי ר&quot;י נשיאה, והוא הנזכר שם ששאלו שאליהו מאי דכתיב הנה צרפתיך וכו&#x27;, וכן משמע שם שהיה אמורא שאמרו שם א&quot;ל אליהו לבר הי הי ואמרי לה לר&#x27; אלעזר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned at the end of chapter 5 of Avot, where he said, &quot;According to the pain is the reward.&quot; And in Tosafot Yom Tov there, he brings in the name of Rashbam, cited in Midrash Shmuel, that Ben Bag Bag and Ben He He were proselytes, and in order to conceal them from the informers they changed their names. And so too Tosafot wrote in Ḥagigah 9b. And there [it is stated] that Bar He He asked Hillel, &quot;What is the meaning of that which is written: &#x27;Then you shall return and discern between one who serves God, etc.&#x27;?&quot; And it is astonishing: if he lived in the days of Hillel, of whom were they afraid if they were proselytes? Was not the government then in the hands of Israel during the time of the Temple? Rather, it seems more likely that there were two [people of this name]: one in the time of the Tannaim after the Destruction during the time of the decrees, and he is the one called Ben He He; whereas the Ben He He who asked Hillel — this is not Hillel the Tanna, but rather Hillel the grandson of R&#x27; Yehuda HaNasi, the brother of R&#x27; Yehuda Nesi&#x27;ah. And he is the one mentioned there who asked Elijah, &quot;What is the meaning of that which is written: &#x27;Behold, I have refined you, etc.&#x27;?&quot; And so it is implied there that he was an Amora, for they said there: &quot;Elijah said to Bar He He, and some say to R&#x27; Elazar, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

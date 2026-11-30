@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Torta</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710546.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710546.html"><head>Rav Huna bar Torta</head>
+<ab xml:id="s1" xml:lang="he">נזכר חולין קכז. שאמר פ&quot;א הלכתי לוועד וראיתי נחש שהוא כרוך על הצב - וכשבאתי לפני ר&#x27; שמעון החסיד וכו&#x27;, וביוחסין מביא ממדרש שהית גר ומפני שפרתו לא רצתה לחרוש בשבת נעשה יהודי והמעשה מובא בפס&#x27; רבתי פ&#x27; פרה וגרסא שלנו ר&#x27; יוחנן בן תורתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Ḥullin 127a, where he said: &quot;Once I went to Va&#x27;ad and I saw a snake wrapped around a tortoise... and when I came before R&#x27; Shimon ha-Ḥasid, etc.&quot; And in Yuḥasin he brings from a midrash that he was a proselyte, and because his cow did not want to plow on Shabbat he became a Jew. And the story is brought in Pesikta Rabbati, Parashat Parah, and our reading [there] is R&#x27; Yoḥanan ben Torta.</ab>
+</div>
+</body></text>
+</TEI>

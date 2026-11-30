@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Mar Zutra Rabbah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710618.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710618.html"><head>Mar Zutra Rabbah</head>
+<ab xml:id="s1" xml:lang="he">נזכר שבת נ. וביצה ח. דרש מר זוטרא משמיה דמר זוטרא רבה, וקרוב מאוד לומר מה שמצינו מנחות לה: רב אשי הוה יתיב קמיה דמר זוטרא איתהפכא ליה רצועה דתפילין א&quot;ל (רב אשי) לא סבר לה מר ונוייהן לב א&quot;ל לאו אדעתאי, הוא מר זוטרא רבה, ואפשר שזה מר זוטרא הוא שאמר משמיה דר&quot;ה בעירובין מא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Shabbat 50a and Beitzah 8a: &quot;Mar Zutra expounded in the name of Mar Zutra Rabbah.&quot; And it is very plausible to say that what we find in Menaḥot 35b—&quot;Rav Ashi was sitting before Mar Zutra; the strap of his tefillin became overturned. He (Rav Ashi) said to him, &#x27;Does the Master not hold that their beauty must be on the outside?&#x27; He said to him, &#x27;I did not notice&#x27;&quot;—refers to Mar Zutra Rabbah. And it is possible that this Mar Zutra is the one who spoke in the name of Rav Huna in Eruvin 41b.</ab>
+</div>
+</body></text>
+</TEI>

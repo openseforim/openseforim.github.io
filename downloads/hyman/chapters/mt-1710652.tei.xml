@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zekhariah b. Avkulas (Tanna)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710652.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710652.html"><head>R&#x27; Zekhariah b. Avkulas (Tanna)</head>
+<ab xml:id="s1" xml:lang="he">בגיטין נו: יסופר איך חרבה ירושלים ע&quot;י בר קמצא שמסר למלכות שמרדו בם היהודים ושלחו ע&quot;י קרבן והוא הטיל בו מום ורצו חכמים להקריבו משום שלום מלכות אך ר&#x27; זכריה בן אבקולס לא הניחם, ורצו להרוג להמוסר ולא הניחם, ואמר ר&#x27; יוחנן ע&quot;ז (ובתוספתא שבת פ&quot;יג גרס א&quot;ר יוסי, והיא גרסא נכונה) ענותנותו של ר&quot;ז בן אבקולס החריבה לבה&quot;מק, ובאיכ&quot;ר פסוק בני ציון שר&quot;ז בן אבקולס היה על הסעודה כשגרש קמצא לבר קמצא והיה בידו למחות ולא מיחה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Gittin 56b it is told how Jerusalem was destroyed through Bar Kamtza, who informed to the government that the Jews had rebelled against them; and they sent an offering through him, and he inflicted a blemish upon it. And the Sages wanted to offer it for the sake of peace with the government, but R&#x27; Zekhariah b. Avkulas did not let them; and they wanted to kill the informer, and he did not let them. And R&#x27; Yoḥanan said about this (and in Tosefta Shabbat chapter 13 the reading is: R&#x27; Yosi said, and this is the correct reading): &quot;The forbearance of R&#x27; Zekhariah b. Avkulas destroyed the Temple.&quot; And in Eikhah Rabbah, [on the] verse &quot;The precious sons of Zion&quot; [Lamentations 4:2], [it is stated] that R&#x27; Zekhariah b. Avkulas was at the feast when [the host whose friend was] Kamtza expelled Bar Kamtza, and it was in his power to protest and he did not protest.</ab>
+<ab xml:id="s2" xml:lang="he">ונמצא ממנו הלכה אחת בשבת קמג. שאמרו עליו שהיה מחזיר פניו אחורי המטה וזורקן (להקליפות).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And one halakhah is found from him in Shabbat 143a, where they said about him that &quot;he would turn his face behind the couch and throw them&quot; (the shells).</ab>
+</div>
+</body></text>
+</TEI>

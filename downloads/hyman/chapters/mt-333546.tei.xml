@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa Sar ha-Birah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333546.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333546.html"><head>Rav Aḥa Sar ha-Birah</head>
+<ab xml:id="s1" xml:lang="he">היה בזמן רב אמי כיבמות מה. שהוא ור&#x27; תנחום בריה דר&#x27; חייא איש כפר עכו פרוק הנהו שבוייתא דאתו מארמון לטבריא - ואתו לקמיה דר&#x27; אמי וכו&#x27;, ובכתובות פח. יספר מעשה בא לפני ר&#x27; יצחק [נפחא רן הוא בערכין כב:] באנטוכיא, ופרש&quot;י שר הבירה כך שמו. ונזכר כתובות כב., ב&quot;ב קמו., שאמרו שם וזו הלכה העלה רב אחא שר הבירה לפני חכמים באושא, ולפי פשוטו אין זה שייך להברייתא, וכן מצינו כתובות נ. שגם ר&#x27; אבהו ור&quot;י בר יוסף היו באושא, וביוחסין כתב ויש רב אחא שר הבירה בפ&quot;ב דתוספתא ושכח לציין באיזה מסכתא, ולא מצאתי בשום מקום בתוספתא, ואם באמת נמצא כן מוכרחים אנו לומר שתרי רב אחא שר הבירה הוי, ורב אחא שהעלה לפני חכמים באושה היה תנא וכדפירוש הרשב&quot;ם ב&quot;ב קמו. שקאי כשהיו שם הסנהדרין, וצ&quot;ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He lived in the time of Rav Ami, as in Yevamot 45a, where he and R&#x27; Tanḥum the son of R&#x27; Ḥiyya of Kefar Akko &quot;ransomed certain captive women who came from Armon to Tiberias — and they came before R&#x27; Ami, etc.&quot; And in Ketubot 88a he recounts an incident that came before R&#x27; Yitzḥak [Nappaḥא, for so it is in Arakhin 22b] in Antioch; and Rashi explained: &quot;Sar ha-Birah [Commander of the Fortress] — such was his name.&quot; He is mentioned in Ketubot 22a and Bava Batra 146a, where they said: &quot;And this halakhah Rav Aḥa Sar ha-Birah brought up before the Sages in Usha.&quot; According to its plain sense, this does not belong to the baraita, and similarly we find in Ketubot 50a that R&#x27; Abbahu and R&#x27; Yose bar Yosef were also in Usha. In Sefer Yuḥasin he wrote: &quot;And there is a Rav Aḥa Sar ha-Birah in chapter 2 of the Tosefta,&quot; and he forgot to note in which tractate, and I have not found [it] anywhere in the Tosefta. If it is indeed found so, we are forced to say that there were two [Sages named] Rav Aḥa Sar ha-Birah, and the Rav Aḥa who brought [the halakhah] up before the Sages in Usha was a Tanna, in accordance with the explanation of the Rashbam on Bava Batra 146a, that it refers to when the Sanhedrin was there; and this requires further study.</ab>
+</div>
+</body></text>
+</TEI>

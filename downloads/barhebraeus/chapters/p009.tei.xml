@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 9</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p009.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p009.html"><head>Page 9</head>
+<ab xml:id="s1" xml:lang="syr">ܒܫܤܹܠܝܼܘܿܣ ܘܡܵܪܝ ܐܲܦܪܹܝܡ ܡܙܲܕܩܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Basil and Mor Ephrem justify</ab>
+<ab xml:id="s2" xml:lang="syr">ܕܠܸܫܵܢܵܐ ܩܲܕ݂ܡܵܝܵܐ ܗ݀ܘܝܘܼ ܠܸܫܵܢܵܐ ܤܘܼܪܚܵܝܵܐ ܩܕܵܡ ܦܘܼܠܵܓ݂ ܠܸܫܵܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">that the first language was the Syriac language before the division of tongues,</ab>
+<ab xml:id="s3" xml:lang="syr">ܐܲܝܟ݂ ܕܐܵܦ ܗ݀ܝ ܒܲܪ̄ܬ݂ ܩܵܠܵܐ ܕܒ݂ܘܼܠܒܵܠܵܐ ܤܵܗܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">as even the word for &#x27;confusion&#x27; (bulbala) bears witness.</ab>
+<ab xml:id="s4" xml:lang="syr">ܚܲܤܝܵܐ ܝܲܥܩܘܿܒ݂ ܕܹܝܢ ܘܝܘܿܚܲܢܵܢ ܕܝܲܬܪܸܒ̇ ܡܸܬ݂ܪܲܥܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Holy Jacob, however, and John of Yathrib are of the opinion</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܥܸܒ݂ܪܵܝܵܐ ܗ̄ܘܵܐ ܠܸܫܵܢܵܐ ܩܲܕ݂ܡܵܝܵܐ ܗܵܘ̇ ܕܲܠܘܵܬ݂ ܥܵܒ݂ܲܪ ܐܸܬ݂ܢܛܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">that Hebrew was the first language, which was preserved with Eber,</ab>
+<ab xml:id="s6" xml:lang="syr">ܡܸܛܠ ܕܟܹܐܢܵܐ ܗ̄ܘ̣ܵܐ ܘܠܵܐ ܫܠܸܡ ܠܒܸܢܝܵܢ ܡܲܓ݂ܕܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">because he was righteous and did not consent to the building of the tower.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܲܝܟ݂ ܐ̄ܚܪ̈ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And according to others,</ab>
+<ab xml:id="s8" xml:lang="syr">ܡ̣ܢ ܐܲܒ݂ܪܵܗܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">from Abraham,</ab>
+<ab xml:id="s9" xml:lang="syr">ܗܵܘ̇ ܕܲܥ̣ܒܲܪ ܢܲܗܪ̈ܵܘܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">he who crossed the rivers,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܥ̣ܒܲܪ ܒܹܝܬ݂ ܦܸܠ̈ܓܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and crossed between the divisions,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܥ̣ܒܲܪ ܡ̣ܢ ܚܲܢܦܘܼܬ݂ ܐܲܒ݂ܘܼܗܝ ܠܗܲܝܡܵܢܘܼܬ݂ܵܐ ܕܒܲܐܠܵܗܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and passed from the paganism of his father to faith in God,</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܸܬ݂ܩ̣ܪܝܼ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">he was called &#x27;Hebrew&#x27;.</ab>
+<ab xml:id="s13" xml:lang="syr">ܒܵܬܲܪ ܐܲܪܥܘ ܤܪܘܿܓ݂ ܒܪܹܗ ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܢܵܚܘܿܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">After Reu, Serug his son, at the age of one hundred and thirty years, begot Nahor.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܬܠܵܬ݂ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And all the days of his life were three hundred and thirty years.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܘܗܝ ܕܝܢ ܐܸܬ݂ܚܵܘܝܲܬ̤ ܡܘܿܢܝܼܛܝܼ ܘܚܸܫ̈ܠܵܬ݂ܵܐ ܡ̣ܢ ܐܵܘܦܹܝܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Now in his days, minted coinage and jewelry from Ophir appeared.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܥܲܒܲܕܘ ܒܢܲܝ̈ܢܵܫܵܐ ܦܬܲܟ݂ܪܹ̈ܐ ܠܫܹ̈ܐܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And men made idols to demons,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܡܸܬ݂ܥܲܕܪܝܼܢ ܗ̄ܘ̣ܵܘ ܡ̣ܢ ܕܵܝ̈ܘܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and they were aided by devils.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒ݂ܬܲܪ ܢܸܡܪܘܿܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And after Nimrod,</ab>
+<ab xml:id="s19" xml:lang="syr">ܩܵܡ ܡܲܠܟܵܐ ܕܲܬ݂ܪܹܝܢ ܒܒ݂ܵܒ݂ܹܠ ܩܲܡܒܝܼܪܘܿܣ (ܩܲܡܒܪܘܿܣ) ܫܢܲܝ̈ܵܐ ܬܡܵܢܐܝܼܢ ܘܚܲܡܸܫ ܒܝܵܘ̈ܡܲܝ ܤܪܘܿܓ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">there arose as the second king in Babel, Cambyrus (Cambros), eighty-five years, in the days of Serug.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܲܡ ܥܲܡܵܐ ܕܡܸܬ݂ܩܪܸܐ ܩܲܠܛܘܿ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And he fought with the people called Celts (Galatians),</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܲܙܟ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and prevailed,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܬܲܚܸܡ ܐܸܢܘܿܢ ܒܛܘܼܪܹ̈ܐ ܕܒܲܝܢܵܬ݂ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and confined them within the mountains that are between them.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܡܒܝܼܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And after Cambyrus,</ab>
+<ab xml:id="s24" xml:lang="syr">ܩܵܡ ܡܲܠܟܵܐ ܕܲܬ݂ܠܵܬ݂ܐ ܠܟܲܠܕܵܝܹ̈ܐ ܤܩܲܡܝܼܪܘܿܣ ܫ̈ܢܲܝܵܐ ܫܲܒ݂ܥܝܼܢ ܘܬܲܪܬܲܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">there arose as the third king of the Chaldeans, Scamyros (Samirus), seventy-two years.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܲܡ ܝܵܘܢܵܝܹ̈ܐ ܘܲܟ݂ܢܲܥܢܵܝܹ̈ܐ ܘܲܙܟ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And he fought with the Greeks and the Canaanites, and prevailed;</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܡܕܝܼܢܵܬ݂ܵܐ ܠܦܲܪ̈ܬܘܵܝܹܐ ܘܲܠܟܲܠܕܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and he built cities for the Parthians and for the Chaldeans.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܗ݀ܘ ܩܲܕ݂ܡܵܝܗܘܿܢ ܫܲܪܝܼ ܠܡܸܥܒܲܕ݂ ܟܲܝ̈ܠܹܐ ܘܡܲܬ̈ܩܵܠܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And he was the first of them to begin making measures and scales.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܘܗܝ ܐܸܬ݂ܚܵܘܝܼ ܡܝܼܛܲܟܤܵܐ ܘܨܘܼܒ݂ܥܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And in his days silk and dyed garments appeared.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܡܸܬ݂ܡܲܬ݂ܠܵܐ ܕܲܬ݂ܠܵܬ݂ ܥܲܝ̈ܢܵܢ ܠܲܡ ܐܝܼܬ݂ ܗ̄ܘܲܝ̈ ܠܹܗ ܘܩܲܪ̈ܢܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And it is related as a fable that he had three eyes and horns.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܩܵܡ ܪܹܫܵܐ ܕܲܬ݂ܪܹܝܢ ܒܡܸܨܪܹܝܢ ܐܲܦܝܼܦܵܢܝܘܿܣ ܫ̈ܢܲܝܵܐ ܐܲܪܒ݁ܥܝܼܢ ܘܫܸܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And in that same time, there arose as the second ruler in Egypt, Epiphanius, forty-six years.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܗ݀ܘ ܩܲܕ݂ܡܵܝܵܐ ܬܲܩܸܢ ܐܸܠܦܵܐ ܘܲܪܟܸܒ݂ ܒܝܲܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And he was the first to construct a ship and ride upon the sea.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܩܵܡ̣ ܪܹܫܵܐ ܕܲܬ݂ܠܵܬ݂ܵܐ ܒܡܸܨܪܹܝܢ ܐܵܬܵܢܘܿܦܝܘܿܣ ܐܲܝܬܝܘܿܦܣ؟):</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And after him arose the third ruler in Egypt, Athanophius (Aethiops?):</ab>
+<ab xml:id="s33" xml:lang="syr">ܗܵܘ̇ ܕܡܸܛܠ ܕܐܲܩ̣ܪܸܒ݂ ܥܲܡ ܟܘܼ̈ܫܵܝܹܐ ܘܲܙܟ݂ܵܐ ܐܸܢܘܿܢ ܐܸܬ݂ܩ̣ܪܝܼ ܒܲܫܡܵܐ ܗܵܢܵܐ ܕܡܸܬ݁ܬܲܪܓܲܡ ܟܘܼܫܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">he who, because he fought with the Cushites and conquered them, was called by this name which translates as &#x27;Ethiopian&#x27;.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܗ݀ܘ ܩܛܲܠ ܠܲܫܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And he killed Sheba.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܒ݂ܵܐ ܐܲܡ̣ܠܟܲܬ݀ ܒܲܪܬܹܗ ܫ̈ܢܲܝܵܐ ܐܲܪܒ݁ܥܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And after Sheba, his daughter reigned forty years.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܫܲܪ̈ܝܼ ܢܸܫܹ̈ܐ ܕܢܲܡ̈ܠܟܲܢ ܥܲܠ ܟܘܼ̈ܫܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And from here women began to reign over the Cushites.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܐܲܦܝܼܦܵܢܝܘܿܣ (ܐܵܬܵܢܘܿܦܝܘܿܣ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And after Epiphanius (Athanophius?):</ab>
+<ab xml:id="s38" xml:lang="syr">ܩܵܡ ܡܲܠܟܵܐ ܕܐܲܪܒ݁̄ܥܵܐ ܒܡܸܨܪܹܝܢ ܦܸܪܥܘܿܢ ܒܲܪ ܤܵܢܘܿܣ ܫܢܲܝ̈ܵܐ ܬܠܵܬ݂ܝܼܢ ܘܚܲܡܸܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">there arose as the fourth king in Egypt, Pharaoh son of Sanus, thirty-five years.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܫܲܪܝܼ ܫܲܡ ܦܸܪܥܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And from here began the name &#x27;Pharaoh&#x27;.</ab>
+<ab xml:id="s40" xml:lang="syr">ܒܬܲܪ ܤܪܬܓ݂ ܢ̄ܚܘܿܪ ܒܪܹܗ ܒܲܪ ܫܲܒ݂ܥܝܼܢ ܘܲܬ݂ܫܲܥ ܫܢܝܼ̈ܢ ܐܵܘܠܸܕ݂ ܠܬܲܪܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">After Serug {OCR: ܤܪܬܓ݂ for ܤܪܘܿܓ݂}, Nahor his son, at the age of seventy-nine years, begot Terah.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܡܲܐܬܲܝܢ ܘܲܚܕܵܐ ܫܲܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And all the days of his life were two hundred and one years.</ab>
+<ab xml:id="s42" xml:lang="syr">ܒܹܗ ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܲܤܵܪܘܿܢܘܿܣ (ܒܲܤܵܐܪܘܿܢܘܿܣ) ܦܲܪܬܘܵܝܵܐ ܐܲܩ̣ܪܸܒ݂ ܥܲܡ ܤܲܡܝܼܪܘܿܣ ܘܩܲܛ̣ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">In this same time, Assaronos (Bassaronos) the Parthian fought with Samirus and killed him.</ab>
+</div>
+</body></text>
+</TEI>

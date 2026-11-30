@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah bar Avuha</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709795.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709795.html"><head>Rabbah bar Avuha</head>
+<ab xml:id="s1" xml:lang="he">רבינו שרירא גאון באגרתו ח&quot;ב פ&quot;ג מביא שהוא נצר מגזע רבה בר אבוה, וקראו רבה בר אבוה זקננו, ומבית הנשיאים היה כי כן קבלה בידינו כי מבית נשיאים אנחנו ומזרע רבה בר אבוה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Rabbenu Sherira Gaon in his Epistle, part 2, chapter 3, states that he is a scion of the stock of Rabbah bar Avuha, and he called him &quot;Rabbah bar Avuha our ancestor,&quot; and that he was from the house of the Exilarchs, &quot;for such is the tradition in our hands, that we are from the house of the Exilarchs and from the seed of Rabbah bar Avuha.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה מתלמידיו של רב כי כל קבלותיו אמר בשם רב כשבת קכט., עירובין עה: פה., נדרים כז:, גיטין סג. עב. (אמר הכי אמר רב), ב&quot;מ עו. עו: צט., סנהדרין נא:, ע&quot;ז נא., זבחים מד:, בכורות י:, כריתות יח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was among the disciples of Rav, for all of his traditions he stated in the name of Rav, as in Shabbat 129a, Eruvin 75b, 85a, Nedarim 27b, Gittin 63a, 72a (he said: &quot;Thus said Rav&quot;), Bava Metzia 76a, 76b, 99a, Sanhedrin 51b, Avodah Zarah 51a, Zevaḥim 44b, Bekhorot 10b, Keritot 18a.</ab>
+<ab xml:id="s3" xml:lang="he">וכן מצינו ע&quot;ז נא. ששאל מחייא בר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly we find in Avodah Zarah 51a that he inquired of Ḥiyya bar Rav.</ab>
+<ab xml:id="s4" xml:lang="he">אבל מה שאמרו כריתות כד. רבה בר אבוה אמר רב ששת הוא ט&quot;ס וצ&quot;ל רבה בר איבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">However, that which they said in Keritot 24a, &quot;Rabbah bar Avuha said [that] Rav Sheshet said,&quot; is a scribal error, and one must read: &quot;Rabbah bar Aivu.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובל&quot;ס שאחרי פטירת רב וכל תלמידיו הלכו לפני שמואל הלך גם הוא לנהרדעא וישב לפני שמואל אף שלא מצינו שיאמר בשמו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And without doubt, after the passing of Rav, when all his disciples went before Shmuel, he also went to Nehardea and sat before Shmuel, even though we do not find that he states [traditions] in his name.</ab>
+<ab xml:id="s6" xml:lang="he">ויאמר רש&quot;ג באגרתו ח&quot;ג פ&quot;ב שבשנת תק&quot;ע לשטרות כשבא פפא בר נצר והחריב לנהרדעא אז הלך רבה בר אבוה לשכנציב ולשלחי ולמחוזא, והאמת כן הוא כדמצינו שהיה הריש במחוזא כעירובין כו. רבה בר אבוה מערב לה לכולה מחוזא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And Rabbenu Sherira Gaon says in his Epistle, part 3, chapter 2, that in the year 570 of the Seleucid Era, when Papa bar Natzer came and destroyed Nehardea, Rabbah bar Avuha then went to Shekhantziv, and to Shilḥi, and to Maḥoza. And the truth is so, as we find that he was the head in Maḥoza, as in Eruvin 26a: &quot;Rabbah bar Avuha would make an eruv for the entirety of Maḥoza.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">וביבמות קטו: הנהו תרי שטרי דנפקי במחוזא – ואגבי בהו רבה ב&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Yevamot 115b: &quot;Those two documents that went forth in Maḥoza—and Rabbah bar Avuha collected [payment] with them.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ובשבת נט: דרש במחוזא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Shabbat 59b he expounded in Maḥoza.</ab>
+<ab xml:id="s9" xml:lang="he">והרביץ שם תורה הרבה ותלמידו הגדול היה רב נחמן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And he disseminated much Torah there, and his great disciple was Rav Naḥman.</ab>
+<ab xml:id="s10" xml:lang="he">וכבר בארתי בערך ר&quot;נ באריכות שרבה בר אבוה לא היה מעולם ריש גלותא ואך ממשפחת הנשיא, כי הריש גלותא היה אז מר עוקבא תלמידו דשמואל, וכשהיה רבה בר אבוה בנהרדעא מצא שם את הנער היקר רב נחמן שאביו היה מסופרי דייני דמר שמואל, ואח&quot;כ כשנחרבה העיר לקחו רבה בר אבוה כבן לו ומסר לו תורתו, ומצינו לערך מאה פעמים ר&quot;נ אמר רבה בר אבוה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And I have already explained in the entry on Rav Naḥman at length that Rabbah bar Avuha was never the Exilarch, and was only from the family of the Exilarch, for the Exilarch then was Mar Ukva, the disciple of Shmuel. And when Rabbah bar Avuha was in Nehardea, he found there the precious youth Rav Naḥman, whose father was among the scribes of the judges of Mar Shmuel, and afterward, when the city was destroyed, Rabbah bar Avuha took him as a son to himself and transmitted his Torah to him, and we find approximately one hundred times: &quot;Rav Naḥman said [that] Rabbah bar Avuha said.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">וכן אר&quot;נ ברכות כא. כי הוינן בי רבה ב&quot;א בען מיניה – ואמר לן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And similarly Rav Naḥman said in Berakhot 21a: &quot;When we were in the study hall of Rabbah bar Avuha, we inquired of him—and he said to us.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ובע&quot;ז נא. א&quot;ל ר&quot;נ לאביי שאלתי לרבה בר אבוה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Avodah Zarah 51a, Rav Naḥman said to Abaye: &quot;I asked Rabbah bar Avuha.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">ובגיטין עב. א&quot;ל ר&quot;ה לר&quot;נ בעי מיניה מרבה בר אבוה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Gittin 72a, Rav Huna said to Rav Naḥman: &quot;Inquire of Rabbah bar Avuha.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובע&quot;ז סד. מביא ר&quot;נ ראיה לדבריו מדהנהו דאתו לקמיה דרבה ב&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Avodah Zarah 64a, Rav Naḥman brings a proof for his words from &quot;those [people] who came before Rabbah bar Avuha.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">ורבה בר אבוה ראה כי ברכה בו יסופר יבמות פ: שאמר לרבנן עיינו ביה בר&quot;נ אי בשרו מעלה הבל אותיב ליה ברתי (וזה יען שלר&quot;נ לא היה לו זקן והיה מתיירא שמא עקר הוא כמפורש שם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And Rabbah bar Avuha saw that there was blessing in him; it is recounted in Yevamot 80b that he said to the rabbis: &quot;Examine Rav Naḥman; if his flesh emits vapor, I will give him my daughter [in marriage]&quot; (and this was because Rav Naḥman did not have a beard, and he was afraid lest he be a eunuch, as is explained there).</ab>
+<ab xml:id="s16" xml:lang="he">וכבר בארתי בערך ר&quot;נ שקרוב מאוד לומר שילתא אשת רב נחמן היתה באמת בת רבה בר אבוה רבו ולכן מצינו שקראו ר&quot;נ לבנו בשם רבה והוא ע&quot;ש זקנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And I have already explained in the entry on Rav Naḥman that it is very plausible to say that Yalta, the wife of Rav Naḥman, was in truth the daughter of Rabbah bar Avuha his teacher, and therefore we find that Rav Naḥman called his son by the name Rabbah, which was after his grandfather.</ab>
+<ab xml:id="s17" xml:lang="he">מקורותיו הפרטים מצינו שהיה עני גדול כב&quot;מ קיד: שאשכחיה רבה בר אבוה לאליהו דקאי בבה&quot;ק א&quot;ל לאו כהן הוא מר, א&quot;ל לא מתני מר טהרות? א&quot;ל בארבעה לא מצינא בשיתא מצינא? א&quot;ל ואמאי, א&quot;ל דחיקא לי מלתא, דבריה ועייליה לג&quot;ע א&quot;ל פשוט גלימך ספי שקיל מהני טרפי ספא שקל, כי הוה נפיק שמע דקא אמרי מאן קא אכיל לעלמיה כרבה בר אבוה נפץ שדינהו, אפילו הכי אתייה לגלימיה סחיט גלימא ריחא זבניה בתריסר אלפי דינרי פלגינהו לחתנותיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">From his personal happenings we find that he was a person of great poverty, as in Bava Metzia 114b, where Rabbah bar Avuha found Elijah standing in a cemetery. He said to him: &quot;Is the master not a priest?&quot; He said to him: &quot;Has the master not studied [the order of] Toharot?&quot; He said to him: &quot;In four [orders of the Mishnah] I am not able [to be proficient]; in six am I able?&quot; He said to him: &quot;And why?&quot; He said to him: &quot;Matters are pressing for me [financially].&quot; He led him and brought him into the Garden of Eden. He said to him: &quot;Spread out your cloak, gather and take from these leaves.&quot; He gathered and took. As he was going out, he heard that they were saying: &quot;Who consumes his [share in the] World [to Come] like Rabbah bar Avuha?&quot; He shook [them] out and threw them down. Even so, he brought his cloak; the cloak had absorbed the scent. He sold it for twelve thousand dinars [and] distributed them to his sons-in-law.</ab>
+<ab xml:id="s18" xml:lang="he">ואם כי המעשה במליצה ובחידות ידברו, אבל אנו רואין מזה שהיה עני, וגם מזה ראיה גדולה שלא היה ריש גלותא כידוע שהם היו תמיד עשירי העם, וגם מזה אנו יודעין שהיו לו בנות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And even though the story is spoken in allegory and in riddles, we nevertheless see from this that he was poor, and from this there is also a great proof that he was not the Exilarch, as is known that they were always the wealthy of the people; and from this we also know that he had daughters.</ab>
+<ab xml:id="s19" xml:lang="he">וכן מצינו מגילה טו: שאשכחיה לאליהו ושאלו כמאן חזיא אסתר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And similarly we find in Megillah 15b that he found Elijah and asked him: &quot;Like whom did Esther see [a reason to invite Haman],&quot; etc.</ab>
+<ab xml:id="s20" xml:lang="he">וכן היה לו בן בשם רב חמא כעירובין ג., ויסופר גיטין עב. שרבה בר אבוה חלש עול לגביה ר&quot;ה ורב נחמן, א&quot;ל ר&quot;ה לר&quot;נ בעי מיניה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And he also had a son by the name of Rav Ḥama, as in Eruvin 3a. And it is recounted in Gittin 72a that &quot;Rabbah bar Avuha fell ill. Rav Huna and Rav Naḥman entered to [visit] him. Rav Huna said to Rav Naḥman: &#x27;Inquire of him,&#x27;&quot; etc.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Berekhiah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381533.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381533.html"><head>R&#x27; Berekhiah</head>
+<ab xml:id="s1" xml:lang="he">היה מגדולי בעלי אגדה בדור הרביעי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was one of the great masters of aggadah in the fourth generation.</ab>
+<ab xml:id="s2" xml:lang="he">רבו המובהק היה ר&#x27; חלבו ככלאים פ&quot;ט ה&quot;ג-לב. ששאל לר&#x27; חלבו, ובשה&quot;ר פ&quot;א פ&quot;ב-א אמר שנה לי ר&#x27; חלבו, וב&quot;ר רפע&quot;ח א&quot;ר ברכיה השבתי לר&#x27; חלבו - א&quot;ל חנוקה סברת למחנק? אמר בשמו ברכות פ&quot;א ה&quot;א-ה., מגילה פ&quot;ב ה&quot;ד, ב&quot;ר פ&quot;י-ז, דו&quot;ר פ&quot;א-ד, תנחומא אמור-טז. ובירושלמי סוף ברכות ר&#x27; ברכיה ור&#x27; חלבו ורב אבא בר עולא בשם רב, ובויק&quot;ר פכ&quot;ט-ב ר&#x27; ברכיה ור&#x27; חלבו בשם רשב&quot;י, ונראה שבשניהם צ&quot;ל ר&#x27; ברכיה ר&#x27; חלבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">His primary teacher was R&#x27; Ḥelbo, as in Yerushalmi Kilayim 9:3 (32a), where he asked R&#x27; Ḥelbo; and in Shir HaShirim Rabbah 1:2:1 [?] he said, &quot;R&#x27; Ḥelbo taught me&quot;; and in Bereshit Rabbah, start of chapter 78, R&#x27; Berekhiah said, &quot;I replied to R&#x27; Ḥelbo — and he said to me, &#x27;Choker! Do you intend to choke?&#x27;&quot; He transmitted in his name in Yerushalmi Berakhot 1:1 (5a), Yerushalmi Megillah 2:4, Bereshit Rabbah 10:7, Devarim Rabbah 1:4, and Tanḥuma Emor 16. And in the Yerushalmi at the end of Berakhot, [it states]: &quot;R&#x27; Berekhiah and R&#x27; Ḥelbo and Rav Abba bar Ulla in the name of Rav,&quot; and in Vayikra Rabbah 29:2: &quot;R&#x27; Berekhiah and R&#x27; Ḥelbo in the name of R&#x27; Shimon ben Yoḥai,&quot; and it appears that in both of them one must read: &quot;R&#x27; Berekhiah [in the name of] R&#x27; Ḥelbo.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן קיבל מכל גדולי הדור כדמצינו שאמר בשם ר&#x27; אבא כיבמות פ&quot;ד הי&quot;א, נדה פ&quot;א ה&quot;ג, תנחומא קדושים-ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Similarly, he received from all the great sages of the generation, as we find that he transmitted in the name of R&#x27; Abba, as in Yerushalmi Yevamot 4:11, Yerushalmi Niddah 1:3, and Tanḥuma Kedoshim 4.</ab>
+<ab xml:id="s4" xml:lang="he">בשם ר&#x27; אבא (בא) בר בינה ירושלמי סוף יומא. בשם ר&#x27; אבא בר כהנא שבת ספ&quot;ו, תענית פ&quot;ג ה&quot;ד ה&quot;י, סוטה פ&quot;ג ה&quot;ד, במ&quot;ר פ&quot;ד-כ, תנחומא תצא ח. יח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">In the name of R&#x27; Abba (Ba) bar Binah: Yerushalmi at the end of Yoma. In the name of R&#x27; Abba bar Kahana: Yerushalmi Shabbat end of chapter 6, Yerushalmi Taanit 3:4, 3:10, Yerushalmi Sotah 3:4, Bamidbar Rabbah 4:20, Tanḥuma Ki Tetze 8, 18.</ab>
+<ab xml:id="s5" xml:lang="he">בשם ר&#x27; אבא האדמוני תנחומא בראשית-ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">In the name of R&#x27; Abba ha-Admoni: Tanḥuma Bereshit 7.</ab>
+<ab xml:id="s6" xml:lang="he">בשם ר&#x27; אבדימי דיחפא, ר&#x27; איכא רבתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">In the name of R&#x27; Avdimi of Ḥaifa, [and] R&#x27; Ikha: Eikhah Rabbati [?].</ab>
+<ab xml:id="s7" xml:lang="he">בשם ר&#x27; אבהו קה&quot;ר פ&quot;ג-ג, ש&quot;ר פכ&quot;ג-א, שהש&quot;ר פ&quot;ג-ח, מדרש תהלים פ&quot;ק-כג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">In the name of R&#x27; Abbahu: Kohelet Rabbah 3:3, Shemot Rabbah 23:1, Shir HaShirim Rabbah 3:8, Midrash Tehillim 100:23.</ab>
+<ab xml:id="s8" xml:lang="he">בשם ר&#x27; אבין איש נחום ילקוט בא רמז קצא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">In the name of R&#x27; Avin Ish Naḥum: Yalkut Bo, remez 191.</ab>
+<ab xml:id="s9" xml:lang="he">בשם ר&#x27; אלעזר בן פדת תנחומא וירא-כה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">In the name of R&#x27; Elazar ben Pedat: Tanḥuma Vayera 25.</ab>
+<ab xml:id="s10" xml:lang="he">בשם ר&#x27; אסי ב&quot;ר ספע&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">In the name of R&#x27; Assi: Bereshit Rabbah end of chapter 77.</ab>
+<ab xml:id="s11" xml:lang="he">בשם ר&#x27; בצלה בצ&quot;ר פי&quot;ב-ח וצ&quot;ל ר&#x27; בצלאל כשהש&quot;ר ספ&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">In the name of R&#x27; Betzalah: Bamidbar Rabbah 12:8, and one must read R&#x27; Betzalel, as in Shir HaShirim Rabbah end of chapter 3.</ab>
+<ab xml:id="s12" xml:lang="he">בשם ר&#x27; חייא בר אבא תנחומא הישן אחרי, ובתנחומא רש&quot;ב אחרי-ד איתא בטעות א&quot;ר יודן בשם ריב&quot;ל בשם ר&#x27; ברכיה בשם ר&#x27; חייא בר אבא וצ&quot;ל ר&#x27; יודן בשם ריב&quot;ל, ור&#x27; ברכיה בשם רחב&quot;א, וכן אמר בשמו בש&quot;ר רפ&quot;מ, וכן צ&quot;ל באס&quot;ר בפתיחתא-יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">In the name of R&#x27; Ḥiyya bar Abba: Tanḥuma ha-Yashan Aḥarei; and in Tanḥuma of R&#x27; Shlomo Buber, Aḥarei 4, it is found erroneously: &quot;R&#x27; Yudan said in the name of R&#x27; Yehoshua ben Levi in the name of R&#x27; Berekhiah in the name of R&#x27; Ḥiyya bar Abba,&quot; and one must read: &quot;R&#x27; Yudan in the name of R&#x27; Yehoshua ben Levi, and R&#x27; Berekhiah in the name of R&#x27; Ḥiyya bar Abba.&quot; And similarly he transmitted in his name in Shemot Rabbah start of chapter 40, and so one must read in Esther Rabbah, Petiḥta 11.</ab>
+<ab xml:id="s13" xml:lang="he">בשם ר&#x27; חייא בר אדא דיפו ש&quot;ר פמ&quot;ג-ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">In the name of R&#x27; Ḥiyya bar Adda of Jaffa: Shemot Rabbah 43:3.</ab>
+<ab xml:id="s14" xml:lang="he">בשם ר&#x27; חמא בר&#x27; חנינא ב&quot;ר פס&quot;ח-יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">In the name of R&#x27; Ḥama bar R&#x27; Ḥanina: Bereshit Rabbah 68:11.</ab>
+<ab xml:id="s15" xml:lang="he">בשם ר&#x27; חנינא בר איקא ילקוט תהלים רמז תת&quot;כ, ומד&#x27; תהלים פע&quot;ח איתא בטעות ר&#x27; ברכיה בר חנינא בר איקא וצ&quot;ל בשםן ר&#x27; חנינא בר איקא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">In the name of R&#x27; Ḥanina bar Ika: Yalkut Tehillim remez 820; and in Midrash Tehillim 78 it is found erroneously &quot;R&#x27; Berekhiah bar Ḥanina bar Ika,&quot; and one must read &quot;in the name of R&#x27; Ḥanina bar Ika.&quot;</ab>
+<ab xml:id="s16" xml:lang="he">בשם ר&#x27; יהודה בר סימון ב&quot;ר פנ&quot;ג-ח. כצ&quot;ל שם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">In the name of R&#x27; Yehudah bar Simon: Bereshit Rabbah 53:8, so one must read there.</ab>
+<ab xml:id="s17" xml:lang="he">בשם ריב&quot;ל מגילה פ&quot;ג ה&quot;ד, ר&#x27; ברכיה אזל לכנישתא דבית שאן - ואמר בשם ריב&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">In the name of R&#x27; Yehoshua ben Levi: Yerushalmi Megillah 3:4, &quot;R&#x27; Berekhiah went to the synagogue of Beit She&#x27;an — and he said in the name of R&#x27; Yehoshua ben Levi.&quot;</ab>
+<ab xml:id="s18" xml:lang="he">בשם ר&#x27; יהושע בן קרחה תנחומא חקת-כא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">In the name of R&#x27; Yehoshua ben Korḥah: Tanḥuma Ḥukkat 21.</ab>
+<ab xml:id="s19" xml:lang="he">בשם ר&#x27; יוחנן תנחומא תזריע ויק&quot;ר פ&quot;ד-ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">In the name of R&#x27; Yoḥanan: Tanḥuma Tazria, Vayikra Rabbah 4:2.</ab>
+<ab xml:id="s20" xml:lang="he">בשם ר&#x27; יוסי בר&#x27; חנינא קה&quot;ר פ&quot;ה-י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">In the name of R&#x27; Yosi bar R&#x27; Ḥanina: Kohelet Rabbah 5:10.</ab>
+<ab xml:id="s21" xml:lang="he">בשם ר&#x27; יעקב בר זבדי ברכות פ&quot;ו ה&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">In the name of R&#x27; Yaakov bar Zavdi: Yerushalmi Berakhot 6:7.</ab>
+<ab xml:id="s22" xml:lang="he">בשם ר&#x27; יעקב ברה דבת יעקב שקלים פ&quot;א ה&quot;א, מו&quot;ק פ&quot;א ה&quot;ב מנין לציון מה&quot;ת, ובמע&quot;ש פ&quot;ה ה&quot;א נשתבש הגרסא ושם ר&#x27; ברכיה בר יעקב וצ&quot;ל בשם ר&#x27; יעקב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">In the name of R&#x27; Yaakov the son of the daughter of Yaakov: Yerushalmi Shekalim 1:1, Yerushalmi Moed Katan 1:2, &quot;From where is the marking [of graves derived] from the Torah?&quot; And in Yerushalmi Maaser Sheni 5:1 the text is corrupted, and there [it reads] &quot;R&#x27; Berekhiah bar Yaakov,&quot; and one must read &quot;in the name of R&#x27; Yaakov.&quot;</ab>
+<ab xml:id="s23" xml:lang="he">בשם ר&#x27; יצחק ב&quot;ר פס&quot;ח-ח, רו&quot;ר פ&quot;ב-כ. ובמ&#x27; שמואל ספ&quot;כ איתא בטעות ר&#x27; ברכיה בר ר&#x27; יצחק וצ&quot;ל בשם ר&#x27; יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">In the name of R&#x27; Yitzḥak: Bereshit Rabbah 68:8, Rut Rabbah 2:20. And in Midrash Shmuel end of chapter 20 it is found erroneously &quot;R&#x27; Berekhiah bar R&#x27; Yitzḥak,&quot; and one must read &quot;in the name of R&#x27; Yitzḥak.&quot;</ab>
+<ab xml:id="s24" xml:lang="he">בשם ר&#x27; ירמיה ויק&quot;ר פכ&quot;ט-ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">In the name of R&#x27; Yirmeyah: Vayikra Rabbah 29:5.</ab>
+<ab xml:id="s25" xml:lang="he">בשם ר&#x27; לוי ברכות פ&quot;ט ה&quot;ה, שקלים פ&quot;ב סה&quot;ג, ב&quot;ר פס&quot;ח-יא, תנחומא בא-יז. תזריע-יא, תצא-טו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">In the name of R&#x27; Levi: Yerushalmi Berakhot 9:5, Yerushalmi Shekalim 2, end of halakhah 3, Bereshit Rabbah 68:11, Tanḥuma Bo 17, Tazria 11, Ki Tetze 15.</ab>
+<ab xml:id="s26" xml:lang="he">בשם ר&#x27; סימון קה&quot;ר פ&quot;י-יד, ויק&quot;ר פכ&quot;ד-ג תנחומא הישן קדושים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">In the name of R&#x27; Simon: Kohelet Rabbah 10:14, Vayikra Rabbah 24:3, Tanḥuma ha-Yashan Kedoshim.</ab>
+<ab xml:id="s27" xml:lang="he">בשם ר&#x27; שמואל בר אמי ב&quot;ר פכ&quot;ב-ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">In the name of R&#x27; Shmuel bar Ami: Bereshit Rabbah 22:6.</ab>
+<ab xml:id="s28" xml:lang="he">בשם ר&#x27; שמואל ששמע מן ר&#x27; בא יבמות פ&quot;ד הי&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">In the name of R&#x27; Shmuel who heard from R&#x27; Ba: Yerushalmi Yevamot 4:11.</ab>
+<ab xml:id="s29" xml:lang="he">בשם ר&#x27; שמואל בר נחמן בכורים פ&quot;א ה&quot;ג, תנחומא בראשית-יח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">In the name of R&#x27; Shmuel bar Naḥman: Yerushalmi Bikkurim 1:3, Tanḥuma Bereshit 18.</ab>
+<ab xml:id="s30" xml:lang="he">ובב&quot;ר פי&quot;א-ח מחלוקת ר&#x27; ברכיה ור&#x27; דוסתאי ורשב&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And in Bereshit Rabbah 11:8 there is a dispute of R&#x27; Berekhiah and R&#x27; Dostai and Rabban Shimon ben Gamliel.</ab>
+<ab xml:id="s31" xml:lang="he">בשם רשב&quot;ל תנחומא תשא-ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">In the name of Resh Lakish: Tanḥuma Ki Tissa 7.</ab>
+<ab xml:id="s32" xml:lang="he">חבריו מצינו ר&#x27; חייא דכפר תחומין כפאה פ&quot;א ה&quot;א-ג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Among his colleagues we find R&#x27; Ḥiyya of Kefar Teḥumin, as in Yerushalmi Peah 1:1 (3b).</ab>
+<ab xml:id="s33" xml:lang="he">ור&#x27; תנחום בר פפא כקידושין פ&quot;ג הי&quot;ב, שר&quot;ת בר פפא שלח שאל לר&#x27; יוסי - א&quot;ל לר&#x27; מנא חתום וחתם ור&#x27; ברכיה לא רצה לחתום ואמר לא כן א&quot;ר יעקב בר אחא וכו&#x27;, ובסה&quot;ד ערך ר&#x27; תנחום ב&quot;פ העתיק הירושלמי שלא כהוגן, ור&#x27; ביסנא כמעשרות ספ&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And R&#x27; Tanḥum bar Pappa, as in Yerushalmi Kiddushin 3:12, where R&#x27; Tanḥum bar Pappa sent to ask R&#x27; Yosi — he said to R&#x27; Mana, &quot;Sign,&quot; and he signed, and R&#x27; Berekhiah did not want to sign and said, &quot;Did not R&#x27; Yaakov bar Aḥa say thus, etc.&quot; And in Seder HaDorot, entry &quot;R&#x27; Tanḥum bar Pappa,&quot; he copied the Yerushalmi improperly. And R&#x27; Bisna, as in Yerushalmi Maasrot end of chapter 5.</ab>
+<ab xml:id="s34" xml:lang="he">האומרים משמו מצינו ר&#x27; אריסטו תנחומא תלדות-יט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Among those who transmit in his name we find R&#x27; Aristo: Tanḥuma Toldot 19.</ab>
+<ab xml:id="s35" xml:lang="he">ר&#x27; יודן בריבי בשמו ויקרא רבה סוף פל&quot;ו. ר&#x27; יודן בר חנן בשמו סנהדרין פ&quot;י ה&quot;א-לא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">R&#x27; Yudan Beribi in his name: Vayikra Rabbah end of chapter 36. R&#x27; Yudan bar Ḥanan in his name: Yerushalmi Sanhedrin 10:1 (31a).</ab>
+<ab xml:id="s36" xml:lang="he">רבה בר נחמן בשמו שם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Rabbah bar Naḥman in his name: there.</ab>
+<ab xml:id="s37" xml:lang="he">ר&#x27; תנחום בר חייא בשמו תנחומא תזריע-יא, ונראה שצ&quot;ל להיפוך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">R&#x27; Tanḥum bar Ḥiyya in his name: Tanḥuma Tazria 11, and it appears that one must read the reverse.</ab>
+<ab xml:id="s38" xml:lang="he">ר&#x27; תנחומא בר חנילאי בשמו תנחומא תזריע-יא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">R&#x27; Tanḥuma bar Ḥanilai in his name: Tanḥuma Tazria 11.</ab>
+<ab xml:id="s39" xml:lang="he">ור&#x27; מנא קראו רבי כיבמות פ&quot;ד הי&quot;א, נדה פ&quot;א ה&quot;ג, מד&#x27; תהלים פי&quot;א-ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And R&#x27; Mana called him &quot;my teacher,&quot; as in Yerushalmi Yevamot 4:11, Yerushalmi Niddah 1:3, Midrash Tehillim 11:2.</ab>
+<ab xml:id="s40" xml:lang="he">מדרשותיו היקרות נשארו לנו לפלטה בתענית ד. שאמר אף כנסת ישראל שאלה שלא כהוגן והקב&quot;ה השיבה כהוגן - א&quot;ל הקב&quot;ה בתי! את שואלת דבר שפעמים מתבקש ופעמים אינו מתבקש, ואני אהיה לך כטל, וביומא עא. אמר הרוצה לנסך יין ע&quot;ג המזבח ימלא גרונם של ת&quot;ח יין, ובסוטה יג: אמר סימן בתוך סימן ואעפ&quot;כ ולא ידע איש את קבורתו. וכן נזכר ברכות נה. שאמר הלום אע&quot;פ שמקצתו מתקיים, כולו אינו מתקיים מנ&quot;ל מיוסף, ובסנהדרין פ&quot;י ה&quot;א-לא. אמר הקב&quot;ה לישראל בני אם ראיתם זכות אבות שמטה - לכו והדבקו בחסד, ובפאה פ&quot;א ה&quot;א ג: אמר אפילו כל העולם כלו אינו שוה לדבר אחד של תורה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Of his precious homilies there remain to us as a remnant: in Taanit 4a, where he said, &quot;The Congregation of Israel also asked improperly, and the Holy One, blessed be He, answered her properly — the Holy One, blessed be He, said to her: &#x27;My daughter! You ask for a thing which is sometimes wanted and sometimes not wanted; rather, I will be to you like dew&#x27; &quot;; and in Yoma 71a he said, &quot;One who wishes to pour a libation of wine upon the altar should fill the throats of Torah scholars with wine&quot;; and in Sotah 13b he said, &quot;A sign within a sign, and nevertheless &#x27;no man knows his burial place&#x27; &quot;; and similarly he is mentioned in Berakhot 55a, where he said, &quot;A dream, even though part of it is fulfilled, the whole of it is not fulfilled; from where do we know this? From Joseph&quot;; and in Yerushalmi Sanhedrin 10:1 (31a), &quot;The Holy One, blessed be He, said to Israel: &#x27;My children, if you see that the merit of the Patriarchs has slipped away — go and cleave to lovingkindness&#x27; &quot;; and in Yerushalmi Peah 1:1 (3b) he said, &quot;Even the entire world in its entirety is not equal to one word of Torah.&quot;</ab>
+<ab xml:id="s41" xml:lang="he">מחייו הפרטים לא מצינו שום דבר ואך זאת מצינו שהיה לו אח בשם ר&#x27; שמואל שהיה גדול גם בהלכה, כערלה רפ&quot;ב א&quot;ל ר&#x27; יוחנן לגמליאל זוגא נהנין אתון מפקין חלא מן הדמאי, א&quot;ל לא כן א&quot;ר שמואל אחוה דר&#x27; ברכיה בשעה שגזרו על הדמאי וכו&#x27; (ובברכות פ&quot;ז סה&quot;א איתא בטעות ר&#x27; שמעון וצ&quot;ל ר&#x27; שמואל).</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Of the details of his life we have not found anything, except this we have found: that he had a brother named R&#x27; Shmuel who was great also in halakhah, as in Yerushalmi Orlah start of chapter 2: &quot;R&#x27; Yoḥanan said to Gamliel Zuga: &#x27;Are you accustomed to separating ḥallah from demai?&#x27; He said to him: &#x27;No. Thus said R&#x27; Shmuel the brother of R&#x27; Berekhiah: At the time when they decreed concerning demai, etc.&#x27; &quot; (And in Yerushalmi Berakhot 7, end of halakhah 1, it is found erroneously &quot;R&#x27; Shimon,&quot; and one must read &quot;R&#x27; Shmuel&quot;).</ab>
+<ab xml:id="s42" xml:lang="he">ומירושלמי הזה הוציא הרז&quot;פ במבוא הירושלמי ערך ר&#x27; ברכיה ששני ר&#x27; ברכיה הוי אחד עוד זקן מר&#x27; יוחנן, ואחד בדור הרביעי, ובמחילה שאין שום ראיה מזה והאמת שאך ר&#x27; ברכיה אחד הוי ופשט הירושלמי הוא בפשטות שר&#x27; יוחנן שאל לגמליאל זוגא (שלא היה מן החכמים המפורסמים כמבואר בערכו) אם הוא מפריש חלה מדמאי ולא בדרך שאלה לידע הדין אך אם הוא עושה כן, והשיב לו &quot;לא&quot; ואח&quot;כ הוא מסתמא דגמרא כן הוא ר&#x27; שמואל אחוי &quot;דר&quot;ב&quot; ולא שגמליאל זוגא השיב כן לר&quot;י וזה ברור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And from this Yerushalmi, R&#x27; Zekharyah Frankel in Mevo HaYerushalmi, entry &quot;R&#x27; Berekhiah,&quot; deduced that there were two R&#x27; Berekhiahs: one even older than R&#x27; Yoḥanan, and one in the fourth generation. With all due respect, there is no proof from this, and the truth is that there was only one R&#x27; Berekhiah; and the plain meaning of the Yerushalmi is simply that R&#x27; Yoḥanan asked Gamliel Zuga (who was not among the famous sages, as explained in his entry) whether he separates ḥallah from demai — not by way of inquiry to know the law, but whether he acts thus — and he answered him, &quot;No.&quot; And afterward it is from the anonymous stratum of the Gemara: &quot;So said R&#x27; Shmuel the brother of R&#x27; Berekhiah,&quot; and not that Gamliel Zuga answered thus to R&#x27; Yoḥanan, and this is clear.</ab>
+<ab xml:id="s43" xml:lang="he">ומצינו שהיה לו בת והיא ילדה בן בשם ר&#x27; חייא כב&quot;ר פ&quot;ט-ח ר&#x27; חייא בר ברתיה דר&#x27; ברכיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And we find that he had a daughter, and she bore a son named R&#x27; Ḥiyya, as in Bereshit Rabbah 9:8: &quot;R&#x27; Ḥiyya the son of the daughter of R&#x27; Berekhiah.&quot;</ab>
+</div>
+</body></text>
+</TEI>

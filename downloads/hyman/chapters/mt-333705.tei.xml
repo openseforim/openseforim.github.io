@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Elazar</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333705.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333705.html"><head>Elazar</head>
+<ab xml:id="s1" xml:lang="he">ר&#x27; אילעאי בר&#x27; אלעזר שבת ס., ר&#x27; יוחנן ב&quot;א פסחים נא., ר&#x27; יונתן ב&quot;א שבת מט., ר&#x27; יצחק ב&quot;א שבת כט:, ר&#x27; ירמיה ב&quot;א ברכות נח., ר&#x27; ישמעאל בן אלעזר שבת לב., ר&#x27; נחמיה בן אלעזר איכ&quot;ר פ&#x27; ולא זכר הדום, ר&#x27; שמעון בן אלעזר התנא הנודע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">R&#x27; Ilai the son of R&#x27; Elazar, Shabbat 60a; R&#x27; Yoḥanan ben Elazar, Pesaḥim 51a; R&#x27; Yonatan ben Elazar, Shabbat 49a; R&#x27; Yitzḥak ben Elazar, Shabbat 29b; R&#x27; Yirmeyah ben Elazar, Berakhot 58a; R&#x27; Yishmael ben Elazar, Shabbat 32a; R&#x27; Neḥemyah ben Elazar, Eikhah Rabbah on the verse &quot;And He did not remember [His] footstool&quot;; R&#x27; Shimon ben Elazar, the well-known Tanna.</ab>
+</div>
+</body></text>
+</TEI>

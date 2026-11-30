@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Judges of the Exile</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710497.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710497.html"><head>The Judges of the Exile</head>
+<ab xml:id="s1" xml:lang="he">הוא קרנא כסנהדרין יז: ונזכרו ב&quot;ב נא. ע. ע: ק., והרשב&quot;ם כתב בכל המקומות האלו שהם שמואל וקרנא מסנהדרין יז: ובל&quot;ס היתה גרסתו כן שם, אף שאמרו שם רבותינו שבבבל רב ושמואל זה היה אחרי פטירת רב שילא שיסדו ב&#x27; ישיבות אז היו נקראין רבותינו שבבל, אבל קודם לכן היו שמואל וקרנא אך דייני גולה, וזה ברור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">This is Karna, as in Sanhedrin 17b, and they are mentioned in Bava Batra 51a, 70a, 70b, [and] 100a. And the Rashbam wrote in all these places that they are Shmuel and Karna, from Sanhedrin 17b. And without doubt his text there was so; even though they said there [that] &quot;our rabbis in Babylonia&quot; are Rav and Shmuel, this was after the passing of Rav Shila, when they established two yeshivot—then they were called &quot;our rabbis in Babylonia&quot;, but prior to that Shmuel and Karna were only &quot;the judges of the Exile&quot;, and this is clear.</ab>
+</div>
+</body></text>
+</TEI>

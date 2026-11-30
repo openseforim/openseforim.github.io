@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Eliezer b. Dahavai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333720.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333720.html"><head>R&#x27; Eliezer b. Dahavai</head>
+<ab xml:id="s1" xml:lang="he">נשאר לנו ממנו מאמר יקר במס&#x27; כלה רבתי ספ&quot;ב שאמר כל הנותן שלום לרבו והאומר דבר שלא שמע מרבו והחולק על ישיבתו גורם לשכינה שתסתלק מישראל, וכל האומר דבר בשם רבו מביא גאולה לעולם. והמאמר הזה מובא ברכות כז: ושם חסר תיבת &quot;בן דהבאי&quot;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">There remains to us from him a precious statement in Tractate Kallah Rabbati, end of chapter 2, where he said: &quot;Anyone who extends a greeting [of peace] to his teacher, or who says something that he did not hear from his teacher, or who disputes his [teacher&#x27;s] academy, causes the Divine Presence to depart from Israel; and anyone who says something in the name of his teacher brings redemption to the world.&quot; And this statement is brought in Berakhot 27b, and there the words &quot;b. Dahavai&quot; are missing.</ab>
+</div>
+</body></text>
+</TEI>

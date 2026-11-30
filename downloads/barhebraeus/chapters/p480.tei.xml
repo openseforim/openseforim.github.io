@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 480</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p480.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p480.html"><head>Page 480</head>
+<ab xml:id="s1" xml:lang="syr">ܤܘܼܠܛܵܐܢ ܟܲܝܟܵܐܘܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Sultan Kaykaus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܗܵܝܪܲܝܢ ܐܸܬ݂ܵܘ ܐܝܼ̈ܙܓܲܕܹܐ ܕܲܡܓ݂ܘ̈ܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Then envoys of the Mongols came,</ab>
+<ab xml:id="s3" xml:lang="syr">ܟܲܕ݂ ܒܵܥܹܝܢ ܠܹܗ ܠܤܘܼܠܛܵܐܢ ܥܹܙ ܐܲܠ̄ܕܝܼܢ ܕܢܹܐܙܲܠ ܠܤܸܓ݂ܕܬ݂ܵܐ ܕܟ݂ܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">demanding that Sultan &#x27;Izz al-Din go to pay homage to the Khan.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܗ݀ܘ ܐܸܬ݂ܥܲܠܲܠ̣ ܒܝܵܘ̈ܢܵܝܹܐ ܘܐܲܪ̈ܡܢܵܝܹܐ ܕܐܝܼܬܲܝܗܘܿܢ ܒܥܸܠܕܒ݂ܵܒ݂ܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">He made excuses on account of the Greeks and Armenians who were his enemies,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܐܸܢ ܤܵܛܹ̇ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">[saying] that if he turned away,</ab>
+<ab xml:id="s6" xml:lang="syr">ܚܵܛܦܝܼܢ ܡܸܢܹܗ ܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">they would seize his country from him.</ab>
+<ab xml:id="s7" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܫܲܕܲܪ ܠܪܘܼܟ̇ܢ ܐܲܠ̄ܕܝܼܢ ܐܲܚܘܼܗܝ ܡܸܨܥܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Therefore, he sent Rukn al-Din, his middle brother,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܫ̣ܬܵܘܕܝܼ ܕܲܒ݂ܥܸܕܵܢܵܐ ܐ̄ܚܪܹܢܵܐ ܐܵܦ ܗ݀ܘ ܢܹܐܙܲܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and promised that at another time he too would go.</ab>
+<ab xml:id="s9" xml:lang="syr">ܡܸܛܠ ܡܵܘܬܵܒܵܐ ܕܓ݂ܘܿܝܘܼܟ݂ ܒܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Concerning the accession of Guyuk his son.</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܹܗ ܒܙܲܒ݂ܢܵܐ ܟܲܕ݂ ܐܸܬ݂ܟ݁ܪ̈ܗ ܟ݂ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">At that time, when the Khan fell ill,</ab>
+<ab xml:id="s11" xml:lang="syr">ܫܲܕܲܪ ܐܝܼ̈ܙܓܲܕܹܐ ܒܵܬܲܪ ܓܘܿܝܘܼܟ݁̇ ܒܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">he sent envoys after Guyuk his son,</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܲܝܟܲܢܵܐ ܕܢܹܐܬܸܐ ܢܸܬ݁ܬܲܫܠܲܡ ܡܲܠܟ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">so that he might come and take over the kingdom,</ab>
+<ab xml:id="s13" xml:lang="syr">ܐܸܢ ܠܹܗ ܢܲܕ݂ܪܸܟ݂ ܩܸܨܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">in case the end should overtake him.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܟܲܕ݂ ܩܵܡ݂ ܠܡܹܐܬ݂ܵܐ ܘܲܡ̣ܛܵܐ ܠܩܲܪܝܼܒ݂ܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And when he set out to come and approached the vicinity,</ab>
+<ab xml:id="s15" xml:lang="syr">ܫܲܢ̣ܝܼ ܟܵܐܢ ܡ̣ܢ ܥܵܠܡܵܐ ܩܕ݂ܵܡ ܕܢܸܡܛܸܐ ܓܘܿܵܬܹܗ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">the Khan departed from the world before Guyuk his son arrived at his presence {OCR?}.</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܲܠܟ݁ܬ݂ܵܐ ܕܹܝܢ ܕܝܼܠܹܗ ܕܟ݂ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Now the queen, the wife of the Khan,</ab>
+<ab xml:id="s17" xml:lang="syr">ܕܗ݀ܝ ܐܸܡܹܗ ܕܓ݂ܘܿܝܘܼܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">who was the mother of Guyuk,</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝ̇ ܕܲܫܡܵܐ ܠܵܗ̇ ܬܘܼܪܟܝܼܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">whose name was Töregene {Turkina},</ab>
+<ab xml:id="s19" xml:lang="syr">ܤܲܓ݁ܝܼ ܚܲܟ݁ܝܼܡܵܐ ܗ̄ܘ̣ܵܵܬ݂ ܘܲܥܪܝܼܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">was very wise and shrewd.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܥܲܠܗܵܕܹܐ ܦܲܩܲܕ ܓܲܓ݂ܵܐܬܲܐܝ ܘܫܲܪܟܵܐ ܕܲܒ݂̈ܢܲܝ ܡܲܠܟܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And on this account, Chagatai and the rest of the royal princes ordered</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܗܹ݀ܝ ܬܕܲܒܲܪ ܡܲܠܟ݁ܘܼܬܵܐ ܥܕܲܡܵܐ ܕܢܸܬ݂ܟܲܢܫܘܼܢ ܟܠܗܘܿܢ ܐܲܟ݂ܚ̄ܕܵܐ ܘܢܸܥܒ݁ܕ݂ܘܼܢ ܕܘܼܒܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">that she should administer the kingdom until they should all assemble together and make arrangements.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܟܲܕ݂ ܫܲܕܲܪܘ ܐ̄ܝ̈ܙܓܲܕܹܐ ܠܘܵܬ݂ ܚ̈ܕܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And when they had sent envoys to one another,</ab>
+<ab xml:id="s23" xml:lang="syr">ܐܸܬ݂ܟܲܢܲܫܼܘ ܟܠܗܘܿܢ ܒܝܵܘ̈ܡܲܝ ܬܸܕ݂ܐܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">they all gathered in the days of spring.</ab>
+<ab xml:id="s24" xml:lang="syr">ܡ̣ܢ ܡܲܕ݂ܢ̱ܚܵܐ ܡ̇ܢ ܟܘܼܬܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">From the east came Koten,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܘܼܬܟܝܼܢ ܐܲܚܘܼܗܝ ܕܟܲܢܓܸܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and Otchigin, the brother of Genghis</ab>
+<ab xml:id="s26" xml:lang="syr">ܟ݂ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Khan,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܲܠܫܵܐܬܲܝ (ܘܐܲܠܓ̰ܵܬܲܐܝ؟).</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and Alchidai (or Eljigidey?).</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܡ̣ܢ ܡܲܥܪ̱ܒ݂ܵܐ ܩܵܪܵܐܡܘܼܪܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And from the west, Qara-Hülegü,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒܲܐܝܕܵܐܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and Baidar,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܬ݂ܘܼܪܟܵܐܢ ܒܢܲܝ̈ ܓܲܓ݂ܐܬܲܐܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and Yesu-Möngke {Turkan}, the sons of Chagatai.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡ̣ܢ ܓܲܪܒ݁ܝܵܐ ܟܲܕ݂ ܗ݀ܘ ܒܵܐܬܘܼ ܩܢܘܿܡܵܐܝܼܬ݂ ܠܵܐ ܐܸܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And from the north, although Batu himself did not come in person,</ab>
+<ab xml:id="s32" xml:lang="syr">ܐܲܪܒ݁ܥܵܐ ܡ̣ܢ ܐܲܚܵܘ̈ܗܝ ܫܲܕܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">he sent four of his brothers.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܡ̣ܢ ܝܼܓ݂ܘܼܪ̈ܝܹܐ ܐܲܡܝܼܪܵܐ ܡܲܤܥܘܼܕ ܒܵܓ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And from the Uighurs, the Emir Mas&#x27;ud Beg.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܡ̣ܢ ܟ݂ܘܿܪܵܐܤܵܐܢ ܐܲܡܝܼܪܵܐ ܐܲܪܓ݂ܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And from Khorasan, the Emir Arghun.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܡ̣ܢ ܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ ܤܘܼܠܛܵܐܢ ܪܘܼܟ̇ܢ ܐܲܠ̄ܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And from the country of the Romans (Rûm), Sultan Rukn al-Din.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܡ̣ܢ ܩܝܼܠܝܼܩܝܵܐ ܗܲܝܬܘܼܡ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And from Cilicia, King Hethum.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܡ̣ܢ ܐܝܼܒ݂ܪܵܝܹܐ ܕܵܘܝܼܕ݂ ܪܲܒܵܐ ܥܲܡ ܕܵܘܝܼܕ݂ ܙܥܘܿܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And from the Georgians (Iberians), David the Elder with David the Younger.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡ̣ܢ ܤܘܼܪܝܼܵܐ ܐܲܚܘܼܗܝ ܕܡܵܪܵܐ ܕܚܵܠܵܒ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And from Syria, the brother of the Lord of Aleppo.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܡ̣ܢ ܒܲܓ݂ܕܵܐܕ ܦܲܟ݂ܪ ܐܲܠ̄ܕܝܼܢ ܕܲܝܵܢܵܐ ܕܕܲܝܵܢܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And from Baghdad, Fakhr al-Din, the Chief Judge (Qadi al-Qudat).</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܝܼ̈ܙܓ݂ܲܕܹܐ ܡ̣ܢ ܦܪ̈ܲܢܓܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And envoys from the Franks.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܐܝܼ̈ܙܓܲܕܹܐ ܬܘܼܒ݂ ܡ̣ܢ ܥܲܠܵܐ ܐܲܠ̄ܕܝܼܢ ܡܵܪܵܐ ܕܐܲܠܵܐܡܘܼܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And also envoys from &#x27;Ala al-Din, the Lord of Alamut,</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܵܘܟܹܝܬ݂ ܐܹܫܵܐ ܕܐܸܤܡܵܥܠܵܝܹ̈ܐ ܛܥܝܼ̈ܢܲܝ ܤܲܟ݁ܝܼ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">that is, the chief of the Ishmaelites (Assassins) who carry knives.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܟܲܕ݂ (ܠܟ݂ܵܐܢ؟ ܬܠܵܬ݂ܵܐ ܒ̈ܢܲܝܵܐ ܕܚܵܫ̇ܚܝܼܢ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And although [the Khan?] had three sons who were fit for kingship:</ab>
+<ab xml:id="s44" xml:lang="syr">ܓܘܿܝܘܼܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">Guyuk,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܟ݂ܘܼܬܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and Koten,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܤܝܼܪܵܐܡܘܿܢ ܫܲܒ݂ܪܵܐ ܙܥܘܿܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and Shiremun, a little child,</ab>
+<ab xml:id="s47" xml:lang="syr">ܬܘܼܪܟܝܼܢܵܐ ܡܲܠܟ݁ܬ݂ܵܐ ܐܸܡܗܘܿܢ ܒܓ݂ܘܿܝܘܼܟ̇ ܨܒ݂ܵܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Queen Töregene, their mother, favored Guyuk,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܠܵܗ̇ ܫܠܸܡ̣ܘ ܟܠܗܘܿܢ ܒܢܲܝ̈ ܡܲܠܟܹ̈ܐ ܘܪܵܘܼܪ̈ܒ݂ܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and all the royal princes and nobles consented to her.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܟܲܕ݂ ܗ݀ܘ ܓܘܿܝܘܼܟ݁ ܐܲܝܟ݂ ܥܝܵܕܵܐ ܘܼܒܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And when Guyuk himself, according to custom, declined,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘ7</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and {OCR?}</ab>
+</div>
+</body></text>
+</TEI>

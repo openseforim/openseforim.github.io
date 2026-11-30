@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Simai - Simai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344862.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344862.html"><head>R&#x27; Simai - Simai</head>
+<ab xml:id="s1" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of the baraitot).</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה בר א&quot;י כדמשמע קידושין יב. כי אתא רב דימי אמר שיער ר&#x27; סימאי בדורו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a native of Eretz Yisrael, as is implied in Kiddushin 12a: &quot;When Rav Dimi came, he said: R&#x27; Simai calculated in his generation, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">והיה לערך בזמן רבי אך האריך ימים אחריו כדמצינו ב&quot;מ צ: בעי מיניה ר&#x27; יונתן מר&#x27; סימאי חסמה מבחוץ מהו - א&quot;ל מבית אביך (שהיה כהן) אתה למד יין ושבת אל תשת. וזה ר&#x27; יונתן אי אפשר לומר שהוא תלמידו דר&#x27; חייא כי הוא לא היה כהן כמבואר בערכו, אך הוא ר&#x27; יונתן חבירו דר&#x27; יאשיה ושאל לר&#x27; סימאי לנסותו, וראיה לזה מירושלמי תרומות פ&quot;ט ה&quot;א שמובא המאמר הזה בשם א&quot;ר אבין, ר&#x27; עקיבא שאל את רש&quot;בי &quot;מיבדקיניה&quot; חסם מבחוץ וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He lived approximately in the time of R&#x27; Yehuda HaNasi, but lived long after him, as we find in Bava Metzia 90b: &quot;R&#x27; Yonatan asked R&#x27; Simai: If he muzzled [the cow] from the outside [before it entered the threshing floor], what is the law? — He said to him: From your father&#x27;s house (for he was a priest) you learn: &#x27;Do not drink wine or strong drink&#x27; [when you enter the Tent of Meeting].&quot; And as for this R&#x27; Yonatan, it is impossible to say that he was the disciple of R&#x27; Ḥiyya, for he was not a priest, as is explained in his entry; rather, he is R&#x27; Yonatan the colleague of R&#x27; Yoshiyah, and he asked R&#x27; Simai in order to test him. Proof for this comes from Yerushalmi Terumot 9:1, where this statement is brought in the name of &quot;R&#x27; Avin said: R&#x27; Akiva asked R&#x27; Shimon ben Yoḥai &#x27;to test him&#x27;: If he muzzled from the outside, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן הוא הכונה בבבלי ששאלו ר&#x27; יונתן למיבדקיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And such is the intention in the Bavli, that R&#x27; Yonatan asked him in order to test him.</ab>
+<ab xml:id="s5" xml:lang="he">ונזכר שבת מז. ומגילה ח. דת&quot;ר ר&#x27; סימאי אומר מנה הכתוב שהים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">He is mentioned in Shabbat 47a and Megillah 8a: &quot;For the Rabbis taught: R&#x27; Simai says: Scripture enumerated the lambs, etc.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ויבמות פג: דתניא ר&#x27; סימאי אומר מן הכל עושה ר&quot;ע ממזרין וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Yevamot 83b: &quot;For it was taught: R&#x27; Simai says: From all of them R&#x27; Akiva declares the offspring to be mamzerim, etc.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ובסנהדרין פג&quot; דתניא רס&quot;א מנין לטבול יום וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Sanhedrin 83a: &quot;For it was taught: R&#x27; Simai says: From where do we know regarding a tevul yom, etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ושם צ: תני רס&quot;א מנין לתח&quot;המ מן התורה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And there on 90b: &quot;It was taught: R&#x27; Simai says: From where do we know the resurrection of the dead from the Torah?&quot;</ab>
+<ab xml:id="s9" xml:lang="he">וכן נזכר בתוספתא שבת פ&quot;יב אחר ראבר&quot;ש, ובספרי האזינו-ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">He is likewise mentioned in Tosefta Shabbat chapter 12 after R&#x27; Elazar b&#x27;R&#x27; Shimon, and in Sifrei Ha&#x27;azinu 2.</ab>
+<ab xml:id="s10" xml:lang="he">וכן נזכר סוטה מ. אחר רב ושמואל, וזה מסידור הש&quot;ס לענין הנוסח דמודים דרבנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">He is likewise mentioned in Sotah 40a after Rav and Shmuel, and this is due to the arrangement of the Talmud regarding the text of Modim de-Rabbanan.</ab>
+<ab xml:id="s11" xml:lang="he">ובר&quot;ה יט: דרש ר&quot;נ בר ר&quot;ח העיד ר&#x27; סימאי משום חגי זכריה ומלאכי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Rosh Hashanah 19b: &quot;Rav Naḥman bar Rav Ḥisda expounded: R&#x27; Simai testified in the name of Ḥaggai, Zechariah, and Malachi.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">וכן מצינו דרש ר&#x27; סימאי כשבת פח., מכות י..</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And we likewise find &quot;R&#x27; Simai expounded&quot; in Shabbat 88a and Makkot 10a.</ab>
+<ab xml:id="s13" xml:lang="he">ומצינו יומא י. פליגי בה ר&#x27; סימאי ורבנן ואמרי לה ר&#x27; סימון ורבנן (והוא יען ששמותיהן קרובין זל&quot;ז לכן היו מסופקין בישיבה מי מהן אמר), ובזה זכינו להבין הירושלמי ב&quot;מ פ&quot;ד ה&quot;ה יעקב בר זבדי ר&#x27; יוחנן בשם ר&#x27; סימון כל מע&quot;ש, וידוע שר&#x27; סימון היה תלמידו דר&#x27; יוחנן, אך הוא ט&quot;ס וצ&quot;ל בשם ר&#x27; סימיי וראיה לזה מצינו במע&quot;ש פ&quot;ד ה&quot;ב איתא המאמר בפירוש ר&#x27; יעקב בר אידי בשם ר&#x27; סימיי, ונשמט אך תיבת ר&#x27; יוחנן מאמצע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And we find in Yoma 10a: &quot;R&#x27; Simai and the Rabbis disagree about it, and some say R&#x27; Simon and the Rabbis&quot; (and this is because their names are similar to one another, therefore they were in doubt in the academy as to which of them said it). Through this we merit to understand Yerushalmi Bava Metzia 4:5: &quot;Yaakov bar Zavdi, R&#x27; Yoḥanan in the name of R&#x27; Simon: All ma&#x27;aser sheni...&quot; — and it is known that R&#x27; Simon was the disciple of R&#x27; Yoḥanan, rather it is a scribal error and one must read &quot;in the name of R&#x27; Simai.&quot; Proof for this we find in Yerushalmi Ma&#x27;aser Sheni 4:2, where the statement appears explicitly: &quot;R&#x27; Yaakov bar Idi in the name of R&#x27; Simai,&quot; and only the words &quot;R&#x27; Yoḥanan&quot; were omitted from the middle.</ab>
+<ab xml:id="s14" xml:lang="he">וכן מעשרות פ&quot;א ה&quot;א ר&#x27; יוחנן בשם ר&#x27; סיסיי צ&quot;ל סימיי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And likewise in Yerushalmi Ma&#x27;aserot 1:1, &quot;R&#x27; Yoḥanan in the name of R&#x27; Sisai,&quot; one must read &quot;Simai.&quot;</ab>
+<ab xml:id="s15" xml:lang="he">וכן ר&quot;א אמר בשמו כמע&quot;ש פ&quot;ב ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And likewise R&#x27; Elazar said in his name, as in Yerushalmi Ma&#x27;aser Sheni 2:1.</ab>
+<ab xml:id="s16" xml:lang="he">ר&#x27; חייא בר אבא א&quot;ר סימאי כסוטה יא., סנהדרין קו..</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">R&#x27; Ḥiyya bar Abba said in the name of R&#x27; Simai, as in Sotah 11a and Sanhedrin 106a.</ab>
+<ab xml:id="s17" xml:lang="he">נהרדעא בשמיה כסוטה מ..</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Nehardea [said] in his name, as in Sotah 40a.</ab>
+<ab xml:id="s18" xml:lang="he">וביבמות עד. ריש לקיש אמר ר&#x27; סמיא ונראה שצ&quot;ל א&quot;ר סימאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in Yevamot 74a: &quot;Resh Lakish said in the name of R&#x27; Samya,&quot; and it appears that one must read &quot;said in the name of R&#x27; Simai.&quot;</ab>
+<ab xml:id="s19" xml:lang="he">והיו לו תלמידים רבים כדמצינו שבת פ&quot;ז רה&quot;ב א&quot;ר סידר, יהודה ברבי למד מכשירין ששה חדשים לסוף אתא חד תלמיד דר&#x27; סימאי ושאל ליה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">He had many disciples, as we find in Yerushalmi Shabbat 7, beginning of halakhah 2: &quot;R&#x27; Sidar said: Yehudah b&#x27;Rabbi studied Makhshirin for six months; in the end, a certain disciple of R&#x27; Simai came and asked him, etc.&quot;</ab>
+<ab xml:id="s20" xml:lang="he">וביצה פ&quot;ג ה&quot;ב חד תלמיד מן דר&#x27; סימאי אזל לאנטרדס וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And in Yerushalmi Beitzah 3:2: &quot;A certain disciple of R&#x27; Simai went to Antardos, etc.&quot;</ab>
+<ab xml:id="s21" xml:lang="he">וביצה פ&quot;ג ה&quot;ב חד תלמיד מן דר&#x27; סימאי אזל לאנטרדס וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in Yerushalmi Beitzah 3:2: &quot;A certain disciple of R&#x27; Simai went to Antardos, etc.&quot;</ab>
+<ab xml:id="s22" xml:lang="he">ובקידושין פ&quot;ג ה&quot;טו ר&#x27; סימאי הורה בכפר ספירייא הלכה כר&quot;ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And in Yerushalmi Kiddushin 3:15: &quot;R&#x27; Simai ruled in Kefar Sefirya that the halakhah is according to R&#x27; Tarfon.&quot;</ab>
+<ab xml:id="s23" xml:lang="he">והיה גדול כ&quot;כ בעיני חכמי דורו (שזה היה לערך בזמן ר&quot;ג בר רבי ור&quot;י נשיאה) עד ששלחו אותו ור&#x27; צדוק ג&#x27; לעבר שנה בלוד (שהיא ביהודה) ושבתו באונו והורו בטרפחת כרבי בזפק כחולין נו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">He was so great in the eyes of the sages of his generation (which was approximately in the time of Rabban Gamliel bar R&#x27; Yehuda HaNasi and R&#x27; Yehuda Nesi&#x27;ah) that they sent him and R&#x27; Tzadok the Third to intercalate the year in Lod (which is in Judea), and they spent the Sabbath in Ono and ruled regarding the womb as R&#x27; Yehuda HaNasi [had ruled] regarding the crop, as in Ḥullin 56b.</ab>
+<ab xml:id="s24" xml:lang="he">וזכה לבן גדול הדור אשר זכה להקרא בשם ר&#x27; מנחם בנן של קדושים כפסחים קד., ולדעת התוס&#x27; שם ד&quot;ה דלא שגם אביו ר&#x27; סימאי היה איש קדוש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And he merited a son who was the great man of the generation, who merited to be called by the name &quot;R&#x27; Menaḥem, son of holy ones,&quot; as in Pesaḥim 104a; and according to the view of Tosafot there, s.v. De-la, his father R&#x27; Simai was also a holy man.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 232</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p232.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p232.html"><head>Page 232</head>
+<ab xml:id="s1" xml:lang="syr">ܡܟܬܒܲܢܘܼܬ݂ ܙܲܒܢܹܐ ܲ ܸܵܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography.</ab>
+<ab xml:id="s2" xml:lang="syr">23 ܘܐܸܬ݂ܒܲܪܲܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">232 and receive a blessing.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܹܙܲܠ ܬܘܼܒ݂ ܐܸܤܓ݁ܘܿܕ ܘܐܸܨܲܠܸܐ ܒܡܲܟܲܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And furthermore, I will go to worship and pray in Mecca,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܫܲܝܸܢ ܠܐܘܼܪ̈ܚܵܬ݂ܵܐ ܕܲܡܨܲܠܝܵܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and secure the routes of the pilgrims,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܐܲܪܝܼܡ ܚܲܒ݂ܠܵܐ ܕܡܲܥܕܵܝܹ̈ܐ ܕܲܡܓ݂ܲܝܤܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and remove the band of plundering Bedouins {OCR?}.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܹܙܲܠ ܠܲܩܪܵܒ݂ܵܐ ܕܡܵܪ̈ܵܘܿܕܹܐ ܒܢܲܝ̈ ܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And from there I will go to war against the rebellious Syrians,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܛܵܥܲܝ̈ܵܐ ܡܸܨܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and the erring Egyptians,</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܸܢ ܨܵܒܹܐ ܐܲܠܵܗܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">if God wills.&#x27;</ab>
+<ab xml:id="s9" xml:lang="syr">ܟܲܠܝܼܦܵܗ ܕܝܼܢ ܡ̣ܢ ܩܛܝܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">The Caliph, however, under compulsion,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܟܲܕ݂ ܠܵܐ ܨܵܒܹܐ ܟܬܲܒ݂ ܘܩܲܠܼܤܵܗ̇ ܠܲܚܦܝܼܛܘܼܬܹܗ ܘܲܛܢܵܢܹܗ ܕܥܲܠ ܐܲܦܲܝ̈ ܬܵܘܕܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and unwillingly, wrote and praised his diligence and his zeal on behalf of the faith,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܓܲܪܓܹܗ ܕܠܵܐ ܢܸܬ݁ܬܲܗܸܐ ܡ̣ܢ ܡܹܐܬ݂ܝܼܬ݂ܵܐ ܕܲܠܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and urged him not to delay his coming to Baghdad.</ab>
+<ab xml:id="s12" xml:lang="syr">ܚܲܝܠܵܐ ܕܹܝܢ ܕܕܲܝܠܵܡܵܝܹ̈ܐ ܘܬ݂ܘܼܪ̈ܟܵܝܹܐ ܕܲܒ݂ܒܲܓ݂ܕܵܐܕ ܘܪܹ̈ܫܲܝܗܘܿܢ ܐܲܪܝܼܒ݂ܘ ܘܐܸܡܲܪܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">But the army of the Daylamites and the Turks who were in Baghdad and their leaders rebelled and said:</ab>
+<ab xml:id="s13" xml:lang="syr">ܕܗܵܕܹܐ ܠܵܐ ܡܲܨܝܵܐ ܕܢܹܐܬ݂ܘܿܢ ܓ݂ܘ̈ܙܵܝܹܐ ܠܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&#x27;This cannot be, that the Ghuzz should come to Baghdad.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܸܢ ܐܵܬܹ̇ܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And if they come,</ab>
+<ab xml:id="s15" xml:lang="syr">ܚܢܲܢ ܠܚܲܪܒܵܐ ܡܛܲܝܒ݂ܝܼܢܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">we are prepared for war.&#x27;</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܠܵܐ ܐܵܘܬ݁ܪܲܬ̤݀ ܠܗܘܿܢ ܡܸܫܬܲܐܠܵܢܘܼܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And when their petition profited them nothing,</ab>
+<ab xml:id="s17" xml:lang="syr">ܒܵܬܲܪ ܝܵܘ̈ܡܵܬ݂ܵܐ ܓܵܚܼܘ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܓ݂ܘ̈ܙܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">after a few days the forces of the Ghuzz burst forth</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܡܛܵܘ ܠܲܬ݂ܚܘܼܡܵܐ ܕܒܲܓ݂ܕܵܐܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and reached the territory of Baghdad.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܪܹܫܵܐ ܕܪܹܫܵܢܹܐ ܘܪܲܒܵܐ ܕܕܲܝ̈ܢܹ̈ܐ ܘܤܘܿܓ݂ܵܐܐ ܕܒ݂ܘܼ̈ܟ݂ܢܹܐ ܕܒܲܓ݂ܕܵܐܕ ܠܐܘܼܪܥܹܗ ܕܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Then the chief of chiefs, the chief judge, and many of the nobles of Baghdad went out to meet the Sultan,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܩ̣ܪܸܒ݂ܘ ܠܘܵܬܹܗ ܲܪ ܕܲܫܪܸܐ ܗ̄ܘ̣ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and approached him where he had encamped.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܡܲܠܸܠܼܘ ܥܲܡܹܗ ܡܸܠܹܐ ܡܲܪ̈ܬ݁ܝܵܢܵܝܵܬ݂ܵܐ ܡ̣ܢ ܦܢܝܼܬ݂ܵܐ ܕܟ݂ܵܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And they spoke with him admonitory words on behalf of the Caliph,</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܠܵܐ ܢܸܬܲܠ ܐܲܦ̮ܬ݂ܵܐ ܠܚܲܝ̈ܠܵܘܵܬܹܗ ܕܲܢܚܲܒ݁ܠܘܼܢ ܒܐܲܪܥܵܐ ܕܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">that he should not give leave to his forces to lay waste the land of Baghdad,</ab>
+<ab xml:id="s23" xml:lang="syr">ܡܸܛܠ ܕܟ݂ܘܼܪܤܝܵܐ ܗ̣̄ܝ ܕܛܲܚܵܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">because it is the seat of the Caliphate,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܒ݂ܵܗ̇ ܩܵܐܹܡ ܢܵܡܘܿܣ ܬܵܘܕܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and in it stands the law of the faith.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܗ݀ܘ ܤܘܼܠܛܵܐܢ ܒܚܘܼܒܵܐ ܩܲܒ݁ܲܠ ܡܸܠܲܝ̈ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And the Sultan received their words with goodwill,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܬ݁ܛ̣ܦܝܼܣ ܠܡܸܠܟ݁ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and assented to their counsel.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܕ݂ ܩ̣ܪܸܒ݂ ܘܲܫ̣ܪܵܐ ܒܬܲܪܥܵܐ ܕܡܸܬ݂ܩܪܸܐ ܕܲܡܫܲܡܫܵܢܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And when he approached and encamped at the gate called that of the Deaconess,</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܲܪܝܼܒ݂ܘ ܕܲܝܠܵܡܵܝܹ̈ܐ ܘܬ݂ܘܼܪ̈ܟܵܝܹܐ ܘܐ̄ܢܵܫ̈ܝܼܢ ܡ̣ܢ ܥܲܡ̈ܡܵܝܹܐ ܕܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">the Daylamites, the Turks, and some of the common people of Baghdad rioted,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܫܡܲܛ̣ܘ ܤܲܝ̈ܦܹܐ ܥܲܠ ܓ݂ܘܼ̈ܙܵܝܹܐ ܕܥܵܐܵܠܝܼܢ ܗ̄ܘ̣ܵܘ ܠܲܡܕܝܼܢ̄ܬܵܐ ܕܢܸܙܒܢܘܼܢ ܠܗܘܿܢ ܬܲܪ̈ܤܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and drew swords against the Ghuzz who were entering the city to buy provisions for themselves,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܬܸܒ݂ܢܵܐ ܘܟܸܤܬ݂ܵܐ ܠܪܲܟ݂ܫܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and straw and fodder for their horses.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܪܟܸܒ݂ܘ ܐܲܡܝܼܪܹ̈ܐ ܕܓ݂ܘ̈ܙܵܝܹܐ ܘܥܲܠܼܘ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Then the emirs of the Ghuzz mounted and entered Baghdad,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܩܲܛܸܠܼܘ ܤܘܿܓ݂ܵܐܐ ܕܕܲܝܠܵܡܵܝܹ̈ܐ ܘܬ݂ܘܼܪ̈ܟܵܝܹܐ ܘܥܲܡ̈ܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and killed a great number of the Daylamites, Turks, and common people.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܚܲܕ݂ܘ ܠܪܹ̈ܫܵܢܲܝܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And they seized their leaders,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܵܘܒܸ݁ܠܼܘ ܐܸܢܘܿܢ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and brought them to the Sultan.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he commanded,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܬ݂ܚܒܸܫܘ ܠܘܵܬܹܗ ܒܝܵܪ̈ܝܼܥܵܬ݂ܵܐ ܟܲܕ݂ ܦܟ݂ܝܼܪܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and they were imprisoned near him in tents, bound in fetters.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܫܲܕܲܕ ܤܘܼܠܛܵܐܢ ܠܘܵܬ݂ ܟܲܠܝܼܦܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And the Sultan sent to the Caliph,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܩ̣ܒܲܠ ܥܲܠ ܪܵܘܒܵܐ ܕܲܥܒܲܕ݂ܘ ܒܲܓ݂ܕܵܐܕܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and complained about the riot which the people of Baghdad had caused.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܵܘܕܲܥ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And he made known:</ab>
+<ab xml:id="s40" xml:lang="syr">ܕܐ̄ܢܵܫ̈ܝܼܢ ܡ̣ܢ ܕܲܝܠܵܡܵܝܹ̈ܐ ܕܬܸܫܡܸܫܬܹܗ ܐܸܫܬ݁ܟܲܚܼܘ ܕܲܩܛܝܼܠܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">&#x27;Certain of the Daylamites of his service were found killed,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܐ̄ܚܪ̈ܵܢܹܐ ܠܵܐ ܤܵܟ݂ ܐܸܫܬ݁ܟܲܚܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and others were not found at all.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܸܠܘܼܠܵܐ ܐܝܼܩܵܪܵܟ݂ (ܐܝܲܩܪܵܟ݂):</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And were it not for your honor,</ab>
+<ab xml:id="s43" xml:lang="syr">ܠܟ݂ܠܵܗ̇ ܒܲܓ݂ܕܵܐܕ ܒܦܘܼܡܵܐ ܕܤܲܝܦܵܐ ܚܸܪܒܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">the whole of Baghdad would have been destroyed by the edge of the sword.&#x27;</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܟܲܕ݂ ܒܕܲܐܝܟ݂ ܗܵܠܹܝܢ ܐܸܬ݂ܒܲܝܲܐܐ ܟܲܠܝܼܦܵܗ ܘܫܲܢ̣ܝܲܬ݀ ܡ̣ܢ ܠܸܒܹܗ ܕܚܠܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when the Caliph had been comforted by such words and fear had departed from his heart,</ab>
+<ab xml:id="s45" xml:lang="syr">ܫܲܕܲܪ ܕܲܫ̈ܢܹܐ ܥܲܡ ܐܘܢܘܿܟ݂ܤܹ̈ܐ ܘܪ̈ܵܘܪܒ݂ܵܢܹܐ ܕܝܼܠܹܗ ܠܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">he sent gifts with his eunuchs and nobles to the Sultan.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܡܸܚܕܵܐ ܕܲܡܛܵܘ ܠܩܘܼܪܒܵܐ ܕܡܲܫܪܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And as soon as they came near the camp,</ab>
+<ab xml:id="s47" xml:lang="syr">ܦܩܲܕ݂ ܤܘܼܠܛܵܐܢ ܘܐܸܬ݂ܦ݂ܟܲܪܘ ܟܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">the Sultan commanded, and they were all bound in fetters,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܬ݂ܒܲܙܸܙ ܟܠܡܸܕܲܡ ܕܥܲܡܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and everything that was with them was plundered.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܲܠܨܲܦܪܹܗ ܕܝܵܘܡܵܐ ܥܲܠܼܘ ܓ݂ܘ̈ܙܵܝܹܐ ܠܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And on the morning of that day, the Ghuzz entered Baghdad,</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Hamnuna Saba</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380787.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380787.html"><head>Rav Hamnuna Saba</head>
+<ab xml:id="s1" xml:lang="he">בפסחים קה. רב חנניא בר שלמיא ותלמידי דרב הוו יתבי בסעודתא וקאי עלייהו רב המנונא סבא אמרו לו זיל חזי אי מקדיש יומא נפסוק וניקבעיה לשבתא אמר להו לא צריכיתו שבתא קבעה נפשה דאמר רב וכו&#x27; אמר להו רב עמרם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Pesaḥim 105a: &quot;Rav Ḥanania bar Shelamya and the disciples of Rav were sitting at a meal, and Rav Hamnuna Saba was standing over [serving] them. They said to him: &#x27;Go see if the day has become sanctified, so that we may interrupt [our meal] and fix it for the Shabbat.&#x27; He said to them: &#x27;You do not need [to do so]; Shabbat fixes itself, for Rav said, etc.&#x27; Rav Amram said to them, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובסוכה מב. וגיטין לט: אמר רב שמואל בר חתאי א&quot;ר המנונא סבא א&quot;ר יצחק בר אשיאן אר&quot;ה. ובכתובות מ. אר&quot;ז אמר רבה בר שילא א&quot;ר המנונא סבא אמר רב אדא בר אהבה, וכן צ&quot;ל בגיטין כו:, ובגיטין פא. אר&quot;ז אמר רבה בר שאילתא א&quot;ר המנונא סבא א&quot;ר אדא בר אהבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Sukkah 42a and Gittin 39b: Rav Shmuel bar Ḥatai said that Rav Hamnuna Saba said that R&#x27; Yitzḥak bar Ashian said that Rav Huna said. And in Ketubot 40a: R&#x27; Zeira said that Rabbah bar Shila said that Rav Hamnuna Saba said that Rav Adda bar Ahavah said; and so one must read in Gittin 26b. And in Gittin 81a: R&#x27; Zeira said that Rabbah bar Sheilta said that Rav Hamnuna Saba said that Rav Adda bar Ahavah said.</ab>
+<ab xml:id="s3" xml:lang="he">ויש רב המנונא סבא הנזכר בזהר כמה פעמים עיין סה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there is a Rav Hamnuna Saba mentioned in the Zohar several times; see Seder HaDorot.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥanin the son of R&#x27; Yehuda HaNasi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717300.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717300.html"><head>R&#x27; Ḥanin the son of R&#x27; Yehuda HaNasi</head>
+<ab xml:id="s1" xml:lang="he">כן מובא בויק&quot;ד רפ&quot;כב, ר&#x27; ישמעאל ברבי תנחום ור&#x27; חנין בריה דרבי בשם ר&#x27; ירמיה כתיב וירדו מאניותיהם, אבל הוא ט&quot;ס וצ&quot;ל כבשהש&quot;ר פ&quot;ז־א ר&#x27; שמואל בר תנחום ור&#x27; חנן בריה דרבי ברכיה בוצריה בשם ר&#x27; ירמיה, ובילקוט קהלת פ&quot;ה פסוק ויתרון העתיק ר&#x27; ישמעאל ב&quot;ת ור&#x27; נתן בריה דר&#x27; ברכיה בשם ר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">So he is cited in Vayikra Rabbah, start of chapter 22: &quot;R&#x27; Yishmael bar R&#x27; Tanḥum and R&#x27; Ḥanin the son of R&#x27; Yehuda HaNasi in the name of R&#x27; Yirmeyah: It is written, &#x27;And they shall come down from their ships.&#x27;&quot; However, it is a scribal error, and one must read as in Shir HaShirim Rabbah 7:1: &quot;R&#x27; Shmuel bar Tanḥum and R&#x27; Ḥanan the son of R&#x27; Berekhiah Botzra&#x27;ah in the name of R&#x27; Yirmeyah&quot;; and in Yalkut Kohelet chapter 5, on the verse &quot;And the profit,&quot; he copied: &quot;R&#x27; Yishmael bar Tanḥum and R&#x27; Natan the son of R&#x27; Berekhiah in the name of R&#x27; Yirmeyah.&quot;</ab>
+</div>
+</body></text>
+</TEI>

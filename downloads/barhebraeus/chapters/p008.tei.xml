@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 8</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p008.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p008.html"><head>Page 8</head>
+<ab xml:id="s1" xml:lang="syr">8 ܡܲܟ݂ܬܒܲܢܘܼܬ݂ ܙܲܒ݂ܙܹܐ ܕܒܲܪ ܬܸܒ݂ܪ̈ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">8 Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡ̣ܢ ܡܛܵܬ̤ ܝܵܪܬ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">fell as inheritance:</ab>
+<ab xml:id="s3" xml:lang="syr">ܡܨ̇ܥܬ݂ܵܗ̇ ܕܥܵܡܲܪܬܵܐ ܥܕܲܡܵܐ ܠܤܵܘܦܵܐ ܡܲܕ݂ܢ̱ܚܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">the middle of the inhabited world as far as the eastern border:</ab>
+<ab xml:id="s4" xml:lang="syr">ܦܵܠܸܤܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Palestine,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܪܵܒ݂ܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Arabia,</ab>
+<ab xml:id="s6" xml:lang="syr">ܦܹܘܢܝܼܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Phoenicia,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܲܬ݂ܪܵܐ ܕܤܘܼܪܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and the land of Syria,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܟ݂ܠܵܗ̇ ܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and all Mesopotamia,</ab>
+<ab xml:id="s9" xml:lang="syr">ܗܝܼܪܩܵܢܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Hyrcania,</ab>
+<ab xml:id="s10" xml:lang="syr">ܐܵܬ݂ܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Assyria,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܲܪܥܵܐ ܕܤܸܢܥܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">the land of Shinar,</ab>
+<ab xml:id="s12" xml:lang="syr">ܒܵܒܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Babylon,</ab>
+<ab xml:id="s13" xml:lang="syr">ܩܲܪܵܕܘܿ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Qardu,</ab>
+<ab xml:id="s14" xml:lang="syr">ܟܠܵܗ̇ ܦܵܪܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">all Persia,</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܸܢܕܘܿ ܓܲܪܒ݁ܝܵܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Northern India,</ab>
+<ab xml:id="s16" xml:lang="syr">ܒܲܩܛܪܝܼܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Bactriana.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܠܲܒ݂̈ܢܲܝ ܚܵܡ ܕܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And to the sons of Ham, then:</ab>
+<ab xml:id="s18" xml:lang="syr">ܟܠܵܗ̇ ܬܲܝܡܢܵܐ ܡ̣ܢ ܡܲܕܢ̱ܚܵܐ ܠܡܲܥܪܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">the entire south from east to west:</ab>
+<ab xml:id="s19" xml:lang="syr">ܗܸܢܕܘܿ ܓܵܘܵܝܬܵܐ ܘܒܲܪܵܝܬܵܐ ܘܬܲܝܡܢܵܝܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Inner, Outer, and Southern India,</ab>
+<ab xml:id="s20" xml:lang="syr">ܟܘܼܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Cush,</ab>
+<ab xml:id="s21" xml:lang="syr">ܫܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Sheba,</ab>
+<ab xml:id="s22" xml:lang="syr">ܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Egypt,</ab>
+<ab xml:id="s23" xml:lang="syr">ܠܝܼܒ݁ܘܼܐܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Libya,</ab>
+<ab xml:id="s24" xml:lang="syr">ܬܹܒ݂ܵܐܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Thebais,</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܲܦܪܝܼܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Africa,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܠܲܐܦܲܝ̈ ܓܲܪܒ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and toward the north:</ab>
+<ab xml:id="s27" xml:lang="syr">ܩܝܼܠܝܼܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Cilicia,</ab>
+<ab xml:id="s28" xml:lang="syr">ܦܲܡܦܘܼܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Pamphylia,</ab>
+<ab xml:id="s29" xml:lang="syr">ܦܝܼܤܝܼܕܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Pisidia,</ab>
+<ab xml:id="s30" xml:lang="syr">ܡܘܼܤܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Mysia,</ab>
+<ab xml:id="s31" xml:lang="syr">ܦܪܘܿܓ݂ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Phrygia,</ab>
+<ab xml:id="s32" xml:lang="syr">ܠܘܼܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Lycia,</ab>
+<ab xml:id="s33" xml:lang="syr">ܠܘܼܕܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Lydia.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܡ̣ܢ ܓܵܙܪܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And from the islands:</ab>
+<ab xml:id="s35" xml:lang="syr">ܩܘܼܦܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Cyprus,</ab>
+<ab xml:id="s36" xml:lang="syr">ܟܝܼܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Chios,</ab>
+<ab xml:id="s37" xml:lang="syr">ܤܝܼܩܝܼܠܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Sicily,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܥܸܤܪܝܼܢ ܐ̄ܚܪ̈ܵܢܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and twenty others.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܠܲܒ̈ܢܲܝ ܝܲܦ̮ܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And to the sons of Japheth:</ab>
+<ab xml:id="s40" xml:lang="syr">ܟܠܵܗ̇ ܓܲܪܒ݁ܝܵܐ ܡ̣ܢ ܡܲܕܢ̱ܚܵܐ ܠܡܲܥܪܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">the entire north from east to west:</ab>
+<ab xml:id="s41" xml:lang="syr">ܐܲܪܥܵܐ ܕܐܵܠܵܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">the land of the Alans,</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܛܘܼܪ̈ܩܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">of the Turks,</ab>
+<ab xml:id="s43" xml:lang="syr">ܡܵܕܲܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">Media,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܲܪܡܵܢܝܼܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">Armenia,</ab>
+<ab xml:id="s45" xml:lang="syr">ܩܵܦܵܕ݂ܘܿܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Cappadocia,</ab>
+<ab xml:id="s46" xml:lang="syr">ܓܵܠܵܛܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">Galatia,</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܵܤܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Asia,</ab>
+<ab xml:id="s48" xml:lang="syr">ܡܘܼܤܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">Mysia,</ab>
+<ab xml:id="s49" xml:lang="syr">ܬܲܪܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Thrace,</ab>
+<ab xml:id="s50" xml:lang="syr">ܐܸܠܵܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">Hellas,</ab>
+<ab xml:id="s51" xml:lang="syr">ܐܲܪܥܵܐ ܕܝܵܘܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">the land of the Greeks,</ab>
+<ab xml:id="s52" xml:lang="syr">ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">of the Romans,</ab>
+<ab xml:id="s53" xml:lang="syr">ܕܤܲܪ̈ܡܵܛܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">of the Sarmatians,</ab>
+<ab xml:id="s54" xml:lang="syr">ܕܐܲܤܩ̈ܠܵܒܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">of the Slavs,</ab>
+<ab xml:id="s55" xml:lang="syr">ܕܒ݂ܘܼܠܓ݂ܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">of the Bulgars,</ab>
+<ab xml:id="s56" xml:lang="syr">ܕܓܲܠܠܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">of the Gauls,</ab>
+<ab xml:id="s57" xml:lang="syr">ܕܐܸܤܦܵܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">of the Spaniards,</ab>
+<ab xml:id="s58" xml:lang="syr">ܥܕܲܡܵܐ ܠܓܲܕܝܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">as far as Gades.</ab>
+<ab xml:id="s59" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܕܡܝܼܬ݂ ܦܵܠܵܓ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">And after Peleg died,</ab>
+<ab xml:id="s60" xml:lang="syr">ܘܲܚ̣ܙܵܘ ܒܢܲܝ̈ ܝܲܩܛܵܢ ܐܲܚܘܼܗܝ ܕܠܲܝܬ݁ ܠܗܘܿܢ ܝܵܪܬ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">and the sons of Joktan his brother saw that they had no inheritance,</ab>
+<ab xml:id="s61" xml:lang="syr">ܐܲܩܝܼܡ̣ܘ ܠܗܘܿܢ ܬܠܵܬ݂ܐ ܪܹ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">they set up for themselves three chiefs:</ab>
+<ab xml:id="s62" xml:lang="syr">ܫܒ݂ܵܐ ܘܐܵܫܹܝܪ (ܘܐܵܤܹܝܪ) ܐܵܘܦܹܝܪ؟ ܘܲܚܘܝܼܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">Sheba, and Ophir (or Asir?), and Havilah;</ab>
+<ab xml:id="s63" xml:lang="syr">ܘܲܚ̣ܛܲܦܘ ܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">and they seized territories for themselves.</ab>
+<ab xml:id="s64" xml:lang="syr">ܘܫܲܪܝܼܘ ܒܢܲܝ̈ܢܵܫܵܐ ܠܡܸܒ݂ܢܵܐ ܝܲܤܢܹ̈ܐ ܠܡܸܪܕܵܐ ܘܲܠܡܸܤܬܲܬܵܪܘܼ ܡ̣ܢ ܩܕܵܡ ܙܲܝܢܵܐ ܕܲܒ݂̈ܢܲܝ ܝܲܩܛܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">And men began to build towers {OCR?} in order to flee and to hide themselves from the weapons of the sons of Joktan,</ab>
+<ab xml:id="s65" xml:lang="syr">ܕܗܸܢܘܿܢ ܩܲܕ݂ܡܵܐܝܼܬ݂ ܫܲܪܝܼܘ ܠܡܸܙܕܲܝܵܢܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">for they were the first who began to arm themselves.</ab>
+<ab xml:id="s66" xml:lang="syr">ܘܲܒ݂ܐܲܝ̈ ܟܢܲܥܢ ܒܲܪ ܚܵܡ ܒܲܪ ܢܘܿܚ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">And the sons of Canaan, son of Ham, son of Noah,</ab>
+<ab xml:id="s67" xml:lang="syr">ܟܲܕ݂ ܚ̣ܙܵܘ ܓܐܲܪܥܵܐ ܕܦܵܠܸܤܛܝܼܢܝܼ ܘܲܕܠܸܒ݂ܢܵܢ ܕܛܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">when they saw that the land of Palestine and of Lebanon was good,</ab>
+<ab xml:id="s68" xml:lang="syr">ܝܼܬܸܒ݂ܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">settled in it,</ab>
+<ab xml:id="s69" xml:lang="syr">ܘܠܵܐ ܨܒ݂ܵܘ ܕܢܹܐܙܠ̄ܘܼܢ ܠܝܵܪܬ݁ܘܼܬ݂ܗܘܿܢ ܕܐܝܼܬܹܝܗ̇ ܡܲܥܪܵܒܲܝ ܝܲܡܵܐ ܕܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">and did not want to go to their inheritance, which was west of the Sea of Egypt.</ab>
+<ab xml:id="s70" xml:lang="syr">ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܒ.) ܫܢܝ̈ܢ ܐܵܘܠܸܕ݂ ܠܲܤܪܘܿܓ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">At the age of one hundred and thirty-three years, [Peleg] {OCR?} begot Reu.</ab>
+<ab xml:id="s71" xml:lang="syr">ܟܠܗܘܿܢ ܚܸܝܵܘ̈ܗܝ ܬܠܵܬ݂ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܘܲܬ݂ܫܲܥ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">All his life was three hundred and thirty-nine years.</ab>
+<ab xml:id="s72" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܕܹܝܢ .ܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">And in the 70th year</ab>
+<ab xml:id="s73" xml:lang="syr">ܕܐܲܪܥܘܿ ܫܲܪܝܼ ܡܸܬ݂ܒ݁ܢܸܐ) ܒܸܢܝܵܢ ܡܲܓ݂ܕܠܵܐ ܪܲܒܵܐ ܒܐܲܪܥܵܐ ܕܤܸܢܥܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">of Reu, began to be built the structure of the Great Tower in the land of Shinar;</ab>
+<ab xml:id="s74" xml:lang="syr">ܘܢܸܡܪܘܿܕ݂ ܒܲܪ ܟܘܼܫ ܡܬܲܪܤܸܐ ܗ̄ܘ̣ܵܐ ܒܨܝܕܹܗ ܠܒܲܢܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">and Nimrod son of Cush was feeding the builders with his hunting.</ab>
+<ab xml:id="s75" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܐܲܪܒ݁ܥܝܼܢ ܫܢܝ̈ܢ ܕܐܸܫܬܲܡ̣ܠܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">And after forty years, when it was completed,</ab>
+<ab xml:id="s76" xml:lang="syr">ܫܲܕܲܪ ܐܲܠܵܗܵܐ ܪܘܼܚܵܐ ܘܐܸܬ݂ܗܓ̰ܲܡ ܡܲܓ݂ܕܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">God sent a wind and the Tower was overthrown;</ab>
+<ab xml:id="s77" xml:lang="syr">ܘܒܹܗ ܡܝܼܬ݂ ܢܸܡܪܘܿܕ݂ ܗܵܘ̇ ܕܗ݀ܘ ܒܵܬܲܪ ܛܵܘܦܵܢܵܐ ܡ̇ܢ ܡ̣ܠܸܟ݂ ܒܒ݂ܵܒܹܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">and in it Nimrod died, the one who, after the Flood, was the first to reign in Babylon.</ab>
+<ab xml:id="s78" xml:lang="syr">ܘܲܟ݂ܠܝܼܠ ܡܲܠܟ݁ܘܼܬܹܗ ܙܩܝܼܪܵܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">And his royal crown was woven,</ab>
+<ab xml:id="s79" xml:lang="syr">ܐܲܝܟ݂ ܕܐܲܟ݂ܬܸܒ݂ ܐܵܤܵܦ.:</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">as Asaph wrote.</ab>
+<ab xml:id="s80" xml:lang="syr">ܘܗ݀ܘ ܕܹܝܢ ܢܸܡܪܘܿܕ݂ ܒܢܵܐ ܬܠܵܬ݂ ܡܕܝܼܢܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">Now that Nimrod built three cities:</ab>
+<ab xml:id="s81" xml:lang="syr">ܐܵܪܵܟ݂ ܘܐܵܟ݂ܵܪ ܘܟܲܠܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">Erech, and Accad, and Calneh,</ab>
+<ab xml:id="s82" xml:lang="syr">ܐܵܘܟܹܝܵܬ݂ ܐܘܼܪܗܵܝ ܘܲܢܨܝܼܒ݂ܝܼܢ ܘܲܤܠܝܼܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">that is, Edessa, Nisibis, and Seleucia.</ab>
+<ab xml:id="s83" xml:lang="syr">ܘܐܸܬ݂ܦܲܠܲܓ݂ ܡܲܡܠ̱ܠܗܘܿܢ ܠܫܲܒ݂ܥܝܼܢ ܘܲܬ݂ܪܹܝܢ ܠܸܫܵܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">And their speech was divided into seventy-two languages,</ab>
+<ab xml:id="s84" xml:lang="syr">ܘܐܸܬ݂ܩܲܪܝܲܬ݀ ܐܲܪܥܵܐ ܕܤܸܢܥܵܪ ܒܵܒ݂ܠ ܐܵܘܟܹܝܬ݂ ܒܘܼܠܒܵܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">and the land of Shinar was called Babel, that is, Confusion.</ab>
+<ab xml:id="s85" xml:lang="syr">ܘܩܲܪܲܝܼܫܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">And Qureish {OCR?}</ab>
+</div>
+</body></text>
+</TEI>

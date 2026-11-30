@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Abbahu II</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333233.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333233.html"><head>Rav Abbahu II</head>
+<ab xml:id="s1" xml:lang="he">היה מרישי כלה דרפרם (שמלך משנת תשמד עד תשנד בפומבדיתא אגדרש&quot;ג ה&quot;ג פ&quot;ג) כעדות בנו רב שמואל חולין מט., ורב שמואל בנו היה מרבנן סבוראי, וב&quot;ק קיז. אותיב רב אבהו לרב אשי, ובסה&quot;ד כתב שהוא רב אשי הקדמון ושגגה היא כי שם בגמרא מבואר שהוא רב אשי חבירו דרבינא, וביבמות כו. לגרסת אור זרוע הגדול א&quot;ל ר&#x27; אבהו לרב אשי והתניא אפילו נתגרשו, וגרסא שלנו רב הלל, ואפשר שמה שמצינו תמיד הלשון מגדף בה ר&#x27; אבהו הוא ר&#x27; אבהו זה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was among the heads of the Kallah of Rafram (who reigned from the year 744 [Seleucid era] until 754 in Pumbedita; Iggeret Rav Sherira Gaon, part 3, chapter 3), according to the testimony of his son Rav Shmuel, Ḥullin 49a; and his son Rav Shmuel was one of the Savoraic rabbis. And in Bava Kamma 117a, Rav Abbahu raised an objection to Rav Ashi; and in Seder HaDorot he wrote that this was the early Rav Ashi, and this is an error, because there in the Gemara it is clear that he is Rav Ashi the colleague of Ravina. And in Yevamot 26a, according to the reading of the Or Zarua HaGadol, R&#x27; Abbahu said to Rav Ashi, &quot;But was it not taught in a baraita: &#x27;even if they were divorced&#x27;?&quot; whereas our reading is Rav Hillel. And it is possible that what we always find in the expression &quot;R&#x27; Abbahu scoffed at it&quot; refers to this R&#x27; Abbahu.</ab>
+</div>
+</body></text>
+</TEI>

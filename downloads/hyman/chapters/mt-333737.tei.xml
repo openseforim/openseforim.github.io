@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar bar Yose</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333737.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333737.html"><head>R&#x27; Elazar bar Yose</head>
+<ab xml:id="s1" xml:lang="he">(אמורא דא&quot;י בדור החמישי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(An Amora of Eretz Yisrael in the fifth generation).</ab>
+<ab xml:id="s2" xml:lang="he">האמורא הזה נשכח כמת מלב סה&quot;ד וחשב שבכ&quot;מ שנזכר, הוא ר&quot;א בר&#x27; יוסי בן חלפתא התנא, אבל כאשר נעיין דבכ&quot;מ שנזכר שקיל וטרי עם אמוראי אחרונים דא&quot;י וכאשר נפרש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">This Amora was forgotten like a dead man from the heart of the author of Seder HaDorot, and he thought that everywhere he is mentioned, he is R&#x27; Elazar b. R&#x27; Yose b. Ḥalafta the Tanna; however, when we examine [the matter, we see] that everywhere he is mentioned, he engages in give-and-take with the later Amoraim of Eretz Yisrael, as we shall explain.</ab>
+<ab xml:id="s3" xml:lang="he">אביו ר&#x27; יוסי היה חבירו דר&#x27; יונה (שגם אותו לא זכר בסה&quot;ד וחשב שהוא ר&#x27; אסי), ובמגילה פ&quot;א ה&quot;י והוריות פ&quot;ג ה&quot;ז שר&#x27; יוסי כד הוה בעי למקנתרה לר&#x27; לעזר בר&#x27; יוסי הוה א&quot;ל לפנים ה&#x27; עמו, ומה שלא אמרו לר&#x27; לעזר בריה יען שכן דרך הגמרא לומר כסנהדרין פ&quot;ז ה&quot;ה ר&quot;ש בריה דר&#x27; הלל בן פזי בעא קומי ר&#x27; הלל בן פזי ולא אמר בעי קומי אבוי, או שהיה כתוב בריה ונשמט הה&quot;א ונעשה מזה בר&quot;י, והוא קיבל הרבה מר&#x27; יוסי אביו כדמצינו תענית פ&quot;ב ה&quot;ב שהתיב קומי ר&#x27; יוסי, וברכות פ&quot;א ה&quot;ה, פ&quot;ד רה&quot;ג, גיטין פ&quot;ג ה&quot;א בעו קומי ר&#x27; יוסי, ובכלאים פ&quot;ח ה&quot;ב, נדרים פ&quot;ד ה&quot;ט אמר קומי ר&#x27; יוסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">His father, R&#x27; Yose, was the colleague of R&#x27; Yonah (whom the author of Seder HaDorot also did not mention, thinking that he was R&#x27; Assi). And in Yerushalmi Megillah 1:10 and Yerushalmi Horayot 3:7 [it states] that &quot;R&#x27; Yose, when he wanted to tease R&#x27; Lazar b. R&#x27; Yose, would say to him: &#x27;On the inside, the Lord is with him.&#x27;&quot; And the reason they did not say &quot;to R&#x27; Lazar his son&quot; is because such is the way of the Gemara to speak, as in Yerushalmi Sanhedrin 7:5: &quot;R&#x27; Shimon the son of R&#x27; Hillel b. Pazi asked before R&#x27; Hillel b. Pazi,&quot; and it did not say &quot;he asked before his father&quot;; or else it was written &quot;his son&quot; [בריה] and the letter heh was omitted, and from this was made &quot;b. R&#x27; Yose&quot; [בר&quot;י]. And he received much from R&#x27; Yose his father, as we find in Yerushalmi Ta&#x27;anit 2:2 that he objected before R&#x27; Yose; and in Yerushalmi Berakhot 1:5, 4:3 (start of halakhah), and Yerushalmi Gittin 3:1, he asked before R&#x27; Yose; and in Yerushalmi Kilayim 8:2 and Yerushalmi Nedarim 4:9, he said before R&#x27; Yose.</ab>
+<ab xml:id="s4" xml:lang="he">ונשאר שמו גם בבבלי קידושין לט. שאמרו שם א&quot;ר אסי אר&quot;י - א&quot;ל ר&#x27; אלעזר בר&#x27; יוסי והאנן תנן, והגיהו שם שצ&quot;ל ר&#x27; אלעזר לר&#x27; אסי אבל אין אנו צריכין להגיה כי הוא ר&quot;א בר&#x27; יוסי והוא הקשה לר&#x27; אסי ואפשר גם לומר שר&#x27; אסי זה הוא ר&#x27; יוסי אביו ורבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And his name has also remained in the Bavli, Kiddushin 39a, where they said: &quot;R&#x27; Assi said in the name of R&#x27; Yoḥanan... R&#x27; Elazar b. R&#x27; Yose said to him: &#x27;But did we not learn in a Mishnah...&#x27;&quot; And they emended it there that one must read &quot;R&#x27; Elazar [said] to R&#x27; Assi,&quot; but we do not need to emend it, for he is R&#x27; Elazar b. R&#x27; Yose and he raised the difficulty to R&#x27; Assi; and it is also possible to say that this R&#x27; Assi is R&#x27; Yose, his father and his teacher.</ab>
+<ab xml:id="s5" xml:lang="he">וכן מצינו שאמר בשם ר&#x27; אבין כמעשרות פ&quot;ב ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And likewise we find that he said [statements] in the name of R&#x27; Avin, as in Yerushalmi Ma&#x27;aserot 2:2.</ab>
+<ab xml:id="s6" xml:lang="he">בשם ר&#x27; חנניה בריה דר&#x27; אבהו כאיכ&quot;ר פ&quot;ג-ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">In the name of R&#x27; Ḥananiah the son of R&#x27; Abbahu, as in Eikhah Rabbah 3:6.</ab>
+<ab xml:id="s7" xml:lang="he">בשם ר&#x27; יוסי בר קצרתא ר&quot;ה פ&quot;ד ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">In the name of R&#x27; Yose bar Katzerata, Yerushalmi Rosh Hashanah 4:8.</ab>
+<ab xml:id="s8" xml:lang="he">בשם ר&#x27; תנחום בר חייא כמעשרות פ&quot;א ה&quot;ג, מו&quot;ק פ&quot;א ה&quot;א, ובע&quot;ז ספ&quot;א איתא בטעות ר&#x27; תנחום בר חייא בשם ר&#x27; לעזר בר&quot;י וצ&quot;ל להיפוך. וב&quot;ב פ&quot;ה סה&quot;א אמר בשם ר&#x27; תנחום וחסר תיבת בר חייא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">In the name of R&#x27; Tanḥum bar Ḥiyya, as in Yerushalmi Ma&#x27;aserot 1:3, Yerushalmi Mo&#x27;ed Katan 1:1; and in Yerushalmi Avodah Zarah at the end of chapter 1, it is found erroneously: &quot;R&#x27; Tanḥum bar Ḥiyya in the name of R&#x27; Lazar b. R&#x27; Yose,&quot; and one must read the reverse. And in Yerushalmi Bava Batra 5:1 (end of halakhah), he said in the name of R&#x27; Tanḥum, and the words &quot;bar Ḥiyya&quot; are missing.</ab>
+<ab xml:id="s9" xml:lang="he">וגם מצינו שאמר הלכה בשם רב כברכות ספ&quot;ז (ושם בר יוסף), תרומות פ&quot;ח סה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And we also find that he said a halakhah in the name of Rav, as in Yerushalmi Berakhot at the end of chapter 7 (and there [it reads] &quot;bar Yosef&quot;), and Yerushalmi Terumot 8:3 (end of halakhah).</ab>
+<ab xml:id="s10" xml:lang="he">וכן נזכר כמה פעמים בירושלמי בשם סתם ר&#x27; לעזר והא בר&#x27; יוסי, כפסחים פ&quot;ד ה&quot;א, עירובין פ&quot;ג ה&quot;ב, כתובות פי&quot;ג ה&quot;ד, גיטין רפ&quot;ב, שבועות פ&quot;א ה&quot;א, שאמר ר&#x27; אלעזר בשם ר&#x27; אבין והאא ר&quot;א בר&#x27; יוסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And likewise he is mentioned several times in the Yerushalmi simply by the name R&#x27; Lazar, and he is [in fact] b. R&#x27; Yose, as in Yerushalmi Pesaḥim 4:1, Yerushalmi Eruvin 3:2, Yerushalmi Ketubot 13:4, Yerushalmi Gittin at the start of chapter 2, and Yerushalmi Shevu&#x27;ot 1:1, where R&#x27; Elazar said in the name of R&#x27; Avin, and he is R&#x27; Elazar b. R&#x27; Yose.</ab>
+<ab xml:id="s11" xml:lang="he">וכן מה שמצינו ביצה פ&quot;א ה&quot;ז ר&#x27; לעזר ור&#x27; אבא מרי ור&#x27; מתניא הורו פיתא וכו&#x27; הוא ר&quot;א בר&#x27; יוסי, כי ר&#x27; אבא מרי ור&#x27; מתניא לא היו בזמן ר&quot;א ובפרט להורות דין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And likewise that which we find in Yerushalmi Beitzah 1:7: &quot;R&#x27; Lazar and R&#x27; Abba Mari and R&#x27; Matanya ruled concerning bread, etc.&quot;—he is R&#x27; Elazar b. R&#x27; Yose, for R&#x27; Abba Mari and R&#x27; Matanya were not in the time of R&#x27; Elazar [b. Pedat], especially [to join with him] to rule on the law.</ab>
+<ab xml:id="s12" xml:lang="he">וכן מה שמצינו שבת רפ&quot;א-ב: ר&#x27; לעזר בשם ר&#x27; שמעון כרסנה הוא ר&quot;א בר&#x27; יוסי, וכן מה שמצינו עירובין פ&quot;י ה&quot;ג ר&quot;א ור&#x27; אבדימי בשם ר&#x27; מנא, הוא ר&quot;א בר&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And likewise that which we find in Yerushalmi Shabbat at the start of chapter 1 (folio 2b): &quot;R&#x27; Lazar in the name of R&#x27; Shimon Karsena&quot;—he is R&#x27; Elazar b. R&#x27; Yose; and likewise that which we find in Yerushalmi Eruvin 10:3: &quot;R&#x27; Elazar and R&#x27; Avdimi in the name of R&#x27; Mana&quot;—he is R&#x27; Elazar b. R&#x27; Yose.</ab>
+<ab xml:id="s13" xml:lang="he">חבריו היו ר&#x27; יוסי בר&#x27; בון שחולק עמו ע&quot;ז פ&quot;ב סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">His colleagues were: R&#x27; Yose b. R&#x27; Bun, who disagrees with him in Yerushalmi Avodah Zarah 2:2 (end of halakhah).</ab>
+<ab xml:id="s14" xml:lang="he">ר&#x27; נחמן ור&#x27; אחא בפסקתא רבתי פ&#x27; החודש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">R&#x27; Naḥman and R&#x27; Aḥa in Pesikta Rabbati, Parashat HaḤodesh.</ab>
+<ab xml:id="s15" xml:lang="he">ועם ר&#x27; דרוסאי כלאים פ&quot;ט רה&quot;ג, שבת פ&quot;א רה&quot;ב תענית פ&quot;ד ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And with R&#x27; Derusai, Yerushalmi Kilayim 9:3 (start of halakhah), Yerushalmi Shabbat 1:2 (start of halakhah), Yerushalmi Ta&#x27;anit 4:2.</ab>
+<ab xml:id="s16" xml:lang="he">האומרים בשמו מצינו ר&#x27; יהודה ב&quot;ר שלום כתנחומא נח-יג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Those who say [statements] in his name we find: R&#x27; Yehudah b. R&#x27; Shalom, as in Tanḥuma Noaḥ 13.</ab>
+<ab xml:id="s17" xml:lang="he">ר&#x27; יהושע הכהן תנחומא נשא-כה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">R&#x27; Yehoshua HaKohen, Tanḥuma Naso 25.</ab>
+<ab xml:id="s18" xml:lang="he">ר&#x27; תנחום דכפר גון בשמו ב&quot;ב פ&quot;ה סה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">R&#x27; Tanḥum of Kefar Gon in his name, Yerushalmi Bava Batra 5:1 (end of halakhah).</ab>
+<ab xml:id="s19" xml:lang="he">וכן נזכר שבת פ&quot;א הי&quot;א, ובתנחומא בכמה מקומות כמבואר שם במבוא, וב&quot;ר פל&quot;ב-ב ר&#x27; תנחומא בשם ר&#x27; יהודה בר&#x27; סימון ור&#x27; מנחמא בשם ר&#x27; אליעזר בר&#x27; יוסי אין לך אדם אוהב בן אומנתו, אבל החכם אוהב בן אומנתו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And likewise he is mentioned in Yerushalmi Shabbat 1:11, and in Tanḥuma in several places as is explained there in the introduction, and in Bereshit Rabbah 32:2: &quot;R&#x27; Tanḥuma in the name of R&#x27; Yehudah b. R&#x27; Simon and R&#x27; Menaḥema in the name of R&#x27; Eliezer b. R&#x27; Yose: &#x27;You have no man who loves a fellow practitioner of his craft, but the scholar loves a fellow practitioner of his craft, etc.&#x27;&quot;</ab>
+</div>
+</body></text>
+</TEI>

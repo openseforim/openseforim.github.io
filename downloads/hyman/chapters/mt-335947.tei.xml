@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Kahana bar Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335947.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335947.html"><head>Rav Kahana bar Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">בעירובין ח: אר&quot;כ בר תחליפא משמיה דר&quot;כ בר מניומי משמיה דר&quot;כ רביה דרב, ואמרי לה ר&quot;כ מר מלכיו היינו ר&quot;כ רבו דרב - אמר רב כהנא הואיל ושמעתתא דכהני היא אימא בה מלתא, והב&quot;ח גורס (תחת משמיה דר&quot;כ רבו דרב) משמיה דר&quot;כ רבה ואמרי לה ר&quot;כ בר מלכיו היינו ר&quot;כ רבה, ובדק&quot;ס גורס רב הונא בר תחליפא משמיה דר&quot;כ רבה, ובדפוס פיזרו ווינציא רפה יושטינאן בסיליאה וקושטא (תחת בר מניומי) איתא בר מתתיה, וכן הוא באו&quot;ז ס&quot;קיד וביוחסין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Eruvin 8b: Rav Kahana bar Taḥlifa said in the name of Rav Kahana bar Minyomi in the name of Rav Kahana the teacher of Rav, and some say [that] Rav Kahana mar Malkio [perhaps bar Malkio] is Rav Kahana the teacher of Rav — Rav Kahana said: &quot;Since it is a teaching of Kahanas, I will say something about it.&quot; And the Baḥ reads (instead of &quot;in the name of Rav Kahana the teacher of Rav&quot;): &quot;in the name of Rav Kahana Rabbah, and some say [that] Rav Kahana bar Malkio is Rav Kahana Rabbah.&quot; And in Dikdukei Soferim it reads: &quot;Rav Huna bar Taḥlifa in the name of Rav Kahana Rabbah.&quot; And in the Pesaro, Venice 5285 [1525], Giustiniani, Basel, and Constantinople editions (instead of &quot;bar Minyomi&quot;) there is &quot;bar Matityah,&quot; and so it is in Or Zaru&#x27;a section 114 and in Yuḥasin.</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר במנחות סי: איתיביה ר&quot;כ בר תחליפא לר&quot;כ בר מתתיה, ובירושלמי ע&quot;ז פ&quot;ב רה&quot;ט ר&quot;ז, כהנא בר תחליפא חנן בר בא בשם רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And thus he is mentioned in Menaḥot 66b: &quot;Rav Kahana bar Taḥlifa raised an objection to Rav Kahana bar Matityah,&quot; and in Yerushalmi Avodah Zarah, chapter 2, beginning of halakhah 9: &quot;R&#x27; Zeira, Kahana bar Taḥlifa, Ḥanan bar Ba in the name of Rav.&quot;</ab>
+</div>
+</body></text>
+</TEI>

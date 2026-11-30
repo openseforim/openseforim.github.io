@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥama bar Ukva</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717167.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717167.html"><head>R&#x27; Ḥama bar Ukva</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; יוסי בר&#x27; חנינא, כדמצינו תמיד רב חמא בר עוקבא אריבר&quot;ח כפסחים נב:, סוכה לז:, וכן צ&quot;ל בקידושין נה. עב., שביעית פ&quot;ט ה&quot;א, תרומות פ&quot;ג ה&quot;ג, כלאים פ&quot;ח ה&quot;ב, פסחים פ&quot;ז ה&quot;ח, תענית פ&quot;ג ה&quot;ו, ובמגילה פ&quot;ב ה&quot;ד ר&#x27; חלבו רב חמא בר גוריא בשם רב חמא בר עוקבא בשם ריבר&quot;ח, וצ&quot;ל ר&#x27; חלבו בשם רחב&quot;ג, ורב חמא בר עוקבא בשם ריבר&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of R&#x27; Yosi bar R&#x27; Ḥanina, as we constantly find: &quot;Rav Ḥama bar Ukva said [in the name of] R&#x27; Yosi bar R&#x27; Ḥanina,&quot; as in Pesaḥim 52b, Sukkah 37b, and so one must read in Kiddushin 55a [and] 72a, Yerushalmi Shevi&#x27;it 9:1, Yerushalmi Terumot 3:3, Yerushalmi Kilayim 8:2, Yerushalmi Pesaḥim 7:8, Yerushalmi Ta&#x27;anit 3:6; and in Yerushalmi Megillah 2:4: &quot;R&#x27; Ḥelbo, Rav Ḥama bar Gurya in the name of Rav Ḥama bar Ukva in the name of R&#x27; Yosi bar R&#x27; Ḥanina,&quot; and one must read: &quot;R&#x27; Ḥelbo in the name of Rav Ḥama bar Gurya, and Rav Ḥama bar Ukva in the name of R&#x27; Yosi bar R&#x27; Ḥanina.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן אמר בשם ריב&quot;ל כיומא פ&quot;ב ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he said in the name of R&#x27; Yehoshua ben Levi, as in Yerushalmi Yoma 2:1.</ab>
+<ab xml:id="s3" xml:lang="he">בשם רשב&quot;ל כשבת פ&quot;ז סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">In the name of Resh Lakish, as in Yerushalmi Shabbat 7, end of halakhah 2.</ab>
+<ab xml:id="s4" xml:lang="he">והתרועע עם ר&#x27; זירא כדמשמע יבמות עא. בעי ר&#x27; חמא בר עוקבא, אר&quot;ז ת&quot;ש. ור&#x27; לוי כב&quot;ר ספמ&quot;ב ר&#x27; חמא ב&quot;ע ורבנן הוו יתבין ומתקשין מה ראה הכתוב לייחס תולדות של ישמעאל, עבר ר&#x27; לוי אמרי הא מרי דשמעתה נשאליניה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he associated with R&#x27; Zeira, as is implied in Yevamot 71a: &quot;R&#x27; Ḥama bar Ukva inquired... R&#x27; Zeira said: Come and hear.&quot; And [with] R&#x27; Levi, as in Bereshit Rabbah, end of chapter 45: &quot;R&#x27; Ḥama bar Ukva and the Rabbis were sitting and having difficulty: What did Scripture see to record the genealogy of the generations of Ishmael? R&#x27; Levi passed by. They said: Behold the master of tradition, let us ask him.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">האומרים בשמו מצינו אביי אר&quot;ח בר עוקבא כקידושין עב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">[Among] those who transmit in his name we find: Abaye said [in the name of] R&#x27; Ḥama bar Ukva, as in Kiddushin 72a.</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; יונה אר&quot;ח בר עקיבה (צ&quot;ל עוקבא) כעירובין פ&quot;ג ה&quot;ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Yonah said [in the name of] R&#x27; Ḥama bar Akiva (one must read: Ukva), as in Yerushalmi Eruvin 3:7.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; יוסי הקשה לו ע&quot;ז רפ&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Yosi raised a difficulty against him in Yerushalmi Avodah Zarah, start of chapter 1.</ab>
+<ab xml:id="s8" xml:lang="he">ר&#x27; ירמיה בשמו כלאים פ&quot;ז ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">R&#x27; Yirmeyah in his name in Yerushalmi Kilayim 7:1.</ab>
+<ab xml:id="s9" xml:lang="he">וכן נזכר פסחים פב. שאמר ל&quot;ק כאן וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And likewise he is mentioned in Pesaḥim 82a, where he said: &quot;There is no difficulty; here, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

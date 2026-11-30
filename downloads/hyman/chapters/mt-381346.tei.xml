@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Maryon</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381346.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381346.html"><head>Bar Maryon</head>
+<ab xml:id="s1" xml:lang="he">היה עשיר גדול ובעל נכסים בזמן רב יוסף כב&quot;ב יב., וב&quot;מ כד: ההוא דיו דשקיל בשרא בשוקא ושדיה בצנייתא (בדקלים) דבי בר מריון אתא לקמיה דאביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a very wealthy man and a property owner in the time of Rav Yosef, as in Bava Batra 12a, and in Bava Metzia 24b: &quot;A certain vulture snatched meat in the market and threw it among the date-palms (among the palm trees) of the house of Bar Maryon, [and the case] came before Abaye.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וגם בניו היו עשירים כב&quot;ב ח. רבה (גרסת סה&quot;ד רבא) רמא צדקה איתמי דבי בר מריון א&quot;ל אביי - אמר ליה אנא לאחשבינהו קא עבדינא. וכן כתובות קה. שרבא היה שואל (חפצים) מדבי בר מריון לאחשבינהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">His sons were also wealthy, as in Bava Batra 8a: &quot;Rabbah (the version of Seder HaDorot is Rava) levied charity upon the orphans of the house of Bar Maryon. Abaye said to him [...] He said to him: I am doing [this] to give them status.&quot; And similarly in Ketubot 105a, that Rava used to borrow (objects) from the house of Bar Maryon to give them status.</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו עירובין יט. רבא בר מריון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find in Eruvin 19a: Rava bar Maryon.</ab>
+</div>
+</body></text>
+</TEI>

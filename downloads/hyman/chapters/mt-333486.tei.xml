@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa the son of Rav Ami</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333486.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333486.html"><head>Rav Aḥa the son of Rav Ami</head>
+<ab xml:id="s1" xml:lang="he">נזכר יומא פד., זבחים ס:, ובשני המקומות ט&quot;ס כי ביומא צ&quot;ל רב אחא בריה דרבא כדמובא המאמר ע&quot;ז כח. (ובסה&quot;ד ציין ע&quot;ז פח. וצ&quot;ל כח.), וכן הוא הגרסא בדק&quot;ס ביומא פד., ובזבחים צ&quot;ל רב אחרבוי בר אמי כגרסת שיטה מקובצת ודק&quot;ס שם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yoma 84a and Zevaḥim 60b, and in both places it is a scribal error: for in Yoma one must read Rav Aḥa the son of Rava, as the statement is brought in Avodah Zarah 28a (and in Seder HaDorot he cited Avodah Zarah 88a, and one must read 28a), and so is the reading in Dikdukei Soferim on Yoma 84a; and in Zevaḥim one must read Rav Aḥarboi bar Ami, like the reading of Shitah Mekubetzet and Dikdukei Soferim there.</ab>
+</div>
+</body></text>
+</TEI>

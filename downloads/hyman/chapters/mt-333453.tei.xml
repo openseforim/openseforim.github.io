@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Oshaya or Hoshaya of Turya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333453.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333453.html"><head>Abba Oshaya or Hoshaya of Turya</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ר פ&quot;נח־ב ובקה&quot;ר פ&quot;א־ה, ומד&#x27; שמואל פ&quot;ח-ט, אמרו יום שמת ר&#x27; אבין נולד אבא הושעיא איש טריא וקראו עליו וזרח השמש וכו&#x27;, והיה חסיד גדול, ומלאכתו היתה מלאכת כובס כב&quot;ק פ&quot;י ה&quot;ה שהיו מלבושיו מן צמר ממין אחד שלא יחשדוהו שלקח מן הבגדים שנתנו לו לכבס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bereshit Rabbah 58:2, and in Kohelet Rabbah 1:5, and Midrash Shmuel 8:9, they said: On the day that R&#x27; Avin died, Abba Hoshaya of Turya was born, and they applied to him [the verse], &quot;And the sun rises, etc.&quot; [Ecclesiastes 1:5]. And he was a great pietist, and his trade was the trade of a launderer, as [it is stated in] Yerushalmi Bava Kamma 10:5, that his garments were of wool of a single kind, so that they should not suspect him of having taken from the clothes that were given to him to launder.</ab>
+<ab xml:id="s2" xml:lang="he">ובירושלמי ב&quot;מ פ&quot;ב ה&quot;ה ובפני משה שם יסופר באריכות שפ&quot;א אבדה המלכה תכשיטין שלה והוא מצאן, וכשהביא להמלכה לא רצתה לקבל וא&quot;ל כי יש לה טובים מהן, אך הוא אמר שמחזיר יען שכן צוה לו הקב&quot;ה, ובזה קידש את השם שאמרה בריך אלההון דיהודאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Bava Metzia 2:5 and in the Penei Moshe there, it is recounted at length that one time the queen lost her jewelry and he found it, and when he brought [it] to the queen she did not want to accept [it] and said to him that she had better ones than these, yet he said that he was returning [it] because the Holy One, blessed be He, had so commanded him, and through this he sanctified the Name [of Heaven], for she said, &quot;Blessed is the God of the Jews.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">פטירתו מצינו ויק&quot;ר פ&quot;ל־א. כד דמך ר&#x27; הושעיא איש טיריא (ובפס&quot;דרב קעט: גרס ר&#x27; אבא בר הושעיא ובש&quot;השר פ&quot;ח־ז ר&#x27; אושעיא איש טרייא) ראו שמטתו פורחת באויר, והיו דורו קורין עליו אם יתן איש את כל הון ביתו באהבה שאהב הקב&quot;ה לאבא אושעיא א&quot;ט בוז יבוזו לו, ובמ&#x27; שמואל פ&quot;ח-ט אמרו יום שמת הוא נולד ר&#x27; הושעיא בריה, ובב&quot;ר פ&quot;נח-ב חסר תיבת &quot;בריה&quot;, ואין זה ישעיה איש טיראה הנזכר בתוספתא סוף ב&quot;ק, שהוא תנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">We find his passing [in] Vayikra Rabbah 30:1: When R&#x27; Hoshaya of Turya passed away (and in Pesikta de-Rav Kahana 179b it reads R&#x27; Abba bar Hoshaya, and in Shir HaShirim Rabbah 8:7, R&#x27; Oshaya of Turya), they saw his bier flying in the air, and his generation applied to him [the verse], &quot;If a man were to give all the wealth of his house for the love&quot; with which the Holy One, blessed be He, loved Abba Oshaya of Turya, &quot;they would utterly despise him&quot; [Song of Songs 8:7]. And in Midrash Shmuel 8:9 they said: On the day that he died, R&#x27; Hoshaya his son was born; and in Bereshit Rabbah 58:2 the word &quot;his son&quot; is lacking. And this is not Yeshaya of Turya who is mentioned in the Tosefta at the end of Bava Kamma, for he is a Tanna.</ab>
+</div>
+</body></text>
+</TEI>

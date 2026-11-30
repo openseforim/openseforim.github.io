@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 419</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p419.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p419.html"><head>Page 419</head>
+<ab xml:id="s1" xml:lang="syr">414 ܝܘ̈ܒܠܐ ܙܫܘ ܡ̣ܠܟܹܐ ܐ3ܒܝܹܐ ܠܹܗ ܟܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">414 The dynastic rules {OCR?}. And he conquered {OCR?} all the lands.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܠܘܵܬܹܗ ܡ̣ܢ ܐܘܼܪܗܵܝ ܩܲܝܨܲܪܫܵܐܗ ܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there came to him from Edessa Qayṣar-Shāh, his brother,</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܲܥ̣ܪܲܩ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܩܕܵܡ ܐܲܚܘܼܗܝ ܪܘܼܟ݁̇ܢ ܐܲܠܕܝܼܢ ܟܲܕ݂ ܢ̣ܤܲܒ݂ ܡܸܢܹܗ ܡܝܼܠܝܼܛܝܼܢܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">who had fled from his brother Rukn al-Dīn when he took Melitene from him.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܠܵܐ ܩܲܒ݁ܠܹܗ ܠܘܵܬܹܗ ܓܵܝܲܐܬ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And Ghiyāth al-Dīn did not receive him to himself,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܸܠܵܐ ܝܲܗ̄ܒ݂ ܠܹܗ ܕܲܗܒ݂ܵܐ ܤܲܓ݁ܝܼܵܐܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">but gave him much gold,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܫܲܕܪܹܗ ܡ̣ܢ ܕܪܹܫ ܠܐܘܼܪܗܵܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and sent him back again to Edessa.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܟܲܕ݂ ܐܸܙܲܠ̣ ܗ݀ܘ ܤܘܼܠܛܵܐܢ ܓܵܝܼ̈ܐܬ ܐܲܠ̄ܕܝܼܢ ܠܩܹܤܲܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And when the Sultan Ghiyāth al-Dīn went to Caesarea,</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܸܬ݂ܵܐ ܠܘܵܬܹܗ ܡܵܠܹܟ̇ ܐܲܦ݁ܨܵܠ ܒܲܪ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܡܵܪܵܐ ܕܲܫܡܝܼܫܵܛ ܘܐܵܦ ܢܸܛܵܐܡ ܐܲܠܕܝܼܢ ܡܵܪܵܐ ܕܚܸܤܢܵܐ ܕܙܵܐܝܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">there came to him al-Malik al-Afḍal, the son of Saladin, the lord of Samosata, and also Niẓām al-Dīn, the lord of Ḥiṣn Ziyād (Kharput);</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܗܘ݀ܵܘ ܒܫܘܼܥܒܵܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and they became subject to him,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܝܼܪܸܒ݂ ܛܵܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and he became very great.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܸܙܲܠ̣ ܢܵܐܨܪ ܐܲܠܕܝܼܢ ܡܲܚܡܘܼܕ ܒܲܪ ܡܵܚܲܡܵܕ ܒܲܪ ܩܵܪܵܐ ܐܲܪܤܠܵܐܢ ܡܵܪܵܐ ܕܐܵܡܹܕ݂ ܠܘܵܬ݂ ܡܵܠܹܸܟ̇ ܐܲܫܪܵܦ̇ ܒܲܪ ܥܵܐܕ݂ܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in that same year, Nāṣir al-Dīn Maḥmūd, the son of Muḥammad, the son of Qara Arslān, the lord of Amid, went to al-Malik al-Ashraf, the son of al-ʿĀdil,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܒ݂ܥܵܐ ܕܢܹܐܙܲܠ ܥܲܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and asked that he should go with him,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܢܸܤܲܒ݁ ܠܹܗ ܚܸܤܢܵܐ ܕܙܵܐܝܼܕ ܐܲܝܟ݂ ܫܘܼܘܕܵܝܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and take Ḥiṣn Ziyād for him according to his promise.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܟܲܕ݂ ܟܲܢܸܫ̣ ܐܲܫܪܵܦ̇ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܤܘܼܪܝܼܵܐ ܘܲܕ݂ܡܵܘܨܸܠ ܘܫܝܼܓ݂ܵܪ ܘܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And when al-Ashraf had gathered the forces of Syria, Mosul, Sinjar, and the Jazīrah,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܸܙܲܠ̣ ܥܲܠ ܚܸܤܢܵܐ ܕܙܵܐܝܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">he marched against Ḥiṣn Ziyād.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܢܲܤ̣ܒ݁ܘܼܗ̇ (ܘܢܲܤ̣ܒܵܗ̇) ܠܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And they took the city,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܫܲܪܝܼܘ ܠܡܲܩܪܵܒ݂ܘܼ ܥܲܠ ܚܸܤܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and began to wage war against the fortress.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝܕܲܝܢ ܡܵܪܵܐ ܕܚܸܤܢܵܐ ܕܙܵܐܝܼܕ ܫܲܕܲܪ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ ܓܵܝܼ̈ܐܬ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Then the lord of Ḥiṣn Ziyād sent to Sultan Ghiyāth al-Dīn,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܒ݂ܥܵܐ ܥܘܼܕܪܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and asked for help.</ab>
+<ab xml:id="s20" xml:lang="syr">ܤܘܼܠܛܵܐܢ ܕܹܝܢ ܫܲܕܲܪ ܠܹܗ ܫܬܵܐ ܐܲܠܦܲܝ̈ܐ ܦܲܪ̈ܵܫܹܐ ܥܲܡ ܡܵܠܹܟ̇ ܐܲܦ݁ܨܵܠ ܡܵܪܵܐ ܕܲܫܡܝܼܫܵܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And the Sultan sent him six thousand horsemen with al-Malik al-Afḍal, the lord of Samosata.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܕ݂ ܡܛܵܘ ܠܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And when they reached Melitene,</ab>
+<ab xml:id="s22" xml:lang="syr">ܫܡܲܥܼܘ ܐܲܫܪܵܦ̇ ܘܡܵܪܵܐ ܕܐܵܡܹܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">al-Ashraf and the lord of Amid heard [of it],</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܤܛܵܘ ܡ̣ܢ ܟ݂ܵܪܬܲܒ݁ܪܬ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and they turned away from Kharput {OCR?}.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܫܪܵܘ ܥܲܠ ܝܲܡܬ݂ܵܐ ܕܤܲܡܵܢܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And they went and encamped against the lake of Samānīn {OCR?},</ab>
+<ab xml:id="s25" xml:lang="syr">ܗܵܝ ܕܲܬ݂ܪܹܝܢ ܚܸܤ̈ܢܹܐ ܐܝܼܬ݂ ܒܓ݂ܵܘܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">in the midst of which are two fortresses,</ab>
+<ab xml:id="s26" xml:lang="syr">ܚܲܕ݂ ܠܡܵܪܵܐ ܕܐܵܡܹܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">one belonging to the lord of Amid,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܐ̄ܚܪܹܢܵܐ ܠܡܵܪܵܐ ܕܚܸܤܢܵܐ ܕܙܵܐܝܼܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and the other to the lord of Ḥiṣn Ziyād.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ܘ ܥܲܠ ܗܵܘ̇ ܕܡܵܪܵܐ ܕܚܸܤܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And they attacked the one belonging to the lord of the fortress,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܢܲܤ̣ܒ݁ܘܼܗܝ ܘܤܵܡ̣ܘ ܒܹܗ ܢܵܛܘܿܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and captured it and placed guards in it.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܵܐ ܚܲܝܠܵܐ ܕܤܘܼܠܛܵܐܢ ܠܟ݂ܲܪܬܲܒ݁ܪܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And when the Sultan&#x27;s army arrived at Kharput,</ab>
+<ab xml:id="s31" xml:lang="syr">ܐܲܫܼܩܸܠܘ ܡܵܪܵܐ ܕܐܵܡܹܕ݂ ܠܘܼܩܒܲܠ ܐܵܡܹܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">the lord of Amid marched towards Amid,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܚܲܝܠܵܐ ܕܤܘܼܠܛܵܐܢ ܗܦܲܟ݂ ܠܒܹܝܬ݂ ܪܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and the Sultan&#x27;s army returned to the land of the Romans.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And in this year,</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ .ܐܢܝܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">which is the year 1516</ab>
+<ab xml:id="s35" xml:lang="syr">1516 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">of the Greeks</ab>
+<ab xml:id="s36" xml:lang="syr">(1205 ܕܡܵܪܲܢ؟):</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">(1205 of our Lord?):</ab>
+<ab xml:id="s37" xml:lang="syr">ܢܦܲܩܼܘ ܐܝܼܒ݂ܪܵܝܹ̈ܐ ܠܐܲܬ݂ܪܵܐ ܕܐܵܕ݂ܘܿܪܒ݁ܝܓ̰ܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">the Iberians (Georgians) went out to the country of Adharbayjan,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ܘ ܩܸܛܠܵܐ ܤܲܓ݁ܝܼܵܐܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and made a great slaughter,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܘ ܫܒ݂ܝܼܬ݂ܵܐ ܪܲܒ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and took vast spoil.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܬ݂ܵܘ ܠܐܲܬ݂ܪܵܐ ܕܟ݂ܵܠܵܐܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And from there they came to the country of Khilāṭ,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܚܲܪܒܵܐ ܤܲܓ݁ܝܵܐܐ ܥ̣ܒܲܕ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and caused great devastation.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܬ݂ܵܘ ܠܐܲܬ݂ܪܵܐ ܕܐܲܪܓ݁ܝܼܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And from there they came to the country of Arjīsh,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܒܲܙܘ ܘܐܵܘܼܩܸܕ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and plundered and burned,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܨܫܪܵܘ ܥܲܠ ܚܸܤܢܵܐ ܕܒܹܝܬ݂ ܟܲܠܵܐܛ ܘܐܲܪܙܵܢ ܐܲܠ̄ܪܘܼܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and they went and encamped against the fortress between {OCR?} Khilāṭ and Erzurum.</ab>
+<ab xml:id="s45" xml:lang="syr">ܗܵܝܕܲܝܢ ܡܵܪܵܐ ܕܟܲܠܵܐܛ ܐܸܙܲܠ̣ ܠܘܵܬ݂ ܒܲܪ ܩܸܠܸܓ݂ ܐܲܪܤܠܵܐܢ ܡܵܪܵܐ ܕܐܲܪܙܵܢ ܐܲܠܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Then the lord of Khilāṭ went to the son of Qilij Arslān, the lord of Erzurum,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܡܸܢܹܗ ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and obtained forces from him.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܦܓܲܥܼܘ ܒܐܝܼܒ݂ܹܪ̈ܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And they came and encountered the Iberians,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܬ݂ܩܛܸܠ ܒܲܩܪܵܒ݂ܵܐ ܙܵܟܲܪܝܼ ܙܥܘܿܪܵܐ ܪܹܫܚܲܝܠܵܐ ܕܐܝܼܒܹܪܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and Zakaria the younger, the commander-in-chief of the Iberians, was killed in battle,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܲܫܒܲܩܘ ܐܝܼܒܹܪܵܝܹܐ ܘܐܸܙܲܠܼܘ ܠܐܲܬ݂ܪܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and the Iberians abandoned [the siege] and departed to their own country.</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܝܸܠ݂ܕܲܬ݂ ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܚܕܵܐ ܒܒܲܓ݂ܕܵܐܕ ܝܲܠܕܵܐ ܕܐܝܼܬ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">And in that same year, a woman in Baghdad gave birth to a child that had</ab>
+</div>
+</body></text>
+</TEI>

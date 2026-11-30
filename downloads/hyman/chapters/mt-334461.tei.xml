@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tanḥum bar Ḥanilai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334461.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334461.html"><head>R&#x27; Tanḥum bar Ḥanilai</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד ריב&quot;ל כב&quot;ק נד. ר&#x27; חנינא בר עגיל שאל את ר&#x27; חייא בר אבא מפני מה בדברות הראשונות לא נאמר בהן טוב ובדברות האחרונות נאמר בהן טוב, א&quot;ל - כלך אצל ר&#x27; תנחום בר חנילאי שהיה רגיל אצל ריב&quot;ל שהיה בקי באגדה, אזל לגביה א&quot;ל ממנו לא שמעתי אך כך א&quot;ל שמואל בר נחום אחי אמו - ואמרי לה אבי אמו של ר&#x27; אחא בר&#x27; חנינא הואיל וסופן להשתבר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of R&#x27; Yehoshua ben Levi, as in Bava Kamma 54a: R&#x27; Ḥanina bar Agil asked R&#x27; Ḥiyya bar Abba, &quot;Why is it that in the first [set of the Ten] Commandments the word &#x27;good&#x27; is not mentioned in them, whereas in the latter [set of the Ten] Commandments the word &#x27;good&#x27; is mentioned in them?&quot; He said to him, &quot;Go to R&#x27; Tanḥum bar Ḥanilai, who was accustomed [to study] with R&#x27; Yehoshua ben Levi, who was an expert in aggadah.&quot; He went to him, [and R&#x27; Tanḥum] said to him, &quot;From him I did not hear [anything on this], but thus said to me Shmuel bar Naḥum, the brother of the mother — and some say, the father of the mother — of R&#x27; Aḥa bar R&#x27; Ḥanina: &#x27;Because they were destined to be broken.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">והוא היה דרשן גדול כדמצינו מדרשותיו תענית ז. שאמר אין הגשמים יורדין אלא עם כן נמחלו עוניתיהן של ישראל שנאמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he was a great expounder, as we find from his expositions [in] Ta&#x27;anit 7a, where he said: &quot;The rains do not fall unless the sins of Israel have been forgiven, as it is said, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;מ פו: אמר לעולם אל ישנה אדם מן המנהג שהרי משה עלה למורם ולא אכל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And [in] Bava Metzia 86b he said: &quot;A person should never deviate from the custom, for behold, Moses ascended on high and did not eat, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובסנהדרין ז. אמר לא נאמר מקרא זה אלא כנגד מעשה העגל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Sanhedrin 7a he said: &quot;This verse was stated only in reference to the incident of the [Golden] Calf.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ושם ק. אמר כל המרעיב עצמו על ד&quot;ת בעו&quot;הז הקב&quot;ה משביעו לעה&quot;ב שנאמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And there, 100a, he said: &quot;Anyone who starves himself for words of Torah in this world, the Holy One, blessed be He, will satisfy him in the World to Come, as it is said, etc.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ומכות י. אמר מפני מה זכה ראובן להמנות בהצלה תחלה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And [in] Makkot 10a he said: &quot;Why did Reuben merit to be counted first in the [matter of] rescue [i.e., the cities of refuge], etc.?&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ובע&quot;ז יח: א&quot;ר חנילאי כל המתלוצץ גורם כלייה לעולם שנא&#x27; וכו&#x27;, וגרסת דק&quot;ס ר&#x27; תנחום בר חנילאי וכן הוא בילקוט ישעיה רמז שב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Avodah Zarah 18b: R&#x27; Ḥanilai said: &quot;Anyone who scoffs brings destruction upon the world, as it is said, etc.&quot;; and the reading of Dikdukei Soferim is &quot;R&#x27; Tanḥum bar Ḥanilai,&quot; and so it is in Yalkut Isaiah, remez 302.</ab>
+<ab xml:id="s8" xml:lang="he">וביבמות סב: א&quot;ר תנחום ב&quot;ר חנילאי כל יהודי שאין לו אשה שרוי בלא שמחה - שנאמר וכו&#x27;, נראה שצ&quot;ל ר&#x27; תנחום בר חנילאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Yevamot 62b: R&#x27; Tanḥum bar R&#x27; Ḥanilai said: &quot;Any Jew who does not have a wife dwells without joy — as it is said, etc.&quot; It appears that one must read &quot;R&#x27; Tanḥum bar Ḥanilai&quot; [i.e., the Hebrew text in Yevamot 62b actually reads &quot;bar Ḥanilai&quot; or similar variant, which Hyman corrects to the standard form].</ab>
+<ab xml:id="s9" xml:lang="he">וכן מצינו דרשותיו בתנחומא וירא-א, שמיני-י, חקת-ה, תצא-ה, ושם תזריא-יא א&quot;ר תנחום בר חנילאי בשם ר&#x27; ברכיה נראה שצ&quot;ל להיפוך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And likewise we find his expositions in Tanḥuma Vayera 1, Shemini 10, Ḥukkat 5, Ki Tetze 5; and there, Tazria [sic, spelled תזריא] 11: &quot;R&#x27; Tanḥum bar Ḥanilai said in the name of R&#x27; Berekhiah&quot; — it appears that one must read the reverse [i.e., R&#x27; Berekhiah in the name of R&#x27; Tanḥum bar Ḥanilai].</ab>
+<ab xml:id="s10" xml:lang="he">ובירושלמי תענית פ&quot;ד ה&quot;ד מאמרו הנפלא במינו שאמר קלקול חשבונות יש כאן, ובאיכ&quot;ר פ&quot;ג פ&#x27; נחפשה מעשה בר&#x27; בא בר זבדא ור&#x27; תנחום בר חנילא ור&#x27; יאשיה נפוק לתעניתא וכו&#x27;, והמאמר הוא מירושלמי תענית רפ&quot;ב ושם ר&#x27; תנחום בר עילאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Yerushalmi Ta&#x27;anit 4:4 [is found] his unique statement, where he said: &quot;There is a miscalculation of dates here.&quot; And in Eikhah Rabbah, chapter 3, on the verse &quot;Let us search&quot; [Lamentations 3:40]: &quot;An incident involving R&#x27; Ba bar Zavda and R&#x27; Tanḥum bar Ḥanila and R&#x27; Yoshiah, who went out to a fast, etc.&quot;; and the statement is from Yerushalmi Ta&#x27;anit, beginning of chapter 2, and there [it reads] &quot;R&#x27; Tanḥum bar Ilai.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">האומרים בשמו מצינו ר&#x27; לוי כב&quot;ר פ&quot;ד-ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Among those who say [traditions] in his name, we find R&#x27; Levi, as in Bereishit Rabbah 4:6.</ab>
+<ab xml:id="s12" xml:lang="he">ור&#x27; פנחס כברכות פ&quot;ט ה&quot;א-נו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And R&#x27; Pinḥas, as in Yerushalmi Berakhot 9:1 (56b).</ab>
+<ab xml:id="s13" xml:lang="he">ויסופר עליו תנחומא משפטים-ח כשהיה לוקח ירק או בשר לבני ביתו היה אומר להם הפרישו לעניים חלקם, ואפשר שהוא ר&#x27; תנחום סתם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And it is told of him [in] Tanḥuma Mishpatim 8: When he would buy vegetables or meat for the members of his household, he would say to them, &quot;Separate for the poor their portion&quot;; and it is possible that this is the unspecified R&#x27; Tanḥum.</ab>
+</div>
+</body></text>
+</TEI>

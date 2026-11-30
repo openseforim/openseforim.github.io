@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Adda bar Rav Aza</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333378.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333378.html"><head>Rav Adda bar Rav Aza</head>
+<ab xml:id="s1" xml:lang="he">אמר רב אסי קידושין פא:, וקרוב מאוד לומר כי הוא היה בא עם כל הנחותי בזמן אביי והוא הנזכר תמורה כא. אמר רבא בר&#x27; עזא בעון במערבא - א&quot;ל אביי, והיה כתוב רב&quot;א והוא ר&quot;ת רב אדא, והיוחסין היה גרסתו שם רב אחא ברב עזא, וזה שהביא רב אחא בריה דרב עזא אמר רב אביי וצ&quot;ל א&quot;ל אביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Said in the name of Rav Assi, Kiddushin 81b. And it is very plausible to say that he used to come with all those who went down [from Eretz Yisrael to Babylonia] in the time of Abaye, and he is the one mentioned in Temurah 21a: &quot;Rava bar R&#x27; Aza said: They asked in the West [Eretz Yisrael] — Abaye said to him&quot;; and it had been written &quot;רבא&quot; [Rava], which is an abbreviation for Rav Adda. And Sefer Yuhasin had the reading there: &quot;Rav Aḥa bar Rav Aza&quot;, and this is why he cited: &quot;Rav Aḥa son of Rav Aza said in the name of Rav Abaye&quot;, and one must read: &quot;Abaye said to him&quot;.</ab>
+</div>
+</body></text>
+</TEI>

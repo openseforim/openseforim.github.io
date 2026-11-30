@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥana Bagdata&#x27;ah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717177.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717177.html"><head>Rav Ḥana Bagdata&#x27;ah</head>
+<ab xml:id="s1" xml:lang="he">(ויש גורסין רב הונא בגדתאה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(And some read: Rav Huna Bagdata&#x27;ah).</ab>
+<ab xml:id="s2" xml:lang="he">(השם בגדתאה פירש&quot;י בברכות נד: וכתובות ז:, וברשב&quot;ם ב&quot;ב קמב: שהוא שם עיר, והיא בגדד שבבבל, וביבמות טז. פירש&quot;י שהיה בעל אגדה, ואפשר שכונתו לסוכה נב: שאמרו שם בהדי חנא באגדתא למה לי, אך שם קאי על רב חנא בר ביזנא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">(Regarding the name Bagdata&#x27;ah, Rashi in Berakhot 54b and Ketubot 7b, and Rashbam in Bava Batra 142b, explained that it is the name of a city, which is Baghdad in Babylonia. And in Yevamot 16a Rashi explained that he was a master of aggadah [playing on *b&#x27;aggadata*], and it is possible that his intention is to Sukkah 52b, where they said: &quot;Why do I need [to compete] with Ḥana in aggadah?&quot; However, there it refers to Rav Ḥana bar Bizna).</ab>
+<ab xml:id="s3" xml:lang="he">הוא היה תלמיד שמואל כיבמות סז. וכתובות ז:, ב&quot;ב קמב: שא&quot;ל שמואל פוק אייתי לי עשרה ואימא לך באנפייהו המזכה לעובר קנה, ובזבחים צב. א&quot;ל שמואל – ואימא לך קמייהו נסכים שנטמאו וכו&#x27;. וכן מצינו רב חנא בגדתאה אמר שמואל כשבת קמז: קמח., ובעירובין פא: אמר לרב יהודה, אמר שמואל אפי&#x27; במבוי וכו&#x27;, ובברכות נד: שרב יהודה חלש ואתפח, על לגביה רב חנא בגדתאה ורבנן, א&quot;ל בריך רחמנא דיהביך ניהלן ולא יהביך לעפרא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He was a disciple of Shmuel, as in Yevamot 67a and Ketubot 7b, [and] Bava Batra 142b, where Shmuel said to him: &quot;Go out and bring me ten [men] and I will say to you in their presence: One who confers possession upon a fetus, it has acquired.&quot; And in Zevaḥim 92a Shmuel said to him: &quot;...and I will say to you before them: Drink-offerings that became impure, etc.&quot; And similarly we find &quot;Rav Ḥana Bagdata&#x27;ah said in the name of Shmuel,&quot; as in Shabbat 147b [and] 148a. And in Eruvin 81b he said to Rav Yehudah: &quot;Shmuel said: Even in an alleyway, etc.&quot; And in Berakhot 54b, when Rav Yehudah fell ill and recovered, Rav Ḥana Bagdata&#x27;ah and the rabbis went in to [visit] him, [and] they said to him: &quot;Blessed is the Merciful One who has given you back to us and has not given you to the dust.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">והיה בקי בטבעיות הפירות ככתובות י. שאמר תמרי משחנן, משבען, משלשלן, מאשרן, ולא מפנקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he was an expert in the natural properties of fruits, as in Ketubot 10a, where he said: &quot;Dates warm, satisfy, act as a laxative, strengthen, and do not spoil [a person with delicacy].&quot;</ab>
+<ab xml:id="s5" xml:lang="he">הלכותיו לא נשאר לנו ממנו, ונזכר אך בזבחים ט. מתקיף ומי מצית אמרת הכי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Of his halakhot nothing has remained to us from him, and he is mentioned only in Zevaḥim 9a, objecting: &quot;And can you say thus, etc.?&quot;</ab>
+</div>
+</body></text>
+</TEI>

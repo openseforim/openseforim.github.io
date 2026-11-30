@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Ada</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333044.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333044.html"><head>R&#x27; Abba bar Ada</head>
+<ab xml:id="s1" xml:lang="he">מובא גיטין פ&quot;ד ה&quot;ו אמתיה ברחה לקליסייא אתא שאל לר&#x27; מני והורי ליה כר&#x27; אימי. פי&#x27; הוא היה בא&quot;י ושפחתו ברחה לחו&quot;ל ושאל לר&#x27; מני אם מותר למוכרה והורה לו כר&#x27; אימי ומזה אנו רואים שזה ר&#x27; מנא הב&#x27;, וא&quot;כ אין זה ר&#x27; אבא בר רב אדא שאמר בשם ר&#x27; יצחק שבת קל. ורב יוסף מתקיף לה ע&quot;ז, ובפרט לגרסת דק&quot;ס שגורס שם רבין בר אדא, עיין ערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Gittin 4:6: &quot;His maidservant fled to Kalisya [?], and he came and asked R&#x27; Mani, and he ruled for him in accordance with R&#x27; Immi.&quot; That is to say, he was in Eretz Yisrael and his maidservant fled outside the Land, and he asked R&#x27; Mani whether it was permitted to sell her, and he ruled for him in accordance with R&#x27; Immi. From this we see that this is R&#x27; Mana the Second, and if so, this is not the R&#x27; Abba bar Rav Ada who said in the name of R&#x27; Yitzḥak (Shabbat 130a), and to which Rav Yosef objected, especially according to the version of Dikdukei Soferim which reads there Ravin bar Ada; see his entry.</ab>
+</div>
+</body></text>
+</TEI>

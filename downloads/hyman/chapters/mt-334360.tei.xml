@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Tavut</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334360.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334360.html"><head>Rav Tavut</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ב מט. אמר רב פפי אמר לי רבינא לדידי אמר לי ההוא מרבנן ורב טבות שמיה - דאי הוו יהבי לי כל חללא דעלמא לא הוי קא משני בדיבוריה, בדידי הוה עובדא בערב שבא ואתא גברא ושאל לי אם יש לי שומשמני למכור א&quot;ל לא, אמר לי ליהוי הנך זוזי בפקדון גבך דהא חשבה לי, אמרתי לו הא ביתא קמך - ואיגנוב אתא לקמיה דרבא וכו&#x27;. ובחולין מד. מתרץ דברי רבא. וכן שם מט: קאי אדברי רבא ואמר יפה כח הבן (רב הונא בריה דר&quot;נ) מכח האב (ר&quot;נ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Batra 49a [actually Bava Metzia 49a]: Rav Papi said: &quot;Ravina said to me: &#x27;One of the Rabbis said to me, and his name was Rav Tavut—that if they would give him all the hollow of the world, he would not alter his word: The incident happened to me on Shabbat eve, and a man came and asked me if I had sesame seeds to sell. I said to him: No. He said to me: Let these zuzim be a deposit with you, for it has grown dark for me [חשכה, printed as חשבה]. I said to him: Behold, the house is before you&#x27;—and they were stolen, and he came before Rava, etc.&quot; And in Ḥullin 44a he resolves the words of Rava. And similarly there, 49b, he stands on the words of Rava and says: &quot;The power of the son (Rav Huna the son of Rav Naḥman) is greater than the power of the father (Rav Naḥman).&quot;</ab>
+</div>
+</body></text>
+</TEI>

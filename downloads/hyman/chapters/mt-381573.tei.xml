@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Gevini</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381573.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381573.html"><head>Gevini</head>
+<ab xml:id="s1" xml:lang="he">בשקלים רפ&quot;ה שהיה ממונה בב&quot;המק להכריז ולומר עמדו כהנים לעבודה, לויים לדוכנן וישראל למעמדם. אגריפוס המלך שמע קולו ברחוק שמונה פרסאות, ובתמיד פ&quot;ג מ&quot;מ מיריחו לירושלים עשר פרסאות והיו שומעין קולו של גביני כרוז ביריחו, וביומא כ: שאגריפוס שמע קולו מרחוק ג&#x27; פרסאות (ע&quot;ש בתוס&#x27; ישנים) ונתן לו מתנות הרבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Shekalim, start of chapter 5, [it is stated] that he was appointed in the Temple to proclaim and say: &quot;Arise, priests, to the service, Levites to their platform, and Israelites to their station.&quot; King Agrippa heard his voice from a distance of eight parasangs; and in Tamid, chapter 3, mishnah 40 [perhaps mishnah 8], [it is stated]: &quot;From Jericho to Jerusalem is ten parasangs, and they used to hear the voice of Gevini the herald in Jericho&quot;; and in Yoma 20b, [it is stated] that Agrippa heard his voice from a distance of 3 parasangs (see there in Tosafot Yeshanim) and gave him many gifts.</ab>
+</div>
+</body></text>
+</TEI>

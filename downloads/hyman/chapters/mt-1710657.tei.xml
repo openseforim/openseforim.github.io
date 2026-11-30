@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zemina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710657.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710657.html"><head>R&#x27; Zemina</head>
+<ab xml:id="s1" xml:lang="he">היה חבירו דר&#x27; יונה כדמוכח בכורים פ&quot;ג סה&quot;ג שאמרו שם ר&#x27; זמינא הוה בצור ומנוניה ע&quot;מ להחזיר – אוף ר&#x27; יונה הוה בפיתקא ולא קיבל עליו מתמניא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the colleague of R&#x27; Yonah, as is proven in Yerushalmi Bikkurim 3, end of halakhah 3, where they said: &quot;R&#x27; Zemina was in Tyre, and they appointed him [as an elder] on condition that he return — R&#x27; Yonah was also on the note [of candidates for appointment], and he did not accept upon himself to be appointed.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334428.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334428.html"><head>Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">רב אחא (או אבא) בר תחליפא עירובין סג..</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Rav Aḥa (or Abba) bar Taḥlifa, Eruvin 63a.</ab>
+<ab xml:id="s2" xml:lang="he">הונא בר תחליפא יבמות ח:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Huna bar Taḥlifa, Yevamot 8b.</ab>
+<ab xml:id="s3" xml:lang="he">רב חנן בר תחליפא סנהדרין צש:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Rav Ḥanan bar Taḥlifa, Sanhedrin 390a/b [perhaps 97a].</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; יונה בר תחליפא חולין ל:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Yonah bar Taḥlifa, Ḥullin 30b.</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; ירמיה בר תחליפא יומא עח..</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Yirmiyah bar Taḥlifa, Yoma 78a.</ab>
+<ab xml:id="s6" xml:lang="he">רב כהנא בר תחליפא עירובין ח:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Rav Kahana bar Taḥlifa, Eruvin 8b.</ab>
+<ab xml:id="s7" xml:lang="he">רב מנשיא בר תחליפא ברכות מז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Rav Menashya bar Taḥlifa, Berakhot 47b.</ab>
+<ab xml:id="s8" xml:lang="he">רב ענן בר תחליפא פסחים קא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Anan bar Taḥlifa, Pesaḥim 101a.</ab>
+<ab xml:id="s9" xml:lang="he">רבא בר תחליפא עירובין מ..</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Rava bar Taḥlifa, Eruvin 40a.</ab>
+<ab xml:id="s10" xml:lang="he">ר&#x27; שמעון בר תחליפא כתובות קיא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">R&#x27; Shimon bar Taḥlifa, Ketubot 111b.</ab>
+</div>
+</body></text>
+</TEI>

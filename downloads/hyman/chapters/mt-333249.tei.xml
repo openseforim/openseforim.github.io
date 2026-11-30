@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Father of R&#x27; Zeira</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333249.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333249.html"><head>The Father of R&#x27; Zeira</head>
+<ab xml:id="s1" xml:lang="he">לפי הגמרא מו&quot;ק כ. היה שמו איסי דאמר שם והתני איסי אבוה דר&quot;ז ואמרי לה אחוה דר&quot;ז, ובתענית כו: מתקיף על דברי ריב&quot;ל, וחלקו לא נפל בנעימים כי היה גבאי המלך הנקראים בפי חז&quot;ל בשם טוכסים. אבל הוא היה חסיד גדול כסנהדרין כה: אבוה דר&quot;ז עבד גביותא יג&#x27; שנין - כי הוה אתי איש נהרא למתא כי היה חזיא רבנן אמר להו לך עמי בא בחדריך, כי הוה חזי אינשי רמתא אמר איש נהרא אתא למתא והאידנא נכיס אבא לפום ברא וברא לפום ומיגנזו כולי עלמא, כי אתי (הריש נהרא) א&quot;ל ממאן נבעי? כי נח נפשיה אמר שקילו יג&#x27; מעי דציירי לי בסדינאי והדרו לפלניא דשקלי מיניה ולא איצטריכי לי, והיה עשיר גדול כשבת קכא: ששאל ר&quot;ז לר&#x27; אבא ב&quot;כ בענין פטומות (מנזרות) וקרנות והשיבו כאותן של בית אביך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">According to the Gemara Moed Katan 20a, his name was Issi, as it says there: &quot;But did not Issi, the father of R&#x27; Zeira, teach—and some say the brother of R&#x27; Zeira?&quot; And in Taanit 26b he raises an objection against the words of R&#x27; Yehoshua ben Levi. His lot did not fall in pleasant places, for he was a royal tax collector, who are called by our Sages of blessed memory by the name tokhsim [tax collectors]. However, he was a man of great piety, as in Sanhedrin 25b: &quot;The father of R&#x27; Zeira acted as a tax collector for thirteen years. When the district governor used to come to town, when he saw the rabbis he would say to them, &#x27;Come, my people, enter into your chambers&#x27; [Isaiah 26:20]. When he saw the townspeople he would say, &#x27;The district governor has come to town, and now he will slaughter the father in the presence of the son, and the son in the presence of [the father],&#x27; and everyone would hide themselves. When he (the district governor) came, he would say to him, &#x27;From whom shall I demand [taxes]?&#x27; When his soul was about to rest [as he was dying], he said, &#x27;Take the thirteen ma&#x27;ahs that are tied up in my sheet and return them to so-and-so, for I took them from him and did not need them.&#x27;&quot; And he was a man of great wealth, as in Shabbat 121b, where R&#x27; Zeira asked R&#x27; Abba bar Kahana regarding fattened (castrated [?]) [vipers] and horned [snakes], and he answered him: &quot;Like those of your father&#x27;s house.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">אבא דקרנא</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Abba de-Karna</ab>
+<ab xml:id="s3" xml:lang="he">אדם אחד בימי רב אשי שהיה עושה מעשה אחיזת עינים, כסנהדרין סז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">A certain man in the days of Rav Ashi who used to perform acts of optical illusion, as in Sanhedrin 67a.</ab>
+<ab xml:id="s4" xml:lang="he">אבוה דשמואל</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">The Father of Shmuel</ab>
+<ab xml:id="s5" xml:lang="he">ערך אבא בר אבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">[See] the entry Abba bar Abba.</ab>
+<ab xml:id="s6" xml:lang="he">אבוה דשמואל בר אבין</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">The Father of Shmuel bar Avin</ab>
+<ab xml:id="s7" xml:lang="he">נזכר סנהדרין נא: וצ&quot;ל אבוה דר&#x27; אבין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">He is mentioned in Sanhedrin 51b, and one must read: &quot;the father of R&#x27; Avin.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">אבוה דשמואל בר רב יצחק</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">The Father of Shmuel bar Rav Yitzḥak</ab>
+<ab xml:id="s9" xml:lang="he">נזכר עירובין צז., ובזבחים קיא: אמר רבא השתא דתני אבוה דשמואל בר יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">He is mentioned in Eruvin 97a; and in Zevaḥim 111b: &quot;Rava said: Now that the father of Shmuel bar Yitzḥak has taught.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">ובירושלמי ר&quot;ה פ&quot;א ה&quot;ד ובחלה פ&quot;א ה&quot;א יסופר סיבת מיתתו שצם שני ימים כיום הכיפורים משום ספיקא דיומא ואיפסק כרוכה ומת, ובספר ועד חכמים ט: שגג בזה וכתב זאת על אבוה דשמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Yerushalmi Rosh Hashanah 1:4 and in [Yerushalmi] Ḥallah 1:1, the cause of his death is recounted: that he fasted for two days on Yom Kippur because of a doubt regarding the day, and a hot wind blew upon him [or: his intestines were severed] and he died. And in the book Va&#x27;ad Ḥakhamim 9b, he erred in this and wrote this about the father of Shmuel.</ab>
+<ab xml:id="s11" xml:lang="he">אבוי</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Avuya</ab>
+<ab xml:id="s12" xml:lang="he">אבי אלישע-אחר, עשיר גדול מגדולי ירושלים, ערך אלישע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">The father of Elisha-Aḥer, a very wealthy man among the great men of Jerusalem; [see] the entry Elisha.</ab>
+<ab xml:id="s13" xml:lang="he">אבויה</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Avuyah</ab>
+<ab xml:id="s14" xml:lang="he">ר&#x27; חייא בנו זקנו דר&#x27; פרידא סנהדרין פב..</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">R&#x27; Ḥiyya his son was the grandfather of R&#x27; Perida, Sanhedrin 82a.</ab>
+<ab xml:id="s15" xml:lang="he">אביבי סגוותאה</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Avivi Hagronia</ab>
+<ab xml:id="s16" xml:lang="he">נזכר בדפיסים הישנים בשבת יז. וגרסא שלנו אבימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">He is mentioned in the old printed editions in Shabbat 17a, and our version is Avimi.</ab>
+<ab xml:id="s17" xml:lang="he">אבונא או אבונה</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Avuna or Avunah</ab>
+<ab xml:id="s18" xml:lang="he">בערך ר&#x27; אבינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">[See] under the entry R&#x27; Avina.</ab>
+<ab xml:id="s19" xml:lang="he">ר&#x27; אביה</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">R&#x27; Avyah</ab>
+<ab xml:id="s20" xml:lang="he">נזכר תנחומא פ&quot;ג-ז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">He is mentioned in Tanḥuma 3:7.</ab>
+<ab xml:id="s21" xml:lang="he">ר&#x27; אבטולס (אמורא)</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">R&#x27; Avtolos (Amora)</ab>
+<ab xml:id="s22" xml:lang="he">נזכר מנחות נג. ר&#x27; עזרא בר בריה דר&#x27; אבטולס דהוא עשירי לר&quot;א בן עזריה דהוא עשירי לעזרא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">He is mentioned in Menaḥot 53a: &quot;R&#x27; Ezra, the son of the son of R&#x27; Avtolos, who is the tenth [generation] from R&#x27; Elazar ben Azaryah, who is the tenth [generation] from Ezra.&quot;</ab>
+</div>
+</body></text>
+</TEI>

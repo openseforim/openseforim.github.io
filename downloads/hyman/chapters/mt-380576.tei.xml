@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Binyamin bar Yefet</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380576.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380576.html"><head>R&#x27; Binyamin bar Yefet</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&#x27; יוחנן כברכות לח: תהי בה ר&quot;ז וכי מה ענין ר&quot;ב בר יפת אצל רח&quot;בא - ור&quot;ב בר יפת לא דיין - לא מהדר, ומזה אנו רואין שהיה תלמידו דר&quot;י אף שלא היה תלמיד מובהק כרח&quot;בא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of R&#x27; Yoḥanan, as in Berakhot 38b: &quot;R&#x27; Zeira wondered about it: Now what connection does R&#x27; Binyamin bar Yefet have with R&#x27; Ḥiyya bar Abba? ... Whereas R&#x27; Binyamin bar Yefet is not precise ... and does not review [his teachings before his master],&quot; and from this we see that he was the disciple of R&#x27; Yoḥanan, even though he was not as preeminent a disciple as R&#x27; Ḥiyya bar Abba.</ab>
+<ab xml:id="s2" xml:lang="he">ובשבת נג. כתובות עז. כי סליק ר&quot;ז אשכחיה לר&quot;ב בר יפת דיתיב וקאמר משמיה דר&quot;י, וכן ר&quot;ב בר יפת א&quot;ר כפסחים נד., פסחים פ&quot;ב ה&quot;ה, תנחומא לך-י ובב&quot;ר פ&quot;מג-ג גרס בשם ר&#x27; יונתן וצ&quot;ל ר&#x27; יוחנן, וברכות לג. אמר ר&quot;ב בר יפת שאל ר&#x27; יוסי [ב&quot;ר חנינא] את ר&#x27; יוחנן בצידן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Shabbat 53a [and] Ketubot 77a: &quot;When R&#x27; Zeira went up [to Eretz Yisrael], he found R&#x27; Binyamin bar Yefet sitting and saying in the name of R&#x27; Yoḥanan&quot;; and similarly, &quot;R&#x27; Binyamin bar Yefet said in the name of R&#x27; [Yoḥanan],&quot; as in Pesaḥim 54a, Yerushalmi Pesaḥim 2:5, Tanḥuma Lekh Lekha 10—and in Bereshit Rabbah 43:3 the text reads &quot;in the name of R&#x27; Yonatan,&quot; and one must read &quot;R&#x27; Yoḥanan&quot;—and Berakhot 33a: &quot;R&#x27; Binyamin bar Yefet said: R&#x27; Yosi [bar Ḥanina] asked R&#x27; Yoḥanan in Tzidon.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן אמר ר&quot;ב בר יפת אר&quot;א כתענית כט:, יומא כט., מגילא טז:, סנהדרין ז., שבועות יח:, חולין נ: נב: לגרסת הרא&quot;ש, ובירושלמי סנהדרין פ&quot;א ה&quot;א ר&#x27; בא ור&quot;ב בר יפת היו להם דין ובאו אצל ר&#x27; יצחק וזיכה את ר&quot;ב בר יפת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly, &quot;R&#x27; Binyamin bar Yefet said that R&#x27; Elazar said,&quot; as in Ta&#x27;anit 29b, Yoma 29a, Megillah 16b, Sanhedrin 7a, Shevuot 18b, [and] Ḥullin 50b [and] 52b according to the reading of the Rosh. And in Yerushalmi Sanhedrin 1:1: R&#x27; Ba and R&#x27; Binyamin bar Yefet had a lawsuit, and they came before R&#x27; Yitzḥak, and he ruled in favor of R&#x27; Binyamin bar Yefet.</ab>
+</div>
+</body></text>
+</TEI>

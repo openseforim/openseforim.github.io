@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zekhariah ben ha-Katzav ha-Kohen</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710653.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710653.html"><head>R&#x27; Zekhariah ben ha-Katzav ha-Kohen</head>
+<ab xml:id="s1" xml:lang="he">(תנא בזמן הבית).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna at the time of the Temple).</ab>
+<ab xml:id="s2" xml:lang="he">בכתובות פ&quot;ב מ&quot;ט עיר שכבשוה כרכום כל כהנות שנמצאו בתוכה פסולות – ואין אדם נאמן ע&quot;י עצמו, א&quot;ר זכריה בן הקצב המעון הזה (נשבע בב&quot;המק וכן מצינו אצל בבא בן בוטא ורשב&quot;ג הזקן ככריתות ח. כה.) לא זזה ידה מתוך ידי משעה שנכנסו עכ&quot;ום לירושלים ועד שיצאו ואעפ&quot;כ אסרוה עליו, ובגמרא שם כז: שייחד לה בית בחצרו, ובסוטה פ&quot;ה מ&quot;א א&quot;ר יהושע כך היה דורש ר&#x27; זכריה בן הקצב ונטמאה ונטמאה ב&#x27; פעמים שכשם שאסורה (סוטה) לבעל כך אסורה לבועל, ובעדיות פ&quot;ח מ&quot;ב העיד ר&#x27; יוסי הכהן ור&quot;ז בן הקצב – א&quot;ל חכמים וכו&#x27;, ובצדק העיד היוחסין שלא תחשוב שעדיות נשנית ביום שמנו לר&quot;א בן עזריה כי מצינו שם העיד יוסי בן יועזר שהיה כמה מאות שנים קודם החורבן וכן עקביה בן מהללאל, וכן נמי ר&quot;ז בן הקצב אף שהיה קודם החורבן נזכר בעדיות, כי בו ביום נשנית כל העדיות ונתקבצו למק&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In Mishnah Ketubot 2:9: &quot;A city that was conquered by a siege engine, all the women of priestly families found within it are disqualified [from the priesthood] — and no man is believed on his own behalf. R&#x27; Zekhariah ben ha-Katzav said: &#x27;By this Abode!&#x27;&quot; (he swore by the Holy Temple, and so too we find regarding Bava ben Buta and Rabban Shimon ben Gamliel the Elder in Keritot 8a, 25a) &quot;&#x27;her hand did not move from within my hand from the moment the idolaters entered Jerusalem until they left!&#x27; And even so, they forbade her to him.&quot; And in the Gemara there, 27b: &quot;that he set aside a house for her in his courtyard.&quot; And in Mishnah Sotah 5:1: &quot;R&#x27; Yehoshua said: Thus R&#x27; Zekhariah ben ha-Katzav used to expound: &#x27;And she was defiled, and she was defiled&#x27; — twice, that just as she&quot; (a sotah) &quot;is forbidden to the husband, so too is she forbidden to the paramour.&quot; And in Mishnah Eduyot 8:2: &quot;R&#x27; Yose ha-Kohen and R&#x27; Zekhariah ben ha-Katzav testified — the Sages said to him, etc.&quot; And the [Sefer] Yuḥasin rightly noted that you should not think that Eduyot was taught [only regarding those alive] on the day that they appointed R&#x27; Elazar ben Azariah, for we find there &quot;Yose ben Yoezer testified,&quot; who lived several hundred years before the Destruction, and so too Akavia ben Mahalalel; and so too R&#x27; Zekhariah ben ha-Katzav, even though he lived before the Destruction, is mentioned in Eduyot, because &quot;on that day&quot; all the testimonies were taught and gathered into one place.</ab>
+<ab xml:id="s3" xml:lang="he">וכן נזכר ב&quot;ב קיא. ר&#x27; יוסי בר&#x27; יהודה ור&quot;א בר&#x27; יוסי אמרו משמו שאחד הבן ואחד הבת שוין בנכסי האם מ&quot;ט דיו לבא מן הדין להיות בנדון, ובתוספתא מגילה פ&quot;א ר&quot;א בר&#x27; יוסי משמו שאין צריכין לקראת באדר שני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he is also mentioned in Bava Batra 111a: R&#x27; Yose bar R&#x27; Yehudah and R&#x27; Elazar bar R&#x27; Yose said in his name that &quot;both the son and the daughter are equal regarding the mother&#x27;s property; what is the reason? It is sufficient for the derived law to be like the source law.&quot; And in Tosefta Megillah chapter 1, R&#x27; Elazar bar R&#x27; Yose [said] in his name that they do not need to read [the Megillah again] in the second Adar.</ab>
+</div>
+</body></text>
+</TEI>

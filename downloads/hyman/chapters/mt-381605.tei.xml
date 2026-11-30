@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Giddul bar Menashya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381605.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381605.html"><head>Rav Giddul bar Menashya</head>
+<ab xml:id="s1" xml:lang="he">מצינו מו&quot;ק כד. ר&quot;ג בר מנשיא אמר שמואל, ושם כד: ר&quot;ג בר מנשיא אמר רב, וב&quot;ב קנה: שלח ליה גידל בר מנשיא לרב (וכן הוא גרסת הרשב&quot;ם) ילמדנו רבינו, אבל גרסת הרי&quot;ף והרא&quot;ש וכן הוא גרסת הגמרא ששלח לרבא, ובע&quot;כ צריכין אנו לומר ששנים היו, רב גידל בר מנשיא היה תלמידו דר&quot;וש וכן מוכח מפסחים קז. שהיה בדור סתם רב גידל, אבל גידל בר מנשיא היה תלמידו דרבא, ובדק&quot;ס מביא גרסת גדול בר מנשי או בר מנשה, וכן היה לפני היוחסין הגרסא בר מנשי, וקרוב מאוד לומר שהוא רב גידל בר מנשה מבירי דנרש, הנזכר יומא פא: שדרש אין הלכה כרבי נפקו כו&quot;ע מזנו ושתו חלא שמע ואיקפד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">We find [in] Moed Katan 24a: &quot;Rav Giddul bar Menashya said in the name of Shmuel,&quot; and there [on] 24b: &quot;Rav Giddul bar Menashya said in the name of Rav&quot;; and [in] Bava Batra 155b: &quot;Giddul bar Menashya sent to Rav&quot; (and so is the reading of the Rashbam), &quot;Let our master teach us,&quot; whereas the reading of the Rif and the Rosh, and so is the reading of the Gemara, is that he sent to Rava. And perforce we must say that there were two: Rav Giddul bar Menashya was a disciple of Rav and Shmuel, and so is proven from Pesaḥim 107a that he was in the generation of the unspecified Rav Giddul; whereas Giddul bar Menashya was a disciple of Rava. And in Dikdukei Soferim he brings the reading &quot;Gadul bar Menashi&quot; or &quot;bar Menasheh,&quot; and so was the reading &quot;bar Menashi&quot; before the Yuḥasin. And it is very plausible to say that he is Rav Giddul bar Menasheh from Biri of Naresh, who is mentioned [in] Yoma 81b as having expounded: &quot;The halakhah is not in accordance with R&#x27; Yehuda HaNasi,&quot; [whereupon] &quot;everyone went out for the upcoming year [?] and drank vinegar; he heard and became angry.&quot;</ab>
+</div>
+</body></text>
+</TEI>

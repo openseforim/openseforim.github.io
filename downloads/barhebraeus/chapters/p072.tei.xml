@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 72</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p072.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p072.html"><head>Page 72</head>
+<ab xml:id="s1" xml:lang="syr">ܡ̣ܟ݂ܬܒܲܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">0 ܚܲܠܒ݂ܵܐ ܟܹܝܬ݂ ܘܲܓܒܸܬܵܐ ܘܫܘܼܡܢܵܐ ܘܒ݂ܝܼ̈ܥܹܐ ܐܸܬ݂ܢܙܲܪܘ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">They abstained from milk, cheese, fat, and eggs during it,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܲܝܟ݂ ܕܲܠܫܲܪܟܵܐ ܕܝܵܘ̈ܡܵܬ݂ܵܐ ܕܨܵܘܡܵܐ ܐܲܚܕܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and observed it like the rest of the days of the Fast.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ ܕܡܲܪܩܝܵܢܘܿܣ ܐܸܬ݂ܩ̣ܛܸܠ ܘܵܠܲܝܢܛܝܼܢܝܵܢܘܿܣ ܕܪܗܘܿܡܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in the sixth year of Marcian, Valentinian of Rome was killed.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܐܲܝܟ݂ ܕܐܵܦ ܥܹܕܬܵܐ ܐܸܤܬܲܕܩܲܬ݀ ܠܲܬ݂ܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And from here, just as the Church was split in two,</ab>
+<ab xml:id="s6" xml:lang="syr">ܢܵܡܘܿܤܵܐ ܓܹܝܪ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܕܟܲܕ݂ ܗܵܘ̇ ܕܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ ܥܵܢܹܕ݂ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">for it was the custom {or: law} that whenever the emperor of Constantinople passed away,</ab>
+<ab xml:id="s7" xml:lang="syr">ܒܫܲܠܡܘܼܬ݂ܵܐ ܕܗܵܘ̇ ܕܲܒ݂ܪܗܘܿܡܹܐ ܩܵܐ̇ܡ ܗ̄ܘ̣ܵܐ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">by the agreement of the one in Rome an emperor was established;</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܲܕ ܗܵܘ̇ ܕܪܗܘܿܡܹܐ ܥܵܢܹܕ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and likewise, whenever the one of Rome passed away,</ab>
+<ab xml:id="s9" xml:lang="syr">ܒܫܲܠܡܘܼܬ݂ ܗܵܘ̇ ܕܲܒ݂ܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ ܩܵܐ̇ܡ ܗ̄ܘ̣ܵܐ ܠܪܗܘܿܡܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">by the agreement of the one in Constantinople an emperor was established for Rome.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܡܸܛܠ ܕܡܲܪܩܝܵܢܘܿܣ ܒܸܠܥܵܕ݂ ܫܲܠܡܘܼܬ݂ ܘܠܲܝܢܛܝܼܢܝܵܢܘܿܣ ܕܪܗܘܿܡܹܐ ܩܵܡ̣ ܗ̄ܘ̣ܵܐ ܒܲܓ݂ܒ݂ܝܼܬܵܐ ܕܦܘܼܠܟܲܝܪܝܵܐ ܕܲܡܦܲܠܦܠܵܐ ܗ̄ܘ̣ܵܬ݂ ܥܲܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And because Marcian had arisen without the agreement of Valentinian of Rome, through the choice of Pulcheria who was co-ruling with him,</ab>
+<ab xml:id="s11" xml:lang="syr">ܗܵܟ݂ܘܵܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ ܒܸܠܥܵܕ݂ ܫܲܠܡܘܼܬ݂ ܡܲܪܩܝܵܢܘܿܣ ܐܲܩܝܼܡ̣ܘ ܠܗܘܿܢ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">so the Romans, without the agreement of Marcian, set up an emperor for themselves.</ab>
+<ab xml:id="s12" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܡܲܟ̈ܬܒ݂ܵܢܹ̈ܐ ܕܲܒ݂ܡܲܕ݂ܢ̱ܚܵܐ ܥܲܠ ܡܲܠܟܹ̈ܐ ܕܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ ܒܲܠܚܘܿܕ݂ ܥܒܲܕ݂ܘ ܒܛܝܼܠܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Therefore the chroniclers in the East took care only of the emperors of Constantinople,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܲܟ݂ܬܸܒ݂ܘ ܚܲܕ݂ ܒܵܬܲܪ ܚܲܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and recorded them one after another,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܠܗܘܿܢ ܩܵܪܹܝܢ ܡܲܠܟܹ̈ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and they called them the emperors of the Romans.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܡܸܛܠ ܕܲܒ݂ܤܲܝܒ݁ܘܼܬ݂ܗܘܿܢ ܐܲܡ̣ܠܸܟ݂ܘ ܡܲܪܩܝܢܘܿܣ ܘܦܘܼܠܟܲܝܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And because Marcian and Pulcheria reigned in their old age,</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܝܼܬܼܘ ܕܠܵܐ ܙܲܪܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">they died without offspring.</ab>
+<ab xml:id="s17" xml:lang="syr">ܒܬܹ ܐܲܐܘܿܢ ܫ̈ܢܲܝܵܐ ܬܡܵܢܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">After him, Leo, eighteen years.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܢܵܐ ܬܲܪܩܵܝܵܐ ܗ̄ܘ̣ܵܐ ܒܓܸܢܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">He was Thracian by race,</ab>
+<ab xml:id="s19" xml:lang="syr">ܛܪܝܼܒܘܼܢܵܐ ܕܝܢ ܒܪܹܫܵܢܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and a tribune by rank.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܬ݂ܓ̇ܒ݂ܝܼ ܡ̣ܢ ܤܘܼܢܩܠܹܝܛܘܿܣ ܘܐܲܡ̣ܠܸܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">He was chosen by the Senate and became emperor.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܡ̣ܠܸܟ݂ ܥܲܠ ܦܵܪ̈ܤܵܝܹܐ ܦܝܼܪܘܼܙ ܒܵܬܲܪ ܘܲܪܗܵܪܵܢ ܒܲܪ ܝܲܙܕܓܲܪܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And in that same year, Peroz reigned over the Persians after Bahram son of Yazdegerd;</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܩܪܵܒ݂ܵܐ ܥܲܡ ܪ̈ܗܘܿܡܵܝܹܐ ܘܲܪܕܲܦ ܠܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he waged war against the Romans and persecuted the Christians.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܠܹܐܘܿܢ ܝܲܗ̣̄ܒ݂ ܒܲܪܬܹܗ ܐܝܼܪܵܐܕܢܝܼ ܐܵܪܝܲܕܢܵܐ؟) ܠܙܲܝܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And Leo gave his daughter Ariadne to Zeno,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܵܘܿܪܒܹܗ ܒܡܲܠܟ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and magnified him in the kingdom,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܥܲܒ݂ܕܹܗ ܐܸܤܛܪܵܛܝܼܓ݂ܘܿܣ ܕܟ݂ܠܵܗ̇ ܡܲܕ݂ܢ̱ܚܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and made him general of all the East;</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܠܒ݂ܵܤܹܠܝܼܤܩܘܿܣ ܥ̣ܒܲܕ݂ ܐܸܤܛܪܵܛܝܼܓ݂ܘܿܣ ܕܬܲܪܩܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and he made Basiliscus general of Thrace.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܠܩܵܠܘܿܢܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And he built Callinicus,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܬ݂ܩܲܪܝܲܬ݀ ܠܹܐܘܿܢܛܘܿܦܘܿܠܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and it was called Leontopolis.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܘ݀ܘܵܐ ܝܲܩܕܵܢܵܐ ܒܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And at this time a great fire broke out in Constantinople,</ab>
+<ab xml:id="s30" xml:lang="syr">ܟܲܕ݂ ܡ̣ܢ ܝܲܡܵܐ ܠܝܲܡܵܐ ܐܸܫܬܲܠܛܲܬ݀ ܢܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">when the fire dominated from sea to sea.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡܲܠܟܵܐ ܥܪܲܩ ܠܥܸܒ݂ܪܵܐ ܕܡܵܪܝ ܡܲܐܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And the emperor fled to the other side of Saint Mamas,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܗ݀ܘܵܐ ܬܲܡܵܢ ܝܲܪ̈ܚܹܐ ܫܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and stayed there six months.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܠܡܹܐܢܵܐ ܪܲܒܵܐ ܕܠܹܐܘܿܢ ܐܝܼܒܵܠܘܿܢ (ܕܢܹܐܘܿܢ ܐܲܡܒܘܿܠܘܿܢ؟ ܘܤܵܡ̣ ܢܵܡܘܿܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And he built the great harbour of Neorion Embolon {OCR?}, and enacted a law</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܠܵܐ ܐ̄ܢܵܫ ܢܸܦܠܘܿܚ ܒܚܲܕ݂ܒ݁ܫܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">that no one should work on Sunday,</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܵܦܠܵܐ ܒܚܲܕ݂ ܡ̣ܢ ܡܵܐܢܲܝ̈ ܙܡܵܪܵܐ ܢܸܬ݂ܚܲܫܲܚ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">nor make use of any musical instrument,</ab>
+<ab xml:id="s36" xml:lang="syr">ܐܸܠܵܐ ܒܥܹ̈ܕܵܬ݂ܵܐ ܟܠ ܐ̄ܢܵܫ ܢܸܬܸܥܢܸܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">but that everyone should be occupied in the churches.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܗ݀ܘ ܠܹܐܘܿܢ ܠܠܹܐܘܿܢܛܝܼܢܘܿܣ ܒܲܪ ܒܲܪܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And this Leo proclaimed his grandson Leontius (that is, Leo II),</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܵܘܟܹܝܬ݂ ܠܲܒ݂ܪܹܗ ܕܙܲܝܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">namely the son of Zeno,</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܲܟ݂ܪܙܹܗ ܩܸܤܲܪ ܟܲܕ݂ ܥܕܲܟܹܝܠ ܫܲܒ݂ܪܵܐ ܗ̄ܘ̣ܵܐ ܒܲܪ ܫ̈ܢܲܝܵܐ ܫܸܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">as Caesar while he was still a child of six years;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܚܕܵܐ ܫܲܢ̄ܬܵܐ ܒܚܲܝܵܘ̈ܗܝ</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and he reigned for one year during his lifetime.</ab>
+</div>
+</body></text>
+</TEI>

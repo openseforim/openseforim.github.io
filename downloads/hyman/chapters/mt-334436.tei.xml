@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Taḥlifa bar Imi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334436.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334436.html"><head>Rav Taḥlifa bar Imi</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי מעשרות פ&quot;ד ה&quot;ד הונא בר חיננא ורב תחליפא בר אימי הוון יתבין קומי ר&#x27; אלעזר, א&quot;ר יונה אין כולהון בר אימי, ההן בר רב אימי, אין כולהון בר רב אימי, ופי&#x27; הפ&quot;מ שהיה ספק לר&#x27; יונה אם כ,מ שנזכר רב תחליפא בר אימי, ורב תחליפא שישב לפני ר&quot;א הוא בר רב אימי, או שצריכין אנו לגרוס בכ&quot;מ רב תחליפא בר רב אימי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Ma&#x27;aserot 4:4: &quot;Huna bar Ḥinena and Rav Taḥlifa bar Imi were sitting before R&#x27; Elazar. R&#x27; Yonah said: If all of them are [called] bar Imi, this one is bar Rav Imi; or [perhaps] all of them are [called] bar Rav Imi.&quot; And the Pnei Moshe explained that R&#x27; Yonah had a doubt whether in every place where Rav Taḥlifa is mentioned he is [called] bar Imi, while the Rav Taḥlifa who sat before R&#x27; Elazar is [called] bar Rav Imi, or whether we must read in every place &quot;Rav Taḥlifa bar Rav Imi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

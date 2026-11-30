@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba bar Ḥama</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333091.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333091.html"><head>Abba bar Ḥama</head>
+<ab xml:id="s1" xml:lang="he">בע&quot;ז לא. אמר רב חסדא אמר לי אבא בר חמא הכי אמר זעירא הלכה כר&quot;א, ובדק&quot;ס גורס אבא בר חנן, ושם מט: א&quot;ר חסדא אמר לי אבא בר רב חסדא [וצ&quot;ל בר חנן] הכי אמר זעירי הלכה כר&quot;א, ושם ס: א&quot;ר חסדא אמר לי אבא בר חנן הכי אמר זעירי הלכה כר&quot;ש, וגרסת דק&quot;ס אבא בר חם, ובתורת הבית להרשב&quot;א קלג. גורס אבא בר חם וכן היה הגרסא לפני היוחסין שמביא אבא בר חם רב חסדא בשמו בפ&#x27; ר&#x27; ישמעאל והוא ע&quot;ז ס:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Avodah Zarah 31a: &quot;Rav Ḥisda said: Abba bar Ḥama said to me: Thus said Ze&#x27;ira: The halakhah is according to R&#x27; Eliezer,&quot; and in Dikdukei Soferim the reading is Abba bar Ḥanan; and there on 49b: &quot;Rav Ḥisda said: Abba bar Rav Ḥisda [and one must read: bar Ḥanan] said to me: Thus said Ze&#x27;iri: The halakhah is according to R&#x27; Eliezer&quot;; and there on 60b: &quot;Rav Ḥisda said: Abba bar Ḥanan said to me: Thus said Ze&#x27;iri: The halakhah is according to R&#x27; Shimon,&quot; and the reading of Dikdukei Soferim is Abba bar Ḥam; and in Torat HaBayit of the Rashba 133a the reading is Abba bar Ḥam, and so too was the reading before the Yuḥasin, who cites: &quot;Abba bar Ḥam, Rav Ḥisda in his name in the chapter R&#x27; Yishmael,&quot; and that is Avodah Zarah 60b.</ab>
+</div>
+</body></text>
+</TEI>

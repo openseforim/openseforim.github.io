@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Dayyanei de-Nehardea [The Judges of Nehardea]</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710499.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710499.html"><head>Dayyanei de-Nehardea [The Judges of Nehardea]</head>
+<ab xml:id="s1" xml:lang="he">הוא ר&#x27; אבא בר מניומי כסנהדרין יז: וכן הוא בירושלמי שבועות פ&quot;ו ה&quot;ח, ובערוך ערך דן העתיק רב אדא בר מניומי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is R&#x27; Abba bar Minyomi, as in Sanhedrin 17b. And so it is in Yerushalmi Shevuot 6:8, and in the Arukh, entry &quot;Dan&quot;, he transcribed Rav Adda bar Minyomi.</ab>
+</div>
+</body></text>
+</TEI>

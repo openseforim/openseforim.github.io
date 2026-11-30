@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 475</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p475.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p475.html"><head>Page 475</head>
+<ab xml:id="s1" xml:lang="syr">ܘܟܲܕ݂ ܢܲܤ̣ܒ݁ܘܼܗ̇ ܠܐ̄ܡܹܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">And when they took Amid,</ab>
+<ab xml:id="s2" xml:lang="syr">ܨܒ݂ܵܘ ܕܐܵܦ ܥܲܠ ܡܲܝܦܸܪܩܵܛ ܢܹܐܙܠ̄ܘܼܢ ܘܢܸܟ݂ܒ݁ܫܘܼܢܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">they desired also to go against Mayperqat and subdue it.</ab>
+<ab xml:id="s3" xml:lang="syr">ܡܵܠܸܟ̇ ܓܵܐܙܝܼ ܕܹܝܢ ܡܵܪܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Now al-Malik al-Ghazi, its lord,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܲܚܘܼܗܝ ܕܟ݂ܵܐܡܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">the brother of al-Kamil,</ab>
+<ab xml:id="s5" xml:lang="syr">ܫܲܕܲܪ ܐܲܝܼܬ݁ܝܼ ܟ݂ܵܘܵܐܪ̈ܙܡܵܝܹܐ ܡ̣ܢ ܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ ܠܥܘܼܕܪܵܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">sent and brought Khwarazmians from Mesopotamia to his aid.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܐܸܬ݂ܚܲܝܲܠ ܘܠܵܐ ܚܵܒ݂ ܡ̣ܢ ܤܵܢܐܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he was strengthened, and was not defeated by his enemies,</ab>
+<ab xml:id="s7" xml:lang="syr">ܝܲܬ݁ܲܝܼܪܵܐܝܼܬ݂ ܕܚܵܠܵܒܵܝܹ̈ܐ ܐܲܗܡ̣ܝܼܘ ܡ̣ܢ ܩܪܵܒ݂ܵܐ ܕܥܲܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">especially since the people of Aleppo held back from the war with him,</ab>
+<ab xml:id="s8" xml:lang="syr">ܡܸܛܠ ܕܐܲܚܵܐ ܗ̄ܘ̣ܵܐ ܕܡܵܪܬ݁ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">because he was the brother of their mistress,</ab>
+<ab xml:id="s9" xml:lang="syr">ܐܵܘܟܹܝܬ݂ ܕܐܸܡܵܐ ܕܡܵܠܹܟ̇ ܛܵܐܗܹܪ ܐܲܒ݂ܘܼܗܝ ܕܡܵܠܹܟ̇ ܢܵܐܨܪ ܡܵܪܵܐ ܕܚܵܠܵܒ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">that is to say, of the mother of al-Malik al-Zahir, the father of al-Malik al-Nasir, lord of Aleppo.</ab>
+<ab xml:id="s10" xml:lang="syr">ܤܝܼܢܵܐܢ ܕܹܝܢ ܟܲܕ݂ ܢܲܤ̣ܒܵܗ̇ ܠܐܵܡܹܕ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Now Sinan, when he had taken Amid,</ab>
+<ab xml:id="s11" xml:lang="syr">ܐܸܬ݂݂ܵܐ ܠܹܗ ܦܘܼܩܕܵܢܵܐ̇ ܡ̣ܢ ܤܘܼܠܛܵܐܢ ܕܢܹܐܙܲܠ ܠܐܲܪܙܲܢ ܐܲܠܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">received an order from the Sultan to go to Erzurum,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܢܸܫܬܲܠܲܛ ܬܲܡܵܢ ܘܲܢܩܘܼܡ ܠܘܼܩܒܲܠ ܚܹܐܦܵܐ ܕܬܵܬܵܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and to rule there and stand against the onslaught of the Tatars.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܡܸܚܕܵܐ ܕܐܸܙܲܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And as soon as he went,</ab>
+<ab xml:id="s14" xml:lang="syr">ܐܸܬ݂ܵܐ ܓ̰ܘܼܪܡܵܐܓ݂ܘܿܢ ܢܘܝܼܢ ܥܲܡ ܚܲܝܠܵܐ ܬܲܩܝܼܦܵܐ ܕܬܵܬܵܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Chormaqan Noyan came with a powerful force of the Tatars.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܒ݂ܝܵܘ̈ܡܵܬ݂ܵܐ ܙܥܘܿܪܹ̈ܐ ܟܲܒ݂ܫܘܼܗ̇ ܠܗܵܝ̇ ܚܲܤܝܼܢܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And in a few days they captured that fortress,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܚܪܲܒ݂ܘ ܒܦܘܼܡܵܐ ܕܤܲܝܦܵܐ ܠܟ݂ܠܵܗ̇ ܐ̄ܢܵܫܘܼܬܵܗ̇ ܠܓܲܒ݂ܪܹ̈ܐ ܘܲܠܢܸܫܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and put all its population, men and women, to the edge of the sword,</ab>
+<ab xml:id="s17" xml:lang="syr">ܤܛܲܪ ܡ̣ܢ ܛܠܵܝܹ̈ܐ ܘܛܲܠ̈ܝܵܬܵܐ ܕܚܵܫ̇ܚܝܼܢ ܗ̄ܘ̣ܵܘ ܠܥܲܒ݂ܕܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">except for boys and girls who were suitable for slavery.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܠܹܗ ܠܤܝܼܢܵܐܢ ܘܠܲܒ݂ܪܹܗ ܥܠܲܝܡܵܐ ܬܘܼܲܒ݂ ܩܲܛܸܠܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And Sinan himself and his young son they likewise killed,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܫܲܒ݂ܩ̣ܘܼܗ̇ ܨܵܕܝܼܬ݂ܵܐ ܘܐܸܙܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and they left it desolate and departed.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܠܗܸܦܟ݁ܬܵܗ̇ ܕܫܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And at the turn of the year,</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ ܐܢܢܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">which was the year 1553 [AG],</ab>
+<ab xml:id="s22" xml:lang="syr">53ܘ15:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">1553:</ab>
+<ab xml:id="s23" xml:lang="syr">ܬܘܼܒ݂ ܢܦܲܩܼܘ ܬܵܬܵܪ̈ܵܝܹ̈ܐ ܘܲܡ̣ܛܵܘ ܥܕܲܡܵܐ ܠܐܲܬ݂ܪܵܐ ܕܚܸܤܢܵܐ ܕܙܵܐܝܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">the Tatars came out again and reached as far as the territory of Hisn Ziyad {OCR?},</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܒܲܙܘ ܟܠܡܵܐ ܕܐܸܫܟܲܚܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and plundered everything they found,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ܘ ܠܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and returned to Persia.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܐܢܲܢܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And in the year 1554,</ab>
+<ab xml:id="s27" xml:lang="syr">ܦܲܪ̈ܵܫܹܐ ܒܕܲܗܒ݂ܵܐ ܡ̣ܢ ܚܵܠܵܒ݁ ܘܡ̣ܢ ܝܵܘ̈ܢܵܝܹܐ ܘܡ̣ܢ ܦܪ̈ܲܢܓܵܝܹܐ ܘܡ̣ܢ ܡܲܥܕܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">horsemen for gold from Aleppo, and from the Greeks, and from the Franks, and from the Ma&#x27;addites {Arabs}.</ab>
+<ab xml:id="s28" xml:lang="syr">ܡܵܪܵܗ̇ ܕܝܢ ܕܚܸܡܨ ܘܡܵܠܹܟ݁ ܓܵܐܙܝܼ ܡܵܪܵܗ̇ ܕܡܲܝܦܸܪܩܵܛ ܐܸܫܬܵܘܕܝܼܘ ܕܐܵܦ ܗܸܢ̣ܘܿܢ ܢܹܐܬ݂ܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Now the lord of Homs and al-Malik al-Ghazi the lord of Mayperqat promised that they too would come,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܸܨܛܲܕܝܼܘ ܒܤܘܼܠܛܵܐܢ ܘܠܵܐ ܐܸܬ݂ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">but they acted deceitfully towards the Sultan and did not come.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒ݂ܵܐܪܘܿܢ ܩܘܼܤܛܲܢܛܝܼܢ ܐܲܒ݂ܘܼܗܝ ܕܡܲܠܟܵܐ ܕܐܲܪ̈ܡܢܵܝܹܐ ܗܲܝܬܘܼܡ ܐܸܬ݂ܵܐ ܠܘܵܬ݂ ܤܘܼܠܛܵܐܢ ܠܩܹܤܲܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And Baron Constantine, the father of Hetoum, king of the Armenians, came to the Sultan in Caesarea,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܸܬ݂ܩܲܒܲܠ̣ ܒܐܝܼܩܵܪܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and was received with great honor,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܥ̣ܦܵܐ ܡܵܘ̈ܗܒ݂ܵܬ݂ܐ ܤܲܓ݁ܝ̈ܐܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and he received {OCR?} many gifts,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܫ̣ܬܵܘܕܝܼ ܕܢܹܐܙܲܠ ܢܟܲܢܸܫ ܚܲܝܠܵܐ ܕܐܲܪ̈ܡܢܵܝܹܐ ܘܢܹܐܬܸܐ ܠܥܘܼܕܪܵܢܹܗ ܕܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and promised that he would go and gather an army of Armenians and come to the aid of the Sultan.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܗ݀ܘ ܤܘܼܠܛܵܐܢ ܐܲܫ̣ܩܸܠ ܠܐܲܦܲܝ̈ ܤܹܒܲܤܛܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And the Sultan himself marched toward Sebastia.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܐܵܦ ܬܵܬܵܪ̈ܵܝܹܐ ܘܥܲܠܼܘ ܠܐܲܬ݂ܪܵܐ ܕܐܲܪܙܸܢܓܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And the Tatars also came and entered the territory of Erzincan.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܤܬܲܪܗܲܒ݂ ܤܘܼܠܛܵܐܢ ܘܐܸܙܲܠ̣ ܠܘܼܩܒܲܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And the Sultan hastened and went out against them,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܦܓܲܥܘ ܚܲܝ̈ܠܵܘܵܬܹܗ ܒܬ݂ܵܬܵܪܵܝܹܐ ܒܕܘܼܟ݁ܬܵܐ ܕܡܸܬ݂ܩܲܪܝܵܐ ܟܵܘܤܵܐܛܵܐܓ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and his forces met the Tatars at a place called Köse Dağ,</ab>
+<ab xml:id="s38" xml:lang="syr">ܟܹܐܡܲܬ݂ ܛܘܼܪܵܐ ܡܤܲܢܛܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">that is to say, the Bald Mountain.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܲܝܟ݂ ܠܵܐ ܡܢܲܤܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And like inexperienced men,</ab>
+<ab xml:id="s40" xml:lang="syr">ܡܸܢܵܗ̇ ܕܫܘܼܪܵܝ ܡܚܘܿܬ݂ܵܐ ܐܲܦܢܼܝܼܘ ܚܲܨܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">from the very beginning of the clash they turned their backs,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܠܵܐ ܤܵܟ݂ ܐܸܬ݂ܡ̣ܨܝܼܘ ܠܲܡܚܲܡܤܵܢܘܼ ܩܘܼܕܡܲܬ݂ ܬܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and were utterly unable to endure before the Tatars;</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܸܠܵܐ ܒܲܚܕ݂ܵܐ ܫܵܥܵܐ ܥ̣ܪܲܩܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">rather, in a single hour they fled,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܫܲܒ݂ܩܼܘܼܗܝ ܠܤܘܼܠܛܵܐܢ ܒܲܠܚܘܿܕܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and left the Sultan all alone.</ab>
+<ab xml:id="s44" xml:lang="syr">ܗܵܝܕܹܲܝܼܢ ܗܵܘ̇ ܤܘܼܠܛܵܐܢ ܟܲܕ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">Then that Sultan, when</ab>
+<ab xml:id="s45" xml:lang="syr">1554 ܕܝܵܘ̈ܢܵܝܹܐ ܟܲܢܸܫ̣ ܤܘܼܠܛܵܐܢ ܓܵܝܲܐܬ ܐܲܠ̄ܕܝܼܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܹܐ: ܘܲܠܲܒܲܟ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">1554 of the Greeks, Sultan Ghiyath al-Din gathered many forces, and took into service</ab>
+</div>
+</body></text>
+</TEI>

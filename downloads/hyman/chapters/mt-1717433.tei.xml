@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥanina (or Ḥinena–Ḥananya) bar Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717433.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717433.html"><head>Rav Ḥanina (or Ḥinena–Ḥananya) bar Avin</head>
+<ab xml:id="s1" xml:lang="he">בכל הש&quot;ס נזכר ביחד עם אחיו אביי ושניהם היו תלמידי רבה כפסחים לד. אביי בר אבין ורב חנניה בר אבין תנו תרומות בי רבה פגע בהו רבא בר מתנה א&quot;ל מאי אמריתו בתרומות דבי מר – א&quot;ל הכי אמר רבה, ואביי היה חברם כדמצינו עירובין סה. פט., ב&quot;ב פז: יתיב אביי ב&quot;א ור&#x27; חנינא בר אבין ויתיב אביי גבייהו ויתיב וקאמרי, וכן מצינו שניהם ביחד בלשון דאמרי תרוויהו כברכות כט:, שבת פו:, עירובין פז:, יבמות קח. קיט:, ושם לו. איתא אביי בר אבא ור&#x27; חיננא בר אביי. וצ&quot;ל אביי בר אבין ור&quot;ח בר אבין, וכן בכריתות כ. איתא אמי בר אבין ור&#x27; חנניא בר אבין וצ&quot;ל אביי ב&quot;א וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Throughout the entire Talmud he is mentioned together with his brother Abaye, and both of them were disciples of Rabbah, as in Pesaḥim 34a: &quot;Abaye bar Avin and Rav Ḥananya bar Avin studied Terumot in the school of Rabbah. Rava bar Mattanah met them [and] said to them: &#x27;What do you say regarding Terumot of the master&#x27;s house?&#x27; — They said to him: &#x27;Thus said Rabbah.&#x27;&quot; And Abaye was their colleague, as we find in Eruvin 65a, 89a, [and] Bava Batra 87b: &quot;Abaye bar Avin and R&#x27; Ḥanina bar Avin were sitting, and Abaye was sitting beside them, and they were sitting and saying.&quot; And likewise we find the two of them together with the expression &quot;who both said,&quot; as in Berakhot 29b, Shabbat 86b, Eruvin 87b, [and] Yevamot 108a, 119b. And there [on] 36a it reads &quot;Abaye bar Abba and R&#x27; Ḥinena bar Abaye,&quot; and one must read &quot;Abaye bar Avin and Rav Ḥanina bar Avin.&quot; And likewise in Keritot 20a it reads &quot;Ami bar Avin and R&#x27; Ḥananya bar Avin,&quot; and one must read &quot;Abaye bar Avin, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

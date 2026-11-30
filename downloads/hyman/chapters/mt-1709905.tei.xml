@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ravina bar Shila</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709905.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709905.html"><head>Ravina bar Shila</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בהלכה, ורב חסדא קבל ממנו כדמצינו אמר רב חסדא אמר רבינא בר שילא כסוכה יג., ב&quot;פ, מו&quot;ק יז:, יבמות סח:, ובזבחים לו. איתא בר סילא וצ&quot;ל בר שילא כדמובא המאמר בכ&quot;מ ה&#x27; פסולי המוקדשין פ&quot;יד ה&quot;ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in halakhah, and Rav Ḥisda received traditions from him, as we find: &quot;Rav Ḥisda said that Ravina bar Shila said&quot; in Sukkah 13a, twice, Moed Katan 17b, Yevamot 68b; and in Zevaḥim 36a it is found &quot;bar Sila&quot;, and one must read &quot;bar Shila&quot;, as the statement is brought in Kesef Mishneh on Hilkhot Pesulei HaMukdashin 14:9.</ab>
+<ab xml:id="s2" xml:lang="he">ובפסחים נט. איתא אמר רבינא אמר ר&quot;ח, וצ&quot;ל להיפוך אר&quot;ח אמר רבינא בר שילא כדמובא בדק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Pesaḥim 59a it is found: &quot;Ravina said that Rav Ḥisda said&quot;, and one must read the reverse: &quot;Rav Ḥisda said that Ravina bar Shila said&quot;, as is brought in Dikdukei Soferim.</ab>
+<ab xml:id="s3" xml:lang="he">ובזבחים פט: אמר רבינא ב&quot;ש אימורי קדשים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Zevaḥim 89b: &quot;Ravina bar Shila said: The sacrificial parts of holy offerings, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובירושלמי גיטין פ&quot;ב ה&quot;ג א&quot;ר זעירא תני בינה בר שילא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Yerushalmi Gittin 2:3: &quot;R&#x27; Zeira said: Bina bar Shila taught.&quot;</ab>
+</div>
+</body></text>
+</TEI>

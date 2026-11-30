@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Dama ben Netinah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710506.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710506.html"><head>Dama ben Netinah</head>
+<ab xml:id="s1" xml:lang="he">בקידושין לא. יסופר שנכרי אחד באשקלון ודמא בן נתינה שמו שהיה מקיים כיבוד אב ופ&quot;א באו אליו חכמי ישראל (בזמן הבית) לקנות ממנו אבנים לאפד והמפתחות היו מונחים תחת מראשותיו של אביו ולא רצה להקיצו, וה&#x27; נתן לו שכרו שנולדה בעדרו פרה אדומה והשיג עבורה כל השכר שהפסיד מן האבנים ע&quot;י אביו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Kiddushin 31a it is recounted that [there was] a certain gentile in Ashkelon, and Dama ben Netinah was his name, who used to fulfill [the precept of] honoring one&#x27;s father. And one time the Sages of Israel came to him (during the time of the Temple) to purchase from him precious stones for the ephod, and the keys were lying beneath the pillow of his father, and he did not want to wake him. And the Lord gave him his reward, for a red heifer was born in his herd, and he obtained for it all the profit that he had lost from the stones on account of his father.</ab>
+</div>
+</body></text>
+</TEI>

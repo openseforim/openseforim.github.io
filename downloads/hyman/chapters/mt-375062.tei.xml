@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Yoḥanan ben ha-Ḥorani (a Tanna of the Mishnah)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/375062.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/375062.html"><head>R&#x27; Yoḥanan ben ha-Ḥorani (a Tanna of the Mishnah)</head>
+<ab xml:id="s1" xml:lang="he">‫בסוכה פ&quot;ב מ&quot;ז שב&quot;ה אמרו לב&quot;ש‬ לא כך היה מעשה שהלכו זקני ב&quot;ש‬ ‫וזקני ב&quot;ה לבקר את ר&#x27; יוחנן בן החורני‬ ומצאוהו שהיה יושב ראשו ורובו בסוכה‬ ושולחנו בתוך הבית וכו&#x27;‪.‬ ובמשנה שבגמרא‬ ‫גרס בן החורנית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. In Mishnah Sukkah 2:7, [it is taught] that Beit Hillel said to Beit Shammai: &quot;Was there not an incident in which the elders of Beit Shammai and the elders of Beit Hillel went to visit R&#x27; Yoḥanan ben ha-Ḥorani, and they found him sitting with his head and the greater part of his body in the sukkah and his table inside the house, etc.?&quot; And in the Mishnah [text] that is in the Gemara, the reading is &quot;ben ha-Ḥoranit.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובתוספתא סוכה פ&quot;ב אמר ר&quot;א בר&#x27;‬ ‫צדוק כשהייתי למד תורה אצל ר&#x27; יוחנן‬ בן התרבית (ובתוספתא צוקרמנדל בן החורוניות) וראיתיו שאוכל פתו חריבה שהיו שני‬ ‫בצורות באתי ואמרתי לאבא אמר לי הולך‬ לו זתים, והולכתי לו זתים נטלן ונסתכל‬ בהן — א&quot;ל איני אוכל זתים, באתי וא&quot;ל‬ לאבא, א&quot;ל לך וא&quot;ל חבית מנוקבת‬ היתה — כדברי ב&quot;ה להודיעך כח שאוכל‬ חולין בטהרה שאע&quot;פ שמתלמידי ב&quot;ש‬ היה לא היה נוהג אלא כדברי ב&quot;ה‪.‬‬ ‫ומובא המעשה ביבמות טו: ושם ר&#x27; יוחנן ‫החורני. ובספר מבוא המשנה יאמר שקאי‬ ‫על ר&#x27; צדוק שהוא היה תלמיד שמאי‪,‬‬ ‫ולא צדק בזה‪.‬‬</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Tosefta Sukkah chapter 2: R&#x27; Elazar bar R&#x27; Tzadok said: &quot;When I was studying Torah with R&#x27; Yoḥanan ben ha-Tarbit (and in the Zuckermandel Tosefta: &#x27;ben ha-Ḥoroniyot&#x27;), I saw him eating his bread dry, for they were years of drought. I came and told my father. He said to me, &#x27;Bring him olives.&#x27; So I brought him olives. He took them and examined them — he said to me, &#x27;I do not eat olives.&#x27; I came and told my father. He said to me, &#x27;Go and tell him that the barrel was perforated — in accordance with the words of Beit Hillel.&#x27; [This comes] to teach you the power of one who eats non-sacred food in purity, for although he was of the disciples of Beit Shammai, he conducted himself only in accordance with the words of Beit Hillel.&quot; And the incident is brought in Yevamot 15b, and there [he is called] &quot;R&#x27; Yoḥanan ha-Ḥorani.&quot; And in the book Mevo ha-Mishnah he says that this refers to R&#x27; Tzadok, that he was a disciple of Shammai, and he is not correct in this.</ab>
+</div>
+</body></text>
+</TEI>

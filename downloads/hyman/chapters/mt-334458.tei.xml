@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tanḥum the son of R&#x27; Ḥiyya of Kefar Akko</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334458.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334458.html"><head>R&#x27; Tanḥum the son of R&#x27; Ḥiyya of Kefar Akko</head>
+<ab xml:id="s1" xml:lang="he">במו&quot;ק טז: אמר בשם ר&#x27; יעקב בר אחא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Moed Katan 16b he said [a statement] in the name of R&#x27; Yaakov bar Aḥa.</ab>
+<ab xml:id="s2" xml:lang="he">ומקומו היה בטבריא במקום ר&#x27; אמי כמפורש יבמות מה. שאמרו ר&#x27; אחא שר הבירה ור&#x27; תנחום בריה דר&quot;ח איש כפר עכו פרוק הנחו שבוייתא דאתו מארמון לטבריא (וברש&quot;י גורס לאנטוכיא), הוה חדא דעבירא מעכו&quot;ם ואתו לקמיה דר&#x27; אמי וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">His place was in Tiberias, in the place of R&#x27; Ammi, as is explicit in Yevamot 45a, where they said: &quot;R&#x27; Aḥa Sar ha-Birah and R&#x27; Tanḥum the son of R&#x27; Ḥiyya of Kefar Akko ransomed those captives who came from Armon to Tiberias (and Rashi reads: to Antioch); there was one who had become pregnant from a gentile, and they came before R&#x27; Ammi, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ונשאר לנו ממנו מאמרים אחדים באגדה כתענית ז: שאמר אין הגשמים נעצרין אא&quot;כ נתחייבו שונאיהן של ישראל כלייה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">There remain to us from him a few statements in aggadah, such as Taanit 7b, where he said: &quot;The rains are not withheld unless the enemies of Israel [a euphemism for Israel] have become liable to destruction.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובכורות נז: מפרש למה תקנו לפרוש מעשר בהמה בהני ג&#x27; זמני כדי שתהא בהמה מצוייה לעולי רגלים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Bekhorot 57b he explains why they enacted to separate the animal tithe at those three times: &quot;so that animals would be available for the festival pilgrims.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ונזכר פטירתו מו&quot;ק כה: כשמת איתקצצו כל אנדרטיא (לגרסת ע&quot;י ודק&quot;ס).</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">His passing is mentioned in Moed Katan 25b: &quot;When he died, all the statues were uprooted&quot; (according to the reading of Ein Yaakov and Dikdukei Soferim).</ab>
+</div>
+</body></text>
+</TEI>

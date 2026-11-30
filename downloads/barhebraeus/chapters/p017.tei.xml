@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 17</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p017.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p017.html"><head>Page 17</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ .ܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Third Jubilee.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܥܸܒ݂ܪ̈ܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Kings of the Hebrews.</ab>
+<ab xml:id="s3" xml:lang="syr">ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">years.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ ܕܝܼܠܹܗ ܫܲܪܝܼ ܕܢܲܩܪܸܒ݂ ܥܲܡ ܦܠܸܫܬܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in his third year he began to fight with the Philistines.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܚܲܡܸܫ ܕܝܼܠܹܗ ܗܘ݀ܵܐ ܤܘܼܥܪܵܢܵܐ ܕܲܪܥܘܿܬ݂ ܡܘܼܐܒ݂ܵܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in his fifth year occurred the affair of Ruth the Moabitess.</ab>
+<ab xml:id="s6" xml:lang="syr">ܒܵܬܲܪ ܫܸܡܫܘܿܢ ܩܲܫܝܼܫܹܐ ܕܲܒܲܪܘ ܠܥܲܡܵܐ ܐܲܪܒ݁ܥܝܼܢ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">After Samson, the elders led the people for forty years,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܲܝܟ݂ ܕܐܲܟ݂ܬܸܒ݂ ܐܲܦܪܝܼܩܝܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">as Africanus wrote;</ab>
+<ab xml:id="s8" xml:lang="syr">ܡܸܛܠ ܕܫܲܝܢܵܐ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܕܹܝܢ ܘܲܒ݂ܗܝܼܠܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">because there was peace and quietness,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܠܵܐ ܐܸܤ̣ܬ݁ܢܸܩ ܥܲܠ ܐ̄ܢܵܫ ܕܲܢܩܘܼܡ ܒܪܹܫ ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and there was no need for anyone to stand at the head of the host.</ab>
+<ab xml:id="s10" xml:lang="syr">ܐܲܢܕܪܘܿܢܝܼܩܘܿܣ ܕܹܝܢ ܥܤܲܪ ܐܵܡܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Andronicus, however, says ten;</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܒܲܕ݂ܫܲܒ݂ܥܝܼܢ ܥܸܤܪܝܼܢ ܟܬ݂ܝܼܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and in the Septuagint it is written twenty;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܐ̄ܚܪ̈ܵܢܹܐ ܬܲܪܬܲܥܸܤܪܹ̈ܐ ܟܬܲܒ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and others wrote twelve.</ab>
+<ab xml:id="s13" xml:lang="syr">ܒܵܬܲܪ ܩܲܫܝܼܫܹܐ ܥܹܠܝܼ ܟܵܗܢܵܐ ܕܵܢ ܠܥܲܡܵܐ ܥܸܤܪܝܼܢ ܫܢܝ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">After the elders, Eli the priest judged the people for twenty years,</ab>
+<ab xml:id="s14" xml:lang="syr">ܐܲܝܟ݂ ܕܐܵܡ̇ܪܝܼܢ ܫܲܒ݂ܥܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">as the Septuagint says;</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܲܝܟ݂ ܥܸܒ݂ܪܵܝܵܐ ܕܹܝܢ ܐܲܪܒ݁̇ܥܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">but according to the Hebrew, forty.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܡܵܢܲܥܸܤܪܹ̈ܐ ܕܹܝܢ ܕܲܡܕܲܒ݁ܪܵܢܘܼܬܹܗ ܐܸܬ݂ܝܼܠܸܕ݂ ܫܡܘܼܐܹܝܠ ܢܒ݂ܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And in the eighteenth year of his leadership, Samuel the prophet was born.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܸܤܪܝܼܢ ܕܝܼܠܹܗ ܕܥܹܠܝܼ ܐܸܬ݂ܩܲܪܲܒ݂ ܫܡܘܼܐܹܝܠ ܢܸܕ݂ܪܵܐ ܠܥܹܠܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And in his, Eli&#x27;s, twentieth year, Samuel was offered as a vow to Eli.</ab>
+<ab xml:id="s18" xml:lang="syr">ܒܵܬܲܪ ܥܠܝܼ ܟܵܗܢܵܐ ܫܡܘܼܐܹܝܠ ܢܒ݂ܝܵܐ ܕܵܢ ܓܥܲܡܵܐ ܥܸܤܪܝܼܢ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">After Eli the priest, Samuel the prophet judged the people {OCR: ܓܥܡܐ -&gt; ܠܥܡܐ} twenty years;</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܟ݂ܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܫܲܒ݂ܥܝܼܢ ܘܲܫܒܲܥ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and all the days of his life were seventy-seven years.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܒ݂ܗܵܠܹܝܢ ܥܸܤܪܝܼܢ ܫ̈ܢܲܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And in these twenty years,</ab>
+<ab xml:id="s21" xml:lang="syr">ܒܵܬܲܪ ܡܵܘܬܹܗ ܕܥܹܠܝܼ ܟܵܗܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">after the death of Eli the priest,</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܘ݀ܵܬ݂ ܩܸܒ݂ܘܿܬܹܗ ܕܡܵܪܝܵܐ ܒܹܝܬ݂ ܥܲܡܝܼܢܵܕܲܒ (ܐܲܒ݂ܝܼܢܵܕܲܒ݂؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">the Ark of the Lord was in the house of Aminadab (Abinadab?).</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܸܤܪܝܼܢ ܕܲܡܕܲܒ݁ܪܵܢܘܼܬܹܗ ܕܲܫܡܘܼܐܹܝܠ ܫܐܸܠܼܘ ܒܢܲܝ̈ ܝܼܤܪܵܝܹܠ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And in the twentieth year of Samuel&#x27;s leadership, the children of Israel asked for a king.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܗܵܪ݁ܢܵܐ ܡܫܲܪ݂ܐ ܝܘܙܦܠܵܐ ܬܠܝܼܥܲܝܬܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And here begins the third cycle {OCR?: ܝܘܙܦܠܵܐ -&gt; ܝܘܒܠܐ},</ab>
+<ab xml:id="s25" xml:lang="syr">ܕܡ̣ܢ ܕܝܵܢܹ̈ܐ ܠܡܲܠܟܹ̈ܐ ܕܥܸܒ݂ܪܵܝܹܐ ܡܘܲܬܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">which passes from the judges to the kings of the Hebrews.</ab>
+<ab xml:id="s26" xml:lang="syr">ܢܒ݂ܝܼܵܐ ܫܵܐܘܿܠ ܡܲܠܟ݂ܵܐ ܩܲܕ݂ܡܵܝܵܐ ܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܒܢܲܝ̈ ܝܤܪܵܝܹܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Prophet Saul, the first king, reigned over the children of Israel,</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܲܝܟ݂ ܐܹܘܤܹܒ݁ܝܼܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">according to Eusebius,</ab>
+<ab xml:id="s28" xml:lang="syr">ܐܲܪܒ݁ܥܝܼܢ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">forty years;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܲܝܟ݂ ܐܲܢܝܵܢܘܿܣ ܥܸܤܪܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and according to Annianus, twenty.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ ܕܫܵܐܘܿܠ ܙܟ݂ܐ ܠܲܥܡܵܠܹܝܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And in the third year of Saul, he defeated Amalek.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ܝܼܢ ܘܲܚܕ݂ܵܐ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in his thirty-first year,</ab>
+<ab xml:id="s32" xml:lang="syr">ܗܘ݀ܵܐ ܚܲܓܵܐ ܒܝܘܿܢܲܬ݂ ܕܲܒ݂ܪܵܡܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">there was the feast at Naioth {OCR?: ܒܝܘܢܬ -&gt; ܒܢܝܘܬ} of Ramah,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܵܦ ܫܵܐܘܿܠ ܐܸܬ݂ܢܲܒ݁ܝܼ ܥܲܡ ܢܒ݂ܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and Saul also prophesied with the prophets.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܠܵܬ݂ܝܼܢ ܘܚܲܡܸܫ ܕܫܵܐܘܿܠ ܡܝܼܬ݂ ܫܡܘܼܐܹܝܠ ܢܒ݂ܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And in the thirty-fifth year of Saul, Samuel the prophet died.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܚܲܡܸܫ ܫܢܝ̈ܢ ܐܸܬ݂ܩ̣ܛܸܠܘ ܫܵܐܘܿܠ ܘܝܘܿܢܵܬ݂ܵܢ ܒܪܹܗ ܒܲܩܪܵܒ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And five years later, Saul and his son Jonathan were killed in battle.</ab>
+<ab xml:id="s36" xml:lang="syr">ܒܵܬܲܪ ܫܵܐܘܿܠ ܕܵܘܝܼܕ݂ ܒܲܪ ܐܝܼܫܲܝ ܐܲܡ̣ܠܸܟ݂ ܫܲܢܲܝܵܐ ܐܲܪܒ݁ܥܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">After Saul, David the son of Jesse reigned for forty years:</ab>
+<ab xml:id="s37" xml:lang="syr">ܫܒܲܥ ܒܚܸܒ݂ܪܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">seven in Hebron,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܒܐܘܿܪܸܫܠܸܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and thirty-three in Jerusalem.</ab>
+<ab xml:id="s39" xml:lang="syr">ܟܠܗܘܿܢ ܚܲܝܵܘ̈ܗܝ ܫܲܒ݂ܥܝܼܢ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">All the days of his life were seventy years;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܗ݀ܘ ܒܢܵܐ ܠܨܗܝܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and he built Zion.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܥܤܲܪ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And in his tenth year,</ab>
+<ab xml:id="s42" xml:lang="syr">ܐܲܤܩܘܼܗ̇ ܠܩܹܒ݂ܘܿܬܵܐ ܒܡܲܫܟ݁ܢܵܐ ܕܲܢܩܲܫ ܠܹܗ (ܠܵܗ̇؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">they brought up the Ark into the tabernacle that he pitched for it.</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܸܬ݂ܝܼܠܸܕ݂ ܓܹܝܪ ܕܵܘܝܼܕ݂ ܒܲܫܢܲܬ݂ ܥܤܲܪ ܕܡܲܠܟ݁ܘܼܬܹܗ ܕܫܵܐܘܿܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">For David was born in the tenth year of the reign of Saul,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܬ݂ܡܫܲܚ ܡ̣ܢ ܫܡܘܼܹܐܝܠ ܒܲܫܢܲܬ݂ ܥܸܤܪܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܕܝܼܠܹܗ (ܕܫܵܐܘܿܠ؟) ܒܲܪ ܬܠܵܬܲܥܸܤܪܹ̈ܐ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and was anointed by Samuel in his, (Saul&#x27;s?) twenty-third year, being thirteen years old;</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܩ̣ܛܲܠ</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and he killed</ab>
+</div>
+</body></text>
+</TEI>

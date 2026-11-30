@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba Binyamin (Tanna of the Baraita)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380562.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380562.html"><head>Abba Binyamin (Tanna of the Baraita)</head>
+<ab xml:id="s1" xml:lang="he">נזכר ברכות ה: תניא אבא בנימין אומר על שני דברים הייתי מצטער כל ימי על תפלתי שתהא לפני מטתי, ועל מטתי שתהא נתונה בין צפון לדרום, וכן אמר שם, שנים שנכנסו להתפלל וקדם אחד מהם להתפלל ולא המתין את חברו ויצא טורפין לו תפלתו בפניו, ושם ו. אמר אין תפלה של אדם נשמעת אלא בבית הכנסת שנאמר וכו&#x27;, ובתרומות פ&quot;ג סה&quot;ג אמר לון (ר&#x27; אבהו) דאבא פנימון היא אפשר שהוא אבא בנימין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Berakhot 5b: It was taught in a baraita: Abba Binyamin says: &quot;About two things I took pains all my days: that my prayer should be before my bed, and that my bed should be placed between north and south.&quot; And likewise he said there: &quot;If two people entered to pray, and one of them finished praying first and did not wait for his fellow and went out, they tear up his prayer before his face.&quot; And there on 6a he said: &quot;A person&#x27;s prayer is heard only in the synagogue, as it is said, etc.&quot; And in Yerushalmi Terumot 3, end of halakhah 3: &quot;He (R&#x27; Abbahu) said to them: It is [the opinion] of Abba Penimon.&quot; It is possible that he is Abba Binyamin.</ab>
+</div>
+</body></text>
+</TEI>

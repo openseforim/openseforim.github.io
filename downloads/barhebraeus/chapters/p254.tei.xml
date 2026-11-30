@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 254</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p254.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p254.html"><head>Page 254</head>
+<ab xml:id="s1" xml:lang="syr">ܡܟܬܒ̈ܢܘܼܬ ܙܒܢܐ ܕܡܪ ܬܡܪܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">254 ܐܲܢ̄ܬܬ݂ܵܐ ܚܕܵܐ ܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܒܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">254. There was a woman in it,</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܠܵܗ̇ ܬܲܪܬܹܝܢ ܕܵܪ̈ܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">who owned two houses (or courtyards):</ab>
+<ab xml:id="s4" xml:lang="syr">ܚܕܵܐ ܕܲܙܒ݂ܝܼܢܵܐ ܒܲܬ݂ܠܵܬ݂ܡܵܐܐ ܕܝܼܢܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">one was bought for three hundred dinars,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܐ̄ܚܪܹܬ݂ܵܐ ܒܐܲܪܒܲܥܡܵܐܐ ܕܝܢܵܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and the other for four hundred dinars.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܡ̣ܢ ܠܸܙܬ݂ܵܐ ܕܥܘܼܩܒ݁ܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And because of the plague of mice,</ab>
+<ab xml:id="s7" xml:lang="syr">ܲܒ݁ܢܲܬ݀ ܠܲܚܕ݂ܵܐ ܡܸܢܗܹܝܢ ܒܫܲܒ݂ܥܵܐ ܙܘ̈ܙܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">she rented {OCR?} one of them for seven zuzas,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܙܸܒ݂ܢܲܬ݀ ܠܵܗ̇ ܒܗܘܿܢ ܩܲܛܘܼܢܵܐ (ܩܲܛܘܼ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and bought herself a cat with them.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in the year 470,</ab>
+<ab xml:id="s10" xml:lang="syr">470 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">470 of the Arabs,</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ .ܐܫܦܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">which is the year 1389,</ab>
+<ab xml:id="s12" xml:lang="syr">1389 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">1389 of the Greeks,</ab>
+<ab xml:id="s13" xml:lang="syr">(1078 ܕܡܵܪܲܢ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">(1078 of our Lord):</ab>
+<ab xml:id="s14" xml:lang="syr">ܟܲܕ݂ ܢܲܫܝܼܫܵܐܝܼܬ݂ ܡܕܲܒܲܪ ܗ̄ܘ̣ܵܐ ܡܝܼܟ݂ܵܐܹܝܠ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܒܥܸܠܲܬ݂ ܟܘܼܪܗܵܢܵܐ ܕܲܨܡܵܪܵܐ ܕܲܓ݂ܕܲܫ̣ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">while Michael was feebly ruling the empire of the Romans, on account of the sickness of colic (or strangury) that befell him,</ab>
+<ab xml:id="s15" xml:lang="syr">ܝܼܬܸܒ݂ ܒܓܵܘ ܦܵܠܵܛܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">he sat inside the palace,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܫ̣ܬ݁ܓܸܡ ܤܘܼܡܤܵܡ ܦܲܓ݂ܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and the health of his body deteriorated,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܠܵܐ ܡܸܬ݂ܡܨܸܐ ܗ̄ܘ̣̣ܵܐ ܤܵܟ݂ ܠܡܸܦ̮ܓܲܥ ܒܐ̄ܢܵܫ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and he was completely unable to meet anyone.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝܕܲܝܢ ܡ̣ܪܲܕ݂ ܥܠܵܘܗܝ ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܢܝܼܩܝܼܦܘܿܪܘܿܣ ܒܘܿܛܵܢܝܼܩܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Then there rebelled against him a certain man whose name was Nikephoros Botaneiates,</ab>
+<ab xml:id="s19" xml:lang="syr">ܕܓܲܒ݂ܪܵܐ ܗ̄ܘ̣ܵܐ ܐܟܵܪܵܐ ܒܲܙܒܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">who had formerly been a farmer,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܬ݁ܕܲܪܲܓ݂ ܘܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܩܘܼܦܪܘܿܣ ܓܵܙܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and was promoted and ruled over the island of Cyprus,</ab>
+<ab xml:id="s21" xml:lang="syr">ܟܸܢ ܥܲܠ ܐܲܢܛܝܘܿܟ݂ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">then over Antioch.</ab>
+<ab xml:id="s22" xml:lang="syr">ܟܸܢ ܐܸܫܬ݁ܪܝܼ ܡ̣ܢ ܫ̣ܘܼܠܛܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Then he was removed from his governorship,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܗܵܐ ܡܸܨܛܲܪܲܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and was needy.</ab>
+<ab xml:id="s24" xml:lang="syr">ܗܵܢܵܐ ܐܸܬ݂ܚܲܝܲܕ݂ ܥܲܡ ܐܲܡܝܼܪܵܐ ܐ̄ܢܵܫ ܡ̣ܢ ܫܵܩܵܐ ܕܤܲܠܓ̰ܘܼܩܵܝܹܐ ܕܲܫܡܹܗ ܩܲܬܠܲܡܝܼܫ ܒܲܪ ܝܲܒܵܓ݂ܘܼ ܐܲܪܤܠܵܐܢ ܒܲܪ ܤܲܠܓ̰ܘܼܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">This man allied himself with an emir from the line of the Seljuks, whose name was Qutlumush son of Yabghu Arslan son of Seljuk,</ab>
+<ab xml:id="s25" xml:lang="syr">ܕܡ̣ܢ ܤܘܼܠܛܵܐܢ ܐܲܠܒ݁ ܐܲܪܤܠܵܐܢ ܥܪܲܩ ܗ̄ܘܵܐ ܘܲܛܦܲܣ ܒܐܘܼܚܕܵܢܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">who had fled from Sultan Alp Arslan and taken refuge in the Roman territory.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܚܲܒ݂ܫܘܼܗ̇ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ ܝܲܪ̈ܚܹܐ ܐܲܪܒ݁ܥܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And they besieged Constantinople for four months,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܗ̣ܘܵܐ ܒܵܗ̇ ܟܲܦܢܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and there was a great famine in it,</ab>
+<ab xml:id="s28" xml:lang="syr">ܥܕܲܡܵܐ ܕܐܸܙܕܲܒܲܢܼܘ ܬܪܹܝܢ ܩܸܠܘܿܪܹ̈ܐ ܠܲܚܡܵܐ ܒܕܹܝܼܢܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">so that two loaves of bread were sold for a dinar,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܬܲܪܢܵܓ݂ܘܼܠܬܵܐ ܚܕܵܐ ܒܕܝܼܢܵܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and a hen for a dinar,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܚܲܡܫܲܥܸܤܪܹ̈ܐ ܒܝܼܥܹܐ ܒܕܝܢܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and fifteen eggs for a dinar.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܢܩܸܦ ܠܟܲܦܢܵܐ ܐܵܦ ܡܵܘܬܵܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And a plague also accompanied the famine.</ab>
+<ab xml:id="s32" xml:lang="syr">ܬܲܢ̣ܝܼ ܚܲܕ݂ ܡ̣ܢ ܗܵܢ̇ܘܿܢ ܕܛܵܥܢܝܼܢ ܠܡܝܼܬܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">One of those who carried the dead recounted,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܡܲܥܠܝܼܢ ܠܢܵܘܤܵܐ ܕܲܒ݂ܥܹܕܬܵܐ ܪܲܒ݁ܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">who were bringing them into the crypt of the Great Church,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܟܲܕ݂ ܡܸܬ݂ܡܠܸܐ ܢܵܘܤܵܐ ܪܵܡܹ̇ܝܢ ܠܲܫ̈ܠܲܕܹܐ ܒܝܲܡܵܐ ܡ̣ܢ ܬܲܪܥܵܐ ܕܥܲܠ ܝܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and from there, when the crypt was filled, they cast the corpses into the sea from the sea gate,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܚܠܵܦ ܟܠ ܡܝܼܬ݂ܵܐ ܚܲܕ݂ ܦܘܼܠܤܵܐ ܢܵܤ̇ܒ݁ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and in return for each dead person they took one fols (small coin):</ab>
+<ab xml:id="s36" xml:lang="syr">ܕܲܡܵܐܐ ܐܲܠܦܲܝ̈ܵܐ ܘܸܫܬ݁ܝܼܢ ܐܲܠܦܲܝ̈ܐ ܦܘܼܠܤܹܐ ܢ̣ܤܲܒ݂ܘ ܒܗܵܠܹܝܢ ܐܲܪܒ݁ܥܵܐ ܝܲܪ̈ܚܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">that they took one hundred and sixty thousand fulus during these four months.</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܵܡܲܪ ܡܲܟ݂ܬ݁ܒ݂ܵܢܵܐ ܕܙܲܒ݂̈ܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">The chronicler says:</ab>
+<ab xml:id="s38" xml:lang="syr">ܕܠܵܐ ܡܸܬ݂ܗܲܝܡܢܵܢܝܼܬ݂ܵܐ ܗ̄ܝ ܟܡܵܝܘܼܬ݂ܵܐ ܪܲܒ݁ܬ݂ܵܐ ܕܐܲܝܟ݂ ܘܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">&quot;Such a great number is incredible,</ab>
+<ab xml:id="s39" xml:lang="syr">ܐܸܠܵܐ ܐܲܝܟ݂ ܕܫܸܡ̇ܥܹܬ݂ ܟܸܬ݂ܒܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">but I wrote as I heard.&quot;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܟܲܕ݂ ܚ̣ܙܵܐ ܦܵܛܪܝܼܵܪܟܵܐ ܘܪ̈ܵܘܼܪܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And when the patriarch and the magnates saw</ab>
+<ab xml:id="s41" xml:lang="syr">ܕܠܵܐ ܡܨܸܐ ܡܝܼܕܵܐܹܝܠ ܠܡܸܕ݂ܚܵܐ ܠܐܵܠܘܿܨܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">that Michael was unable to repel the oppressors,</ab>
+<ab xml:id="s42" xml:lang="syr">ܦܬܲܚܼܘ ܬܲܪ̈ܥܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">they opened the gates</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܐܲܫܠ̱ܡ̣ܘܼܗ̇ ܠܲܡܕܝܼܢ̄ܬܵܐ ܠܢܝܼܩܝܼܦܘܿܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and surrendered the city to Nikephoros.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܟܲܕ݂ ܥܲܠ̣ ܠܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when he entered it,</ab>
+<ab xml:id="s45" xml:lang="syr">ܢܦܲܩ̣ ܡܝܼܟ݂ܵܐܹܝܠ ܪܸܓ݂ܠܵܐܝܼܬ݂ ܟܲܕ݂ ܛܥܝܼܢ ܠܬ݂ܓ݂݂ܵܐ ܒܐܝܼܕܹܗ ܘܐܸܡܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">Michael came out on foot, carrying the crown in his hand, and said to him:</ab>
+<ab xml:id="s46" xml:lang="syr">ܤܲܒ݂ ܘܲܟ݂ܠܝܼ ܤܲܝܦܵܐ ܡ̣ܢ ܥܲܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">&quot;Take it, and withhold the sword from the people;</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܐܸܠܘܼ ܒܥܲܝܼܬܵܝܗܝ ܡܹܢܝ ܕܠܵܐ ܩܪܵܒ݂ܵܐ ܝܲܗ̇ܒ݂ܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and if you had asked it of me, I would have given it without war.&quot;</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܥܠܵܘܗܝ ܕܢܸܤܬܲܦܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And he commanded him to be tonsured.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܟܲܕ݂ ܗܸܘܵܐ ܕܲܝܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And when he became a monk</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܐܸܬ݂ܟ݁ܠ̱ܝܼ ܡ̣ܢ ܡܹܐܟ݂ܘܼܠܬܵܐ ܕܒܸܤܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and refrained from the eating of meat,</ab>
+<ab xml:id="s51" xml:lang="syr">ܐܸܬ݂ܐܲܤ̣ܝܼ ܡ̣ܢ ܟܘܼܪܗܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">he was healed of his illness,</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܲܒ݂ܕ݂ܲܝܪܵܝܘܼܬܵܐ ܫܲܠܸܡ݂ ܚܲܝܘ̈ܵܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and in monasticism he ended his life.</ab>
+<ab xml:id="s53" xml:lang="syr">ܢܝܼܩܝܼܦܘܿܪ ܕܹܝܢ ܠܲܬ݂ܪܹܝܢ ܒܢܵܘ̈ܗܝ ܕܡܝܼܟ݂ܵܐܲܝܠ</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">Now Nikephoros, as for the two sons of Michael,</ab>
+</div>
+</body></text>
+</TEI>

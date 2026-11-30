@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Elnatan</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380622.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380622.html"><head>Bar Elnatan</head>
+<ab xml:id="s1" xml:lang="he">באיכ&quot;ר בפתיחתא כג&#x27; אלו דלתות נחושתא בר אלנתן ובקה&quot;ר פ&quot;יב פסוק וסגרו דלתים אלו דלתות נחשתא בית אלנתן, ובשניהם נפל טעות קצת וצ&quot;ל נחושתא בת אלנתן, והיא אמו של יהויכין כמלכים ב&#x27; כד, כדמובא בהגהות רד&quot;ל שם, ובסה&quot;ד ערך אלנתן מביא ר&#x27; נחוניא בנו, ולא קרבו זה לזה כי בעדיות פ&quot;ו איתא ר&#x27; נחוניא בן אלינתן איש כפר הבבלי והיה חבירו דר&quot;ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Eikhah Rabbah, Petiḥta 23: &quot;These are the doors of Neḥushta bar Elnatan&quot;; and in Kohelet Rabbah, chapter 12, on the verse &quot;And the doors shall be shut&quot; [Ecclesiastes 12:4]: &quot;These are the doors of Neḥushta Beit Elnatan.&quot; In both of them a slight error has occurred, and one must read: &quot;Neḥushta daughter of Elnatan,&quot; and she is the mother of Yehoyakhin, as in II Kings 24 [verse 8], as is brought in the glosses of R&#x27; David Luria there. And in Seder HaDorot, entry &quot;Elnatan,&quot; he brings R&#x27; Neḥunya his son, and they did not come near one another [in time], for in Eduyot, chapter 6 [mishnah 2], there is found &quot;R&#x27; Neḥunya ben Elinatan, a man of Kefar HaBavli,&quot; and he was the colleague of R&#x27; Akiva.</ab>
+</div>
+</body></text>
+</TEI>

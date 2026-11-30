@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rami bar Abba (I)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710104.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710104.html"><head>Rami bar Abba (I)</head>
+<ab xml:id="s1" xml:lang="he">שמו האמיתי היה ר&#x27; אמי בר אבא ובקצרה רמי בר אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His true name was R&#x27; Ami bar Abba, and in short, Rami bar Ami [sic; Abba].</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה תלמיד ר&quot;ה כעירובין י. אמר רב יוסף לא שמיע לי הא שמעתא, א&quot;ל אביי – אהא אמרת ניהלן דאמר רמי בר אבא אר&quot;ה (וכן צ&quot;ל שם ה. ושם בטעות רמי בר חמא וכן מובא בהרא&quot;ש ודק&quot;ס רמי בר אבא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a disciple of Rav Huna, as in Eruvin 10a: Rav Yosef said, &quot;I have not heard this tradition.&quot; Abaye said to him, &quot;...it was regarding this that you said it to us: that Rami bar Abba said in the name of Rav Huna&quot; (and so one must read there on 5a, where by error it is Rami bar Ḥama, and so it is brought in the Rosh and Dikdukei Soferim: Rami bar Abba).</ab>
+<ab xml:id="s3" xml:lang="he">ושם סא. אמר רב יוסף אמר רמי ב&quot;א אר&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there on 61a: Rav Yosef said in the name of Rami bar Abba in the name of Rav Huna.</ab>
+<ab xml:id="s4" xml:lang="he">ובעירובין ק: רמי בר אבא אמר רב אסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Eruvin 100b: Rami bar Abba said in the name of Rav Assi.</ab>
+<ab xml:id="s5" xml:lang="he">וברכות נט: שבת קנא: רמי בר אבי א&quot;ר יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Berakhot 59b [and] Shabbat 151b: Rami bar Abba said in the name of R&#x27; Yitzḥak.</ab>
+<ab xml:id="s6" xml:lang="he">ובשבת כ: חולק עם רב יוסף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Shabbat 20b he disputes with Rav Yosef.</ab>
+<ab xml:id="s7" xml:lang="he">ונשאר לנו ממנו ע&quot;פ רוב דבריו היקרים באגדה כנדרים לב. א&quot;ר אמי בר אבא אליעזר כנגד כולם, וא&quot;ר אמי ב&quot;א בן ג&#x27; שנים הכיר אברהם את בוראו שנאמר עקב–חושבנא קע&quot;ב, ואמר רמי בר אבא השטן בחושבניה שס&quot;ד, ואמר רמי ב&quot;א כתיב אברם וכתיב אברהם בתחלה המליכו וכו&#x27;, ואמר רמי בר אבא מאי דכתיב עיר קטנה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">There remain to us from him for the most part his precious words in aggadah, as in Nedarim 32a: R&#x27; Ami bar Abba said, &quot;Eliezer is equivalent to all of them&quot;; and R&#x27; Ami bar Abba said, &quot;At the age of three years Abraham recognized his Creator, as it is said, &#x27;Because [ekev]&#x27;—the numerical value is 172&quot;; and Rami bar Abba said, &quot;Ha-Satan in its numerical value is 364&quot;; and Rami bar Abba said, &quot;It is written Abram and it is written Abraham: at first [the Holy One, blessed be He] made him king over [243 limbs], etc.&quot;; and Rami bar Abba said, &quot;What is [the meaning of] that which is written, &#x27;There was a little city,&#x27; etc.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">ומזה אנו רואין שרמי ור&#x27; אמי אחד הוא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">From this we see that Rami and R&#x27; Ami are one and the same.</ab>
+<ab xml:id="s9" xml:lang="he">וכן דרש גימטריאות כמגילה טו: אמר בניו של המן היו מאתים ושמונה שנאמר ורוב בניו בגמט&#x27; רח&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Similarly he expounded gematriot [numerical values of words], as in Megillah 15b: he said, &quot;The sons of Haman were two hundred and eight, as it is said, &#x27;and the multitude [ve-rov] of his sons,&#x27; which in gematria is 208.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">וכן נזכר ביצה כה: אמר רמי בר אבא הפשט ונתוח בעולה – מכאן למדה תורה ד&quot;א וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Similarly he is mentioned in Beitzah 25b: Rami bar Abba said, &quot;Flaying and cutting up [are required] in the burnt-offering... from here the Torah taught proper conduct [derekh eretz], etc.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ושם כה: אמר חצובא מקטע רגליהון דרשיעיא נטיעה מקטע רגליהון דקצביא ודבועלי נדות וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And there on 25b he said, &quot;The ḥatzuva [caper-bush] cuts off the feet of the wicked; planting [trees on the fifteenth of Shevat] cuts off the feet of the butchers and of those who cohabit with menstruant women, etc.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ובסנהדרין יט. יספר מתקנות ר&#x27; יוסי שהתקין בציפורי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Sanhedrin 19a he relates of the enactments of R&#x27; Yossi that he enacted in Sepphoris.</ab>
+<ab xml:id="s13" xml:lang="he">ובקידושין עב. אמר תכליתא (תפארתה) של בבל שוניא, וגוביא תכליתא דחביל ימא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Kiddushin 72a he said, &quot;The perfection (the glory) of Babylonia is Shunya and Guvya; the perfection of Ḥavel Yamma...&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובעירובין סד: אמר דרך מיל ושינה כ&quot;ש מפיגין את היין, וע&quot;ז אמר ר&quot;נ אמר רבה בר אבוה ל&quot;ש אלא ששתה וכו&#x27;, וזה מסידור הגמרא ולא קאי אדברי רמי בר אמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Eruvin 64b he said, &quot;A walk of a mil and any amount of sleep dissipate [the effects of] wine,&quot; and regarding this Rav Naḥman said in the name of Rabbah bar Avuha, &quot;This was taught only when he drank, etc.&quot;—and this is from the redaction of the Gemara and does not refer directly to the words of Rami bar Ami [sic; Abba].</ab>
+<ab xml:id="s15" xml:lang="he">ובהלכה נזכר בנדה כ. ר&#x27; אמי בר אבא אמר וכולן עמוק מכן טמא, דיהת מכן טהור, ואיכא דאמרי רמי בר אבא אמר וכולן עמוק מכן טהור דיהה מכן טהור, ומזה אנו רואין שר&#x27; אמי ב&quot;א ורמי ב&quot;א אחד הן. ויש</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And in halakhah he is mentioned in Niddah 20a: R&#x27; Ami bar Abba said, &quot;And regarding all of them, deeper than this is impure, fainter than this is pure&quot;; and there are those who say: Rami bar Abba said, &quot;And regarding all of them, deeper than this is pure, fainter than this is pure&quot;—and from this we see that R&#x27; Ami bar Abba and Rami bar Abba are one and the same. And there is...</ab>
+</div>
+</body></text>
+</TEI>

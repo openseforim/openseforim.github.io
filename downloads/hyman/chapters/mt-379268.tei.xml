@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The House of Avtinas</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379268.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379268.html"><head>The House of Avtinas</head>
+<ab xml:id="s1" xml:lang="he">נזכרו במשנה שקלים רפ&quot;ה שהיו ממונים במקדש על מעשה הקטורות, והיה להם לשכה מיוחדת למעשה הקטורת שהיתה נקראת לשבת בית אבטינוס כיומא פ&quot;א מ&quot;ה ושם בגמרא יט., וביומא פ&quot;ג מי&quot;א של בית אבטינוס לא רצו ללמד על מעשה הקטורת, ובגמרא שם לח. ששלחו חכמים והביאו מאלכסנדריא של מצרים אומנין אחרים אך החדשים לא ידעו איך להעלות עשן כמותם, והוצרכו חכמים לכפל שכרן של בית אבטינוס וכששאלום מה ראיתם שלא ללמד, והשיבו יודעין היו של בית אבא שבית זה עתיד ליחרב ושמא ילמוד אדם שאינו מהוגן וילך ויעבוד ע&quot;ז בכך, ועל ד&quot;ז מזכירין אותן לשבח, שמעולם לא יצתה כלה מבושמת מביתהן וכשנושאין אשה ממק&quot;א מתנין עמה שלא תתבסם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">They are mentioned in the Mishnah, Shekalim, start of chapter 5, that they were appointed in the Temple over the preparation of the incense. And they had a special chamber for the preparation of the incense which was called the Chamber of the House of Avtinas, as in Mishnah Yoma 1:5 and there in the Gemara 19a. And in Mishnah Yoma 3:11: &quot;Those of the House of Avtinas did not want to teach about the preparation of the incense.&quot; And in the Gemara there, 38a, [it is stated] that the Sages sent and brought other craftsmen from Alexandria of Egypt, but the new ones did not know how to make the smoke rise like them, and the Sages were forced to double the wages of the House of Avtinas. And when they asked them: &quot;What did you see fit not to teach?&quot;, they replied: &quot;Those of my father&#x27;s house knew that this House is destined to be destroyed, and perhaps an unworthy person would learn [it] and go and serve idolatry with it.&quot; And for this matter they are mentioned for praise: &quot;That a perfumed bride never went out from their houses, and when they married a woman from another place they would stipulate with her that she should not perfume herself, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

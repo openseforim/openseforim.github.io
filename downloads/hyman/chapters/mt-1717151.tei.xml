@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥama bar Oshaya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717151.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717151.html"><head>R&#x27; Ḥama bar Oshaya</head>
+<ab xml:id="s1" xml:lang="he">בסנהדרין כה. אמרו מאי מפריחי יונים הכא תרגומה או תקדמיה יונך ליון, רבי חמא בר אושעיא אמר ארא, ובדק&quot;ס גרס רבי חמא ב&quot;א אמר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sanhedrin 25a they said: &quot;What does &#x27;pigeon-flyers&#x27; mean? Here [in Babylonia] they explained it: &#x27;If your pigeon precedes my pigeon.&#x27; R&#x27; Ḥama bar Oshaya said: &#x27;A decoy-bird [ara].&#x27;&quot; And in Dikdukei Soferim the reading is &quot;R&#x27; Ḥama bar Oshaya said in the name of Rav.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר ב&quot;ר ספ&quot;ז, רפכ&quot;ה, ותנחומא שופטים־ז אמר אדם חש בעינו נותן ממון לרופא וכו&#x27;, ובכתובות קה. מובא המאמר ע&quot;ש ר&#x27; אבהו. ואפשר שהוא בנו של ר&#x27; אושעיה רבה ונקרא ע&quot;ש זקנו ר&#x27; חמא בר ביסא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Similarly, he is mentioned in Bereishit Rabbah end of chapter 7, beginning of chapter 25, and in Tanḥuma Shoftim 7: he said, &quot;When a person suffers from pain in his eye, he gives money to a physician, etc.,&quot; and in Ketubot 105a the statement is cited in the name of R&#x27; Abbahu. And it is possible that he is the son of R&#x27; Oshaya Rabbah and was named after his grandfather R&#x27; Ḥama bar Bisa.</ab>
+</div>
+</body></text>
+</TEI>

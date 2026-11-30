@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Hillel the son of R&#x27; Wallas</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399567.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399567.html"><head>R&#x27; Hillel the son of R&#x27; Wallas</head>
+<ab xml:id="s1" xml:lang="he">אדם גדול בזמן רבי כירושלמי כלאים פ&quot;ט ה&quot;א שהיה לו בגד בשלשים ריבוא דינר ויהביה לרבי ומצא בו כלאים ושרפו, ובגיטין פ&quot;ו ה&quot;ז ר&#x27; הלל בר וולס בעי קומי רבי (ושם מפורש שהכונה על רבינו הקדוש), וכן גיטין נט. אמר מימות משה ועד רבי לא מצינו תורה וגדולה במקום אחד. ובע&quot;ז נב: מתרץ דברי ר&quot;ש בר רבי מה שהקשה לרבי, ושם נג. מפרש דברי ר&quot;ש בן מנסיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great man in the time of Rabbi, as in Yerushalmi Kilayim 9:1, that he had a garment worth thirty myriads of dinars, and he gave it to Rabbi, and he found kilayim [forbidden mixtures] in it and burned it. And in Yerushalmi Gittin 6:7: &quot;R&#x27; Hillel bar Wallas asked before Rabbi&quot; (and there it is explicit that the intention is Rabbenu ha-Kadosh). And likewise in Gittin 59a, he said: &quot;From the days of Moses until Rabbi we have not found Torah and greatness in one place.&quot; And in Avodah Zarah 52b, he resolves the words of R&#x27; Shimon bar Rabbi regarding what he raised as a difficulty to Rabbi, and there on 53a he explains the words of R&#x27; Shimon ben Menasya.</ab>
+<ab xml:id="s2" xml:lang="he">וכן קיבל מאביו ר&#x27; וולס כירושלמי כלאים ספ&quot;ב א&quot;ר יונה, ר&#x27; הלל בריה דר&#x27; וולס נפק לשוקא שאלון ליה - אתא שאל לאבוה וכו&#x27;, ובכלאים פ&quot;א סה&quot;א ר&#x27; יוסי ר&#x27; חייא בר ווא, אשכחין כתיב על פנקסיה דר&#x27; הלל בי ר&#x27; אלס (והאו כמו וולס בבבלי). ובחלה פ&quot;א ה&quot;ג, ר&quot;ז ר&#x27; יוסי ר&#x27; חמא בר עוקבא, ר&#x27; הלל בן הלי (צ&quot;ל ולס) מטא בה בשם ר&#x27; יהודה, ומזה הוציא הרז&quot;פ בספרו היקר מבוא הירושלמי שהיה בדור השלישי, ושגגה היא כמו שהבאנו לעיל שהיה מתלמידי רבי. ומה שאמר רב חמא בר עוקבא בשמו אין זה ראיה כי ר&quot;ח בר עוקבא אמר אך שר&#x27; הלל מטי בשם ר&#x27; יהודה, ואפשר שמה שמצינו ביצה פ&quot;ה ה&quot;ב ר&#x27; ליל בי ר&#x27; אלס הוא ר&#x27; הלל בר&#x27; וולס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he also received [traditions] from his father R&#x27; Wallas, as in Yerushalmi Kilayim, end of chapter 2: R&#x27; Yonah said: &quot;R&#x27; Hillel the son of R&#x27; Wallas went out to the marketplace; they asked him [a question] — he came and asked his father, etc.&quot; And in Yerushalmi Kilayim 1, end of halakhah 1: &quot;R&#x27; Yosi, R&#x27; Ḥiyya bar Va: we found written on the notebook of R&#x27; Hillel the son of R&#x27; Als&quot; (and this is the same as Wallas in the Bavli). And in Yerushalmi Ḥallah 1:3: &quot;R&#x27; Zeira, R&#x27; Yosi, R&#x27; Ḥama bar Ukva: R&#x27; Hillel ben Hali (one must read: Wallas) arrived at it in the name of R&#x27; Yehudah.&quot; And from this, R&#x27; Zekharyah Frankel deduced in his precious book Mevo ha-Yerushalmi that he was in the third generation [of Amoraim]; and this is an error, as we have brought above that he was among the disciples of Rabbi. And that which Rav Ḥama bar Ukva said in his name is no proof, for R&#x27; Ḥama bar Ukva only said that R&#x27; Hillel arrived at it in the name of R&#x27; Yehudah. And it is possible that what we find in Yerushalmi Beitzah 5:2, &quot;R&#x27; Lil the son of R&#x27; Als,&quot; is R&#x27; Hillel bar Wallas.</ab>
+</div>
+</body></text>
+</TEI>

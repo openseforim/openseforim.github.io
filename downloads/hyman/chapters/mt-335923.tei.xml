@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Kahana</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/335923.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/335923.html"><head>Kahana</head>
+<ab xml:id="s1" xml:lang="he">ר&#x27; אבא בר כהנא ברכות ג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">R&#x27; Abba bar Kahana, Berakhot 3b.</ab>
+<ab xml:id="s2" xml:lang="he">ר&#x27; בון בר כהנא ב&quot;ב פ&quot;ח ה&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">R&#x27; Bun bar Kahana, Yerushalmi Bava Batra 8:8.</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; חנינא בר כהן שבת צו..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">R&#x27; Ḥanina bar Kohen, Shabbat 96a.</ab>
+<ab xml:id="s4" xml:lang="he">רב מרי בריה דרב כהנא ב&quot;ק צא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Rav Mari the son of Rav Kahana, Bava Kamma 91a.</ab>
+<ab xml:id="s5" xml:lang="he">רבה בר כהנא סוף פתיחתא דאיכה (והוא ר&#x27; אבא ב&quot;כ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Rabbah bar Kahana, end of the Petiḥta of Eikhah Rabbah (and he is R&#x27; Abba bar Kahana).</ab>
+<ab xml:id="s6" xml:lang="he">שמעון בר כהנא (תנא) תוספתא שביעית פ&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Shimon bar Kahana (a Tanna), Tosefta Sheviit chapter 4.</ab>
+</div>
+</body></text>
+</TEI>

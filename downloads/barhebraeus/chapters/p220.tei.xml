@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 220</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p220.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p220.html"><head>Page 220</head>
+<ab xml:id="s1" xml:lang="syr">ܫܸܟ݂ܬܒܲܢܘܼܬ݂ ܐܲܒ݂ܢܹܐ ܕܒܲܪ ܛܸܒܪ̈ܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Bar Hebraeus. [Page 220]</ab>
+<ab xml:id="s2" xml:lang="syr">126 ܘܡܲܠܦܵܢܵܐ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And the teacher replied:</ab>
+<ab xml:id="s3" xml:lang="syr">ܐܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">&quot;Yes.&quot;</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܗ݀ܘ ܛܲܠܝܵܐ ܐܲܗ̣ܦܸܟ݂ ܥܠܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And that boy retorted to him:</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܡܵܕܹܝܢ ܐܸܢ ܢܫܲܐܠܲܢܝ ܐ̄ܢܵܫ ܕܡܵܢܵܐ ܐܝܼܬܵܘܗܝ ܒܲܪܢܵܫܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">&quot;So then, if someone asks me what a human being is,</ab>
+<ab xml:id="s6" xml:lang="syr">ܫܲܪܝܼܪܵܐ ܕܐܡܲܪ ܠܹܗ ܚܲܝ̈ܘܬܵܐ؟ ܘܡܲܠܦܵܢܵܐ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">is it right that I tell him, &#x27;an animal&#x27;?&quot; And the teacher replied:</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">&quot;Yes.&quot;</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܗ݀ܘ ܛܲܠܝܵܐ ܐܸܬ݂ܚܪܝܼ ܠܩܘܼܒ݂ܠܹܗ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And that boy disputed against him and said:</ab>
+<ab xml:id="s9" xml:lang="syr">ܠܵܐ ܫܵܠܹ̇ܡ ܐ̄ܢܵܐ ܠܗܵܟܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&quot;I do not agree to this,</ab>
+<ab xml:id="s10" xml:lang="syr">ܐܵܦܠܵܐ ܗܵܢܵܐ ܟܠܹܗ ܕܠܵܐ ܒܘܼܝܵܢ ܐ̄ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">nor am I so utterly devoid of understanding</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܐܸܢ ܢܫܲܐܠܲܢܝ ܐ̄ܢܵܫ ܡܸܛܠ ܡܸܕܲܡ ܕܐܝܼܬ݂ܵܘܗܝ ܚܲܝ̄ܘܬ݂ܵܐ ܡܠܝܼܠܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">that if someone asks me about something that is a rational animal,</ab>
+<ab xml:id="s12" xml:lang="syr">ܚܲܝ̈ܘܬ݂ܵܐ ܒܲܠܚܘܿܕ݂ ܐܸܦܲܢܸܐ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">I should return to him only &#x27;animal&#x27;,</ab>
+<ab xml:id="s13" xml:lang="syr">ܦܸܠܓܵܐ ܕܦܘܼܢܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">which is half of an answer!&quot;</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܡ̣ܢ ܗܵܝܕܹܲܝܢ ܫܲܒ݂ܩܹܗ ܠܡܲܠܦܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And from then on he left the teacher,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܗ݀ܘ ܡܸܢܹܗ ܩܵܪܹܐ ܗ̄ܘ̣ܵܐ ܠܝܘܼ̈ܠܦܵܢܹܐ ܟܠܗܘܿܢ ܘܡܸܤܬܲܟܲܠ ܗ̄ܘ̣ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and on his own he would read all the disciplines and comprehend them.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܗܘ݀ܵܐ ܒܲܪ ܫܸܬ݁ܬܲܥܸܤܪܹ̈ܐ ܫܢܝܼ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And when he was sixteen years old,</ab>
+<ab xml:id="s17" xml:lang="syr">ܗܵܢܵܐ ܟܠܹܗ ܐܸܬ݂ܝܲܬܲܪ ܒܐܵܤܝܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he had excelled so greatly in medicine</ab>
+<ab xml:id="s18" xml:lang="syr">ܕܤܲܓ݁ܝ̈ܐܹܐ ܐܵܤ̈ܘܵܬ݂ܵܐ ܤܵܒܹ̈ܐ ܐܵܬܹ̇ܝܢ ܗ̄ܘ̣ܵܘ ܠܘܵܬܹܗ ܘܩܵܪܹܝܢ ܗ̄ܘ̣ܵܘ ܡܸܢܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">that many aged physicians would come to him and study under him.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܫܲܪܝܼ ܬܘܼܒ݂ ܠܡܸܤܥܲܪ ܟ̇ܪ̈ܝܼܗܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And he also began to visit the sick,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܗ݀ܘܵܐ ܤܵܦܵܩܵܐ ܐܵܦ ܒܤܵܥܘܿܪܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and he became proficient also in clinical practice.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܕ݂ ܗ݀ܘܵܐ ܒܲܪ ܬܡܵܢܲܥܸܤܪܹ̈ܐ ܫܢ̈ܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And when he was eighteen years old,</ab>
+<ab xml:id="s22" xml:lang="syr">ܐܲܟ݂ܬܸܒ݂ ܠܲܟ݂ܬ݂ܵܒ݂ܵܐ ܗܵܢܵܐ ܪܲܒܵܐ ܘܲܛܒ݂ܝܼܒ݂ܵܐ ܕܩܵܢܘܿܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">he wrote this great and renowned book of the Canon.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܟܸܢ ܐܲܟ݂ܬܸܒ݂ ܠܲܟ݂ܬܵܒ݂ܵܐ ܪܲܒܵܐ ܕܡܲܚܠܡܵܢܘܼܬ݂ܵܐ ܒܐܲܪܒ݁ܥܵܐ ܝܘܼ̈ܠܦܵܢܹܐ ܕܦܝܼܠܵܤܘܿܦܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And afterwards he wrote the great book of Healing (Kitab al-Shifa) in the four disciplines of philosophy,</ab>
+<ab xml:id="s24" xml:lang="syr">ܟܲܕ݂ ܠܲܟ̈ܝܵܢܵܝܵܬ݂ܵܐ ܘܐܲܠܵܗܵܝ̈ܬܵܐ ܕܝܼܠܹܗ ܕܲܟ݂ܬ݂ܵܒ݂ܵܐ ܗܵܢܵܐ ܒܓܵܘ ܥܸܤܪܝܼܢ ܝܵܘ̈ܡܝܼܢ ܫܲܡ̣ܠܝܼ ܐܸܢܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">completing the physics and metaphysics of this book within twenty days.</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܝܼܬܲܝܗܘܿܢ ܕܹܝܢ ܟܬܵܒ݂ܵܘ̈ܗܝ ܗܵܢ̇ܘܿܢ ܕܲܫܟ݂ܝܼܚܝܼܢ ܘܡܸܬ݂ܩܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Now his books which are found and read are</ab>
+<ab xml:id="s26" xml:lang="syr">ܬܸܫܥܝܼܢ ܘܲܬ݂ܪܹܝܢ ܟܬ݂ܵܒܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">ninety-two books,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܤܘܿܓ݂ܵܐ ܡܸܢܗܘܿܢ ܒܒܹܝܬ݂ ܐܲܤܝܼܪܹ̈ܐ ܤܵܡ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and the majority of them he composed in prison.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܚܲܕ݂ ܟܬܵܒ݂ܵܐ ܬܡܝܼܗܵܐ ܡ̣ܢ ܟܬܵܒ݂ܵܘ̈ܗܝ ܕܡܸܬ݂ܩܪܸܐ ܕܪܸ̈ܡܙܹܐ ܘܲܡܥܝܼܪܵܢܘܵܬ݂݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And one marvelous book among his books, which is called &#x27;Pointers and Reminders&#x27; (al-Isharat wa-l-Tanbihat),</ab>
+<ab xml:id="s29" xml:lang="syr">ܐܸܢܵܐ ܡܚܝܼܠܵܐ ܐܲܥܒ݁ܪܹܬ݂ ܡ̣ܢ ܐܲܪܒ݂ܵܝܵܐ ܓܤܘܼܪܚܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">I, the feeble one, have translated from Arabic into Syriac.</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܸܬ݁ܬ݁ܚܸܕ݂ ܓܹܝܪ ܒܲܬ݂ܒ݂ܵܪܬ݂ܵܐ ܕܲܗܘܵܬ݂ ܠܫܲܠܝܼܛܵܐ ܗܵܘ̇ ܕܲܡܫܲܡܸܫ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">For he was captured in the defeat that befell the ruler whom he served,</ab>
+<ab xml:id="s31" xml:lang="syr">ܡ̣ܢ ܫܲܠܝܼܛܵܐ ܐ̄ܚܪܹܢܵܐ ܒܥܸܠܕܒ݂ܵܒܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">by another ruler, his enemy,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܐܸܬ݂ܚ̣ܒܸܫ ܒܚܲܕ݂ ܡ̣ܢ ܚܸܤ̈ܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and he was imprisoned in one of the fortresses.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܟܲܕ݂ ܥܵܐܲܠ ܗ̄ܘ̣ܵܐ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And as he was entering, he said:</ab>
+<ab xml:id="s34" xml:lang="syr">ܒܡܲܥܠܵܢܵܐ ܕܝܼܠܝ ܗܵܪܟܵܐ ܠܵܐ ܤܵܟ݂ ܐܝܼܬ݂ ܦܘܼܫܵܟ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">&quot;In my entry here there is absolutely no doubt;</ab>
+<ab xml:id="s35" xml:lang="syr">ܐܸܠܵܐ ܠܡܲܦܩܵܢܝ ܢܲܩܝܼܦ ܒܲܫܪܵܪ ܟܠ ܦܘܼܪܬܵܟ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">but upon my exit, in truth, all kinds of hardship {or: uncertainty? / Arabic: fartaka?} attend.&quot;</ab>
+<ab xml:id="s36" xml:lang="syr">ܦܵܫ̣ ܕܝܢ ܬܲܡܵܢ ܐܲܪܒ݁ܥܝܼܢ ܝܵܘ̈ܡܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Now he remained there forty days,</ab>
+<ab xml:id="s37" xml:lang="syr">ܩܲܢ ܐܸܬ݂ܵܐ ܫܲܠܝܼܛܵܐ ܗܵܘ̇ ܕܝܼܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">until that ruler of his came,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܢܲܤ̣ܒܹܗ ܠܚܸܤܢܵܐ ܒܲܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">took the fortress by battle,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܲܦ݂ܩܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and brought him out.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܤܛܲܪ ܡ̣ܢ ܗܵܕܹܐ ܙܒܲܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And apart from this occasion,</ab>
+<ab xml:id="s41" xml:lang="syr">ܐܸܬ݂ܚ̣ܒܸܫ ܬܘܼܒ݂ ܙܲܒ݂̈ܢܵܬܵܐ ܐ̄ܚܪ̈ܵܢܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">he was also imprisoned at other times.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܥܲܡ ܟܠܵܗ̇ ܗܵܕܹܐ ܡܝܲܬܪܘܼܬ݂ܵܐ ܕܲܩܢܸܐ ܗ̄ܘ̣ܵܐ ܗ݀ܘ ܤܵܒ݂ܵܐ ܪܹܫܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And despite all this excellence which that preeminent master possessed,</ab>
+<ab xml:id="s43" xml:lang="syr">ܚܲܝܠܵܐ ܪܸܓ݁ܬ݂ܵܢܵܝܵܐ ܕܙܘܼܘܵܓ݂ܵܐ ܥܵܠܹ̇ܒ݂ ܗ̄ܘ̣ܵܐ ܥܠܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">the carnal passion for sexual intercourse used to overpower him.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܩܸܨܲܬ݂ ܗܵܕܹܐ ܐܲܡ̣ܚܸܠ ܚܲܝܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And this condition weakened his strength,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܸܙܕܲܠܗܲܙ ܡܘܼܪܵܓܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and his constitution was shaken,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܗܸܘܵܐ ܠܹܗ ܒܚܲܪܬܵܐ ܕܝܵܘ̈ܡܵܬܹܗ ܟܹܐܒ݂ܵܐ ܕܩܘܿܠܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and at the end of his days he developed the pain of colic.</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܲܒ݂ܚܲܕ݂ ܝܵܘܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And in a single day,</ab>
+<ab xml:id="s48" xml:lang="syr">ܬܡܵܢܹܐ ܙܲܒ݂̈ܢܝܼܢ ܐܲܪܡ̣ܝܼ ܗ݀ܘ ܠܹܗ ܡܤܵܟ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">he administered an enema to himself eight times.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܟܲܕ݂ ܐܸܡܲܪ ܕܲܬ݂ܪܹܝܢ ܕܲܢܩܹ̈ܐ ܙܪܲܥ̣ ܟܪܸܦܤܵܐ ܟܪܲܦ̮ܤܵܐ) ܢܲܪܡܘܿܢ ܒܲܡܤܵܟ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And when he ordered that two dānaqs of celery seed be put into the enema,</ab>
+<ab xml:id="s50" xml:lang="syr">ܚܲܕ݂ ܡ̣ܢ ܥܲܒ݂݂̈ܕܵܘܗܝ ܚܲܡܵܫܵܐ ܙܘ̈ܙܹܐ ܤܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">one of his servants put in five dirhams;</ab>
+</div>
+</body></text>
+</TEI>

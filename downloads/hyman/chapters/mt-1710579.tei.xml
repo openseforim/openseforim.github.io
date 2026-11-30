@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zavda ben Levi (or Zavdai ben Livai)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710579.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710579.html"><head>Zavda ben Levi (or Zavdai ben Livai)</head>
+<ab xml:id="s1" xml:lang="he">קרוב מאוד לומר שהיה בנו של לוי בר סיסי כי היה בדור הראשון לאמוראי דא&quot;י, ור&#x27; הושעיא (רבה) שלחו לתקן מע&quot;ש שלו כירושלמי דמאי רפ&quot;ז. והיה חבר לרי&quot;בל ודברו וע&quot;ז כב&quot;ר פ&quot;עד-יא שאמר כ&quot;מ שנאמר לולי בא בזכות אבות א&quot;ל רי&quot;בל והא כתיב וכו&#x27;, ובמדרש תהלים ס&quot;צד-ח גרס להיפוך שרי&quot;בל אמר זאת וזבדי בן לוי הקשה לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It is very likely to say that he was the son of Levi bar Sisi, for he was in the first generation of the Amoraim of Eretz Yisrael, and R&#x27; Hoshaya (Rabbah) sent him to tithe his second tithe, as in Yerushalmi Demai, start of chapter 7. And he was a colleague of R&#x27; Yehoshua ben Levi, and they conversed about this [?], as in Bereshit Rabbah 74:11, where he said: &quot;Wherever &#x27;unless&#x27; [lulei] is stated, it comes in the merit of the Patriarchs.&quot; R&#x27; Yehoshua ben Levi said to him: &quot;But is it not written, etc.&quot; And in Midrash Tehillim 94:8, the reading is the reverse, that R&#x27; Yehoshua ben Levi said this and Zavdi ben Levi raised the difficulty against him.</ab>
+<ab xml:id="s2" xml:lang="he">בהלכה נזכר אך פ&quot;א בזבחים כח: א&quot;ר יוחנן תני זבדי (ובכריתות ה. איתא זבדא) בן לוי, אבל באגדה נזכר הרבה פעמים כתנחומא וירא-לו שדרש על הפסוק כעת חיה שרט לה הקב&quot;ה שריטה על הכותל, וכן שם וארא-כ פסוק כעת מחר, שרט לו משה שריטה על הכותל, ובמ&#x27; תהלים פ&quot;ע ח&quot;ג אמר שני אלפים שנה היה יורד המן לישראל בכל יום, ובתנחומא בשלח-כא גרס שני אלפים אמה, ובפתיחתא דאיכה כט, ל, פתח זבדי בן לוי, ובירושלמי ע&quot;ז פ&quot;ג ה&quot;א זבדיי בר ליואי (ובב&quot;ר פ&quot;סב ותנחומא פקודי-ו ופס&#x27; רבתי פ&#x27; ותשלם גרס זבדי בן לוי) ור&#x27; יוסי בר פיטרס וריב&quot;ל אמרין ג&#x27; פסוקין כשנפטרו חד מנהון אמר על זאת יתפלל כל חסיד וכו&#x27;, אך רי&quot;בל נפטר קודם כקה&quot;ר פ&quot;ט-י שזבדי בן לוי רצה לראותו בחלום ונראה אליו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">In halakhah he is mentioned only once, in Zevaḥim 28b: R&#x27; Yoḥanan said: Zavdi (and in Keritot 5a it is stated Zavda) ben Levi taught. However, in aggadah he is mentioned many times, as in Tanḥuma Vayera 36, where he expounded on the verse &quot;at this season next year&quot; [Genesis 18:14]: &quot;the Holy One, blessed be He, made a scratch for her on the wall,&quot; and likewise there, Va&#x27;era 20, on the verse &quot;about this time tomorrow&quot; [Exodus 9:18]: &quot;Moshe made a scratch for him on the wall.&quot; And in Midrash Tehillim 78:3 he said: &quot;For two thousand years the manna descended for Israel every day&quot;—and in Tanḥuma Beshallaḥ 21 the reading is &quot;two thousand cubits.&quot; And in the Petiḥta of Eikhah Rabbah 29, 30: &quot;Zavdi ben Levi opened [his discourse].&quot; And in Yerushalmi Avodah Zarah 3:1: &quot;Zavdai bar Levai (and in Bereshit Rabbah 62, Tanḥuma Pekudei 6, and Pesikta Rabbati Piska Vattishlam the reading is Zavdi ben Levi), R&#x27; Yosi bar Petros, and R&#x27; Yehoshua ben Levi recited three verses when they passed away; one of them said: &#x27;For this let every pious man pray,&#x27; etc. [Psalms 32:6].&quot; However, R&#x27; Yehoshua ben Levi passed away earlier, as in Kohelet Rabbah 9:10, where Zavdi ben Levi wished to see him in a dream, and he appeared to him.</ab>
+<ab xml:id="s3" xml:lang="he">ומצינו שהיה לו אח בשם שלמון ככלאים פ&quot;א ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And we find that he had a brother named Shalmon, as in Yerushalmi Kilayim 1:4.</ab>
+</div>
+</body></text>
+</TEI>

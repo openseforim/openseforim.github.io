@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Katina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334124.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334124.html"><head>Rav Katina</head>
+<ab xml:id="s1" xml:lang="he">לא מצינו בשום מקום מי היו משפחתו ואבותיו או רבותיו, ואך בבכורות מד: אמר רבה בר&quot;ה אמר רב קטינא אר&quot;ל דם רבה שחין רבה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">We have not found anywhere who his family, his ancestors, or his teachers were, except in Bekhorot 44b: Rabbah bar Rav Huna said that Rav Katina said that Resh Lakish said: &quot;Much blood, much boils, etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וזאת ידוע לנו שבזמן רב חסדא היה מגדולי הדור ורב חסדא קבל ממנו כב&quot;מ עט. אמר רב חסדא אמר רב קטינא מנין למוכר שדהו לס&#x27; שנה שאינה חוזרת ביובל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And this is known to us, that in the time of Rav Ḥisda he was among the great men of the generation, and Rav Ḥisda received [traditions] from him, as in Bava Metzia 79a: Rav Ḥisda said that Rav Katina said: &quot;From where [do we know] concerning one who sells his field for sixty years that it does not return in the Jubilee, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובכורות לה. אר&quot;ח אר&quot;ק לא שנו אלא דא&quot;ל אא&quot;כ היה בו מום וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bekhorot 35a: Rav Ḥisda said that Rav Katina said: &quot;They taught this only when he said to him: Unless there was a blemish in it, etc.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובשבת קמ: אמר רב קטינא העומד באמצע המטה וכו&#x27;, וכולם תמהו מה ענין רב קטינא לכם, אך צ&quot;ל שם אמר רב חסדא א&quot;ר קטינא, ושם אמר רב חסדא כמה מאמרים לכן הביא גם המאמר הזה מה שאמר רב חסדא בשם רב קטינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Shabbat 140b: Rav Katina said: &quot;One who stands in the middle of a bed, etc.&quot; And everyone wondered what relevance [this statement of] Rav Katina has here; however, one must read there: &quot;Rav Ḥisda said that Rav Katina said,&quot; and since Rav Ḥisda stated several dicta there, [the Talmud] therefore also brought this dictum which Rav Ḥisda said in the name of Rav Katina.</ab>
+<ab xml:id="s5" xml:lang="he">ובבכורות מד: רבה בר&quot;ה אמר רב קטינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Bekhorot 44b: Rabbah bar Rav Huna said in the name of Rav Katina.</ab>
+<ab xml:id="s6" xml:lang="he">מהלכותיו נשארו לנו שבת נ: שא&quot;ל רב מרדכי לרבא, מתיב רב קטינא תיובתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Of his halakhic rulings there remain to us: Shabbat 50b, where Rav Mordekhai said to Rava: &quot;Rav Katina raised a refutation.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">וב&quot;מ נה. אמר שב&quot;ד נזקקין אפילו לפחות משוה פרוטה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Bava Metzia 55a, he said that a court attends even to [a claim of] less than the value of a perutah.</ab>
+<ab xml:id="s8" xml:lang="he">וב&quot;ב צג: תני רב קטינא רובע קטניות לסאה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And in Bava Batra 93b: Rav Katina taught: &quot;A quarter-[kav] of legumes per se&#x27;ah.&quot;</ab>
+<ab xml:id="s9" xml:lang="he">ובחולין כח: אמר ת&quot;ש חלקו לשנים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in Ḥullin 28b, he said: &quot;Come and hear: If he divided it into two, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">ובאגדה מצינו שבת קיט: אמר אפילו בשעת כשלונה של ירושלים לא פסקו ממנה אנשי אמנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in aggadah we find: Shabbat 119b, he said: &quot;Even at the time of the downfall of Jerusalem, men of trustworthiness did not cease from it.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">וביומא נד. אמר בשעה שהיו ישראל עולין לרגל מגלגלין להן הפרוכת וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And in Yoma 54a, he said: &quot;When Israel would go up for the pilgrimage festival, they would roll back the curtain for them, etc.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ובתענית ז: אמר אין הגשמים נעצרין אלא בשביל בטול תורה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Ta&#x27;anit 7b, he said: &quot;The rains are withheld only because of the neglect of Torah.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">ובר&quot;ה לא. אמר שית אלפי שני הוי עלמא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Rosh Hashanah 31a, he said: &quot;Six thousand years the world will exist.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובכתובות ג. אמר כל המכניס את בנו פחית מבן שש רץ אחריו ואינו מגיעו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Ketubot 50a [text has 3a], he said: &quot;Anyone who brings his son in [to study Torah] at less than six years of age runs after him and does not overtake him [in restoring his health].&quot;</ab>
+<ab xml:id="s15" xml:lang="he">ובע&quot;ז יח: אמר כל המתלוצץ מזונותיו מתעמטין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And in Avodah Zarah 18b, he said: &quot;Anyone who scoffs, his sustenance is diminished.&quot;</ab>
+<ab xml:id="s16" xml:lang="he">ויסופר עליו ברכות נט. רב קטינא הוה קאזיל באורחא כי מטא אפתחא דבי אובא טמיא גנח גוהא אמר מי ידע אוכא טמיא מאי גוהא רמא ליה קלה קטינא קטנא אמאי לא ידענא בשעה שהקב&quot;ה זוכא את בניו ששרוים בצער בן או&quot;ה מידיד ב&#x27; דמעות לים הגדול - והיינו גוהא, אמר רב קטינא איבא טמיא כדיב ומיליה כדיבין וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And it is told about him in Berakhot 59a: Rav Katina was going along the road. When he reached the entrance of the house of a necromancer of bones, an earthquake rumbled. He said: &quot;Does the necromancer of bones know what this rumble is?&quot; He raised his voice to him: &quot;Katina, Katina, why should I not know? At the time when the Holy One, blessed be He, remembers His children who dwell in distress among the nations of the world, He drops two tears into the Great Sea—and that is the rumble.&quot; Rav Katina said: &quot;The necromancer of bones is a liar and his words are lies, etc.&quot;</ab>
+<ab xml:id="s17" xml:lang="he">ובמנחות מא. יסופר מלאכא אשכחיה לרב קטינא דמיכסי סדינא, א&quot;ל קטינא קטינא - ציצית של תכלת מה תהא עליה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And in Menaḥot 41a, it is told: An angel found Rav Katina covering himself with a linen sheet. He said to him: &quot;Katina, Katina—what will become of the tzitzit of tekhelet [blue-dyed wool]?&quot;</ab>
+</div>
+</body></text>
+</TEI>

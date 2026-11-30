@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Ḥataya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380636.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380636.html"><head>Bar Ḥataya</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ר פ&quot;ל-ח אמר כל מי שנאמר בו תמים השליש שניו למדת שבוע, וכן צ&quot;ל בפד&quot;כ קה., ובמד&#x27; משלי פכ&quot;ב-ב גרס בר חוניא וצ&quot;ל חטייא. ובב&quot;ר פנ&quot;ג-יב ר&#x27; עזריה בשם בר חטיא, ובשהש&quot;ר פ&quot;ה-ד בר חוטא אמר למה נקרא שמו אלף שהוא מסכים מאלף דור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bereshit Rabbah 30:8 he said: &quot;Anyone concerning whom &#x27;blameless&#x27; [tamim] is said completed his years according to the measure of a septenary,&quot; and so one must read in Pesikta de-Rav Kahana 105a, and in Midrash Mishlei 22:2 it reads Bar Ḥunya and one must read Ḥataya. And in Bereshit Rabbah 53:12: R&#x27; Azariah in the name of Bar Ḥatya. And in Shir HaShirim Rabbah 5:4: Bar Ḥuta said: &quot;Why is its name called Aleph? Because it corresponds to a thousand [elef] generations.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ונראה ששמו היה שמעון כב&quot;ר פכ&quot;ו-ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it appears that his name was Shimon, as in Bereshit Rabbah 26:3.</ab>
+</div>
+</body></text>
+</TEI>

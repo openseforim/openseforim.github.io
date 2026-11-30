@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 462</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p462.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p462.html"><head>Page 462</head>
+<ab xml:id="s1" xml:lang="syr">ܘܚܲܡܸܫܡܵܐܐ ܦܲܪ̈ܵܫܹܐ ܢܦܲܠܼܘ ܡ̣ܢ ܫܩܝܼܦܵܐ ܪܵܡܵܐ ܒܠܸܠܝܵܐ ܘܡ̣ܝܼܬܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">And five hundred horsemen fell from a high crag in the night and died.</ab>
+<ab xml:id="s2" xml:lang="syr">ܗ݀ܘܼܝ ܗܵܠܹܝܢ ܒܵܐܵܒ݁ ܝܲܪܚܵܐ ܕܲܫܢܲܬ݂ ܕܵܐܢܡܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">These things took place in the month of Ab of the year 1541</ab>
+<ab xml:id="s3" xml:lang="syr">1541 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">of the Greeks</ab>
+<ab xml:id="s4" xml:lang="syr">(1230 ܕܡܵܪܲܢ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">(1230 of our Lord).</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܡܸܛܠ ܕܡܵܪܵܐ ܕܐܲܪܙܵܢ ܐܲܠܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And because the lord of Arzan al-Rum,</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܐܝܼܬ݂ܵܘܗܝ ܗ̄ܘ̣ܵܐ ܒܲܪ ܕܵܕܹܗ̇ ܕܤܘܼܠܛܵܐܢ ܥܲܠܵܐ ܐܲܠ̄ܕܝܼܢ ܘܚܲܬ݂ܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">who was the cousin of Sultan Ala al-Din and his brother-in-law,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܸܬ݂ܢ̱ܟܸܠ ܗ̄ܘ̣ܵܐ ܥܠܵܘܗܝ ܕܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">had acted treacherously against the Sultan</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܬ݂ܐܵܘܼܝܼ ܗ̄ܘܵܐ ܥܲܡ ܟ݂ܵܘܵܐܪ̈ܲܙܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and made an alliance with the Khwarazmians,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܩܕ݂ܡܲܝܗܘܿܢ ܐܵܙ̇ܠ ܗ̄ܘ̣ܵܐ ܒܲܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and used to march before them in battle,</ab>
+<ab xml:id="s10" xml:lang="syr">ܐܵܦ ܗ݀ܘ ܐܸܬ݂ܐܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">he too was taken prisoner.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܙܲܠ̣ ܤܘܼܠܛܵܐܢ ܥܲܡ ܐܲܫܪܵܦ̇ ܥܲܠ ܐܲܪܙܵܢ ܐܲܠܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And the Sultan went with al-Ashraf against Arzan al-Rum,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܩܲܪܸܒ݂ܘ ܥܠܹܝܗ̇ ܩܲܫܝܵܐܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and they attacked it fiercely.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܕܐܵܘܡ̣ܝܼܘ ܓܵܘܵܝܹ̈ܐ ܠܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And after the people inside made the Sultan swear an oath</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܠܵܐ ܢܸܩܛܠܘܼܢܵܝܗܝ ܠܡܵܪܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">that they would not kill their lord,</ab>
+<ab xml:id="s15" xml:lang="syr">ܗܵܘ̇ ܕܐܸܬ݂ܐܤܲܪ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">the one who had been imprisoned,</ab>
+<ab xml:id="s16" xml:lang="syr">ܐܲܫܠܡ̣ܘܼܗܝ (ܐܲܫܠܡ̣ܘܼܗ̇؟) ܠܲܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">they surrendered the city [to him].</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܒܵܗ̇ ܚܵܬܹܗ ܕܡܵܪܵܐ ܕܐܲܪܙܵܢ ܐܲܠ̄ܪܘܼܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Now there was in it the sister of the lord of Arzan al-Rum,</ab>
+<ab xml:id="s18" xml:lang="syr">ܗܵܝ̇ ܐܲܝܕܵܐ ܕܡ̣ܢ ܢܘܼܓ݂ܪܵܐ ܪܲܒܵܐ ܡܸܬ݂ܪܲܓ݂ܪܲܓ݂ ܗ̄ܘ̣ܵܐ ܠܵܗ̇ ܤܘܼܠܛܵܐܢ ܕܢܸܤܒ݂ܹܝܼܗ̇ ܒܢܸܫܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">the very one whom for a long time the Sultan had desired to take in marriage,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܠܵܐ ܡܲܫܸܦ ܗ̄ܘ̣ܵܐ ܐܲܚܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and her brother would not consent.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟܲܕ݂ ܢܲܤ̣ܒܵܗ̇ ܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And when the Sultan took her,</ab>
+<ab xml:id="s21" xml:lang="syr">ܚ̣ܕܝܼ ܒܵܗ̇ ܝܲܬ݁ܝܼܪ ܡ̣ܢ ܕܲܒ݂ܟ݂ܠܵܗ̇ ܐܲܟ݂ܘܼܬܵܐ ܗܵܝ̇ ܕܲܗܘܵܬ݂ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">he rejoiced in her more than in all the victory that he had achieved.</ab>
+<ab xml:id="s22" xml:lang="syr">ܐܸܠܵܐ ܒܵܬܲܪ ܩܲܠܝܼܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">However, after a little while,</ab>
+<ab xml:id="s23" xml:lang="syr">ܟܲܕ݂ ܒܥ݂ܲܵܬ݀ ܡܸܢܹܗ ܕܤܘܼܠܛܵܐܢ ܕܢܸܫܪܸܐ ܠܐܲܚܘܼܗ̇ ܡ̣ܢ ܐܲܤܘܼܪ̈ܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">when she asked of the Sultan to release her brother from bonds,</ab>
+<ab xml:id="s24" xml:lang="syr">ܪܓܸܙ ܥܠܹܝܗ̇ ܘܐܵܘܼܒ݁ܕܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">he became angry with her and put her to death;</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܵܦ ܠܐܲܚܘܼܗ ܫܲܕܲܪ ܛܲܒ݂ܥܹܗ ܒܝܲܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and he also sent her brother and had him drowned in the sea.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܒ݂ܵܪܬ݂݂ܵܐ ܕܟ݂ܵܘܵܐܕ̈ܙܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And after the defeat of the Khwarazmians,</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܸܙܲܠ̣ ܐܲܫܪܵܦ̇ ܠܟ݂ܵܠܵܐܛ ܕܲܢܤܘܼܓ݂ ܬܘܼܪ̈ܥܵܬ݂ܵܗ̇ ܘܲܢܝܲܬܒ݂ܝܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">al-Ashraf went to Khilat to repair its breaches and to settle it;</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܫܲܕܲܪ ܥܲܡܹܗ̇ ܤܘܼܠܛܵܐܢ ܐܲܠܦܵܐ ܦܲܪܵܫܹܐ ܥܲܡ ܕܲܫ̈ܢܹܐ ܡܫܲܪ̈ܬܚܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and the Sultan sent with him a thousand horsemen, along with lavish gifts.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܐܵܦ ܗ݀ܘ ܤܘܼܠܛܵܐܢ ܗܦܲܟ݂ ܠܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And the Sultan himself also returned to his own country.</ab>
+<ab xml:id="s30" xml:lang="syr">ܓܲܠܵܐܠ ܐܲܠ̄ܕܝܼܢ ܕܹܝܢ ܟ݂ܵܘܵܐܪܲܙܡܫܵܐܗ ܢ̣ܤܲܒ݂ ܒܲܝܬܵܝܵܘ̈ܗܝ ܘܐܸܙܲܠ̣ ܝܲܬܸܒ݂ ܒܟ݂ܘܿܝ ܡܕܝܼܢ̄ܬܵܐ ܕܐܵܕ݂ܘܿܪܒ݁ܲܝܓܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Jalal al-Din the Khwarazmshah, however, took his household and went and stayed in Khoy, a city of Azerbaijan.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܫܲܕܲܪ ܠܬ݂ܵܩܝܼ ܐܲܠܕܝܼܢ ܐܲܚܘܼܗܝ ܕܐܲܫܪܵܦ̇ܢ ܟܲܕ݂ ܐܲܤܝܼܪ ܒܤܘ̈ܛܡܹܐ ܕܲܫܢܵܐ ܠܟ݂ܵܠܝܼܦܵܗ ܒܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And he sent Taqi al-Din, the brother of al-Ashraf, while bound in fetters, as a present to the Caliph in Baghdad;</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܗ݀ܘ ܟܲܠܝܼܦܵܗ ܫܲܪܵܝܗܝ ܘܫܲܕܪܹܗ ܒܐܝܼܩܵܪܵܐ ܠܘܵܬ݂ ܐܲܫܪܵܦ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and that Caliph released him and sent him with honor to al-Ashraf.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܲܫܪܵܦ̇ ܫܲܕܲܪ ܐܝܼܙܓܲܕܵܐ ܠܘܵܬ݂ ܟ݂ܵܘܵܐܪܲܙܡܫܵܐܗ ܘܐܸܡܲܪ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Then al-Ashraf sent an envoy to the Khwarazmshah and said to him:</ab>
+<ab xml:id="s34" xml:lang="syr">ܕܐܲܢ̄ܬ݁ ܐܬܲܝܼܬ ܐܲܚ̣ܪܸܒ݂ܬ݁ ܐܲܬ݂ܪ̈ܵܘܵܬܲܢ ܘܲܩܛܲܠ̣ܬ ܘܒܲܙܬ݁ ܟܲܕ݂ ܠܵܐ ܐܲܤܟܸ݁ܠ̣ܢ ܗ̄ܘܲܝܢ ܒܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">&quot;You came and ruined our lands, and killed and plundered, when we had not offended against you.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܸܢ ܒܥܸܠܲܬ݂ ܚܵܐܓܸܒ݁ ܥܵܠܝܼ ܕܐܲܚ̣ܪܸܒ݂ ܡܢܵܬ݂ܵܐ ܡ̣ܢ ܐܲܬ݂ܪܵܟ݂ ܨܒܲܝܼܬ݁ ܕܬܸܬ݂ܢܲܩܲܡ ܡܸܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And if, on account of Hajib Ali who devastated a portion of your country, you wished to take vengeance upon us,</ab>
+<ab xml:id="s36" xml:lang="syr">ܗܵܐ ܗܵܘ̇ ܐܸܬ݂ܩܛܸܠ ܒܲܩܪܵܒ݂ܵܐ ܘܐܸܬ݂ܦܪܲܥ ܐܲܝܟ݂ ܥܒ݂ܵܕ݂ܵܘ̈ܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">behold, he was killed in battle and was repaid according to his deeds.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܫܵܐ̇ܠܝܼܢܲܢ ܡܸܢܵܟ݂ ܕܬܸܫܒ݁ܘܿܩ ܐܲܬ݂ܪܵܐ ܕܲܢܤܲܒ݂ܬ݁ ܛܪܘܼܢܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And we ask of you to relinquish the territory that you took tyrannically,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܬܸܫܬܲܝܲܢ ܥܲܡ̇ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and make peace with us.&quot;</ab>
+<ab xml:id="s39" xml:lang="syr">ܟ݂ܵܘܵܐܪܲܙܡܫܵܐܗ ܕܹܝܢ ܐܲܩܠܼܝܼ ܥܠܵܘܗܝ ܘܠܵܐ ܐܸܫ̣ܬܲܝܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">The Khwarazmshah, however, made light of him and would not make peace.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܫܒܲܩ̣ ܐܲܫܪܵܦ̇ ܘܐܸܙܲܠ̣ ܠܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">So al-Ashraf left and went to Mesopotamia,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܟ݂ܵܐܡܹܠ ܒܡܸܨܪܹܝܢ ܗ̄ܘ̣ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">while al-Kamil was in Egypt.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܦܵܫ̣ ܡܘܼܓ̰ܝܼܪ ܐܲܠܕܝܼܢ ܝܲܥܩܘܼܒ݁ ܐܲܚܘܼܗܝ ܕܐܲܫܪܵܦ̇ ܐܲܤܝܼܪܵܐ ܠܘܵܬ݂ ܟ݂ܵܘܵܐܕܲܙܡܫܵܐܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And Mujir al-Din Yaqub, the brother of al-Ashraf, remained a prisoner with the Khwarazmshah.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܫܲܕܲܪܘ ܐܲܚܹ̈ܐ ܦܪܹܪ̈ܝܹܐ ܕܵܘܲܝ̈ܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And in this year the miserable Friars sent</ab>
+</div>
+</body></text>
+</TEI>

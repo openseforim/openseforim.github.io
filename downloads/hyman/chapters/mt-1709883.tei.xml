@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava) bar Shmuel, and in the Yerushalmi R&#x27; Abba bar Shmuel</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709883.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709883.html"><head>Rabbah (or Rava) bar Shmuel, and in the Yerushalmi R&#x27; Abba bar Shmuel</head>
+<ab xml:id="s1" xml:lang="he">הוא היה בזמן רב חסדא ורב ששת מן התנאים השונין, והיה בקי גדול בברייתות כב&quot;ק צח: שאשכחיה רב חסדא א&quot;ל תנית מידי באיסורי הנאה א&quot;ל אין תנינא – א&quot;ל אי משכחת להו לא תימא להו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was in the time of Rav Ḥisda and Rav Sheshet among the Tannaim who recite [baraitot], and he was a great expert in baraitot, as in Bava Kamma 98b, where Rav Ḥisda found him [and] said to him, &quot;Have you learned anything regarding items forbidden from benefit?&quot; He said to him, &quot;Yes, I have learned&quot; – he said to him, &quot;If you find them, do not say [ anything] to them.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ואמר בשם רב חסדא כחולין קב..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he said in the name of Rav Ḥisda, as in Ḥullin 102a.</ab>
+<ab xml:id="s3" xml:lang="he">וכן עירובין יא: אשכחיה רב ששת א&quot;ל תני מר מידי בצורת הפתח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly in Eruvin 11b: Rav Sheshet found him [and] said to him, &quot;Has the master learned anything regarding the form of a doorway?&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ושם לט: תני מר מידי בקדושות א&quot;ל תנינא – א&quot;ל אי משכחת להו לא תימא להו ולא מידי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And there on 39b: &quot;Has the master learned anything regarding the sanctities [of Rosh Hashanah and Shabbat]?&quot; He said to him, &quot;I have learned&quot; – he said to him, &quot;If you find them, do not say anything at all to them.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ושבועות מה: א&quot;ל רב ששת תני מר מידי בשכיר א&quot;ל אין תנינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Shevuot 45b: Rav Sheshet said to him, &quot;Has the master learned anything regarding a hired worker?&quot; He said to him, &quot;Yes, I have learned.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">וכן מקשה הגמרא כמה פעמים והתני רבה בר שמואל כעירובין צז., ר&quot;ה ה. ב., יומא פד., מו&quot;ק יא., יבמות יב:, ושם קכב. אמר רבה ב&quot;ש תני בש&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And similarly the Gemara raises a difficulty several times: &quot;But did not Rabbah bar Shmuel teach [a baraita]?&quot; as in Eruvin 97a, Rosh Hashanah 5a, Beitzah [5a?], Yoma 84a, Moed Katan 11a, Yevamot 12b, and there on 122a: &quot;Rabbah bar Shmuel said: It was taught [that] Beit Shammai say.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ובסוכה נה. מיתיב דתני רבא בר שמואל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in Sukkah 55a he raises an objection from that which Rava bar Shmuel taught.</ab>
+<ab xml:id="s8" xml:lang="he">וכן ברכות כט. מתקיף על דברי ר&quot;נ אמר שמואל מי לא תנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And similarly in Berakhot 29a he objects to the words of Rav Naḥman [who] said [in the name of] Shmuel: &quot;Did we not learn in a Mishnah?&quot;</ab>
+<ab xml:id="s9" xml:lang="he">והנה אף שמצינו רבה ב&quot;ש אמר רב כיומא לו: בל&quot;ס לא היה תלמידו, ומה שאמר ברכות מ. (כ&quot;פ) רבה בר שמואל משום ר&#x27; חייא נראה יותר גרסת דק&quot;ס ר&#x27; חייא בר אבא וכדמצינו זבחים קה. בעא מיניה ר&#x27; אבא בר שמואל מר&quot;ח בר אבא, וקבל ממנו כשהיה בא לבבל כפעם בפעם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Now, although we find &quot;Rabbah bar Shmuel said [in the name of] Rav&quot; as in Yoma 36b, without doubt he was not his disciple. And regarding that which Rabbah bar Shmuel said in Berakhot 40a (twice) in the name of R&#x27; Ḥiyya, the reading of Dikdukei Soferim, &quot;R&#x27; Ḥiyya bar Abba,&quot; seems more likely, and as we find in Zevaḥim 105a: &quot;R&#x27; Abba bar Shmuel inquired of R&#x27; Ḥiyya bar Abba,&quot; and he received from him when he would come to Babylonia from time to time.</ab>
+<ab xml:id="s10" xml:lang="he">והיה בקי בלשון ארמית כמו&quot;ק י. שאמרו מאי מכליב רבה בש&quot;א כלבתא, וב&quot;ק ק. מאי כלבות ארב&quot;ש כפרי דודי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he was an expert in the Aramaic language, as in Moed Katan 10a, where they said: &quot;What is &#x27;makhliv&#x27;? Rabbah bar Shmuel said: [Sewing with large stitches like] dog&#x27;s teeth [kalbata],&quot; and in Bava Kamma 100a: &quot;What is &#x27;kalbot&#x27;? Rabbah bar Shmuel said: The rims of a cauldron [kafrei dudi].&quot;</ab>
+<ab xml:id="s11" xml:lang="he">וכן נזכר שבת יב: אמר אבל מסדר הוא פרשיותיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And similarly he is mentioned in Shabbat 12b: he said, &quot;However, he may arrange his [Torah] portions.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ויבמות סג: דרש הפסוק והיתה יד ה&#x27; בכם ובאבותיכם זו חטוט שכבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And in Yevamot 63b he expounded the verse: &quot;&#x27;Then the hand of the Lord shall be against you, and against your fathers&#x27; – this is exhuming the dead.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">וגיטין מה: אמר, בגר שחזר לסורו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Gittin 45b he said: &quot;[It is dealing] with a convert who reverted to his evil ways.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ובירושלמי סנהדרין פ&quot;ג ה&quot;ט דמר ר&#x27; בא בר שמואל שבועה שנתן פלוני וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in Yerushalmi Sanhedrin 3:9: &quot;For R&#x27; Ba bar Shmuel said: &#x27;[If one says:] An oath that so-and-so gave, etc.&#x27;&quot;</ab>
+<ab xml:id="s15" xml:lang="he">ונשאר השם הזה גם בבבלי כב&quot;ב טו: א&quot;ר אבא בר שמואל איוב וותרן בממונו היה (ובדק&quot;ס הגרסא רבה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And this name remained also in the Bavli, as in Bava Batra 15b: &quot;R&#x27; Abba bar Shmuel said: Job was generous with his money&quot; (and in Dikdukei Soferim the reading is Rabbah).</ab>
+<ab xml:id="s16" xml:lang="he">ובעירובין יג. א&quot;ר אבא אמר שמואל ג&#x27; שנים נחלקו ב&quot;ש וב&quot;ה, גרסת דק&quot;ס א&quot;ר אבא בר שמואל, וכן הוא הגרסא במנורת המאור נ&quot;ג כלל ו&#x27; ח&quot;א פ&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And in Eruvin 13a: &quot;R&#x27; Abba said [in the name of] Shmuel: For three years Beit Shammai and Beit Hillel disputed&quot; – the reading of Dikdukei Soferim is &quot;R&#x27; Abba bar Shmuel said,&quot; and such is the reading in Menorat HaMaor, Ner 3, Kelal 6, Ḥelek 1, Chapter 1.</ab>
+<ab xml:id="s17" xml:lang="he">אבל אין זה רבא בריבי שמואל חבירו דר&quot;פ כברכות כב: שאי אפשר לומר על גדול הדור שהיה בזמן רב ששת וקראו מר יהיה חבירו דר&quot;פ? וכן מה שכתב בסה&quot;ד שר&quot;פ בר אבא קראו מר לא נמצא בשום מקום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">However, this is not Rava bar Rav Shmuel [or: Rava Berabbi Shmuel], the colleague of Rav Papa, as in Berakhot 22b, for how is it possible to say of a great man of the generation who was in the time of Rav Sheshet, and whom he called &quot;Master,&quot; that he would be the colleague of Rav Papa? And similarly, what he wrote in Seder HaDorot, that Rav Papa bar Abba called him &quot;Master,&quot; is not found in any place.</ab>
+<ab xml:id="s18" xml:lang="he">וביוחסין כתב שהוא בן שמואל הכהן, ולא מצאתי שום מקור לזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And in Yuḥasin he wrote that he was the son of Shmuel HaKohen, and I have not found any source for this.</ab>
+</div>
+</body></text>
+</TEI>

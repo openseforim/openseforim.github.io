@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 48</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p048.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p048.html"><head>Page 48</head>
+<ab xml:id="s1" xml:lang="syr">26 416.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">48 416.</ab>
+<ab xml:id="s2" xml:lang="syr">ܐܲܝܟ݂ ܒܟ݂ܬܒ݂ܢܘܼܬ݂ ܙܲܒ݂ܢܹܐ ܕܒܲܪ ܬܸܡܪ̈ܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">as in the Chronography of Bar Temraya,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܤܹܒ݁ܝܼܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and Eusebius,</ab>
+<ab xml:id="s4" xml:lang="syr">ܗܪܠܒ .6232.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">6232,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܝܟ݂ ܤܘܼܪ̈ܝܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">according to the Syrians,</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܩܢ ܐܲܦܪܝܼܩܝܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Africanus,</ab>
+<ab xml:id="s7" xml:lang="syr">ܗܢܠܒ .5532.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">5532,</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܲܝܟ݂ ܐ̄ܚܪ̈ܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">according to others,</ab>
+<ab xml:id="s9" xml:lang="syr">ܗܫܟ .5320.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">5320,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܒ݂ܝܘܼܒܵܠܵܐ ܕܲܠܒ݂ܝܼܕ݂ܝܼܢ ܤܲܓ݁ܝ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and in the Jubilee of many Libyans,</ab>
+<ab xml:id="s11" xml:lang="syr">ܗܢܛ .5509.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">5509,</ab>
+<ab xml:id="s12" xml:lang="syr">(ܗܢܝܛ ‎.5519.) ܐܲܝܟ݂ ܐܲܢܕܪܘܿܢܝܼܩܘܿܣ ܫܢܲܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">(5519.) According to Andronicus, the year</ab>
+<ab xml:id="s13" xml:lang="syr">ܫܡܒ .342.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">342</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܝܵܘ̈ܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">of the Greeks.</ab>
+<ab xml:id="s15" xml:lang="syr">ܒܵܬܲܪ ܛܒܲܪܝܼܘܿܣ ܩܸܤܲܪ ܓܲܐܝܘܿܣ ܩܸܤܲܪ ܫ̈ܢܲܝܵܐ ܐܲܪܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">After Tiberius Caesar, Gaius Caesar [reigned] four years.</ab>
+<ab xml:id="s16" xml:lang="syr">ܐܵܓ݂ܪܝܼܦܵܣ ܗܵܘ̇ ܕܐܸܫܬܲܡܲܗ ܗܹܪܘܿܕܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Agrippa, who was named Herod:</ab>
+<ab xml:id="s17" xml:lang="syr">ܗ݀ܘܝܘܼ ܒܲܪ ܐܵܪܝܼܤܛܘܿܒܘܿܠܘܿܣ ܒܲܪ ܗܹܪܘܿܕܸܣ ܩܵܛܲܠ ܝܲܠܘܼ̈ܕܐ ܡ̣ܢ ܡܲܪܝܲܡ ܒܲܪ̈̄ܬ݂ ܗܝܼܪܩܵܢܘܿܣ ܪܹܫ ܟܵܗܢܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he was the son of Aristobulus, the son of Herod the slayer of the infants, by Mariamne the daughter of Hyrcanus the high priest.</ab>
+<ab xml:id="s18" xml:lang="syr">ܟܲܕ݂ ܒܝܵܘ̈ܡܲܝ ܛܹܒܲܪܝܼܘܿܣ ܤܵܠܹ̇ܩ ܗ̄ܘ̣ܵܐ ܠܪܗܘܿܡܹܐ ܕܲܢܩܲܛܪܸܓ݂ ܠܗܹܪܘܿܕܹܣ ܓܸܛܪܲܪܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">When in the days of Tiberius he went up to Rome to accuse Herod the tetrarch,</ab>
+<ab xml:id="s19" xml:lang="syr">ܕܗ݀ܘ ܐܲܢܛܝܼܦܵܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">who is Antipas,</ab>
+<ab xml:id="s20" xml:lang="syr">ܐܸܬ݂ܚܒܸܫ ܬܲܡܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">he was imprisoned there.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܕ݂ ܐܲܤܝܼܪ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And while he was imprisoned,</ab>
+<ab xml:id="s22" xml:lang="syr">ܡܨܲܠܸܐ ܗ̄ܘ̣ܵܐ ܕܢܸܗܘܸܐ ܓܲܐܝܘܿܣ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">he prayed that Gaius would become king.</ab>
+<ab xml:id="s23" xml:lang="syr">ܒܲܕܓ݂ܘܿܢ ܟܲܕ݂ ܐܲܡܠܸܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Therefore, when he became king,</ab>
+<ab xml:id="s24" xml:lang="syr">ܝܲܗ̣̄ܒ݂ ܠܹܗ̇ ܪܹ̈ܫܵܢܘܵܬ݂ܵܐ ܕܦܝܼܠܝܼܦܘܿܣ ܘܲܕ݂ܠܘܼܤܵܢܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">he gave him the tetrarchies of Philip and of Lysanias.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܥܲܠ ܗܵܕܹܐ ܡܚܲܤܕܵܐ ܗ̄ܘ̣ܵܵܬ݂ ܗܹܪܘܿܕܝܵܐ ܠܗܹܪܘܿܕܸܣ ܐܲܢܛܝܼܦܵܛܘܿܣ (ܐܲܢܛܝܼܦܲܛܪܘܿܣ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And because of this, Herodias reproached Herod Antipas (Antipater?):</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܡܸܛܠ ܕܠܵܐ ܐܲܙܲܠܲܬ݁ ܨܝܕ݂ ܩܹܤܲܪ ܐܸܬ݂ܓ݁ܠܸܙܬ݁ ܡ̣ܢ ܪܹܫܵܢܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">&quot;Because you did not go to Caesar, you were deprived of the rule.</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܸܢ ܓܹܝܪ ܐܵܓ݂ܪܝܼܦܵܣ ܡ̣ܢ ܫܚܝ̈ܡܹܐ ܪܹܫܵܐ ܗ݀ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">For if Agrippa, from being an ordinary citizen, became a ruler,</ab>
+<ab xml:id="s28" xml:lang="syr">ܟܡܵܐ ܐܲܢ̄ܬ ܡ̣ܢ ܛܸܛܪܲܪܟܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">how much more you, [being already] from the tetrarchy!&quot;</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܥܲܠ ܗܵܕܹܐ ܟܲܕ݂ ܤܠܸܩ ܠܪܗܘܿܡܹܐ ܕܢܸܤܲܒ݂ ܡܲܠܟ݁ܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And because of this, when he went up to Rome to obtain royalty,</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܸܬ݂ܚܲܡܲܬ݂ ܓܲܐܝܘܿܣ ܘܲܫ̣ܕܵܝܗܝ ܠܐܸܟ݂ܤܘܿܪܝܵܐ ܥܲܡ ܐܲܢ̄ܬ݁ܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Gaius became angry and cast him into exile together with his wife,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܬܲܡܵܢ ܡܝܼܬܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and there they died.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܒ݂ܫܲܢ̄ܬܵܐ ܩܲܕ݂ܡܵܝܬܵܐ ܕܐܲܡ̣ܠܸܟ݂ ܗܵܢܵܐ ܐܵܓ݂ܪܝܼܦܵܣ ܩܛܲܠ ܠܝܲܥܩܘܿܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And in the first year that this Agrippa reigned, he killed James,</ab>
+<ab xml:id="s33" xml:lang="syr">ܠܵܘ ܐܲܚܘܼܗܝ ܕܡܵܪܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">not the brother of our Lord,</ab>
+<ab xml:id="s34" xml:lang="syr">(ܐܸܠܵܐ ܒܲܪ ܙܲܒ݂ܕܲܝ.) ܗܵܘ̇ ܕܡܲܕ݂ܟܲܪ ܠܹܗ ܦܵܘܠܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">(but the son of Zebedee), whom Paul mentions,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܒ݂ܩܲܝܤܵܐ ܕܩܵܨܪܵܐ ܐܸܬ݂ܟܲܠܲܠ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and he was crowned by a fuller&#x27;s club,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܠܵܘ ܒܤܲܝܦܵܐ ܕܐܵܓ݂ܪܝܼܦܵܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and not by the sword of Agrippa.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܐܸܫܬܲܕܲܪ ܦܝܼܠܸܟ݁ܣ ܗܹܘܦܲܪܟܵܐ ܕܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And at that time, Felix was sent [as] prefect of Egypt,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܐܲܠܸܨ ܐܸܢܘܿܢ ܠܲܝܗܘܼ̈ܕܵܝܹܐ ܫ̈ܢܲܝܵܐ ܫܒܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and he oppressed the Jews for seven years.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܥܲܠ ܗܵܕܹܐ ܐܸܫܬܲܕܲܪܘ ܝ̈ܲܙܓܲܕܹܐ ܠܘܵܬ݂ ܓܲܐܝܘܿܣ ܕܲܢܪܲܥܘܿܢܵܝܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And because of this, ambassadors were sent to Gaius to appease him:</ab>
+<ab xml:id="s40" xml:lang="syr">ܝܵܘܤܝܼܦܘܿܣ ܚܲܟ݁ܝܼܡܵܐ ܘܦܵܝܼܠܘܿܢ ܦܟܝܼܠܵܤܘܿܦܵܐ ܥܸܒ݂ܪܵܝܵܐ ܕܡ̣ܢ ܐܵܠܹܟ݂ܤܲܢܕܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Josephus the sage, and Philo the Hebrew philosopher from Alexandria.</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܲܪܒܲܥ ܕܓܲܐܝܘܿܣ ܦ̣ܩܲܕ݂ ܠܦܲܛܪܘܿܢܘܿܣ ܗܹܘܦܲܪܟܵܐ ܕܤܘܼܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">And in the fourth year of Gaius, he commanded Petronius, the prefect of Syria,</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܲܢܩܝܼܡ ܨܲܠܡܵܘ̈ܗܝ ܒܗܲܝܟ݁ܠܵܐ ܘܒܲܟ݂ܢܘ̈ܫܵܬ݂ܵܐ ܕܲܝܗܘܼ̈ܕܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">to set up his statues in the Temple and in the synagogues of the Jews.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܫܸܠܡܲܬ̤ ܗܵܝ̇ ܕܕܵܢܝܼܐܹܝܠ ܡܸܛܠ ܐܵܬ݂ܵܐ ܛܲܢܦܬܵܐ ܕܩܵܝܡܵܐ ܒܕ݂ܘܼܟ݁ܬ݂ܵܐ ܩܲܕܝܼܫܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And that [saying] of Daniel was fulfilled concerning the unclean sign standing in the holy place.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܵܓ݂ܪܝܼܦܵܣ ܟܲܕ݂ ܡ̣ܠܲܝ̈ ܠܹܗ ܬܠܵܬ݂ ܫܢܝ̈ܢ ܫܡܲܠܟ݁ܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when Agrippa had completed three years of his reign,</ab>
+<ab xml:id="s45" xml:lang="syr">ܐܸܬ݂ܵܐ ܠܩܹܤܲܪܝܵܐ ܘܲܥ̣ܒܲܕ݂ ܥܹܐܕܵܐ ܕܚܸܙܘܵܢܹ̈ܐ ܥܲܠ ܐܲܦܲܝ̈ ܚܲܝܵܘ̈ܗܝ ܕܩܸܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">he came to Caesarea and held a festival of spectacles on behalf of Caesar&#x27;s life.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܒ݂ܝܵܘܡܵܐ ܕܲܬ݂ܪܹܝܢ ܕܚܸܙܘܵܢܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And on the second day of the spectacles,</ab>
+<ab xml:id="s47" xml:lang="syr">ܠܲܒܸܫ ܐܸܤܛܠܵܐ ܕܲܙܩܝܼܪܵܐ ܒܤܹܐܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">he put on a robe woven with silver,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܐܸܬ݂݂ܵܐ ܡ̣ܢ ܨܲܦܪܵܐ ܠܬܹܐܵܛܪܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and came in the morning to the theater.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܟܲܕ݂ ܢܦܲܠܘ ܙܲܠܝܼ̈ܩܹܐ ܩܲܕ݂ܡܵܝܹ̈ܐ ܕܫܸܡܫܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And when the first rays of the sun fell</ab>
+</div>
+</body></text>
+</TEI>

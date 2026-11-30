@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Zevid the father of R&#x27; Shimon bar Zevid</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710586.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710586.html"><head>Rav Zevid the father of R&#x27; Shimon bar Zevid</head>
+<ab xml:id="s1" xml:lang="he">בברכות לח. משתבחין ליה רבנן לר&#x27; זירא את בר רב זביד אחוה דר&#x27; שמעון בר זביד, ובדק&quot;ס מובא גרסת ישרה ואמיתה שצ&quot;ל את רב זביד אבוה דר&quot;ש בר זביד, דאדם גדול הוא ובקי כברכות, א&quot;ל לכשיבא לידכם הביאוהו לידי, זמנא חדא אקלע לגביה – אמר, זה שאומרים עליו דאדם גדול הוא? וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Berakhot 38a, &quot;The Rabbis praised to R&#x27; Zeira the son of Rav Zevid the brother of R&#x27; Shimon bar Zevid,&quot; and in Dikdukei Soferim a straight and true version is brought that one must read &quot;Rav Zevid the father of R&#x27; Shimon bar Zevid,&quot; &quot;that he is a great man and an expert in blessings. He said to them: &#x27;When he comes to your hand, bring him to my hand.&#x27; One time he happened to come to him&quot; – &quot;he said: &#x27;Is this the one of whom they say that he is a great man?&#x27; etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

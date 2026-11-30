@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Epikulos</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333872.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333872.html"><head>Epikulos</head>
+<ab xml:id="s1" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of a baraita).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר תוספתא חולין רפ&quot;ח ר&quot;א בר&#x27; צדוק אומר העוף עולה עם הגבינה על השולחן, אפיקולוס אומר אינו נאכל, אחרים אומרים עוף נאכל, ומזה אנו רואין בבירור שהוא שם תנא, אבל בחולין קד: תנא אגרא חמוה דר&#x27; אבא עוף וגבינה נאכלין באפיקורן (דרך הפקר, שאינו נזהר בהן, רש&quot;י) הוא תני לה והוא אמר לה בלא נט&quot;י ובלא קינוח הפה. וכן הלאה אמרו והתני אגרא - עוף וגבינה נאכלין באפיקורין ויש אומרים באפקוליס ומפרש שם פי&#x27; מטלית. מזה אנו רואין שלא היתה לפניהם גרסת התוספתא שלנו ובל&quot;ס הצדק עמהן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Tosefta Ḥullin, beginning of chapter 8: &quot;R&#x27; Elazar bar R&#x27; Tzadok says: Fowl may go up with cheese onto the table. Epikulos says: It is not eaten. Others say: Fowl is eaten.&quot; And from this we see clearly that it is the name of a Tanna. However, in Ḥullin 104b: &quot;Agra the father-in-law of R&#x27; Abba taught: Fowl and cheese are eaten be-apikoren&quot; (in an unrestrained manner, that one is not careful with them, Rashi); &quot;he taught it and he explained it: without washing the hands and without wiping the mouth.&quot; And similarly further on they said: &quot;Did not Agra teach: Fowl and cheese are eaten be-apikoren, and some say be-afkolis?&quot; And he explains there its meaning as a cloth. From this we see that our version of the Tosefta was not before them, and without doubt the right is with them.</ab>
+</div>
+</body></text>
+</TEI>

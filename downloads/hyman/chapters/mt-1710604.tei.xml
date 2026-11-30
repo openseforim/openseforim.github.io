@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zutra (Tanna of a Baraita)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710604.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710604.html"><head>R&#x27; Zutra (Tanna of a Baraita)</head>
+<ab xml:id="s1" xml:lang="he">נזכר ברכות יג: מחלוקת עם ר&#x27; יאשיה בענין ק&quot;ש, והגאון שי&quot;ר בכרם חמד ש&quot;ן צד 262 ירצה לומר שאין זה שם עצם פרטי אך הכונה על ר&#x27; יהודה נשיאה שהיה זוטר נגד ר&#x27; יהודה הנשיא זקנו, ושגגה היא כי זה ר&#x27; זוטרא ור&#x27; יאשיה המה שניהם בבלים מהתנאים שהיו בזמן רבי ולכן נזכרו בברייתא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Berakhot 13b in a dispute with R&#x27; Yoshiah regarding the recitation of the Shema. And the Gaon Shlomo Yehuda Rapoport in Kerem Ḥemed, volume 6, page 262, wishes to say that this is not a proper personal name, but rather the intention is to R&#x27; Yehuda Nesiah, who was young [zutar] in comparison to R&#x27; Yehuda HaNasi his grandfather. However, this is an error, for this R&#x27; Zutra and R&#x27; Yoshiah were both Babylonians from among the Tannaim who lived in the time of R&#x27; Yehuda HaNasi, and therefore they were mentioned in a baraita.</ab>
+</div>
+</body></text>
+</TEI>

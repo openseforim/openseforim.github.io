@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Sama</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344885.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344885.html"><head>Rav Sama</head>
+<ab xml:id="s1" xml:lang="he">במנחות מב. יסופר שרבינא ורב סמא הוו יתבי קמיה דר&#x27; אשי, חזייה רב סמא לגלימיה דרבינא דסתר - א&quot;ל לרבינא לא סבר לה מר - א&quot;ל בשעת עשייה איתמר, איכסיף רב סמא א&quot;ל רב אשי לא תתקיף לך, חד מינייהו כתרי מינן (ורבינא מא&quot;י היה, רש&quot;י), וצדק מאוד הגאון בעדה&quot;ד ח&quot;ב צד 474 שצ&quot;ל רב אבא ורב סמא בריה דרבא, וזה רב אבא היה באמת בר א&quot;י כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Menaḥot 42a it is recounted that &quot;Ravina and Rav Sama were sitting before Rav Ashi; Rav Sama saw the cloak of Ravina that had frayed [and the fringes had been drawn closer to the corner] - he said to Ravina: &#x27;Does the master not hold [that this is disqualified as &quot;you shall make, and not from that which is already made&quot;]?&#x27; - he said to him: &#x27;That was stated regarding the time of making.&#x27; Rav Sama was embarrassed; Rav Ashi said to him: &#x27;Do not be distressed, for one of them is like two of us&#x27;&quot; (and Ravina was from Eretz Yisrael, Rashi). And the Gaon, the author of Seder HaDorot, Part 2, page 474, was very right that one must read &quot;Rav Abba and Rav Sama the son of Rava,&quot; and this Rav Abba was indeed a resident of Eretz Yisrael, as is explained in his entry.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר ב&quot;מ י. אחר רבינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned in Bava Metzia 10a after Ravina.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Rav Taḥlifa</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710547.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710547.html"><head>Rav Huna bar Rav Taḥlifa</head>
+<ab xml:id="s1" xml:lang="he">אביו נזכר יומא ו: אמר רב תחליפא אבוה דר&quot;ה בר תחליפא משמיה דרבא וגם הוא אמר תמיד משמיה דרבא כיבמות ח., ב&quot;מ לה., נדה כו., ובקידושין עא. איתא בטעות משמיה דרב וצ&quot;ל משמיה דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His father is mentioned in Yoma 6b: &quot;Rav Taḥlifa the father of Rav Huna bar Taḥlifa said in the name of Rava.&quot; And he too always said [teachings] in the name of Rava, as in Yevamot 8a, Bava Metzia 35a, Niddah 26a; and in Kiddushin 71a it appears in error &quot;in the name of Rav,&quot; and one must read &quot;in the name of Rava.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובזבחים עז. רב רחומי קמיה דרבינא אמר משמיה דר&quot;ה בר תחליפא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Zevaḥim 77a: &quot;Rav Reḥumi before Ravina said in the name of Rav Huna bar Taḥlifa.&quot;</ab>
+</div>
+</body></text>
+</TEI>

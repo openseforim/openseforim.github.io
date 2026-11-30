@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ḥanan the Tailor</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717394.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717394.html"><head>Ḥanan the Tailor</head>
+<ab xml:id="s1" xml:lang="he">בע&quot;ז לט. ר&quot;ה בר מניומי זבן תכלת מאנשי דביתיה דרב עמרם חסידא, אתא לקמיה דרב יוסף, לא הוה בידיה, פגע ביה חנן חייטא א&quot;ל יוסף עניא מנא ליה, בדידי הוה עובדא דזביני תכלתא מאנשי דביתיה דרבנאה אחוה דר&#x27; חייא בר אבא, ואתאי לקמיה דרב מתנה לא הוה בידיה, אתאי לקמיה דרב יהודה מהגרוניא (ובר&quot;ח ובדקדוקי סופרים ליתא תיתב מהגרוניא) א&quot;ל נפלת ליד וכו&#x27;. וזה כונת היוחסין שכתב פ&#x27; התכלת וכונתו שנזכר בענין דין תכלת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Avodah Zarah 39a: &quot;Rav Huna bar Minyomi bought tekhelet [blue wool for fringes] from the members of the household of Rav Amram the Pious. He came before Rav Yosef, [who] did not have [a tradition regarding] it in his hand. Ḥanan the Tailor met him [and] said to him: Poor Yosef, from where would he have [it]? With me there was an incident where I bought tekhelet from the members of the household of Rabbanah the brother of R&#x27; Ḥiyya bar Abba, and I came before Rav Mattanah, [who] did not have [a tradition regarding] it in his hand; I came before Rav Yehudah of Hagronya (and in Rabbenu Ḥananel and in Dikdukei Soferim the word &#x27;of Hagronya&#x27; is not present), [and] he said to me: Thus you have fallen into my hand, etc.&quot; And this is the intention of the Yuḥasin, who wrote &quot;the chapter Ha-Tekhelet,&quot; and his intention is that he is mentioned regarding the matter of the law of tekhelet.</ab>
+</div>
+</body></text>
+</TEI>

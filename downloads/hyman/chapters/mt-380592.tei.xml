@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Avin (or Bar Uva)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380592.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380592.html"><head>Bar Avin (or Bar Uva)</head>
+<ab xml:id="s1" xml:lang="he">היה דרשן מפואר עוד בימי רבא כמו&quot;ק כה: רבא כי הוה אתי דיגלת (ופרש&quot;י בע&quot;י כי היה עובר הדקל, ל&quot;א שהיה חדקל גדול ויצא לשטוף) אמר לו לבר אבין קום אימא מלתא קום ואמר באו רוב השלישית במים זכור ורחם תעינו מאחריך כאשה מבעלה אל תזניחנו כאות מי מרה, והאריך ימים עד שגם בימי רב אשי היה הוא וחבירו בר קיפוק הספדנין כדאמרו שם שא&quot;ל רב אשי לבר קיפוק ההוא יומא (דנח נפשיה דרבינא, ר&quot;ח) מאי אמרת, א&quot;ל אמינא אם בארזים נפלה שלהבת - א&quot;ל בר אבין ח&quot;וש - ומאי אמרת? אמינה בכו לאבלים - חלשה דעתיה (דרב אשי) עלייהו ואתהפוך כרעייהו, וההוא יומא (שנפטר רב אשי ויותר נראה שקאי על רבינא) לא אתו לאספודיה, והיינו דאמר רב אשי לא בר קיפוק חליץ ולא בר אבין (ובספר היוחסין גרס בר אובא ובר קיפוץ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a distinguished preacher already in the days of Rava, as [stated in] Moed Katan 25b: When Rava came to the Tigris (and Rashi in Ein Yaakov explained: when he was crossing the Tigris; another version: when the Tigris was high and overflowed to flood), he said to Bar Avin, &quot;Stand up and say a word.&quot; He stood up and said, &quot;Most of the third have come into the water; remember and have mercy. We have strayed from after You like a woman from her husband; do not forsake us, as [at] the sign of the waters of Marah.&quot; And he lived a long life, until even in the days of Rav Ashi he and his colleague Bar Kipok were the eulogizers, as they said there, that Rav Ashi said to Bar Kipok, &quot;On that day (when Ravina passed away — Rabbenu Ḥananel), what will you say?&quot; He said to him, &quot;I will say: If a flame has fallen among the cedars...&quot; Bar Avin said to him, &quot;Heaven forbid!&quot; &quot;And what will you say?&quot; &quot;I will say: Weep for the mourners...&quot; His (Rav Ashi&#x27;s) mind grew faint toward them, and their feet were turned [crippled], and on that day (when Rav Ashi passed away, and it seems more likely that it refers to Ravina) they did not come to eulogize him, and that is what Rav Ashi said: &quot;Neither Bar Kipok nor Bar Avin may perform ḥalitzah&quot; (and in Sefer HaYuḥasin the reading is Bar Uva and Bar Kifutz).</ab>
+</div>
+</body></text>
+</TEI>

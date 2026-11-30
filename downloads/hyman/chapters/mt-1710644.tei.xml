@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zakkai (Amora)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710644.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710644.html"><head>R&#x27; Zakkai (Amora)</head>
+<ab xml:id="s1" xml:lang="he">כפי הנראה היה תלמידו דשמואל כיבמות סז. א&quot;ל שמואל לרב חנא בגדתאה – יתיב ר&#x27; זכאי, ובעירובין מט. א&quot;ל ר&#x27; אבא לרב יהודה במעצרתא דבי רב זכאי, ובסנהדרין ע. אמר מר עוקבא א&quot;ר זכאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">It appears that he was a disciple of Shmuel, as in Yevamot 67a: Shmuel said to Rav Ḥana Bagdataah, &quot;R&#x27; Zakkai was sitting,&quot; and in Eruvin 49a: R&#x27; Abba said to Rav Yehudah in the winepress of the house of Rav Zakkai, and in Sanhedrin 70a: Mar Ukva said that R&#x27; Zakkai said.</ab>
+<ab xml:id="s2" xml:lang="he">ואח&quot;כ עלה לא&quot;י והיה התנא שונה ברייתות בישיבת ר&#x27; יוחנן כירושלמי שבת פ&quot;ז רה&quot;א תנא ר&#x27; זכאי קומי ר&quot;י זיבח קיטר – א&quot;ל ר&quot;י בבליא עבדת בידך תלת נהרין ואיתברת אינו חייב אלא אחת, וכן הוא בסנהדרין סב. תני ר&quot;ז קמיה דר&quot;י זיבח – א&quot;ל פוק תני לברא, וכן ביבמות פ&quot;ח ה&quot;ג תני קומי ר&quot;י בת גר עמוני כשרה – א&quot;ל ר&quot;י בבלייא עברת בידך ג&#x27; נהרין ואיתברת, וכן הוא יבמות עז: ור&#x27; יוחנן א&quot;ל פוק תני לברא, וכן עירובין ט. תני ר&quot;ז קמיה דר&quot;י בין לחיים – א&quot;ל פוק תני לברא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And afterward he went up to Eretz Yisrael and was the Tanna who recited beraitot in the academy of R&#x27; Yoḥanan, as in Yerushalmi Shabbat, chapter 7, beginning of halakhah 1: R&#x27; Zakkai recited before R&#x27; Yoḥanan, &quot;He slaughtered, he burned incense&quot;—R&#x27; Yoḥanan said to him, &quot;Babylonian! You crossed three rivers with it in your hand and it broke [i.e., you forgot it]; he is liable for only one.&quot; And so it is in Sanhedrin 62a: R&#x27; Zakkai recited before R&#x27; Yoḥanan, &quot;He slaughtered&quot;—he said to him, &quot;Go out, recite it outside.&quot; And similarly in Yerushalmi Yevamot 8:3: He recited before R&#x27; Yoḥanan, &quot;The daughter of an Ammonite convert is fit [to marry into the priesthood]&quot;—R&#x27; Yoḥanan said to him, &quot;Babylonian! You crossed three rivers with it in your hand and it broke.&quot; And so it is in Yevamot 77b, and R&#x27; Yoḥanan said to him, &quot;Go out, recite it outside.&quot; And similarly in Eruvin 9a: R&#x27; Zakkai recited before R&#x27; Yoḥanan, &quot;Between the side-posts&quot;—he said to him, &quot;Go out, recite it outside.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובנדה מא:, יומא פ&quot;ו סה&quot;ו תני ר&#x27; זכאי, ובסוכה פ&quot;ד ה&quot;ג דרש ר&#x27; זכאי – ושכנת בשדה ושכינתי בשדה, ומשם שלח למר עוקבא בדין שבועה ככתובות פז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Niddah 41b, [and] Yerushalmi Yoma, chapter 6, end of halakhah 6: R&#x27; Zakkai recited. And in Yerushalmi Sukkah 4:3: R&#x27; Zakkai expounded, &quot;&#x27;And you shall dwell [ve-shakhanta] in the field&#x27;—and My Divine Presence [u-Shekhinati] is in the field.&quot; And from there [Eretz Yisrael] he sent to Mar Ukva regarding the law of an oath, as in Ketubot 87a.</ab>
+</div>
+</body></text>
+</TEI>

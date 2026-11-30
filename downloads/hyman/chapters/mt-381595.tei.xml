@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Gurion</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381595.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381595.html"><head>R&#x27; Gurion</head>
+<ab xml:id="s1" xml:lang="he">בשבת לג: א&quot;ר גוריון ואיתימא רב יוסף בר שמעיה בזמן שהצדיקים בדור הצדיקים נתפסים על הדור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Shabbat 33b: R&#x27; Gurion said, and some say Rav Yosef bar Shemayah: &quot;At a time when there are righteous people in a generation, the righteous are seized [for the sins of] the generation.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובירושלמי מו&quot;ק פ&quot;ג ה&quot;ה-יג: ר&#x27; יונה סלק לגבי ר&#x27; גוריין נפק לגביה לביש סנדלא (והיה אבל ושבת היה) א&quot;ל ר&#x27; יונה מה את סביר דילפינן עובדא מינך? לא ילפינן עובדא מן בר נש זעיר, ובמע&quot;ש פ&quot;ב ה&quot;ב ונזיר רפ&quot;ח, ר&#x27; גוריין בשם ר&#x27; יוסי בר חנינא, ובגיטין פ&quot;ה ה&quot;V אמר בשם רשב&quot;ל ובמגילה פ&quot;ג ה&quot;א ר&#x27; גוריון אמר, מונדלאי שאלין לרשב&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yerushalmi Moed Katan 3:5 (13b): &quot;R&#x27; Yonah went up to visit R&#x27; Gurion, [and R&#x27; Gurion] came out toward him wearing his sandal&quot; (and he was a mourner, and it was Shabbat). &quot;R&#x27; Yonah said to him: &#x27;What do you think, that we will learn a practical ruling from you? We do not learn a practical ruling from a minor person!&#x27;&quot; And in Yerushalmi Maaser Sheni 2:2 and Yerushalmi Nazir, the start of chapter 8, R&#x27; Gurion [said] in the name of R&#x27; Yosi bar Ḥanina. And in Yerushalmi Gittin 5:6 [?] he said in the name of Resh Lakish. And in Yerushalmi Megillah 3:1: &quot;R&#x27; Gurion said: The people of Magdala asked Resh Lakish.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובפאה פ&quot;ג ה&quot;ט אחתיה דר&#x27; גוריין כתבה נכסה לאחוה ואזיל אחיה רבה פייסה - אתאי עובדא קומי דר&#x27; אימי, ואולי אחיו הוא ר&#x27; מנחם שנזכר ב&quot;מ פ&quot;ט ה&quot;ח</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Peah 3:9: &quot;The sister of R&#x27; Gurion wrote over her property to her brother, and her older brother went and appeased her — the case came before R&#x27; Immi.&quot; And perhaps his brother is R&#x27; Menaḥem, who is mentioned in Yerushalmi Bava Metzia 9:8.</ab>
+</div>
+</body></text>
+</TEI>

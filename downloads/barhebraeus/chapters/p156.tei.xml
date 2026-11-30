@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 156</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p156.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p156.html"><head>Page 156</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݂ܒ݂ܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">36 ܟܲܕ݂ ܫܠܝܼܚܝܼܢ ܘ̄ܘܼ̣ܘ ܡܲܩܪ̈ܒ݂ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">36 when the combatants were stripped,</ab>
+<ab xml:id="s3" xml:lang="syr">ܟܲܕ݂ ܫܠܲܚܼܘ ܐܸܢܘܿܢ ܐܲܪ̈ܡܢܵܝܹܐ ܫܒܲܩܲܐ ܘܲܫܡܝܼܛܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">when the Armenians stripped them and left them plundered {OCR?},</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܤܘܿܓ݂ܐܗܘܿܢ ܐܸܬ݂ܡ̣ܤܝܼܘ ܒܬܲܠܓܵܐ ܘܡܝܼܬ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and most of them were dissolved in the snow and died.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒ݂ܵܬܲܪܟܸܢ ܐܸܬ݂ܐ ܒܘܿܓ݂ܵܐ ܪܹܫܚܲܝܠܵܐ ܪܲܒܵܐ ܕܛܲܝܵܝܹ̈ܐ ܘܲܫ݂ܒ݂ܵܐ ܠܐܲܪܡܵܢܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And afterward Bugha, the great general of the Tayyaye (Arabs), came and took Armenia captive,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܩ̣ܛܲܠ ܒܵܗ̇ ܤܲܓ݁ܝܹ̈ܐܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and killed many in it.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܐܸܙܲܠ̣ ܗ݀ܘ ܒܘܿܓܵܐ ܥܲܠ ܙܝܼܪܵܟ݂ (ܙܲܝܪܵܟ݂݁) ܬܘܼܪܟܵܝܵܐ ܕܲܡ̣ܪܲܕ݂ ܗ̄ܘܵܐ ܒܬܸܦܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And a little later, this same Bugha went against Zirak (Zayrak) the Turk who had rebelled in Tiflis,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܩܲܛ̣ܠܹܗ ܠܡܵܪܘܿܕܵܐ ܥܲܠ ܢܲܗܪܵܐ ܟܘܼܪ ܗܵܘ̇ ܕܲܒ݂ܡܸܨܥܲܬ݂ ܬܸܦܠܝܼܣ ܥܵܒܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he killed the rebel by the Kur River, the one that passes through the midst of Tiflis.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܵܘܚܸܕ݂ ܒܵܗ̇ ܒܲܡܕܝܼܢ̄ܬܵܐ ܢܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And he set fire to the city,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܝܼܩܸܕ݂ ܒܵܗ̇ ܐܲܝܟ݂ ܚܲܡܫܝܼܢ ܐܲܠܦܲܝ̈ܐ ܒܢܲܝ̈ܢܵܫܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and about fifty thousand human beings were burned in it.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܡܸܛܠ ܕܟ݂ܠܗܘܿܢ ܒܸܢܝܵܢܹܝ̈ܗ̇ ܡ̣ܢ ܩܲܝ̈ܤܹܐ ܐܸܢܘܿܢ ܕܐܲܪܙܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And because all its buildings were of cedar wood,</ab>
+<ab xml:id="s12" xml:lang="syr">ܕܲܥܓܲܠ ܡܸܬ݂ܢܲܒ݂ܪܫܝܼܢ ܘܲܥܓ݁ܲܠ ܕܵܥ̇ܟܪ݁ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">which quickly catch fire and quickly extinguish,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܠܵܐ ܡܲܓܪܵܢ ܓܘܼܡܪ̈ܲܝܗܘܿܢ ܐܲܝܟ݂ ܕܒܲܠܘܼܛܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and their embers do not endure like those of oak,</ab>
+<ab xml:id="s14" xml:lang="syr">ܒܚܲܕ݂ ܝܵܘܡܵܐ ܡܸܢܕܪܹܫ ܕܲܥܟܘܼܗ̇ ܠܢܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">in one day they extinguished the fire again.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܒ݂̈ܢܲܝ ܚܸܡܨ ܬܘܼܒ݂ ܫ̣ܪܲܕܘ ܥܲܠ ܡܕܲܒ݁ܪܵܢܵܐ ܕܲܡܕܝܼܢ̄ܬܵܐ ܘܩܲܛ̣ܠܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And the people of Homs again rebelled against the governor of the city and killed him.</ab>
+<ab xml:id="s16" xml:lang="syr">ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܟܲܕ݂ ܚ̣ܙܵܘ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">At this time, when the Tayyaye saw</ab>
+<ab xml:id="s17" xml:lang="syr">ܕܐܲܢ̄ܬ݁ܬ݂ܵܐ ܗ̄ܝ̣ ܕܲܡܕܲܒ݁ܪܵܐ ܠܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">that it was a woman who was governing the empire of the Romans,</ab>
+<ab xml:id="s18" xml:lang="syr">ܒܲܤܲܪܼܘ ܥܠܲܝܗܘܿܢ ܘܲܫ̣ܪܵܐܘܼܗܝ ܠܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">they despised them and broke the peace.</ab>
+<ab xml:id="s19" xml:lang="syr">ܗܵܝܕܲܝܼܢ ܬܹܐܘܿܕܘܿܪܵܐ ܡܲܠܟ݁ܬ݂ܵܐ ܫܲܕܪܲܬ݀ ܚܲܝܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Then Queen Theodora sent an army of the Romans,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܥܲܠ̣ ܠܩܝܼܠܝܼܩܝܼܵܐ ܒܲܫܢܲܬ݂ ܝܐܩܥܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and it entered Cilicia in the year 1172 [AG],</ab>
+<ab xml:id="s21" xml:lang="syr">1172 ܕܝܵܘ̈ܢܵܝܹܐ (801 ܠܡܵܪܲܢ؟):</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">1172 of the Greeks (801 to our Lord?):</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܐ (ܘܲܫܒ݂ܵܘ) ܠܟ݂ܠܹܗ ܐܲܬ݂ܪܵܐ ܕܐܲܢܵܙ̇ܪܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and plundered the whole region of Anazarbus.</ab>
+<ab xml:id="s23" xml:lang="syr">ܡܘܼܬܵܘܲܪܸܠ ܕܹܝܢ ܟܲܕ݂ ܫܡܲܥ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Now when al-Mutawakkil heard this,</ab>
+<ab xml:id="s24" xml:lang="syr">ܫܲܕܲܪ ܠܢܲܫܝܼܦ ܐܸܘܢܘܿܟ݂ܤܵܐ ܠܘܵܬ݂ܵܗ̇ ܒܐܝܼܙܓܲܕܘܼܬ݂ܵܐ ܡܸܛܠ ܫܲܝܢܵܐ ܘܡܸܛܠ ܦܘܼܪܩܵܢ ܐܲܤܝܼܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">he sent Nasif the eunuch to her on an embassy concerning peace and the redemption of captives.</ab>
+<ab xml:id="s25" xml:lang="syr">ܗ݀ܝ ܕܹܝܢ ܦܲܢ̣ܝܲܬ݀ ܕܫܲܝܢܵܐ ܠܲܡ ܥܵܒܹܕܝܼܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">She, however, replied: &quot;We will make peace,</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܸܠܵܐ ܡ̣ܢ ܐܲܝܟܵܐ ܠܟ݂ܘܿܢ ܥܸܤܪܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܐܲܤܝܼܪܹ̈ܐ ܟܪܸ̈ܤܛܝܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">but from where do you have twenty thousand Christian captives,</ab>
+<ab xml:id="s27" xml:lang="syr">ܐܲܟ݂ܡ̇ܢ ܕܝܵܗܒ݁ܝܼܬ݁ܘܿܢ ܒܦܘܼܪܩܵܢ ܗܵܠܹܝܢ ܛܲܝܵܝܹ̈ܐ ܕܲܠܘܵܬ݂ܝ؟ ܒܲܕܓ݂ܘܿܢ ܐܲܝܟܲܢ ܕܗ݀ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">so that you may give them in exchange for these Tayyaye who are with me?&quot; Therefore, whatever the case,</ab>
+<ab xml:id="s28" xml:lang="syr">ܟܲܕ݂ ܫܲܕܠܵܗ̇ ܐܹܘܢܘܿܟ݂ܤܵܐ ܫܡܸܠܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">when the eunuch enticed her with complete satisfaction {OCR?},</ab>
+<ab xml:id="s29" xml:lang="syr">ܚܲܪܪܲܬ݀ ܬܡܵܢܝܵܐ ܐܲܠܦܲܝ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">she released eight thousand,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܬ݂ܪܸܥܤܲܪ ܐܲܠܦܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and twelve thousand,</ab>
+<ab xml:id="s31" xml:lang="syr">ܐܸܡ̣ܪܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">she said,</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܗܵܠܹܝܢ ܥܡܲܕ݂ܘ ܘܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܗܘ݀ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">&quot;These have been baptized and have become Christians;</ab>
+<ab xml:id="s33" xml:lang="syr">ܠܵܐ ܡܲܨܝܵܐ ܠܲܢ ܕܢܸܬܲܠ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">it is not possible for us to give them up.&quot;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And it is said</ab>
+<ab xml:id="s35" xml:lang="syr">ܕܟܲܕ݂ ܫܩܲܠ̣ ܗܵܠܹܝܢ ܘܲܢܦܲܩ̣ ܗ݀ܘ ܢܲܫܝܼܦ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">that when this Nasif took these and departed,</ab>
+<ab xml:id="s36" xml:lang="syr">ܠܟ݂ܠܗܘܿܢ ܩܲܛ̣ܠܲܬ݀ ܬܹܐܘܿܕܘܿܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Theodora killed them all,</ab>
+<ab xml:id="s37" xml:lang="syr">ܡܸܛܠ ܕܲܚ̣ܙܵܬ݀ ܕܐܸܨܛ̣ܠܝܼܘ ܠܡܲܦܲܩܬܵܐ ܒܵܬܲܪ ܕܗܲܝܡܸܢܼܘ ܘܲܥ̣ܡܲܕ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">because she saw that they were inclined to go out after they had believed and been baptized.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܐ̄ܚܪ̈ܵܢܹܐ ܐܵܡ̇ܪܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And others say</ab>
+<ab xml:id="s39" xml:lang="syr">ܕܢܝܼܩܘܿܠܵܐ ܐܹܘܢܘܿܟ݂ܤܵܐ ܕܝܼܠܵܗ̇ ܩܲܛܸܠ̣ ܐܸܢܘܿܢ ܕܠܵܐ ܦܘܼܩܕܵܢ ܡܲܠܟ݁ܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">that Nicolaus, her own eunuch, killed them without the queen&#x27;s command.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܢܦܲܩ̣ ܥܲܡܵܐ ܡ̣ܢ ܚܵܒܵܫܵܝܹ̈ܐ ܕܡܸܬ݂ܩܪܹܝܢ ܒܘܿܓܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And in this same year, a people from among the Abyssinians who are called Beja went forth,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܩܲܛܸܠ̣ ܠܟ݂ܠܗܘܿܢ ܛܲܢܵܝܹ̈ܐ ܕܦܵܠ̇ܚܝܼܢ ܗ̄ܘ̣ܵܘ ܒܡܹܛܵܠܝ̈ܩܘܿ ܕܕܲܗܒ݂ܵܐ ܘܟܹ̈ܐܦܹܐ ܛܒ̈ܬ݂ ܕܒܹܝܬ݂ ܬܚܘ̈ܡܹܐ ܕܡܸܨܪܹܝܢ ܘܲܕܒ݂ܘܿܓ݂ܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and killed all the Tayyaye who were working in the mines of gold and precious stones that were between the borders of Egypt and the Beja.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܸܙܲܠ ܥܠܲܝܗܘܿܢ ܪܹܫ ܚܲܝܠܵܐ ܕܛܲܝܵܝܹ̈ܐ ܕܲܫܡܹܗ ܗ̄ܘ̣̣ܵܐ ܥܲܢܒܲܤܵܗ ܒܥܸܤܪܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܪ̈ܲܟܵܒܹܐ ܘܪܸ̈ܓ݂ܠܹܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And a general of the Tayyaye named Anbasa went against them with twenty thousand horsemen and foot soldiers</ab>
+</div>
+</body></text>
+</TEI>

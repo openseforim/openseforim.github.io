@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abaye bar Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333272.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333272.html"><head>Abaye bar Avin</head>
+<ab xml:id="s1" xml:lang="he">הוא ואחיו רב חנינא היו תלמידי דרבה כפסחים לד. שתנו תרומות בי רבה פגע בהו רבא בר מתנו אמר להו מאי אמריתו בתרומות דבי מר, ואביי היה כמו חברם כדמצינו שישב עמהם כעירובין סב. פט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He and his brother Rav Ḥanina were students of Rabbah, as in Pesaḥim 34a, where they studied [Tractate] Terumot in the house of Rabbah, [and] Rava bar Mattana met them [and] said to them, &quot;What do you say regarding the Terumot of the master&#x27;s house?&quot; And Abaye was like their colleague, as we find that he sat with them, as in Eruvin 62a, 89a.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכרו בכל מקום ביחד בלשון דאמרי תרוייהו כבכרכות כט:, שבת פו:, עירובין סב. פז: פט., יבמות לו. קח., ב&quot;ב פז:, בכורות מב:, ובכריתות ס. איתא אמי בר אבין וצ&quot;ל אביי, ובמגילה ז: שהיו מחלפים סעודתייהו בפורים, (לצאת ידי משלוח מנות או בפיר&quot;שי זה אוכל בשנה זו עם זה ובשנה הבאה להיפוך).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And they are mentioned in every place together with the expression &quot;who both say,&quot; as in Berakhot 29b, Shabbat 86b, Eruvin 62a, 87b, 89a, Yevamot 36a, 108a, Bava Batra 87b, Bekhorot 42b. And in Keritot 5a [?] it is found &quot;Ami bar Avin,&quot; and one must read &quot;Abaye.&quot; And in Megillah 7b [it is stated] that they used to exchange their meals on Purim (to fulfill the obligation of sending portions, or according to the commentary of Rashi, this one eats in this year with that one, and in the coming year the reverse).</ab>
+</div>
+</body></text>
+</TEI>

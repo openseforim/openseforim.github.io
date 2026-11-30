@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 1</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p001.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p001.html"><head>Page 1</head>
+<ab xml:id="s1" xml:lang="syr">ܟܲܕ݂ ܠܬܲܥܕܝܼܪܘܼܬ݂ܵܐ ܕܲܬ݂ܠܝܼܬ݂ܝܘܼܬ݂ܵܐ ܩܲܕܝܼܫܬܵܐ ܐܲܒ݂ܵܐ ܘܲܒ݂ܪܵܐ ܘܪܘܼܚܵܐ ܩܲܕܝܼܫܵܐ ܕ ܐܲܠܵܗܵܐ ܫܲܪܝܼܪܵܐ ܩܵܪܹܝܢܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">As we call upon the help of the Holy Trinity, Father, Son and Holy Spirit, one {OCR: ܕ for ܚܕ} true God,</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܫܲܪܹܝܢܲܢ ܠܲܡܦܲܓ݂ܪܵܦܘܼ ܟܬ݂ܵܒ݂ܵܐ ܕܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܒ̈ܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">we begin to write the book of the Chronography (lit. the writing of the times) {OCR: ܒ̈ܢܐ for ܙܒ̈ܢܐ},</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܤܝܼܡ ܠܡܵܪܝ ܓܪܝܼܓܘܿܪܝܼܘܿܣ ܡܲܦܪܝܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">composed by Mar Gregory the Maphrian,</ab>
+<ab xml:id="s4" xml:lang="syr">ܢܘܼܗܪܵܐ ܕܡܲܕܢܚܵܐ ܘܲܕ݂ܡܲܥܪ̱ܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">light of the East and of the West,</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܗ݀ܘ ܐܲܒ݁ܘܼܐ̄ܠܦܲܪܵܓ݂ ܒܲܪ ܐܲܗܪܘܿܢ ܐ̄ܤܝܵܐ ܕܡ̣ܢ ܡܝܼܠܝܼܛܝܼܢܝ ܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">that is, Abu&#x27;l-Faraj son of Aaron the physician, of the city of Melitene {OCR: ܕܝܢܬܐ for ܡܕܝܢܬܐ},</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܡܸܬ݁ܕܲܠܲܠ ܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">who is called Bar Ebraya (Barhebraeus).</ab>
+<ab xml:id="s7" xml:lang="syr">ܩܲܕ݂ܡܵܐܝܼܬ݂ ܥܘܼܬܵܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">First, a preface.</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܲܠܵܗܵܐ ܥܲܕܲܪ ܠܲܡܚܝܼܠܘܼܬ݂ܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">O God, help my weakness.</ab>
+<ab xml:id="s9" xml:lang="syr">ܡܒܲܪܲܟ݂ ܐܲܢ̄ܬ݁ ܗ̣̄ܘ ܡܵܪܝܵܐ ܘܡܵܪܵܐ ܕܟ݂ܠ ܫܘܼܪܵܝܵܐ ܘܲܫܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Blessed are You, Lord and master of every beginning and every end,</ab>
+<ab xml:id="s10" xml:lang="syr">ܐܲܢ̄ܬ݁ ܗܼ̄ܘ ܩܲܕ݂ܡܵܝܵܐ ܘܐܲܢ̄ܬ݁ ܗ̣̄ܘ ܐ̄ܚܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">You are the first and You are the last.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܠܘܵܬ݂ܵܟ݂ ܡܸܬ݁ܛܲܝܒ݂ܵܐ ܟܠ ܡܲܪܕܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Toward You every course [of things] is directed,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܠܵܟ݂ ܡܸܬ݁ܬ݁ܚܝܼܒ݂ܵܐ ܟܠ ܬܵܘܕܝܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and to You every thanksgiving is due;</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܠܲܒ݂ܪܵܐ ܡܸܠܬ݂ܵܐ ܚܲܝܠܵܐ ܕܚܸܟ݂ܡܬ݂ܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and to the Son, the Word, the power of Your wisdom,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܠܪܘܼܚܵܐ ܩܲܕܲܝܼܫܵܐ ܚܲܝܹ̈ܐ ܕܐܝܼܬ݂ܘܼܬܵܟ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and to the Holy Spirit, the life of Your being,</ab>
+<ab xml:id="s15" xml:lang="syr">ܡ̣ܢ ܡܬ݂ܘܿܡ ܘܗܵܫܵܐ ܘܲܠܥܵܠܲܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">from eternity, now and for ever.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܡܸܛܠ ܕܚܲܝ̄ܘܬܵܐ ܗܵܕܹܐ ܡܠܝܼܠܬܵܐ ܠܡܸܕܲܥ ܟܹܐܢܘܼܬ݂ܵܐ ܕܲܬ݂ܫܲܒ݁ܚܝܼܗ̇ ܘܛܵܒ݂ܬܵܐ ܕܬܸܫܟ݁ܚܝܼܗ̇ ܐܸܬ݂ܒܲܪܝܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And since this rational living being [man] was created to know righteousness, that it may praise it, and goodness, that it may attain it,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܠܝܼܕܲܥܬ݂ܵܐ ܡ̇ܢ ܗܵܝ ܩܲܕ݂ܡܵܝܬܵܐ ܡ̣ܢ ܚܘܼ̈ܫܵܒܹܐ ܥܵܬ݂ܪܵܐ ܬܹܐܘܿܪ̈ܝܼܛܝܼܩܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and [since] it [gains] the first kind of knowledge from rich theoretical reflections,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܠܗܵܕܹܐ ܕܬܲܪܬܹܝܢ ܡ̣ܢ ܫܸܡ̈ܥܹܐ ܝܵܬ݂ܪܵܐ ܦܪ̈ܲܩܛܝܼܩܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and the second from abundant practical teachings (lit. things heard),</ab>
+<ab xml:id="s19" xml:lang="syr">ܡܲܥܗܕܵܢܘܼܬ݂ ܤܘܼܥܪ̈ܵܢܹܐ ܐܵܪܵܐ ܕܲܒ݂ܟ݂ܠܕܵܪ ܘܕܵܪ ܛܵܒܹ̈ܐ ܘܒ݂ܝܼ̈ܫܹܐ ܐܸܫܬܲܡܲܫܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">the record of the events, good and bad, which took place in every generation</ab>
+<ab xml:id="s20" xml:lang="syr">ܝܘܼܬ݂ܪܵܢܵܐ ܠܵܘ ܙܥܘܿܪܵܐ ܡܫܲܟ݁ܢܵܐ ܠܟ݂ܠܗܘܿܢ ܐܲܝܠܹܝܢ ܕܛܵܒ݂ܬ݂ܵܐ ܐܲܟ݂ܝܼܦܝܼܢ ܠܡܸܩܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">brings no small profit to all those who care to acquire good</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܒ݂ܝܼܫܬܵܐ ܝܲܨܝܼܦܝܼܢ ܠܡܸܤܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and are eager to hate evil;</ab>
+<ab xml:id="s22" xml:lang="syr">ܟܲܕ݂ ܠܲܡܝܲܬ݁ܪ̈ܵܘܵܬ݂ܵܐ ܕܡܵܢܝܵܐ ܠܡܸܒ݂ܕܲܩ ܡ̇ܠܲܒ݂ܛܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">for it spurs [the reader] to search out the virtues of the former {OCR: ܕܡܢܝܐ, not certain},</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܠܲܫܟ݂ܝܼܪ̈ܘܵܬ݂ܵܐ ܕܬ݂ܵܢܝܵܐ ܠܡܸܙܢܲܩ ܡܚܲܦ̇ܛܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and goads [him] to spring away from the vices of the latter.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܟܲܕ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And when … [continued on p. 2]</ab>
+<ab xml:id="s25" xml:lang="syr">11 ܨܚܚ̈ܐ ܐܚܪ̈ܢܸܐ: ܝܘܼܬܪ̈ܵܢܹܐ ܠܵܘ ܙܥܘܿܪܹ̈ܐ. 1) ܕܛܵܒ݂ܬܵܐ ܐܵܟܲܦܝܼܢ ܠܡܸܩܢܵܐ: ܘܒܝܼܫܬܵܐ ܝܨ̈ܦܝܼܢ ܠܡܸܤܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Note: other manuscripts: &quot;no small profits&quot; (plural). (1) [variant:] &quot;who care to acquire good and are eager to hate evil&quot;.</ab>
+</div>
+</body></text>
+</TEI>

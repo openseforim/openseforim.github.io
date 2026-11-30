@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 119</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p119.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p119.html"><head>Page 119</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ ܝܝ ܡܲܠܟܹ̈ܐ ܐܲܪ̈ܒ݂ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The tenth dynasty: the Arab kings.</ab>
+<ab xml:id="s2" xml:lang="syr">ܚܲܝܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">army.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܤܲܓ݁ܝ̈ܐܹܐ ܡ̣ܢ ܐܝܼܓ݂ܘ̈ܦܛܵܝܹܐ ܐܸܬ݂ܩ̣ܛܸܠܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And many of the Egyptians were killed,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܕܫܲܪܟܵܐ ܒܐܸܠܦܹ̈ܐ ܥܪܲܩܘ ܘܒܲܫܢܲܬ݂ .</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and the rest fled in ships. And in the year</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܠܛ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">1039 [of the Greeks],</ab>
+<ab xml:id="s6" xml:lang="syr">1039.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">1039,</ab>
+<ab xml:id="s7" xml:lang="syr">ܬܘܼܒ݂ ܥܲܠ̣ ܡܲܤܠܸܡܵܐ ܠܐܲܪܥܵܐ ܕܛܘܼܪ̈ܩܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Maslama again invaded the land of the Turks,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܚܲܒ݂ܘ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and the Arabs were defeated,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܫ̣ܒܲܩܘ ܝܼܩܲܪܬܗܘܿܢ ܘܲܥܪܲܩܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and they abandoned their baggage and fled.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܐܡܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in the year 1042 [of the Greeks],</ab>
+<ab xml:id="s11" xml:lang="syr">1042.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">1042,</ab>
+<ab xml:id="s12" xml:lang="syr">ܢܦܲܩܼܘ ܓܘܼܪ̈ܩܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">the Turks {OCR: ܓܘܪ̈ܩܝܐ for ܛܘܪ̈ܩܝܐ?} went forth</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܕ݂ܒܲܫܼܘ ܡܕܝ̈ܢܵܬ݂ܵܐ ܕܐܵܕ݂ܘܿܪܒܹܝܓܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and captured the cities of Azerbaijan.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܸܙܲܠ̣ ܥܠܲܝܗܘܿܢ ܡܲܤܠܸܡܵܐ ܒܚܲܝܠܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Maslama went against them with a large army,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܸܬ݂ܩܛܸܠܘ ܡ̣ܢ ܬܪ̈ܲܝܗܘܿܢ ܓܲܒܹ̈ܐ ܐܲܠܦܹ̈ܐ ܘܪܸ̈ܒ݁ܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and thousands and tens of thousands were killed on both sides.</ab>
+<ab xml:id="s16" xml:lang="syr">ܛܘܼܪ̈ܩܵܝܹܐ ܕܹܝܢ ܟܲܕ݂ ܠܲܡܕܝܼ̈ܢܵܬ݂ܵܐ ܕܲܟ݂ܒܲܫܼܘ ܐܸܚܲܕ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Now the Turks, when they held the cities they had conquered,</ab>
+<ab xml:id="s17" xml:lang="syr">ܥܲܠ ܫܲܪܟܵܐ ܕܐܘܼܚܕܵܢܵܐ ܕܛܲܝܵܝܹ̈ܐ ܠܵܐ ܤܠܸܩܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">did not advance against the rest of the Arabs&#x27; territory.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܥܒܲܕ݂ܘ ܛܲܝܹ̈ܐ ܫܲܝܢܵܐ ܥܲܡ ܛܘܼܪ̈ܩܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And the Arabs made peace with the Turks.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܥܲܠܼܘ ܬܘܼܒ݂ ܛܲܝܵܝܹ̈ܐ ܠܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܥܲܡ ܡܘܼܥܵܐܘܝܵܗ ܒܪܹܗ ܕܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And the Arabs entered the territory of the Romans again with Mu&#x27;awiya the son of the king (Caliph),</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܥ݂ܩܲܪܘ ܫܘܼܪܹ̈ܝܗ̇ ܕܓܲܢܓܪܵܐ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and they tore down the walls of the city of Gangra,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܢܩܲܫܼܘ ܥܲܠ ܢܝܼܩܝܼܵܐ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and they went and struck against the city of Nicaea.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܟܲܕ݂ ܝܵܘ̈ܡܵܬܵܐ ܐܲܪܒ݁ܥܝܼܢ ܐܲܩܪܸܒ݂ܘ ܘܲܥ݂ܩܲܪܘ ܠܫܘܼܪܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And when they had fought for forty days and torn down its wall,</ab>
+<ab xml:id="s23" xml:lang="syr">ܪ̈ܗܘܿܡܵܝܹܐ ܕܒ݂ܵܗ̇ ܒܐܸܠܦܹ̈ܐ ܥܪܲܩܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">the Romans who were in it fled in ships.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܛܲܝ̈ܝܹ̈ܐ ܢܲܤܒ݁ܘܼܗ̇ ܘܐܲܚ̣ܪܒ݂ܘܼܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And the Arabs captured it and destroyed it.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܗܹܫܵܐܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And Hisham gave orders,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܛܸܠܘ ܟܠܗܘܿܢ ܐܲܤܝܼܪܹ̈ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and all the Roman prisoners were killed,</ab>
+<ab xml:id="s27" xml:lang="syr">ܡܸܛܠ ܕܲܫܡܲܥ ܕܠܹܐܘܿܢ ܩ̣ܛܲܠ ܠܐܲܤܝܼܪܹ̈ܐ ܕܛܲܝ̈ܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">because he heard that Leo had killed the Arab prisoners.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܠܹܐܘܿܢ ܡܲܠܟܵܐ ܢܤܲܒ݂ ܠܒܲܪܬܹܗ ܕܟ݂ܵܐܩܵܐܢ ܡܲܠܟܵܐ ܕܟܲܙܵܪ̈ܵܝܹܐ ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܠܲܒ݂ܪܹܗ ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And at this time, King Leo took the daughter of the Khagan, the king of the Khazars, as a wife for his son Constantine.</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܟܲܕ݂ ܐܲܥܡ̣ܕ݂ܘܼܗ̇ ܘܒܲܪܟ݂ܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And when they had baptized her and blessed her,</ab>
+<ab xml:id="s30" xml:lang="syr">ܤܵܡ̣ ܬܵܓܵܐ ܠܲܒ݂ܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">he placed a crown upon his son,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܲܟ݂ܪܙܹܗ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and proclaimed him emperor.</ab>
+<ab xml:id="s32" xml:lang="syr">ܒܲܫܢܲܬ݂ .ܐܡܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">In the year 1048 [of the Greeks],</ab>
+<ab xml:id="s33" xml:lang="syr">1048.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">1048,</ab>
+<ab xml:id="s34" xml:lang="syr">ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܒܲܫܝܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">a man whose name was Bashir,</ab>
+<ab xml:id="s35" xml:lang="syr">ܕܲܒ݂ܓܸܢܤܵܐ ܪܗܘܿܡܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">who was of Roman descent,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒܸܐܤܟܹܡܵܐ ܡܲܗܓܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and in appearance an Arab (Muslim),</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܸܙܲܠ̣ ܠܚܵܪܵܢ ܘܥܲܠ ܠܘܵܬ݂ ܐ̄ܢܵܫ ܡܚܲܓ݂ܪܵܐ ܕܲܫܡܹܗ ܬܹܐܘܿܦܝܼܛܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">went to Harran and entered into the presence of an apostate man whose name was Theophilus.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܐܲܝܟ݂ ܕܲܒ݂ܐ̄ܪܵܙܵܐ ܓܠܵܐ ܠܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And as if in secret he revealed to him</ab>
+<ab xml:id="s39" xml:lang="syr">ܕܗܸܘܝܘܼ ܠܲܡ ܛܒܲܪܝܼܘܿܣ ܒܲܪ ܩܘܼܤܛܲܢܛܝܼܘܿܣ (ܩܘܼܤܛܲܢܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">that he was allegedly Tiberius, the son of Constantius (Constans,</ab>
+<ab xml:id="s40" xml:lang="syr">ܩܘܼܤܛܲܢܛܝܼܢܘܿܣ) (ܟܒܲܪ ܝܘܼܤܛܝܼܢܝܵܢܘܿܣ؟) ܗܵܘ̇ ܕܡܸܤܬ݁ܒܲܪ ܗ̄ܘ̣ܵܐ ܕܡ̣ܢ ܟܲܕܘܼ ܡܝܼܬ݂ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Constantine) (perhaps Justinian?), the one who was thought to have died long ago.</ab>
+<ab xml:id="s41" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܪܗܘܿܡܵܝܵܐ ܐܸܙܲܠ̣ ܡܲܤ̣ܪܹܗ ܠܘܵܬ݂ ܤܘܼܠܲܝܡܵܐܢ ܒܲܪ ܗܹܫܵܐܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Then that Roman went and denounced him to Sulayman, the son of Hisham.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܗܵܘ̇ ܕܟܲܕ݂ ܐܲܚ̣ܕܹܗ ܐܵܘܕܲܥ̣ ܠܐܲܒ݂ܘܼܗܝ ܗܹܫܵܐܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And the latter, having seized him, informed his father Hisham.</ab>
+<ab xml:id="s43" xml:lang="syr">ܗܹܫܵܐܡ ܕܹܝܢ ܟܲܕ݂ ܚܵܕܹܐ ܐܲܟ݂ܡ̇ܢ ܕܲܢܦܲܠ̣ ܒܐܝܼܕ݂ܵܘܗܝ ܒܲܪ ܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">Then Hisham, rejoicing that the son of the king of the Romans had fallen into his hands,</ab>
+<ab xml:id="s44" xml:lang="syr">ܦ݂ܩܲܕ݂ ܓܪܫ̣ܘܼܗܝ ܐܲܪ̈ܓܵܘܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">ordered that they clothe {OCR: ܓܪܫܘܗܝ for ܓܠܣܘܗܝ/ܐܠܒܫܘܗܝ?} him in purple garments,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܵܘܒ݁ܠܘܼܗܝ ܠܘܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and bring him to him.</ab>
+<ab xml:id="s46" xml:lang="syr">ܗܵܢܵܐ ܟܲܕ݂ ܥܲܠ̣ ܠܐܘܼܪܗܵܝ ܥܲܠ̣ ܠܓ݂ܵܘ ܡܲܕ݂ܒ݁ܚܵܐ ܘܲܢ̣ܤܲܒ݂ ܩܘܼܪܒܵܢܵܐ ܒܐܝܼܕ݂ܘ̈ܗܝ ܡ̣ܢ ܦܵܬ݂ܘܿܪ ܚܲܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">This man, when he entered Edessa, went into the sanctuary and received the Eucharist with his own hands from the table of life,</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܲܝܟ݂ ܥܝܵܕܵܐ ܕܡܲܠܟܹ̈ܐ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">according to the custom of the Roman emperors.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܩܵܪܹܐ ܗ̄ܘ̣ܵܐ ܠܲܝܗܘܼ̈ܕܵܝܹܐ ܕܢܲܤܩܘܼܢ ܠܹܗ ܒܙܲܟ݁ܘܼܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And he summoned the Jews to raise for him [spirits] with necromancy {OCR?},</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܐܵܦ ܠܪܹܫܵܐ ܕܚܵܪ̄ܵܢܵܝܹܐ ܕܲܢܚܘܼܪ ܠܹܗ ܒܟܲܒ݂ܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and also the head of the Harranians to examine the liver for him,</ab>
+<ab xml:id="s50" xml:lang="syr">ܕܠܲܐܝܟܵܐ ܫܵܪܹܟ݂ ܫܲܪܒܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">to see how his affair would turn out.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܲܠܚܲܪܬ݂ܵܐ ܐܸܬ݂ܦܲܪܤ݂ܝܼܗ݀ܘܼ ܕܵܘܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And in the end the wretched man was exposed,</ab>
+<ab xml:id="s52" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">and he was executed.</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܢܓ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">And in the year 1053 [of the Greeks],</ab>
+<ab xml:id="s54" xml:lang="syr">(1053 ܕܝܵܘ̈ܢܵܝܹܐ؟</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">(1053 of the Greeks?)</ab>
+</div>
+</body></text>
+</TEI>

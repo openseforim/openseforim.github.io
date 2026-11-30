@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 506</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p506.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p506.html"><head>Page 506</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܲܵܒ݂ܵܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܫܲܪ̈ܝܼ ܠܡܸܙܕܲܥܙܵܥܘܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">began to be shaken.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܩܵܡܲܬ̤ ܘܐܸܬ݂ܢܲܨܚܲܬ̤ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܡܘ̈ܓ݂ܠܵܝܹܐ ܒܐܲܬ݂ܪ̈ܵܘܵܬ݂ܐ ܗܵܠܹܝܢ ܕܲܠܒܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And the kingdom of the Mongols arose and was renowned in these outer lands,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܲܝܟ݂ ܕܐܵܦ ܒܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܗܵܢܘܿܢ ܕܲܠܓ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">just as also in those inner lands.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܗܸܢ̣ܘܿܢ ܬܵܬܵܪ̈ܵܝܹܐ ܒܲܗܦܘܼܟ݂ܝܼܗܘܿܢ ܕܡ̣ܢ ܒܲܓ݂ܕܵܐܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And those Tatars, on their return from Baghdad,</ab>
+<ab xml:id="s6" xml:lang="syr">ܐܸܬ݂ܵܘ ܫ̣ܪܵܘ ܥܲܠ ܚܸܤܢܵܐ ܕܐܲܪܒܹ݁ܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">came and encamped against the fortress of Erbil.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܟܲܕ݂ ܨܒ݂ܵܐ ܘܵܐܚܹܒ݁ ܒܲܪ ܨ̇ܠܵܐܝܵܐ ܕܢܲܫܠ̱ܡܝܼܘܼܗ̇ܝ ܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And when the son of Salaya wanted and desired to surrender it to them,</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܸܬ݂ܠܲܚܲܡ̣ܘ ܥܠܵܘܗ̇ܝ ܟܘܼܪ̈ܕܵܝܹܐ ܤܲܓܝ̈ܐܹܐ ܕܬܲܡܵܢ ܡܲܪܝܼܕܝܼܢ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">many Kurds who were rebelling there turned hostile against him,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܗ݀ܘ ܥܲܪܲܩ ܡܸܢܗ̄ܘܿܢ ܠܘܵܬ݂ ܬܵܬܵܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he fled from them to the Tatars.</ab>
+<ab xml:id="s10" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܸܬ݂ܵܐ ܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܠܘܼܠܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Then Badr al-Din Lu&#x27;lu&#x27; came,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܙܒܲܢ ܠܚܸܤܢܵܐ ܘܲܠܟ݂ܠ ܡܵܐ ܕܒܹܗ ܡ̣ܢ ܬܵܬܵܪ̈ܵܝܹܐ ܒܫܲܒ݂ܥܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܕܝܹܢܵܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and he bought the fortress and all that was in it from the Tatars for seventy thousand dinars.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܫܩܸܠܼܘ ܬܵܬܵܪ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And the Tatars departed,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܸܬ݁ܬܲܫ̣ܠܲܡ ܒܲܕܪ ܐܲܠܕܝܼܢ ܠܚܸܤܢܵܐ ܕܐܲܪܒܹ݁ܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and Badr al-Din took possession of the fortress of Erbil,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܤܵܡ̣ ܒܹܗ ܢܵܛܘܿܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and he placed guards in it.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And after a little while,</ab>
+<ab xml:id="s16" xml:lang="syr">ܐܲܡܝܼܪܵܐ ܐ̄ܢܵܫ ܟܘܼܪܕܵܝܵܐ ܕܲܫܡܹܗ ܫܲܪܵܦ̇ ܐܲܠ̄ܕܝܼܢ ܓܲܠܵܐܠܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">a certain Kurdish emir named Sharaf al-Din Jalali</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܲܝܼܬ݁ܝܼ ܦܘܼܩܕܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">brought an imperial decree,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܢܲܤ̣ܒܹܗ ܠܚܸܤܢܵܐ ܡ̣ܢ ܒܲܕܪ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and took the fortress from Badr al-Din,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܛ̣ܪܲܕ݂ ܠܢܵܛܘܿܪܹ̈ܐ ܕܐܝܼܬ݂ ܗܘܵܐ ܠܹܗ ܒܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and expelled the guards that he had in it.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟܲܕ݂ ܗ݀ܘ ܓܲܠܵܐܠܝܼ ܥܲܡ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܬ݂ܵܬܵܪ̈ܵܝܹܐ ܐܸܙܲܠ̣ ܗ̄ܘ̣ܵܐ ܥܲܠ ܟܘܼܪ̈ܕܵܝܹܐ ܡܵܪ̈ܘܿܕܹܐ ܟܘܼܪܕܵܝܵܐ ܡܵܪܘܿܕܵܐ) ܕܓ̰ܘܼܠܡܲܪܓ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And when this Jalali went with the forces of the Tatars against the rebellious Kurds (the rebellious Kurd) of Julamerg,</ab>
+<ab xml:id="s21" xml:lang="syr">ܫܲܕܲܪ ܥܠܵܘܗܝ ܒܲܕܪ ܐܲܠ̄ܕܝܼܢ ܐ̄ܢܵܫܝܼ̈ܢ ܟܘܼܪ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Badr al-Din sent some Kurds against him,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܩܲܛ̣ܠܘܼܗܝ ܟܲܕ݂ ܕܲܡܝܼܟ݂ ܒܝܵܪܝܼܥܬ݂ܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and they killed him while he was asleep in his tent.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ̣ ܐ̄ܢܵܫ ܟܪܸܤܛܝܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And a Christian man</ab>
+<ab xml:id="s24" xml:lang="syr">ܕܲܫܡܹܗ ܡܘܼܟ݂ܵܬܲܨ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">named Mukhtas,</ab>
+<ab xml:id="s25" xml:lang="syr">ܐܲܚܘܼܗܝ ܕܨܵܦܵܝܼ ܤܘܼܠܲܝܡܵܐܢ ܐܵܤܝܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">the brother of Safi Sulayman the great physician,</ab>
+<ab xml:id="s26" xml:lang="syr">ܥܲܠ ܐܲܪܒܹ݁ܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">was appointed to rule over Erbil.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܡܵܘܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And after his death,</ab>
+<ab xml:id="s28" xml:lang="syr">ܩܵܡ̣ ܒܕ݂ܘܼܟ݁ܬܹܗ ܒܪܹܗ ܬܵܐܓ̰ ܐܲܠ̄ܕܝܼܢ ܥܝܼܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">there arose in his place his son Taj al-Din Isa,</ab>
+<ab xml:id="s29" xml:lang="syr">ܓܲܒ݂ܪܵܐ ܛܵܒ݂ܵܐ ܘܲܡܗܲܝܡܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">a good and faithful man.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܒܹܗ̇ ܒܙܲܒ݂ܢܵܐ ܗܘ݀ܵܐ ܟܲܦܢܵܐ ܡܲܪܝܼܪܵܐ ܘܡܵܘܬܵܢܵܐ ܒܟ݂ܠܵܗ̇ ܐܲܪܥܵܐ ܕܤܸܢܥܵܪ ܘܐܵܬ݂ܘܿܪ ܘܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ ܘܤܘܼܪܝܼܵܐ ܘܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And at that time there was a bitter famine and pestilence in all the land of Sinjar, Assyria, Mesopotamia, Syria, and the land of the Romans;</ab>
+<ab xml:id="s31" xml:lang="syr">ܐܸܙܕܲܒܲܢ ܓܹܝܪ ܒܕܲܪܡܤܘܿܩ ܙܘܼܓܲܠܵܐ ܚܲܕ݂ ܡܸܛܠ ܟܪܝܼܗܵܐ ܒܲܬ݂ܪܸܥܤܲܪ ܢܵܨܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">for in Damascus one pomegranate was sold for a sick man for twelve nasiriyahs.</ab>
+<ab xml:id="s32" xml:lang="syr">ܫܡ ܟܲܕ݂ ܐܸܬ݂ܩܛܸܠ ܗ̣ܘ ܟܲܠܝܼܦܵܗ̇ ܡܘܼܤܬܲܥܨܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Now when the caliph al-Musta&#x27;sim was killed,</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܲܫ̣ܠܸܛ ܡܠܸܟ݂ ܡܲܠܟܹ̈ܐ ܥܲܠ ܒܲܓ݂ܕܵܐܕ ܠܐ̄ܢܵܫ ܕܲܫܡܹܗ ܥܵܠܝܼ ܒܲܗܵܐܕܘܼܪ(ܒ̈ܘܿܗܵܐܕܹܪ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">the King of Kings appointed over Baghdad a man whose name was Ali Bahadur.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܕܚܲܪܒܵܐ ܫܲܕܲܪܘ ܟܪܸ̈ܤܛܝܵܢܹܐ ܬܲܓܪ̈ܝܼܬܵܢܵܝܹܐ ܠܘܵܬ݂ ܩܵܬ݂ܘܿܠܝܼܩܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And at that time of destruction, the Tagritan Christians sent to the Catholicos</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܬ݂ܒܲܥܼܘ ܠܗ̄ܘܿܢ ܫܸܚܢܵܗ ܕܢܸܛܘܿܪ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and requested a prefect (shihna) for themselves to protect them;</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܫ̣ܬܲܕܲܪ ܠܗܘܿܢ ܡ̇ܢ ܕܐܸܙܕܗܲܪ ܒܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and there was sent to them one who guarded them carefully.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܟܲܕ݂ ܐܸܙܲܠܼܘ ܬܵܬܵܪܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And when the Tatars went</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܩܛܲܠܼܘ</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and killed</ab>
+</div>
+</body></text>
+</TEI>

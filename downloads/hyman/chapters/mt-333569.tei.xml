@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥadvoi bar Rav Mattanah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333569.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333569.html"><head>Rav Aḥadvoi bar Rav Mattanah</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;ב קנא. יסופר שאחתיה דרב טוביא בר רב מתנא כתבה נכסה לו בצפרא, ובערב כתבה לרב אחדבוי בר רב מתנה אתא לקמיה דר&quot;נ. ובשבת ס: מצינו אמר רב מתני ואמרי לה רב אחדבוי בר [רב, דק&quot;ס] מתנא אמר רב מתנא, וכן הוא שבת כד. לגרסת דק&quot;ס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Batra 151a it is recounted that the sister of Rav Tuvia bar Rav Mattanah wrote her property over to him in the morning, and in the evening she wrote [it] over to Rav Aḥadvoi bar Rav Mattanah; he came before Rav Naḥman. And in Shabbat 60b we find: &quot;Rav Mattani said, and some say Rav Aḥadvoi bar [Rav, Dikdukei Soferim] Mattanah said in the name of Rav Mattanah,&quot; and so it is in Shabbat 24a according to the version of Dikdukei Soferim.</ab>
+</div>
+</body></text>
+</TEI>

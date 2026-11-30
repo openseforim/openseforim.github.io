@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah (or Rava) bar Mattanah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709868.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709868.html"><head>Rabbah (or Rava) bar Mattanah</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרבה ורב ששת כפסחים לד. אביי בר אבין ור&quot;ח בר אבין תנו תרומות בי רבה פגע בהו רבא בר מתנה א&quot;ל מאי אמריתו בתרומות דבי מר (רבה). א&quot;ל הכי אמר רבה, והקשה להם א&quot;ל מידי שמיע לך בהא א&quot;ל הכי אמר רב ששת, ובשבת כא. תני רמי בר חמא – ת&quot;ש דתני רבה בר מתנה. ובסוף הוריות יסופר שאביי ור&quot;ז ורבה בר מתנה הוו יתבי והוו צריכא רישא (למנות ריש מתיבתא בפומבדיתא כשנפטר רב יוסף), אמרי כל דאמר מלתא ולא מיפריך ליהוי רישא, דכולהו איפורך, דאביי לא איפרוך ומלך אביי. ושאלו שם ר&quot;ז ורבה ב&quot;מ הי מינייהו עדיף, ר&quot;ז חריף ומקשה ורבה בר מתנה מתון ומסיק, ונשאר בתיקו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rabbah and of Rav Sheshet, as in Pesaḥim 34a: &quot;Abaye bar Avin and Rav Ḥanina bar Avin studied Terumot in the academy of Rabbah. Rava bar Mattanah met them and said to them, &#x27;What do you say regarding Terumot in the academy of the Master (Rabbah)?&#x27; They said to him, &#x27;Thus said Rabbah.&#x27;&quot; And he raised a difficulty to them, [whereupon] they said to him, &quot;Have you heard anything on this?&quot; He said to them, &quot;Thus said Rav Sheshet.&quot; And in Shabbat 21a: &quot;Rami bar Ḥama taught — Come and hear that which Rabbah bar Mattanah taught.&quot; And at the end of Horayot [14a] it is recounted that &quot;Abaye, R&#x27; Zeira, and Rabbah bar Mattanah were sitting, and they needed a head (to appoint a head of the academy in Pumbedita when Rav Yosef passed away). They said: &#x27;Anyone who says a matter that is not refuted shall be the head.&#x27; [The statements] of all of them were refuted, [whereas] that of Abaye was not refuted, and Abaye reigned [as head of the academy].&quot; And they asked there: &quot;R&#x27; Zeira and Rabbah bar Mattanah, which of them is preferable? R&#x27; Zeira is sharp and raises difficulties, while Rabbah bar Mattanah is deliberate and reaches conclusions.&quot; And it remained undecided [teiku].</ab>
+<ab xml:id="s2" xml:lang="he">ודעת הרב דורות הראשונים ח&quot;ב צד דלא. שהוא ר&#x27; אבא השני, והיו עומדין להבחר לריש מתיבתא שנים בבליים אביי ורבא. ושנים הבאים מא&quot;י ר&quot;ז ור&#x27; אבא (רבה בר מתנה), כי אמורא אשר עמד בבבל בשורה הראשונה יחד עם אביי ורבא, איך אפשר שאין ממנו בכל הש&quot;ס שום הלכה? אך אם נאמר שהוא ר&#x27; אבא השני א&quot;כ מצינו הרבה מהלכותיו גם בבבלי גם בירושלמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And the opinion of the rabbi [the author of] Dorot HaRishonim, Part 2, page 531a, is that he is R&#x27; Abba II, and standing to be chosen as head of the yeshiva were two Babylonians, Abaye and Rava, and two who came from Eretz Yisrael, R&#x27; Zeira and R&#x27; Abba (Rabbah bar Matanah); for an Amora who stood in Babylonia in the first rank together with Abaye and Rava, how is it possible that there is no halakhah from him in the entire Talmud? However, if we say that he is R&#x27; Abba II, if so we have found many of his halakhot both in the Bavli and in the Yerushalmi.</ab>
+</div>
+</body></text>
+</TEI>

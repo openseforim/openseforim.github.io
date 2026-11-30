@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bar Adda the Surveyor</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380618.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380618.html"><head>Bar Adda the Surveyor</head>
+<ab xml:id="s1" xml:lang="he">היה ממונה על מדידת קרקעות בימי רבא כעירובין נו: אמר רבא בר אדא משוחאה אסברא לי, ובל&quot;ס הוא הנזכר ב&quot;מ קז: א&quot;ל רב יהודה לרב אדא משוחאה הזהר וכו&#x27;, וגרסת דק&quot;ס מרי&quot;ף כ&quot;י אדא משוחאה, ובימי רב יהודה היה אז עוד עול ימים ובימי רבא היה זקן בא בימים שהסביר לרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was appointed over the surveying of lands in the days of Rava, as in Eruvin 56b: Rava said, &quot;Bar Adda the Surveyor explained it to me.&quot; And without doubt he is the one mentioned in Bava Metzia 107b: Rav Yehuda said to Rav Adda the Surveyor, &quot;Be careful, etc.,&quot; and the reading of Dikdukei Soferim from a manuscript of Rabbi Yitzḥak Alfasi is &quot;Adda the Surveyor.&quot; In the days of Rav Yehuda he was then still young in years, and in the days of Rava he was an old man advanced in years who explained [matters] to Rava.</ab>
+</div>
+</body></text>
+</TEI>

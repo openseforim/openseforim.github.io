@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa bar Rav</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333526.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333526.html"><head>Rav Aḥa bar Rav</head>
+<ab xml:id="s1" xml:lang="he">הוא היה כמו תלמיד חבר לרבינא (חבירו דרב אשי) כקידושין יג. שלחה רב אחא בר רב לקמיה דרבינא, כה&quot;ג מאי, שלח ליה וכו&#x27;, ובחולין לג. הקשה לרבינא, וב&quot;ב קכד: אמר לרבינא איקלע אמימר לאתרין, ועם רבינא (בר רב הונא) האחרון היה כתברים, כחולין צז: שחולקין רבינא ורב אחא בר רב ושאלו למר בר רב אשי א&quot;ל אבא שרי, וא&quot;א לומר שהוא רבינא חבירו דרב אשי שנפטר קודם רב אשי, שא&quot;כ לא היו שואלין למר בר&quot;א, וגם הלשון משמע שהיה לאחר פטירת רב אשי, ובסנהדרין עו: מחלוקת רבינא ורב אחא בר רב, ורב משרשיא בן בנו אמר מ&quot;ט דאבהו דאבא דפוטר, וזה רב משרשיה היה מראשוני רבנן סבוראי, כמבואר בערכו, וכן חולין מט. מחלוקת רב אחא בר רב [לגרסת דק&quot;ס ובגמרא רב אדא בר נתן הוא ט&quot;ס] ומר זוטרא בריה דרב מרי, אמר רב שמואל בריה דרב אבהו אבא מרישי כלי דרפרס הוה ואמר כרב אחא ב&quot;ר (וידוע שרב שמואל בריה דרב אבוה היה מרבנן סבוראי) אמר רב משרשיה כוותיה דאבהו דאבא מסתברא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was like a disciple-colleague to Ravina (the colleague of Rav Ashi), as in Kiddushin 13a: &quot;Rav Aḥa bar Rav sent [an inquiry] before Ravina: What is [the law] in such a case? He sent [back] to him, etc.&quot;, and in Ḥullin 33a he raised a difficulty to Ravina, and in Bava Batra 124b he said to Ravina: &quot;Ameimar happened to come to our place.&quot; And with the latter Ravina (bar Rav Huna) he was like colleagues, as in Ḥullin 97b, where Ravina and Rav Aḥa bar Rav disagree and they asked Mar bar Rav Ashi, [and] he said to them: &quot;Father permitted [it]&quot;; and it is impossible to say that this is Ravina the colleague of Rav Ashi, who died before Rav Ashi, for if so they would not have asked Mar bar Rav Ashi, and the phrasing also implies that it was after the death of Rav Ashi. And in Sanhedrin 76b [there is] a dispute between Ravina and Rav Aḥa bar Rav, and Rav Mesharshiya his grandson said: &quot;What is the reason of my father&#x27;s father who exempts?&quot;, and this Rav Mesharshiya was among the first of the Savoraic rabbis, as is explained in his entry. And similarly in Ḥullin 49a [there is] a dispute between Rav Aḥa bar Rav [according to the version of Dikdukei Soferim, while in the Gemara &quot;Rav Adda bar Natan&quot; is a scribal error] and Mar Zutra the son of Rav Mari; Rav Shmuel the son of Rav Abbahu said: &quot;Father was among the heads of the kallot of Rafram, and he said like Rav Aḥa bar Rav&quot; (and it is known that Rav Shmuel the son of Rav Abbahu was among the Savoraic rabbis); Rav Mesharshiya said: &quot;It is reasonable according to [the view of] my father&#x27;s father.&quot;</ab>
+</div>
+</body></text>
+</TEI>

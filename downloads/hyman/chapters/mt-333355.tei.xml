@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Adda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333355.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333355.html"><head>Adda</head>
+<ab xml:id="s1" xml:lang="he">בסוטה לח: אדא א&quot;ר שמלאי, ובתרומות פ&quot;י ה&quot;ו ר&#x27; שמואל בר נחמן בשם ר&#x27; יונתן העיד אדא חבירנו לפנינו בששים, והמאמר הזה כחולין צח. ר&#x27; יעקב בר אידי ורש&quot;בג משמיה דרי&quot;בל, ונראה שכן צ&quot;ל בירושלמי רש&quot;בג בשם ר&#x27; יוחנן העיד אדא חבירנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sotah 38b: &quot;Adda said in the name of R&#x27; Simlai&quot;; and in Yerushalmi Terumot 10:6: &quot;R&#x27; Shmuel bar Naḥman in the name of R&#x27; Yonatan: Adda our colleague testified before us concerning [nullification in] sixty.&quot; And this statement is like [that in] Ḥullin 98a: &quot;R&#x27; Yaakov bar Idi and R&#x27; Shmuel bar Gadda in the name of R&#x27; Yehoshua ben Levi&quot;; and it appears that so one must read in the Yerushalmi: &quot;R&#x27; Shmuel bar Gadda in the name of R&#x27; Yoḥanan: Adda our colleague testified.&quot;</ab>
+</div>
+</body></text>
+</TEI>

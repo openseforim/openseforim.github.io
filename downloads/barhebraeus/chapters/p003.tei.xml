@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 3</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p003.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p003.html"><head>Page 3</head>
+<ab xml:id="s1" xml:lang="syr">ܒܲܗܵܬܵܐ ܡܫܲܪܸܐ ܒ ܕܲܡ ܒܲܪܢܵܫܵܐ ܩܲܕ݂ܡܵܝܵܐ ܡܲܠܟܵܐ ܕܗܵܠܹܝܢ ܕܥܲܠ ܐܲܪܥܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">[The First Period: From Adam to the Flood.] Adam, the first man, king of those upon earth, {OCR?}</ab>
+<ab xml:id="s2" xml:lang="syr">ܐܲܝܟ݂ ܪܸܥܝܵܢܵܐ ܕܲܟ݂ܬܵܒ݂ܵܐ ܐܲܠܵܗܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">according to the opinion of the divine Scripture,</ab>
+<ab xml:id="s3" xml:lang="syr">ܒܝܘܿܡ ܥܪܘܼܒ݂ܬܵܐ ܫܬܵܐ ܒܢܝܼܤܵܢ ܝܲܪܚܵܐ ܩܲܕ݂ܡܵܝܵܐ ܕܲܫܢܲܬ݂ ܚܕܵܐ ܕܲܗܘܵܝܵܐ ܕܥܵܠܡܵܐ ܗܵܘ̇ ܕܡ̣ܢ ܝܘܿܡ ܚܲܕܒܵܫܲܒܵܐ ܚܲܕ ܒܢܝܼܤܵܢ ܫܲܪܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">on Friday, the sixth of Nisan, the first month of the first year of the creation of the world, which began from Sunday, the first of Nisan,</ab>
+<ab xml:id="s4" xml:lang="syr">ܐܸܬܒ̇ܪܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">was created.</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܢܝܵܢܘܿܣ ܗܵܟܹܝܠ ܕܲܝܪܵܝܵܐ ܟܲܕ݂ ܡܲܝܬܸܐ ܤܵܗ̈ܕܘܵܬ݂ܵܐ ܡ̣ܢ ܟܬ݂ܵܒ݂ܵܐ ܕܲܚܢܘܿܟ݂ ܐܵܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Annianos the monk, then, citing testimonies from the Book of Enoch, says</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܡ̣ܢ ܒܵܬܲܪ ܫܲܒ݂ܥܝܼܢ ܫܢܝܼܢ ܕܡܲܦܲܩܬܵܐ ܕܡ̣ܢ ܦܲܪܕܲܝܤܵܐ ܚܟܲܡ ܐܵܕܵܡ ܠܚܵܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">that seventy years after the expulsion from Paradise, Adam knew Eve,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܝܸܠ݂ܕܲܬ݀ ܠܩܵܐܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and she bore Cain.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܒܲܥ (.ܥ.) ܫܢܝ̈ܢ ܝܸܠ̣ܕܲܬ݀ ܠܗܵܒܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And after seven (7) years she bore Abel.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܚܲܡܫܝܼܢ ܘܲܬ݂ܠܵܬ݂ ܫܢܝ̈ܢ ܩܛܲܠ̣ ܩܵܐܹܝܢ ܠܗܵܒܹܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And fifty-three years later, Cain killed Abel,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܸܬ݂ܐܒܸܠܘ ܥܠܵܘܗܝ ܐܵܕܵܡ ܘܚܵܘܵܐ ܡܵܐܐ ܫܢܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and Adam and Eve mourned for him for a hundred years.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܗܵܝܕܲܝܢ ܚܟܲܡ ܬܘܼܒ݂ ܐܵܕܵܡ ܠܚܵܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And then Adam knew Eve again,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܝܸܠ̱ܕܲܬ݀ ܠܫܹܝܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and she bore Seth.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܲܝܟ݂ ܡܹܬܘܿܕܝܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And according to Methodius,</ab>
+<ab xml:id="s14" xml:lang="syr">ܒܵܬܲܪ ܬܠܵܬ݂ܝܼܢ(ܓ.) ܫܢܝ̈ܢ ܕܲܢܦܲܩܼܘ ܡ̣ܢ ܦܲܪܕܲܝܤܵܐ ܐܵܘܠܸܕ݂ ܠܩܵܐܹܝܢ ܥܲܡ ܩܠܝܼܡܝܵܐ (ܩܠܝܼܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">thirty (30) years after they went forth from Paradise, he begot Cain along with Qlimya (Qlima,</ab>
+<ab xml:id="s15" xml:lang="syr">ܐܸܩܠܝܼܡܵܐ) ܚܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Eqlima), his sister.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܬܠܵܬ݂ܝܼܢ ܐ̄ܚܪܵܢܝܵܬ݂ܵܐ ܐܵܘܠܸܕ݂ ܠܗܵܒܹܝܠ ܥܲܡ ܠܲܒܘܼܕܵܐ (ܥܲܒܘܼܕܵܐ) ܚܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And thirty years later he begot Abel along with Labuda (Abuda), his sister.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܟܲܕ݂ ܐܝܼܬܵܘܗܝ ܐܵܕܵܡ ܒܲܪ ܡܵܐܐ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝ̈ܢ ܐܸܬ݂ܩܛܸܠ ܗܵܒܹܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And when Adam was one hundred and thirty years old, Abel was killed;</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒܲܪ ܡܲܐܬܲܝܢ ܘܲܬ݂ܠܵܬ݂ܝܼܢ ܐܵܘܠܸܕ݂ ܠܫܹܝܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and at two hundred and thirty years old, he begot Seth.</ab>
+<ab xml:id="s19" xml:lang="syr">ܕܡܸܬ݂ܩܲܪܝܵܐ ܦܫܝܼܛܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">which is called the Peshitta,</ab>
+<ab xml:id="s20" xml:lang="syr">ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܡܸܢܝܵܢܵܐ ܕܲܫ̈ܢܲܝܵܐ ܕܥܵܠܡܵܐ ܘܲܕ݂ܚܲܝܼܝ̈ܗܘܿܢ ܕܐܲܒ݂ܵܗܵܬܵܐ ܘܫܲܪ:؟ ܠܵܐ ܘܵܠܹܐ ܠܲܢ ܕܢܸܬ݂ܟ݁ܫܸܠ ܒܗܵܕܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">especially the number of the years of the world and of the lives of the patriarchs, etc., we ought not to be scandalized by this,</ab>
+<ab xml:id="s21" xml:lang="syr">ܡܸܛܠ ܕܡܲܟ݂ܬܒ݂ܵܢܵܐ ܕܝܼܠܲܢ ܐܸܬ݂ܚܲܫܲܚ ܒܐܘܼܪܵܝܬܵܐ ܫܲܒ݂ܥܝܼܢܵܝܬܵܐ ܘܲܒ݂ܗܵܝ ܕܫܵܡܪ̈ܵܝܹܐ ܘܒܲܟ݂ܬܲܒܹ̈ܐ ܐ̄ܚܪ̈ܵܢܹܐ ܥܲܬܝܼ̈ܩܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">because our chronicler made use of the Septuagint Torah, and of that of the Samaritans, and of other ancient books,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܪܫܲܡ ܬܲܫܥܝܼܬܐܵܬܵܐܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and he recorded historically {OCR?}</ab>
+<ab xml:id="s23" xml:lang="syr">ܕܥܝܵܢܵܐ ܕܟ݂ܠ ܚܲܕ݂ ܚܲܕ݂ ܡܸܢܗܘܿܢ ܐܝܟܲܢܵܐ ܕܐܸܫܪܚܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">the opinion of each one of them as he found it.</ab>
+<ab xml:id="s24" xml:lang="syr">13 .ܘܗܪܐ ܓܵܐܢܵܝܐ: ܡܸܫܬ݁ܟܲܚ ܡܸܕܸܡ ܡܸܕܸܡ ܒܬܲܫܥܝܼܬܵܐ ܗܵܕܹܐ ܕܠܵܐ ܫܵܠܹ̇ܡ ܠܐܘܿܪܵܝܬܵܐ ܕܤܘܼܪ̈ܝܵܝܹܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">13. General note: Certain things are found in this chronicle that do not agree with the Torah of the Syrians</ab>
+</div>
+</body></text>
+</TEI>

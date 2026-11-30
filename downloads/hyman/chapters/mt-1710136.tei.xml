@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Dosa (a Jerusalemite Amora of the third and fourth generations)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710136.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710136.html"><head>R&#x27; Dosa (a Jerusalemite Amora of the third and fourth generations)</head>
+<ab xml:id="s1" xml:lang="he">נזכר ירושלמי ע&quot;ז סס&quot;ב תני עולא שכפא קומי ר&#x27; דוסא - א&quot;ל חזור בך - א&quot;ל ר&#x27; זעירא לא תחזור בך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Avodah Zarah, at the very end of chapter 2: Ulla Shakpa taught before R&#x27; Dosa — he said to him, &quot;Retract&quot; — R&#x27; Zeira said to him, &quot;Do not retract.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר כתובות פי&quot;ב ה&quot;ג שאמר מה שצוה רבי אלמנותי לא תזוז מביתי דלע יימרון לה ביתא דנשוותא הוא משתעבד לנשוותא. וב&quot;מ פ&quot;ט ה&quot;י בענין מתי עובר משום ביומו תתן שכרו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly he is mentioned in [Yerushalmi] Ketubot 12:3, where he said [regarding] that which R&#x27; Yehuda HaNasi commanded, &quot;My widow shall not move from my house&quot;: &quot;so that they should not say to her, the house of the Patriarchate is pledged to the Patriarchate.&quot; And in [Yerushalmi] Bava Metzia 9:10 regarding when one transgresses on account of &quot;In his day you shall give his wages.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וברו&quot;ר פ&quot;א-ד ר&#x27; הונא בשמו, וב&quot;ר פרק ט&quot;ז א&quot;ר יוסי בר&#x27; דוסא כנען הוא אליעזר, ונראה שצ&quot;ל ר&#x27; יוסי בשם ר&#x27; דוסא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Ruth Rabbah 1:4, R&#x27; Huna [transmits] in his name, and in Bereshit Rabbah chapter 16, R&#x27; Yosi bar R&#x27; Dosa said: &quot;Canaan is Eliezer,&quot; and it appears that one must read: R&#x27; Yosi in the name of R&#x27; Dosa.</ab>
+<ab xml:id="s4" xml:lang="he">וב&quot;ר פ&quot;יב-ו ר&#x27; ברכיה בשם ר&#x27; דוסא אמר טעמא דר&#x27; אבהו, ובירושלמי סוף מו&quot;ק שנפטר בר&quot;ח ניסן, ועיין ערך ר&#x27; דרוסא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Bereshit Rabbah 12:6, R&#x27; Berekhiah in the name of R&#x27; Dosa stated the reason of R&#x27; Abbahu; and in the Yerushalmi at the end of Moed Katan, that he passed away on Rosh Ḥodesh Nisan; and see the entry for R&#x27; Derosa.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥizkiyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/375580.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/375580.html"><head>R&#x27; Ḥizkiyah</head>
+<ab xml:id="s1" xml:lang="he">הנזכר בזהר עיין נח סט: שאזיל מקפוטקיא ללוד פגע ביה ר&#x27; ייסא, ושם ויצא קנא. ר&#x27; חייא ור&#x27; חזקיה הוו יתבי וכו&#x27;, ושם וישלח קעו: שמצא לר&#x27; יוסי וכו&#x27;, ושם קצז: שהלך עם ר&#x27; ייסא מקפוטקיא ללוד. ושם ויחי רכו. שלמד מפירקין דרב ייבא סבא, ושם רכט: שהלך עם ר&#x27; יוסי ור&#x27; יהודה באורחא, ושם רמג: שהלך עם ר&#x27; יוסי לראות לר&quot;ש בקפוטקיא, שם יתרו סח: שהלך עם ר&#x27; אלעזר וראו נחש אחד ורצה ר&#x27; חזקיה להרגו ולא הניחו ר&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Who is mentioned in the Zohar. See Noaḥ 69b, where he was going from Cappadocia to Lod and R&#x27; Yeisa met him; and there, Vayetze 151a, &quot;R&#x27; Ḥiyya and R&#x27; Ḥizkiyah were sitting, etc.&quot;; and there, Vayishlaḥ 176b, where he found R&#x27; Yosi, etc.; and there, 197b, where he went with R&#x27; Yeisa from Cappadocia to Lod; and there, Vayeḥi 226a, where he learned from the discourses of Rav Yeiva Sava; and there, 229b, where he went with R&#x27; Yosi and R&#x27; Yehudah on the road; and there, 243b, where he went with R&#x27; Yosi to see R&#x27; Shimon in Cappadocia; there, Yitro 68b, where he went with R&#x27; Elazar and they saw a certain snake, and R&#x27; Ḥizkiyah wanted to kill it, and R&#x27; Elazar did not let him.</ab>
+<ab xml:id="s2" xml:lang="he">שם פו. שהלך עם ר&#x27; יהודה מקפוטקיא ללוד לראות לר&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">There, 86a, where he went with R&#x27; Yehudah from Cappadocia to Lod to see R&#x27; Shimon.</ab>
+<ab xml:id="s3" xml:lang="he">שם פקודי רכג: יתיב עם ר&#x27; אבא ור&#x27; יוסי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">There, Pekudei 223b, he was sitting with R&#x27; Abba and R&#x27; Yosi.</ab>
+<ab xml:id="s4" xml:lang="he">שם ויקרא ד: שאל לרשב&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">There, Vayikra 4b, he asked R&#x27; Shimon ben Yoḥai.</ab>
+<ab xml:id="s5" xml:lang="he">שם יב: ישב קמיה דר&#x27; יצחק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">There, 12b, he sat before R&#x27; Yitzḥak.</ab>
+<ab xml:id="s6" xml:lang="he">שם תזריע נ: ישב קמיה דר&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">There, Tazria 50b, he sat before R&#x27; Shimon.</ab>
+<ab xml:id="s7" xml:lang="he">שם מצורע נד. ישב קמיה דר&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">There, Metzora 54a, he sat before R&#x27; Elazar.</ab>
+<ab xml:id="s8" xml:lang="he">שם אחרי עא. שהוא ור&#x27; ייסא היו בגוש חלב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">There, Aḥarei 71a, where he and R&#x27; Yeisa were in Gush Ḥalav.</ab>
+<ab xml:id="s9" xml:lang="he">ובזהר נשא קכז: קראו ר&#x27; חזקיה בר רב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in the Zohar, Naso 127b, it calls him R&#x27; Ḥizkiyah bar Rav.</ab>
+<ab xml:id="s10" xml:lang="he">ומה נאה דרשתו נשא קכו. אשתך כגפן פוריה מה גפן לא מקבל עליה אלא מדידיה כך אתתא דישראל - לא מקבלא עלה אלא ההוא בר זוגא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And how beautiful is his exposition in Naso 126a: &quot;&#x27;Your wife shall be like a fruitful vine&#x27; [Psalms 128:3] — just as a vine does not accept [a graft] upon itself except from its own kind, so too aworthy Jewish woman does not accept upon herself anyone except her own partner.&quot;</ab>
+</div>
+</body></text>
+</TEI>

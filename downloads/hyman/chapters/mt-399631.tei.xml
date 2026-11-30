@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna the son of Rav Ika</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399631.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399631.html"><head>Rav Huna the son of Rav Ika</head>
+<ab xml:id="s1" xml:lang="he">בפסחים נב: רב ספרא נפק מא&quot;י לחו&quot;ל — לוו בהדיה ר&quot;ה בריה דרב איקא ורב כהנא, ומשמע שם שהיה תלמידו דר&#x27; אבהו, ובברכות מג: ר&quot;פ איקלע לגביה — שקל ר&quot;פ בריך אהדס — א&quot;ל לא סבר לה מר וכו&#x27;, ובביצה טו. מתיב על דברי אביי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Pesaḥim 52b: &quot;Rav Safra went out from Eretz Yisrael to outside the Land [of Israel] — Rav Huna the son of Rav Ika and Rav Kahana accompanied him,&quot; and it is implied there that he was a disciple of R&#x27; Abbahu; and in Berakhot 43b: &quot;Rav Pappa happened to come to him — Rav Pappa took myrtle and recited a blessing over it — he said to him: Does the master not hold, etc.,&quot; and in Beitzah 15a he raises an objection against the words of Abaye.</ab>
+</div>
+</body></text>
+</TEI>

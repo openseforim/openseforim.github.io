@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 456</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p456.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p456.html"><head>Page 456</head>
+<ab xml:id="s1" xml:lang="syr">466 ܡܟ݂ܬܵܒܢܼ̈ܬ ܐܐ ܗ̄ܘ̣ܵܘ ܫܲܕܲܪܘ ܐܝܼ̈ܙܓܲܕܹܐ ܠܘܵܬ݂ ܚ̈ܕܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">466 [Book of the Chronography] they sent envoys to one another,</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܲܩ̣ܪܵܘ ܠܲܒ݂ܢܲܝܵܐ ܘܲܐ̄ܚܝܵܢܹ̈ܐ ܟܠܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and summoned all the sons and relatives.</ab>
+<ab xml:id="s3" xml:lang="syr">ܡ̣ܢ ܦܲܩ̈ܥܵܬ݂ܵܐ ܡ̇ܢ ܕܲܫܩܝܼ̈ܦܹܐ ܕܩܲܦ̈ܟ݂ܩܵܝܹܐ ܠܬ݂ܘܼܫܝܼ ܒܪܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">From the plains of the Steppes of Qipchaq [they summoned] Jochi, the eldest son,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܵܦ ܠܗܵܪܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and also Orda,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒܵܐܬܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and Batu,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܤܝܼܒܵܩܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and Shiban,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܬܲܢܓܘܼܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and Tangqut,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒܲܪܵܟܵܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and Berke,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܒܲܪܟܵܓ݂ܵܐܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and Berkecher,</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܒ݂ܘܿܩܵܐ ܬܝܼܡܘܼܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and Boqa Timur,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܲܩܢܵܐܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and Aqnas,</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܓܲܓ݂ܵܐܬܲܐܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and Chagatai.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܡ̣ܢ ܬܲܝܡܢܵܐ ܩ̣ܪܵܘ ܠܐܘܼܟ݂ܵܬܲܐܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And from the south they summoned Ögedei,</ab>
+<ab xml:id="s14" xml:lang="syr">ܕܠܹܗ ܐܸܬ݂ܦܲܩ̣ܕܲܬ݀ ܡܲܠܟ݁ܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">to whom the kingdom had been entrusted.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܡ̣ܢ ܡܲܕܢ̱ܚܵܐ ܩ̣ܪܵܘ ܠܕ݂ܵܕܗܘܿܢ ܐܘܼܬܟܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And from the east they summoned their uncle Otchigin,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܲܠܒ݂ܘܼܠܟ݂ܵܬܲܐܝ ܢܘܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and Bilgetei Noyan,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܲܠܓ̰݂ܵܬܲܐܝ ܢܘܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and Eljigidey Noyan,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܠܬ݂ܘܼܠܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and Tolui.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܫܲܪܟܵܐ ܕܐܲܚܹ̈ܐ ܙܥܘܿܪܹ̈ܐ ܒܵܗ̇ ܒܡܲܫܪܝܼܬ݂ܵܐ ܕܟܲܢܓ݂ܙ ܟ݂ܵܐܢ ܐܝܼܬܲܝܗܘܿܢ ܗ̄ܘ̣ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And the rest of the younger brothers were in the camp of Genghis Khan itself.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܦܵܫܼܘ ܐܲܝܟ݂ ܬܲܪܬܹܝܢ ܫܢܝܼ̈ܢ ܒܨܝܼܪ ܩܲܠܝܼܠ ܥܕܲܡܵܐ ܕܐܸܫܬܲܡ̣ܠܝܼ ܟܢܘܼܫܝܼܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And they waited about two years, a little less, until their assembly was completed,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܵܘܼܬ݁ܒ݂ܘܼܗܝ ܠܐܘܼܟ݂ܵܬܲܐܝ ܥܲܠ ܟܘܼܪܤܲܝ ܡܲܠܟ݁ܘܼܬܵܐ ܐܲܝܟ݂ ܕܡܸܬ݂ܚܵܘܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and they seated Ögedei upon the throne of the kingdom, as will be shown.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܡܝܼܬ݂ ܡܵܠܸܟ̇ ܡܘܼܥܲܛܵܡ ܒܲܪ ܥܵܐܕܠ ܡܵܪܵܐ ܕܕܲܪܡܤܘܿܩ ܘܕܹܐܘܿܪܸܫܠܸܡ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And in this same year died al-Malik al-Mu&#x27;azzam, son of al-Adil, the lord of Damascus and Jerusalem.</ab>
+<ab xml:id="s23" xml:lang="syr">ܗܵܢܵܐ ܓܲܒ݂ܪܵܐ ܗ̄ܘ̣ܵܐ ܙܝܼܥܵܐ ܘܲܕ݂ܚܝܼܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">This man was formidable and dreadful,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܠܹܗ ܚܲܫܵܐ ܕܢܲܡܠܸܟ݂ ܥܲܠ ܟܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and he had the ambition to reign over all regions.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܐܲܩ̣ܝܼܡ ܡܲܥܕܵܝܹ̈ܐ ܕܲܡ̇ܠܲܤܛܹܝܢ ܗ̄ܘ̣ܵܘ ܠܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܫܲܪܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And he appointed raiders who plundered the rest of the regions,</ab>
+<ab xml:id="s26" xml:lang="syr">ܝܲܬܝܼܪܵܐܝܼܬ݂ ܠܐܲܬ݂ܪܵܐ ܕܚܸܡܨ ܘܲܚܡܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">especially the territory of Hims and Hama.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܩܵܡ̣ ܒܵܬ݂ܪܹܗ ܡܵܠܹܟ݂ ܢܵܐܨܹܪ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ ܕܵܐܘܘܼܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And after him arose al-Malik al-Nasir Salah al-Din Dawud;</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܛ̣ܥܲܢܘ ܬܪ̈ܲܝܗܘܿܢ ܕܵܕܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and both his uncles,</ab>
+<ab xml:id="s29" xml:lang="syr">ܡ̇ܠܹܟ݁ ܥܲܙܝܼܙ ܘܡܵܠܹܟ ܨܵܐܠܹܚ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">al-Malik al-Aziz and al-Malik al-Salih,</ab>
+<ab xml:id="s30" xml:lang="syr">ܩܪܵܡ ܤܲܪܓܵܐ ܩܕܵܡܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">carried the saddlecloth before him.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܪܟܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in the year one thousand five hundred and thirty-nine of the Greeks [1228 AD],</ab>
+<ab xml:id="s32" xml:lang="syr">625 ܢܦܲܩ̣ ܡܵܠܹܟ ܟܵܐܡܹܠ ܡ̣ܢ ܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">[AH] 625, al-Malik al-Kamil went forth from Egypt,</ab>
+<ab xml:id="s33" xml:lang="syr">ܕܢܹܐܬܸܐ ܢܸܤܲܒ݂ ܕܲܪܡܤܘܿܩ ܡ̣ܢ ܒܲܪ ܐܲܚܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">to come and take Damascus from his brother&#x27;s son.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂݂ܵܐ ܠܫܵܡܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And when he came to Samaria,</ab>
+<ab xml:id="s35" xml:lang="syr">ܢܦܲܩ̣ ܠܐܲܢܦܪܘܿܪ ܡܲܠܟܵܐ ܪܲܒܵܐ ܕܐܲܪ̈ܡܢܵܝܹܐ (ܕܐܲܠܹܐܡܵܢܵܝܹ̈ܐ؟ ܠܝܘܿܦܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">the Emperor, the great king of the Germans (Armenians? {OCR}), went forth to Jaffa,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܸܬ݂ܟ݁ܠܝܼ ܟܵܐܡܹܠ ܡ̣ܢ ܫܲܪܒܵܐ ܕܕܲܪܡܤܘܿܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and al-Kamil was restrained from the affair of Damascus.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܸܬ݂݂ܵܐ ܠܘܵܬܹܗ ܐܲܫܪܵܦ̇ ܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And his brother al-Ashraf came to him,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡܵܠܹܟ݂ ܡܘܼܓܵܐܗܹܕ ܡܵܪܵܐ ܕܚܸܡܨ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and al-Malik al-Mujahid, lord of Hims.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܸܙܲܠܼܘ ܫ̣ܪܵܘ ܥܲܠ ܬܸܠܠܵܐ ܕܥܸܓ݂ܠܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And they went and encamped upon Tell al-Ijjul,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܫܲܕܲܪܘ ܐܝ̈ܙܓܲܕܹܐ ܠܘܵܬ݂ ܠܐܲܢܦܪܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and they sent envoys to the Emperor,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܝܼܠܸܦ݂ܘ ܥܸܠܬ݂ܵܐ ܕܡܲܦܲܩܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and learned the reason for his coming forth.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܠܲܐܢܦܪܘܿܪ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And the Emperor answered</ab>
+<ab xml:id="s43" xml:lang="syr">ܕܒܲܛܢܵܢܵܐ ܕܒܲܝܬܹܗ ܕܡܵܪܝܵܐ ܐܘܿܪܸܫܠܸܡ ܢܦܲܩ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">that out of zeal for the house of the Lord he had come forth to Jerusalem.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܲܫܠܸܡ̣ܘ ܛܲܝܵܝܹ̈ܐ ܐܘܿܪܸܫܠܸܡ ܠܲܦܪ̈ܲܢܓܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And the Muslims surrendered Jerusalem to the Franks,</ab>
+<ab xml:id="s45" xml:lang="syr">ܒܪܲܡ ܠܲܡܕܝܼܢ̄ܬܵܐ ܒܲܠܚܘܿܕ݂ ܤܛܲܪ ܡ̣ܢ ܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">yet the city alone, apart from the territory;</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܗܘܼܵܐ ܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and there was peace.</ab>
+<ab xml:id="s47" xml:lang="syr">ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܥ̣ܢܲܕ݂ ܚܲܤܢܘܿܢ ܐܵܤܝܵܐ ܐܘܼܪܗܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">In this year Hassun, the physician of Edessa, died.</ab>
+<ab xml:id="s48" xml:lang="syr">ܗܵܢܵܐ ܓܹܝܪ ܥܲܠ̣ ܤܝܼܒܵܐܩܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">For this man entered {OCR?}</ab>
+<ab xml:id="s49" xml:lang="syr">ܤܝܼܒܵܟܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">Shiban,</ab>
+<ab xml:id="s50" xml:lang="syr">ܤܝܼܒܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">Shiban.</ab>
+<ab xml:id="s51" xml:lang="syr">ܒܵܐܬܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">Batu.</ab>
+<ab xml:id="s52" xml:lang="syr">ܒܲܪܟܵܫܵܐܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">Berkecher,</ab>
+<ab xml:id="s53" xml:lang="syr">ܒܲܪ̈ܟܵܫܵܐܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">Berkecher,</ab>
+<ab xml:id="s54" xml:lang="syr">ܒܲܪܵܐܟܫܵܐܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">Berkecher.</ab>
+<ab xml:id="s55" xml:lang="syr">2 ܒܲܪܟܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">2 Berke.</ab>
+<ab xml:id="s56" xml:lang="syr">ܐܠܒ݂ܘܼܠܟܲܐܬ݂ܲܝ ܢܘܼܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">Bilgetei Noyan,</ab>
+<ab xml:id="s57" xml:lang="syr">ܢܘܲܝܼܢ؟ ܐܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">Noyan? {OCR}</ab>
+<ab xml:id="s58" xml:lang="syr">‎.a ܠܐܡܦܘܼܵܘܿܪ ܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">a. &#x27;L-Emperor&#x27;, that is,</ab>
+<ab xml:id="s59" xml:lang="syr">ܙܡܦܵܝܪܵܬܵܬܵܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">Imperator,</ab>
+<ab xml:id="s60" xml:lang="syr">ܕܢܝܼܬܵܘܗܝ ܗ̄ܬܵܐ ܦܪ̈ܝܕܝܪܝܟ ܬܪܲܝܵܢ̈ܵܐ ܡܲܠܟܵܐ ܕܢܲܡܤܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">who was Frederick II, king of Germany {Austria}.</ab>
+<ab xml:id="s61" xml:lang="syr">ܩܲ</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">{OCR}</ab>
+<ab xml:id="s62" xml:lang="syr">6) ܘܐܲܠܫܵܐܬܲܝ: ܐܐܲs</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">b) and Eljigidey {OCR}</ab>
+</div>
+</body></text>
+</TEI>

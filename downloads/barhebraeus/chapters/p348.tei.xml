@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 348</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p348.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p348.html"><head>Page 348</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܒ̈ܲܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܛܸܒ݂ܪ̈ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܤܲܥܕ ܐܲܠ̄ܕܝܼܢ ܐܹܘܢܘܿܟ݂ܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Sa&#x27;d al-Din the eunuch,</ab>
+<ab xml:id="s3" xml:lang="syr">ܗܵܘ̇ ܕܡ̣ܢ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܐܸܫ̣ܬ݁ܒܸܩ ܗ̄ܘ̣ܵܐ ܗܸܓ݂ܡܘܿܢܵܐ ܠܚܸܤܢܵܐ ܕܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">he who had been left by Nur al-Din as governor of the fortress of Mosul,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܥ̣ܪܲܩ ܡ̣ܢ ܤܲܝܦܵ ܐܲܠܕܝܼܢ ܘܐܸܬ݂ܵܐ ܠܘܵܬ݂ ܒܲܪ ܡܵܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">fled from Sayf al-Din and came to the son of his master.</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܲܪ̈ܡܤܘܿܩܵܝܹܐ ܕܝܹܢ ܟܲܕ݂ ܕܚܸܠܼܘ ܡ̣ܢ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Now the Damascenes, since they were afraid of Saladin,</ab>
+<ab xml:id="s6" xml:lang="syr">ܫܲܕܲܪܘ ܘܲܬ݂ܒܲܥܼܘ ܫܲܝܢܵܐ ܡ̣ܢ ܐܵܡܘܿܪܝܼ ܡܲܠܟܵܐ ܕܐܘܿܪܸܫܠܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">sent and sought peace from Amalric, king of Jerusalem,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܩܲܒܸ݁ܠܼܘ ܥܠܲܝܗܘܿܢ ܡܲܕܲܐܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and they took upon themselves tribute.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܩܲܠܝܼܠ ܝܵܘ̈ܡܵܬ݂ܵܐ ܐܸܬ݂ܟ݁ܪ̈ܲܗ ܗ݀ܘ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And after a few days, that king became sick,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܥ̣ܢܲܕ݂ ܒܥܲܟ݁ܘܿ (ܝܐ.؟) ܒܬܲܡܘܼܙ ܝܲܪܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he died in Acre on the eleventh {OCR?} of the month of Tammuz,</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܵܬܲܪ ܐܲܪܒ݁ܥܝܼܢ ܝܵܘ̈ܡܵܬ݂ܵܐ ܕܡܵܘܬܹܗ ܕܢܘܼܪ ܐܲܠ̄ܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">forty days after the death of Nur al-Din.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܗܘܵܐ ܐܸܒ݂ܠܵܐ ܪܲܒܵܐ ܠܘܵܬ݂ ܟܪܸ̈ܤܛܝܵܢܹܐ ܒܥܘܼܢܕܵܢܹܗ ܕܡܲܠܟܵܐ ܗܵܢܵܐ ܙܲܟܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And there was great mourning among the Christians at the death of this victorious king,</ab>
+<ab xml:id="s12" xml:lang="syr">ܕܲܢܦܝܼܠܵܐ ܗ̄ܘܵܬ݂ ܕܸܚܠܬܹܗ ܥܲܠ ܟܠܵܗ̇ ܛܲܝܵܘܼܬܵܐ ܕܡܸܨܪܹܝܢ ܘܲܕ݂ܤܘܼܪܝܼܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">for fear of him had fallen upon all the Arabs of Egypt and of Syria.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܩܵܡ̣ ܒܕ݂ܘܼܟ݁ܬܹܗ ܒܘܿܥܕܘܹܝܢ ܪܒ݂ܝܼܥܵܝܵܐ؟ ܒܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in his place arose Baldwin the Fourth {OCR?}, his son.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܵܦ ܩܸܠܸܓ̰ ܐܲܪܤܠܵܐܢ ܤܘܼܠܛܵܐܢ ܕܐܝܼܩܘܿܢܝܘܿܢ ܟܲܕ݂ ܫܡܲܥ̣ ܕܡܝܼܬ݂ ܢܘܼܪ ܐܲܠ̄ܕܝܼܢ ܡܤܲܝܥܵܢܵܐ ܕܕܘܼܐܲܠܢܘܿܢ ܒܲܪ ܕܵܐܢܹܫܡܲܢܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And Kilij Arslan, the Sultan of Iconium, also, when he heard that Nur al-Din had died, who had been the helper of Dhu&#x27;l-Nun the son of Danishmand,</ab>
+<ab xml:id="s15" xml:lang="syr">ܥܲܠ̣ ܠܐܲܬ݂ܪ̈ܵܘܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">entered their lands,</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ̣ ܥܲܠ ܤܹܒܲܤܛܝܼܵܐ ܘܢܹܐܘܿܩܸܤܲܪܝܵܐ ܘܩܘܿܡܵܐܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and took control over Sebastia, Neocaesarea, and Comana.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܗܘ̤ ܕܘܼܐܲܠܢܘܿܢ ܥܪܲܩ̣ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And Dhu&#x27;l-Nun himself fled to Constantinople,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܛ̣ܦܲܣ ܒܡܲܠܟܵܐ ܕܝܵܘ̈ܢܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and took refuge with the king of the Greeks.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܗܵܪܟܵܐ ܢܸܤ̣ܒܲܬ݀ ܤܵܟ݂ܵܐ ܪܹܫܵܢܘܼܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And here came to an end their rule,</ab>
+<ab xml:id="s20" xml:lang="syr">ܒܵܬܲܪ ܕܐܸܫܬܲܠܲܛ̣ܘ .ܩܟܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">after they had ruled for 122 {years}.</ab>
+<ab xml:id="s21" xml:lang="syr">ܐܲܡܝܼܪܵܐ ܕܡܲܝܦܸܪܩܵܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">[... and the] Emir of Maypherqat,</ab>
+<ab xml:id="s22" xml:lang="syr">ܫܲܕܲܪܘ؟ ܠܘܵܬ݂ ܫܵܐܗܐܲܪܡܵܢ ܡܵܪܵܐ ܕܟ݂ܵܠܵܐܛ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">they sent {OCR?} to Shah-Arman, lord of Khilat,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܲܫܠܸܡ̣ ܘܐܲܫܠܸܡ̣ܘ؟) ܠܹܗ ܟܠܗܘܿܢ ܚܸܤܢܲܝ̈ܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and he surrendered (or they surrendered? {OCR?}) to him all their fortresses.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܡܲܠܟܵܐ ܕܐܝܼܒܹܪ̈ܵܝܹܐ ܬܘܼܒ݂ ܗ̣ܦܲܟ݂ ܢܤܲܒ݂ ܡ̣ܢ ܦܵܪ̈ܤܵܝܹܐ ܠܐܵܢܝܼ ܡܕܝܼܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And the king of the Iberians again turned and took the city of Ani from the Persians.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܝܬܩܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in the year one thousand four hundred and eighty-five of the Greeks,</ab>
+<ab xml:id="s26" xml:lang="syr">570 ܕܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">570 of the Arabs,</ab>
+<ab xml:id="s27" xml:lang="syr">ܟܲܢܸܫ̣ ܨܠܵܐܚ ܐܲܠܕܝܼܢ ܚܲܝ̈ܠܵܘܵܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Saladin gathered his forces,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܡ̣ܢ ܡܸܨܪܹܝܢ ܠܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and came from Egypt to Damascus,</ab>
+<ab xml:id="s29" xml:lang="syr">ܟܲܕ݂ ܡܚܵܘܸܐ ܕܐܲܝܟ݂ ܕܲܠܥܘܼܕܪܵܢܵܐ ܕܒܲܪ ܡܵܪܹܗ ܐܸܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">showing as if he had come for the aid of the son of his master,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܥܲܠ̣ ܘܲܫ̣ܪܵܐ ܒܕܵܪܬܵܐ ܕܐܲܒ݂ܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and he entered and lodged in his father&#x27;s house.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܲܒ݂ܟܸܤܝܵܐ ܫܲܕ݂ܠ̣ ܠܪܹܝܚܵܐܢ ܐܹܘܢܘܿܟ݂ܤܵܐ ܗܹܓ݂ܡܘܿܢܵܐ ܕܚܸܤܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And secretly he bribed Rayhan the eunuch, the governor of the fortress,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܦ݂ܬܲܚ ܠܹܗ ܬܲܪܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and he opened the gate to him.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܲܥܸܠ̣ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ ܠܤܲܝܦ̇ ܐܲܠܐܸܤܠܵܐܡ ܐܲܚܘܼܗܝ ܘܲܠܐ̄ܢܵܫܵܘ̈ܗܝ ܒܚܸܤܢܵܐ ܕܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And Saladin brought Sayf al-Islam his brother and his men into the fortress of Damascus,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ ܥܠܵܘܗܝ ܒܸܠܥܵܕ݂ ܗܵܝ̇ ܕܲܢܒܲܛܸܠ ܟܵܪܘܿܙܘܼܬܵܐ ܕܡܵܠܹܟ݁ ܨܵܐܠܹܚ ܐܸܤܡܵܐܥܹܝܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and gained control over it, without abolishing the proclamation {khutbah} of al-Malik al-Salih Ismail.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܢܦܲܩ̣ ܡ̣ܢ ܕܲܪܡܤܘܿܩ ܘܐܸܬ݂ܵܐ ܥܲܠ ܚܸܡܨ ܘܢܲܤ̣ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he went out from Damascus and came against Homs and took it.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܬ݂ܵܐ ܠܲܚܡܵܬ݂ ܘܐܸܫܬܲܠܲܛ̣ ܥܠܹܝܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And from there he came to Hamath and gained control over it.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܫܪܵܐ ܥܲܠ ܛܘܼܪܵܐ ܕܡܸܬ݂ܩܪܹܸܐ ܕܓ݂ܵܘܫܵܐܢ (ܕܓ̰ܵܘܫܲܢ) ܕܥܲܠ ܓܹܢ̄ܒ݂ ܚܵܠܵܒ݁̇ ܐܲܡܝܼܪܹ̈ܐ ܕܝܢ ܕܒ݂ܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And he came and encamped upon the mountain called Jawshan, which is beside Aleppo. Now the emirs who were in it</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܲܩܝܼܡ̣ܘ ܟܵܪ̈ܘܿܙܹܐ ܘܟܲܢܸܫܼܘ ܠܟ݂ܠܹܗ ܥܲܡܵܐ ܕܚܵܠܵܒ̇ ܪ̈ܲܒܹܐ ܘܲܙܥܘܿܪܹ̈ܐ ܒܡܲܝܕܵܐܢ ܕܲܬ݂ܪܲܥ ܥܸܪܵܐܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">set up heralds and assembled all the people of Aleppo, great and small, in the hippodrome of the Iraq Gate,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܡ̣ܠܲܟ݂ܘ ܠܨܵܐܠܹܚ ܕܢܸܦܘܿܩ ܠܘܵܬ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and they advised al-Salih to go out to</ab>
+<ab xml:id="s40" xml:lang="syr">122 ܫܢܝܼ̈ܢ. ܘܐܲܪ̈ܡܢܵܝܹܐ ܕܒܹܝܬ݂ ܤܲܐܤܘܿܢ (ܤܵܐܤܵܐܢ؟ ܟܲܕ݂ ܐܸܬ݂ܠ̱ܙܸܙܘ؟</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">122 years. And the Armenians of the house of Sasun {OCR?}, when they were pressed {OCR?}</ab>
+</div>
+</body></text>
+</TEI>

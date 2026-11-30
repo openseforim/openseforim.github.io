@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ravin Sava</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333327.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333327.html"><head>Ravin Sava</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב פפא כב&quot;ב קמו: שיתיב קמיה, ובקידושין נג: תרגמא רבין סבא קמיה דרב וצ&quot;ל קמיה דר&quot;פ כמו שמובא בדק&quot;ס בפסחים עד: אות פ&#x27;. ומה שמצינו פסחים עד: רבין סבא טפליה בר גוזלא לרב, שם צ&quot;ל רב ייבא סבא שהיה באמת תלמידו דרב כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav Papa, as in Bava Batra 146b, where he sat before him. And in Kiddushin 53b: &quot;Ravin Sava interpreted it before Rav,&quot; and one must read &quot;before Rav Papa,&quot; as is brought in Dikdukei Soferim on Pesaḥim 74b, letter Pe. And regarding what we find in Pesaḥim 74b: &quot;Ravin Sava plastered a young pigeon [in clay] for Rav,&quot; there one must read &quot;Rav Yeiva Sava,&quot; who was in truth a disciple of Rav, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: זונין</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710622.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710622.html"><head>זונין</head>
+<ab xml:id="s1" xml:lang="he">זונין. ערך בייתוס בן זונין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Zonin. [See the] entry Boethus b. Zonin.</ab>
+<ab xml:id="s2" xml:lang="he">זונין</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Zonin</ab>
+<ab xml:id="s3" xml:lang="he">בע&quot;ז נה. א&quot;ל זונין לר&quot;ע לבי ולבך ידע דעכ&quot;ום לית בה מששא והא קא חזינן גברי דאזלי כי מתברי ואתו כי מצמדי, ופרש&quot;י ישראל היה, ולפי הלשון משמע שהיה מאו&quot;הע וכן הוא בחדושי אגדות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">In Avodah Zarah 55a: Zonin said to R&#x27; Akiva: &quot;My heart and your heart know that idolatry has no substance in it, yet we see men who go [to the idol&#x27;s temple] crippled and come [back] healed.&quot; And Rashi explained that he was an Israelite; yet according to the phrasing it implies that he was from the nations of the world, and so it is in Ḥiddushei Aggadot.</ab>
+</div>
+</body></text>
+</TEI>

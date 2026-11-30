@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Kohen</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333107.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333107.html"><head>R&#x27; Abba bar Kohen</head>
+<ab xml:id="s1" xml:lang="he">נזכר תמיד בירושלמי בשם רבי בא בר כהן כדי להבדילו מן ר&#x27; אבא בר כהנא, הוא היה תלמידו דר&#x27; יוסי ור&#x27; יונה וכדמצינו בעי ר&#x27; בא בר כהן קומי ר&#x27; יוסי בפאה פ&quot;ז ה&quot;ה, דמאי פ&quot;ב ס&quot;הא, תרומות פ&quot;ג ה&quot;א, מע&quot;ש פ&quot;ה ס&quot;הב, שבת פ&quot;ך ה&quot;א, שקלים פ&quot;ד ה&quot;ג, ביצה פ&quot;ה ה&quot;ב, מגילה פ&quot;ד ה&quot;ד ה&quot;יא, תענית פ&quot;א ה&quot;ח פ&quot;ד ה&quot;ט, כתובות פ&quot;יא ה&quot;ו, סוטה פ&quot;ג ה&quot;ו, סנהדרין פ&quot;א ה&quot;ב, חלה פ&quot;ג ה&quot;ז (ושם בר כהנא וצ&quot;ל בר כהן) וביבמות פ&quot;ד ה&quot;יא אמר קומי ר&#x27; יוסי שר&#x27; ירמיה אמרה א&quot;ל ר&#x27; חזקיה לא אמרה ר&#x27; ירמיה וכעס ר&#x27; יוסי על ר&#x27; חזקיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is always mentioned in the Yerushalmi by the name Rabbi Ba bar Kohen in order to distinguish him from R&#x27; Abba bar Kahana. He was the disciple of R&#x27; Yose and R&#x27; Yonah, as we find: &quot;R&#x27; Ba bar Kohen asked before R&#x27; Yose&quot; in Yerushalmi Peah 7:5, Yerushalmi Demai 2, end of halakhah 1, Yerushalmi Terumot 3:1, Yerushalmi Maaser Sheni 5, end of halakhah 2, Yerushalmi Shabbat 20:1, Yerushalmi Shekalim 4:3, Yerushalmi Beitzah 5:2, Yerushalmi Megillah 4:4 [and] 4:11, Yerushalmi Taanit 1:8 [and] 4:9, Yerushalmi Ketubot 11:6, Yerushalmi Sotah 3:6, Yerushalmi Sanhedrin 1:2, [and] Yerushalmi Ḥallah 3:7 (and there [it reads] &quot;bar Kahana&quot; and one must read &quot;bar Kohen&quot;). And in Yerushalmi Yevamot 4:11, he said before R&#x27; Yose that R&#x27; Yirmeyah said it, [and] R&#x27; Ḥizkiyah said to him, &quot;R&#x27; Yirmeyah did not say it,&quot; and R&#x27; Yose was angry with R&#x27; Ḥizkiyah.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו שאמר קומי ר&#x27; יונה כמע&quot;ש פ&quot;ב ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly we find that he stated [a matter] before R&#x27; Yonah, as in Yerushalmi Maaser Sheni 2:3.</ab>
+<ab xml:id="s3" xml:lang="he">גם אמר הלכה בשם ר&#x27; הונא כמגילה פ&quot;ד ס&quot;הא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He also stated a halakhah in the name of R&#x27; Huna, as in Yerushalmi Megillah 4, end of halakhah 1.</ab>
+<ab xml:id="s4" xml:lang="he">ובשם רב ששת כשבת פ&quot;ו ס&quot;הב פי&quot;ז ה&quot;ב, ואין ראיה מזה שירד לבבל כי היה מאוחר הרבה מדור רב ששת, אך אפשר שקיבל זאת מרבותיו. ומצינו אותו שהורה בדין קבר שפינוהו בכפר עקביה, כנזיר פ&quot;ט ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in the name of Rav Sheshet, as in Yerushalmi Shabbat 6, end of halakhah 2, [and] 17:2. And there is no proof from this that he went down to Babylonia, for he was much later than the generation of Rav Sheshet, rather it is possible that he received this from his teachers. And we find him ruling on the law of a grave that had been vacated in Kefar Akavyah, as in Yerushalmi Nazir 9:3.</ab>
+<ab xml:id="s5" xml:lang="he">ורצה לישא אלמנת ר&#x27; אבדימס ככתובות פ&quot;יא ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he wanted to marry the widow of R&#x27; Avdimos, as in Yerushalmi Ketubot 11:2.</ab>
+<ab xml:id="s6" xml:lang="he">ונראה בבירור שמה שאמרו ב&quot;מ יא: קבלה מיניה דר&#x27; ירמיה ר&#x27; אבא בר כהנא, צ&quot;ל בר כהן ואך יען שלא נזכר ר&#x27; אבא בר כהן בשום מקום בבבלי ור&#x27; אבא בר כהנא היה ידוע להם לכן העתיקו בר כהנא, אבל ר&quot;א בר כהנא היה קשיש הרבה מר&#x27; ירמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And it appears clearly that regarding that which they said in Bava Metzia 11b, &quot;R&#x27; Abba bar Kahana accepted it from R&#x27; Yirmeyah,&quot; one must read &quot;bar Kohen&quot;; and only because R&#x27; Abba bar Kohen is not mentioned anywhere in the Bavli, whereas R&#x27; Abba bar Kahana was known to them, therefore they copied &quot;bar Kahana,&quot; for R&#x27; Abba bar Kahana was much older than R&#x27; Yirmeyah.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Thirty-Second Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-32.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-32.html"><head>The Thirty-Second Gate</head>
+<ab xml:id="s1" xml:lang="he">נְאֻם הֵימָן הָאֶזְרָחִי: הָיִיתִי בִימֵי עֲלוּמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: In the days of my youth I was</ab>
+<ab xml:id="s2" xml:lang="he">בְּמַעַמד חֲכָמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">in a gathering of sages</ab>
+<ab xml:id="s3" xml:lang="he">יְשִׁיבוּן מְתֵי שֵׂכֶל נִכְלָמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">who sent men of intellect back abashed,</ab>
+<ab xml:id="s4" xml:lang="he">וּבַעֲלֵי לָשׁוֹן נֶאֱלָמִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and left masters of the tongue struck dumb.</ab>
+<ab xml:id="s5" xml:lang="he">וּבְעוֹדֵנוּ מְדַבְּרִים דִּבְרֵי מְלִיצוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And while we were speaking words of eloquence,</ab>
+<ab xml:id="s6" xml:lang="he">וְחִידוֹת נִמְרָצוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and forceful riddles,</ab>
+<ab xml:id="s7" xml:lang="he">וְאוֹרְגִים מִן הַשִּׁירִים בִּגְדֵי חֲלִיצוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and weaving from poems robes of state,</ab>
+<ab xml:id="s8" xml:lang="he">בִּזְהַב הַיֳּפִי מְשֻׁבָּצּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">set in the gold of beauty [Ps 45:14],</ab>
+<ab xml:id="s9" xml:lang="he">נִצַּב עָלֵינוּ אִישׁ בַּעַל לָשׁוֹן נִמְרָץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">there stood over us a man of forceful tongue,</ab>
+<ab xml:id="s10" xml:lang="he">וְעַל פִּיו חֲזוֹן הַשִּׁיר נִפְרָץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and through his mouth the vision of poetry broke forth [1 Sam 3:1].</ab>
+<ab xml:id="s11" xml:lang="he">וְהָיָה מִתְפָּאֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And he was boasting</ab>
+<ab xml:id="s12" xml:lang="he">כִּי בְשִׁירוֹ כָל סָתוּם יְבָאֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">that with his poetry he could explain everything sealed,</ab>
+<ab xml:id="s13" xml:lang="he">וְכָל מַחְשָׁךְ יָאֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and light up everything dark;</ab>
+<ab xml:id="s14" xml:lang="he">וּבְהֶגְיוֹנוֹ יִקְרַע יָם הַשִּׁיר קְרָעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">that with his thought he could tear the sea of poetry into pieces [1 Kgs 11:30],</ab>
+<ab xml:id="s15" xml:lang="he">וּבְצוּר לְשׁוֹנוֹ יְפוֹצֵץ סְלָעִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and with the rock of his tongue shatter rocks [Jer 23:29].</ab>
+<ab xml:id="s16" xml:lang="he">וַיִּגַּשׁ אֵלָיו אֶחָד מִן הַבַּחוּרִים הַבְּחִירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And one of the choicest young men drew near to him,</ab>
+<ab xml:id="s17" xml:lang="he">מַשְׂכִּיל בִּמְלֶאכֶת הַשִּירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">skilled in the craft of poetry,</ab>
+<ab xml:id="s18" xml:lang="he">וְכָל דְּבָרָיו מְמֻלָּאִים בִּפְנִינִים מְיֻסָּדִים בְּסַפִּירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and all his words were filled with pearls and set on sapphires [Isa 54:11].</ab>
+<ab xml:id="s19" xml:lang="he">וַיֹּאמֶר לוֹ: אִם תִּצְדַּק בִּדְבָרֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And he said to him: &quot;If you are right in your words,</ab>
+<ab xml:id="s20" xml:lang="he">וְתִזְכֶּה בְּמַאֲמָרֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and found just in your sayings [Ps 51:6],</ab>
+<ab xml:id="s21" xml:lang="he">לְכָה נָא וְנָרוּץ בְּמַעֲרֶכֶת הַשִּׁיר שְׁנֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">come now, let us both run in the lists of poetry,</ab>
+<ab xml:id="s22" xml:lang="he">וְנַחֲלֹק שְׁנֵי חֲרוּזִים בֵּינֵינוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and divide two rhymed verses between us.</ab>
+<ab xml:id="s23" xml:lang="he">אֶבְנֶה אֲנִי בִּית אֶחָד וְאֲיַסֵּד הַבִּנְיָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">I will build one line and lay the foundation of the building,</ab>
+<ab xml:id="s24" xml:lang="he">וְאַתָּה תַעֲשֶׂה בַיִת שֵׁנִי בְּמָשָׁל אֲשֶׁר בּוֹ יִשְׁלַם הָעִנְיָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and you shall make a second line with a figure that completes the matter.</ab>
+<ab xml:id="s25" xml:lang="he">וְאִם תְּמַלֵּא הַתְּנַאי הַזֶּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And if you fulfil this condition,</ab>
+<ab xml:id="s26" xml:lang="he">שְׁאֵלָתְךָ תִּמְצָא וְחֶפְצְךָ תֶּחֱזֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">you shall find what you ask and see what you desire.&quot;</ab>
+<ab xml:id="s27" xml:lang="he">אָמַר הַזָּקֵן: טוֹב הַדָּבָר אֲשֶׁר דִּבַּרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">The old man said: &quot;Good is the thing that you have spoken [Deut 1:14],</ab>
+<ab xml:id="s28" xml:lang="he">וְהִנְנִי מְזֻמָּן לְךָ לְכָל אֲשֶׁר גָּזַרְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and here I am, ready for you in all that you have decreed.&quot;</ab>
+<ab xml:id="s29" xml:lang="he">וַיִּגַּשׁ הַבָּחוּר וַיְדַבֵּר עַל הָעֵט וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And the young man came forward and spoke of the pen, and said:</ab>
+<ab xml:id="s30" xml:lang="he">מַה נֶּחְמָד עֵט סוֹפֵר יְרַקְרַק וּמֻצְהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">&quot;How lovely is the scribe&#x27;s pen, pale green and yellow,</ab>
+<ab xml:id="s31" xml:lang="he">נָעִים וְנֶאֱהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">pleasant and beloved!</ab>
+<ab xml:id="s32" xml:lang="he">בַּגִּבּוֹרִים יִרְהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">It storms against the mighty [Isa 3:5],</ab>
+<ab xml:id="s33" xml:lang="he">וְלַעֲרֹךְ קְרָב מַאֲמָר יֶאֱהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and loves to draw up a battle of words.&quot;</ab>
+<ab xml:id="s34" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">The old man said:</ab>
+<ab xml:id="s35" xml:lang="he">יִדְמֶה שַׁרְבִיט זָהָב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">&quot;It is like a golden scepter [Esth 4:11],</ab>
+<ab xml:id="s36" xml:lang="he">וְטוּרָיו כִּמְדוּרַת לַהַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and its lines like a pile of flame [Isa 30:33];</ab>
+<ab xml:id="s37" xml:lang="he">בָּהֶם חֵן וָאַהַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">in them are grace and love,</ab>
+<ab xml:id="s38" xml:lang="he">וְחֵמָה וָרַהַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and wrath and pride.&quot;</ab>
+<ab xml:id="s39" xml:lang="he">וַיְשׁוֹרֵר הַבַּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And the young man sang and said:</ab>
+<ab xml:id="s40" xml:lang="he">וְעֵט סוֹפֵר יְרוֹצֵץ עַל מְגִלָּה וְיִרְקֹם בַּשְּׁחָרִים טוּר אֲפֵלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And a scribe&#x27;s pen runs over a scroll, and embroiders on the dawn a row of darkness.</ab>
+<ab xml:id="s41" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">The old man said:</ab>
+<ab xml:id="s42" xml:lang="he">כְּמוֹ נָחָשׁ אֲשֶׁר יָרוּץ בְּעָפָר וְיַשְׁאִיר אַחֲרָיו דֶּרֶךְ סְלוּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Like a snake that runs in the dust, and leaves behind it a beaten road.</ab>
+<ab xml:id="s43" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָאִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And the young man spoke of the letter,</ab>
+<ab xml:id="s44" xml:lang="he">וַיֹּאמַר: מַה נָּעֲמָה אִגֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and said: &quot;How lovely is a letter</ab>
+<ab xml:id="s45" xml:lang="he">הַנֹּעַם אוֹגֶרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">that gathers delight,</ab>
+<ab xml:id="s46" xml:lang="he">כְּאִלּוּ בְאַבְקַת רוֹכֵל מְקֻטֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">as if perfumed with all the powders of the merchant [Song 3:6]!</ab>
+<ab xml:id="s47" xml:lang="he">וְהִיא עַל מִשְׁבְּצוֹת הַיֳּפִי שַׁרְשֶׁרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">It is a chain upon the settings of beauty.&quot;</ab>
+<ab xml:id="s48" xml:lang="he">אָמַר הָּזֵקן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">The old man said:</ab>
+<ab xml:id="s49" xml:lang="he">כְּעַלְמָה נָאוָה שְׁחַרְחֹרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">&quot;Like a comely maiden, swarthy [Song 1:5–6],</ab>
+<ab xml:id="s50" xml:lang="he">גְּלוּיָה וְחוֹדֶרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">open and piercing,</ab>
+<ab xml:id="s51" xml:lang="he">אִלֶּמֶת מְדַבֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">mute yet speaking,</ab>
+<ab xml:id="s52" xml:lang="he">וּבְלִי לָשׁוֹן רָזִים מְגַלָּה וּמְסַפֶּרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">without a tongue she reveals and tells secrets,</ab>
+<ab xml:id="s53" xml:lang="he">וּתְהִלַּת ה&#x27; מְבַשֶּׂרֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">and proclaims the praise of the Lord [Isa 60:6].&quot;</ab>
+<ab xml:id="s54" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">And the young man sang and said:</ab>
+<ab xml:id="s55" xml:lang="he">וְאִגֶּרֶת מְמֻלָּאָה תְבוּנָה וְעַל חֵיק הָאֱמוּנָה הִיא אֲמוּנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">And a letter filled with understanding, on the bosom of faith she is nursed.</ab>
+<ab xml:id="s56" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">The old man answered and said:</ab>
+<ab xml:id="s57" xml:lang="he">כְּמוֹ עַלְמָה אֲשֶׁר לֶחְיָהּ לְבָנָה וְשַׂעַרָהּ עַל מְאוֹרָהּ כַּעֲנָנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">Like a maiden whose cheek is white, and her hair over her light like a cloud.</ab>
+<ab xml:id="s58" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַחֶרֶב וַיֹּאמַר: רְאוּ חֶרֶב שְׁלוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">And the young man spoke of the sword and said: &quot;See a drawn sword,</ab>
+<ab xml:id="s59" xml:lang="he">בְּגִזְרַת כֶּסֶף צְרוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">cut from refined silver,</ab>
+<ab xml:id="s60" xml:lang="he">וּבִצְנִיף הַיֳּפִי צְנוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">and wound in the turban of beauty,</ab>
+<ab xml:id="s61" xml:lang="he">פַּעַם מִסְתַּתֶּרֶת וּפַעַם חֲשׂוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">now hidden and now bared,</ab>
+<ab xml:id="s62" xml:lang="he">כְּאִלּוּ מִן הַבְּרָקִים חֲטוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">as if snatched from the lightnings,</ab>
+<ab xml:id="s63" xml:lang="he">אוֹ מִן הַמְּאוֹרִים קְטוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">or plucked from the lights of heaven.&quot;</ab>
+<ab xml:id="s64" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">The old man said:</ab>
+<ab xml:id="s65" xml:lang="he">תִּדְמֶה כְּשׁוֹשַׁנָּה אֲדֻמָּה וְיָפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">&quot;It is like a rose, red and lovely,</ab>
+<ab xml:id="s66" xml:lang="he">בִּדְמֵי חֲלָלִים פִּרְיָהּ וַעֲנָפָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">whose fruit and branch are in the blood of the slain;</ab>
+<ab xml:id="s67" xml:lang="he">וּמִבְּלִי כָנָף עָפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">without a wing it flies,</ab>
+<ab xml:id="s68" xml:lang="he">לְהִלָּחֵם מִלְחֶמֶת תְּנוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">to fight battles of brandishing [Isa 30:32].&quot;</ab>
+<ab xml:id="s69" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">And the young man sang:</ab>
+<ab xml:id="s70" xml:lang="he">רְאוּ חֶרֶב בְּיַד גִּבּוֹר שְׁלוּפָה לְעֵין עִוְרִים בְּמַחְשַׁכִּים תְּנוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">See a sword drawn in a warrior&#x27;s hand: even to the eye of the blind it flashes in the dark.</ab>
+<ab xml:id="s71" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">The old man answered and said:</ab>
+<ab xml:id="s72" xml:lang="he">חֲשַׁבְתִּיהָ בְּתוֹךְ הַמַּעֲרָכָה לְשׁוֹן בָּרָק עֲלֵי שַׁחַק יְרוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">I thought it, in the midst of the battle line, a tongue of lightning running to and fro over the sky [Nah 2:5].</ab>
+<ab xml:id="s73" xml:lang="he">וַיְדַבִּר הַבָּחוּר עַל הַשִּׁרְיָן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">And the young man spoke of the coat of mail and said:</ab>
+<ab xml:id="s74" xml:lang="he">רְאוּ שִׁרְיָן עָמְקוּ מַחְשְׁבוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">&quot;See a coat of mail whose thoughts are deep [Ps 92:6],</ab>
+<ab xml:id="s75" xml:lang="he">וְרָחֲבוּ חָכְמוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">and its wisdom broad,</ab>
+<ab xml:id="s76" xml:lang="he">וְצָרוּ טַבְּעוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">and its rings narrow;</ab>
+<ab xml:id="s77" xml:lang="he">וְכָל הַלּוֹבֵשׁ מַחְלְצוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">and whoever puts on its festal robes</ab>
+<ab xml:id="s78" xml:lang="he">יִשְׂחַק לַקְּרָב וּתְשֻׁאוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">laughs at battle and its tumults [Job 39:22],</ab>
+<ab xml:id="s79" xml:lang="he">וְלַמֶּות וְצִבְאוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">and at death and its hosts.&quot;</ab>
+<ab xml:id="s80" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">The old man said:</ab>
+<ab xml:id="s81" xml:lang="he">יִדְמֶה לְמִגְדַּל עֹז סְגוּרוֹת דַּלְתוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">&quot;It is like a strong tower [Ps 61:4] whose doors are shut,</ab>
+<ab xml:id="s82" xml:lang="he">פְּתוּחוֹת פִּתּוּחֵי מִסְגְּרוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">open are the engravings of its frames;</ab>
+<ab xml:id="s83" xml:lang="he">כְּמוֹ גוּף הַגְּמַלִּים טַבְּעוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">its rings like the body of camels,</ab>
+<ab xml:id="s84" xml:lang="he">וּכְעֵין הַזְּבוּבִים מַסְמְרוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">and its nails like the eye of flies.&quot;</ab>
+<ab xml:id="s85" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">And the young man sang:</ab>
+<ab xml:id="s86" xml:lang="he">רְאוּ שִׁרְיָן עֲצוּמוֹת מַחְשְׁבוֹתָיו בְּיַד חָכְמָה עֲשׂוּיִים מִסְגְּרוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">See a coat of mail, mighty in its designs: by the hand of wisdom its frames were made.</ab>
+<ab xml:id="s87" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">The old man answered and said:</ab>
+<ab xml:id="s88" xml:lang="he">כְּמוֹ גּוּף הַגְּמַלִים טַבְּעוֹתָיו וְעֵינֵי הַחֲגָבִים מַסְמְרוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">Its rings are like the body of camels, and its nails the eyes of locusts.</ab>
+<ab xml:id="s89" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַסּוּס וַיֹּאמַר: מַה נֶּחְמָד סוּס יָרוּץ וְיִדְהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">And the young man spoke of the horse and said: &quot;How lovely is a horse that runs and gallops [Judg 5:22]!</ab>
+<ab xml:id="s90" xml:lang="he">לְאוֹרוֹ הוֹלֵךְ חשֶׁךְ יִנְהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">At its light the one who walks in darkness [Isa 9:1] grows radiant.</ab>
+<ab xml:id="s91" xml:lang="he">יִלָּבֵב כָּל מָהִיר וְנִמְהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">It ravishes the heart of every swift and hasty man,</ab>
+<ab xml:id="s92" xml:lang="he">וְיִדְאֶה כַּנֶּשֶׁר מֵהַר אֶל הָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">and swoops like an eagle [Deut 28:49] from mountain to mountain.&quot;</ab>
+<ab xml:id="s93" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">The old man said:</ab>
+<ab xml:id="s94" xml:lang="he">כַּבָּרָק יִזְהָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">&quot;It gleams like lightning,</ab>
+<ab xml:id="s95" xml:lang="he">וְכָרוּחַ רָץ וּמִהֵר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">and runs like the wind, and hastens;</ab>
+<ab xml:id="s96" xml:lang="he">יָפִיץ לְכָל עֵבֶר זִיו וָזֹהַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">it scatters splendor and radiance to every side,</ab>
+<ab xml:id="s97" xml:lang="he">כְּעֶצֶם הַשָּׁמַיִם לָטֹהַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">like the very heavens for clearness [Exod 24:10].&quot;</ab>
+<ab xml:id="s98" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">And the young man sang and said:</ab>
+<ab xml:id="s99" xml:lang="he">וְסוּס יָרוּץ כְּרוּץ בָּרָק וְכִמְעַט לְחֹם לִבּוֹ יְהִי נָמֵס כְּדוֹנַג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">And a horse runs as the lightning runs, and all but from the heat of its heart it melts like wax [Ps 22:15].</ab>
+<ab xml:id="s100" xml:lang="he">וַיַּעַןַ הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">The old man answered and said:</ab>
+<ab xml:id="s101" xml:lang="he">בְּרֹאשׁ הַר כַּצְּבִי הוּא אַךְ בְּמִדְבָּר כְּמוֹ נֶשֶׁר וּבַנָּהָר כְּמוֹ דָג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">On a mountaintop it is like a gazelle, but in the desert like an eagle, and in the river like a fish.</ab>
+<ab xml:id="s102" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָאֲבוּקָה וַיֹּאמַר: מַה נָּעֲמָה אֲבוּקָה דוֹלֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">And the young man spoke of the torch and said: &quot;How lovely is a burning torch,</ab>
+<ab xml:id="s103" xml:lang="he">וּמִנְּיצוֹצֶיהָ חִצִּים מוֹרֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">that empties out arrows from its sparks [Ps 35:3],</ab>
+<ab xml:id="s104" xml:lang="he">וַחֲנִיתוֹת זוֹרֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">and hurls spears!&quot;</ab>
+<ab xml:id="s105" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">The old man said:</ab>
+<ab xml:id="s106" xml:lang="he">בְּתוּלַת אֲהָבִים חוֹשֶׁקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">&quot;A virgin of love, full of desire,</ab>
+<ab xml:id="s107" xml:lang="he">דַלָּה יְרַקְרֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">thin and pale green,</ab>
+<ab xml:id="s108" xml:lang="he">הֻכְּתָה בְדַלֶּקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">stricken with fever [Deut 28:22],</ab>
+<ab xml:id="s109" xml:lang="he">בּוֹכָה וְצוֹחֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">weeping and laughing,</ab>
+<ab xml:id="s110" xml:lang="he">וִידֵי הַלַּהַב יְמַהֲרוּ דִמְעָה בְלֶחְיָהּ לָצֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">and the hands of the flame hasten to pour tears on her cheek;</ab>
+<ab xml:id="s111" xml:lang="he">הֵם מַגִּישִׁים אֵלֶיהָ וְהִיא מוֹצֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">they bring them to her and she pours [2 Kgs 4:5].&quot;</ab>
+<ab xml:id="s112" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">And the young man sang and said:</ab>
+<ab xml:id="s113" xml:lang="he">הַבֵּט אֲבוּקַת שַׁעֲוָה דוֹלֶקֶת וּלְעֵין יְדִידִים זָהֳרָהּ חוֹלֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">Look at a wax torch burning, that shares out its brightness to the eyes of friends.</ab>
+<ab xml:id="s114" xml:lang="he">וַיַּעַן הַזָּקֵן וֶיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">The old man answered and said:</ab>
+<ab xml:id="s115" xml:lang="he">תִּדְמֶה לְעָנָף מִזְּהַב אוֹפִיר אֲשֶׁר מֵעַל לְרֹאשׁוֹ צָמְחָה בָרֶקֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">It is like a branch of Ophir gold, on which, above its top, an emerald has sprouted.</ab>
+<ab xml:id="s116" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל צְרוֹר הַמּוֹר וַיֹּאמַר: מַה נֶּחְמָד צְרוֹר הַמּוֹר בְּעִנְיָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">And the young man spoke of the bag of myrrh and said: &quot;How lovely is the bag of myrrh [Song 1:13] in its ways,</ab>
+<ab xml:id="s117" xml:lang="he">הֶעָשׂוּי לְהַסְתִּיר רָקַח שְׁמָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">made to hide the compound of its oils,</ab>
+<ab xml:id="s118" xml:lang="he">וְלִצְפֹּן רֵיחַ עֲדָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">and to keep secret the scent of its delights;</ab>
+<ab xml:id="s119" xml:lang="he">וְטוּב רֵיחוֹ יְגַלֶּה מַצְפּוּנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">yet its good scent lays bare its hidden things [Obad 1:6]!&quot;</ab>
+<ab xml:id="s120" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">The old man said:</ab>
+<ab xml:id="s121" xml:lang="he">הוּא כְחוֹשֵׁק בְּדִמְיוֹנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">&quot;It is like a lover in his fancies,</ab>
+<ab xml:id="s122" xml:lang="he">יַסְתִּיר חִשְׁקוֹ בְרַעְיוֹנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">who hides his desire in his thoughts,</ab>
+<ab xml:id="s123" xml:lang="he">וְיִתְגַלֶּה סוֹדוֹ מִמַּרְאֵה עֵינָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">and his secret is revealed by the look of his eyes,</ab>
+<ab xml:id="s124" xml:lang="he">וּדְמוּת פָּנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">and the likeness of his face.&quot;</ab>
+<ab xml:id="s125" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">And the young man sang and said:</ab>
+<ab xml:id="s126" xml:lang="he">צְרוֹר נַעְשֶׂה לְהַסְתִּיר מֹר דְּרוֹר אַךְ יְגַלֵּהוּ נְעִים רֵיחַ שְׁמָנָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">A bag made to hide flowing myrrh [Exod 30:23], but the sweet scent of its oils reveals it.</ab>
+<ab xml:id="s127" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">The old man answered and said:</ab>
+<ab xml:id="s128" xml:lang="he">כְּמוֹ רָכִיל אֲשֶׁר כָּרְתוּ לְשׁוֹנוֹ וְלֹא יֶחְדַּל אֲבָל קוֹרֵץ בְּעֵינָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">Like a talebearer whose tongue they cut out, and he does not stop, but winks with his eyes [Prov 6:13].</ab>
+<ab xml:id="s129" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַיַּיִן וַיֹּאמַר: רְאוּ בֶן שׂוֹרֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">And the young man spoke of the wine and said: &quot;See the son of the choice vine [Isa 5:2],</ab>
+<ab xml:id="s130" xml:lang="he">לִשְׂמָחוֹת שׁוֹרֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">who whistles for joys,</ab>
+<ab xml:id="s131" xml:lang="he">וְלַאֳנָחוֹת שִׁנּוֹ חוֹרֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">and gnashes his teeth at sighs [Lam 2:16];</ab>
+<ab xml:id="s132" xml:lang="he">חַיֵּי נְפָשִׁים נָעֳמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">his sweetness is the life of souls,</ab>
+<ab xml:id="s133" xml:lang="he">וְהַשִּׂמְחָה נָפְלָה בְשִׁכְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">and joy is laid upon his shoulder [Isa 9:5].</ab>
+<ab xml:id="s134" xml:lang="he">יוֹרֶה הַיָּגוֹן לְתֻמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">He shoots at grief at a venture [1 Kgs 22:34],</ab>
+<ab xml:id="s135" xml:lang="he">וְיוֹצִיא עָלָיו כְּלֵי זַעְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">and brings out against it the weapons of his wrath [Jer 50:25].&quot;</ab>
+<ab xml:id="s136" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">The old man answered and said:</ab>
+<ab xml:id="s137" xml:lang="he">הוּא כַשֶּׁמֶשׁ בְּחֻמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">&quot;He is like the sun in its heat,</ab>
+<ab xml:id="s138" xml:lang="he">וְכַסַּהַר בְּתֻמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">and like the moon in its fullness,</ab>
+<ab xml:id="s139" xml:lang="he">וְכַנֹּפֶת בְּטַעְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">and like honey from the comb in his taste,</ab>
+<ab xml:id="s140" xml:lang="he">וְכַמּוֹר בְּבָשְׂמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">and like myrrh in his fragrance.&quot;</ab>
+<ab xml:id="s141" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">And the young man sang and said:</ab>
+<ab xml:id="s142" xml:lang="he">יְדֵי מַשְׁקֶה יְרִיקוּן יֵין אֲדַמְדָּם יְחַיּוּ לֵב אֱנוֹש עֵת יִשְׁפְּכוּ דָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">The hands of the cupbearer pour out red wine; they revive the heart of man when they shed blood.</ab>
+<ab xml:id="s143" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">The old man answered and said:</ab>
+<ab xml:id="s144" xml:lang="he">נְעִים טַעְמוֹ כְּמוֹ רֹק פִּי צְבִיָּה וּמַרְאֵהוּ כְּלֶחְיָהּ הַמְאָדָּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">Its taste is sweet as the spittle of a gazelle&#x27;s mouth, and its look like her reddened cheek.</ab>
+<ab xml:id="s145" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַנֵּץ וַיֹּאמַר: רְאוּ נֵץ מִתְנוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">And the young man spoke of the hawk and said: &quot;See a hawk that flashes,</ab>
+<ab xml:id="s146" xml:lang="he">כָּרוּחַ יְרוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">that runs to and fro like the wind;</ab>
+<ab xml:id="s147" xml:lang="he">כְּנָפָיו מִשְׁבְּצוֹת שָׁנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">its wings are checkered with scarlet,</ab>
+<ab xml:id="s148" xml:lang="he">וְאֶבְרוֹתָיו כְּטוּרֵי זָהָב מְתֻקָּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">and its pinions like rows of gold set in order [Ps 68:14],</ab>
+<ab xml:id="s149" xml:lang="he">לְהַשִׂיג הַבְּרָקִים מוּכָנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">ready to overtake the lightnings.&quot;</ab>
+<ab xml:id="s150" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">The old man said:</ab>
+<ab xml:id="s151" xml:lang="he">כְּאִלּוּ הוּא מַבִּיט בִּשְׁנֵי פְנִינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">&quot;As though it looks out of two pearls,</ab>
+<ab xml:id="s152" xml:lang="he">וְנוֹשֵׁךְ בִּשְׁנֵי צְנִינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">and bites with two thorns,</ab>
+<ab xml:id="s153" xml:lang="he">וְתוֹםֵשׂ בִּשְׁנֵי חִצִּים שְׁנוּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">and seizes with two sharpened arrows,</ab>
+<ab xml:id="s154" xml:lang="he">וּמְעוֹפֵף בְּשְׁנֵי עֲנָנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">and flies on two clouds.&quot;</ab>
+<ab xml:id="s155" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">And the young man sang and said:</ab>
+<ab xml:id="s156" xml:lang="he">וְנֵץ לִפְאַת זְבוּל יִפְרֹשׂ כְּנָפָיו וְיוֹרִיד הַנְּשָׁרִים מִשְּׁחָקִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">And a hawk spreads its wings toward the heights of heaven, and brings the eagles down from the skies.</ab>
+<ab xml:id="s157" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">The old man answered and said:</ab>
+<ab xml:id="s158" xml:lang="he">שְׁתֵּי עֵינָיו חֲצוּבִים מִפְּנִינִים וְעָשָׂה אֶת כְּנָפָיו מִבְּרָקִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">Its two eyes are hewn from pearls, and its wings he made of lightnings.</ab>
+<ab xml:id="s159" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַזְּאֵב וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">And the young man spoke of the wolf and said:</ab>
+<ab xml:id="s160" xml:lang="he">זְאֵב טוֹרֵף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">&quot;A wolf that tears [Gen 49:27],</ab>
+<ab xml:id="s161" xml:lang="he">אַכְזָר וּקְשֵׁה עֹרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">cruel and stiff-necked,</ab>
+<ab xml:id="s162" xml:lang="he">מֵעֲשׂוֹת רַע לֹא יֶחְדַּל וְלֹא יֶרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">does not stop and does not let up from doing evil.&quot;</ab>
+<ab xml:id="s163" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">The old man said:</ab>
+<ab xml:id="s164" xml:lang="he">הוּא כָּאֵשׁ שׂוֹרֵף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">&quot;He is like a burning fire,</ab>
+<ab xml:id="s165" xml:lang="he">וְכַנַּחַל גּוֹרֵף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">and like a sweeping torrent,</ab>
+<ab xml:id="s166" xml:lang="he">בַּקַּיִץ וּבַחֹרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">in summer and in winter;</ab>
+<ab xml:id="s167" xml:lang="he">לֹא יִשְׁכַּב עַד יֹאכַל טֶרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">he does not lie down until he eats the prey [Num 23:24].&quot;</ab>
+<ab xml:id="s168" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">And the young man sang and said:</ab>
+<ab xml:id="s169" xml:lang="he">זְאֵב יִטְרֹף אֲשֶׁר יִמְצָא וְיַחְטֹף וְעֵינָיו כַּבְּרָקִים עֵת יְרוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">A wolf tears whatever he finds and snatches, and his eyes are like lightnings when he runs to and fro.</ab>
+<ab xml:id="s170" xml:lang="he">וַיַּעַן הַזָּקֵן וַיּאֹמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">The old man answered and said:</ab>
+<ab xml:id="s171" xml:lang="he">חֲשַׁבְתִּיהוּ כְגַנָּב בָּא בְלַיִל וְלַפִּיד בֵּין שְׁתֵּי עֵינָיו יְנוֹצֵץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">I thought him a thief who comes by night, with a torch flashing between his two eyes.</ab>
+<ab xml:id="s172" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַבָּרָק וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">And the young man spoke of the lightning and said:</ab>
+<ab xml:id="s173" xml:lang="he">וְאוֹר בָּרָק כְּחָרוּץ פַּז יְרַקְרַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">&quot;And the light of lightning, pale green like fine gold [Ps 68:14],</ab>
+<ab xml:id="s174" xml:lang="he">לֻטַּשׁ וּמֹרַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">burnished and polished,</ab>
+<ab xml:id="s175" xml:lang="he">אוֹחֵז קְצוֹת שַׁחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">holding the edges of the sky,</ab>
+<ab xml:id="s176" xml:lang="he">יִקְרַב עֵת וְעֵת יִרְחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">drawing near at one time and far at another.&quot;</ab>
+<ab xml:id="s177" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">The old man said:</ab>
+<ab xml:id="s178" xml:lang="he">כְּטוּר אֹדֶם בְּנֹפֶךְ הוּחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">&quot;Like a row of carnelian set in turquoise [Exod 28:17–18],</ab>
+<ab xml:id="s179" xml:lang="he">וּבְטֶרֶם נִכְתַּב נִמְחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">erased before it is written;</ab>
+<ab xml:id="s180" xml:lang="he">כְּאִלּוּ הוּא עַל פְּנֵי שַׁחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">as though upon the face of the sky</ab>
+<ab xml:id="s181" xml:lang="he">כּוּשִׁי רָגָז וְשָׂחַק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">a Cushite raged and laughed.&quot;</ab>
+<ab xml:id="s182" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">And the young man sang and said:</ab>
+<ab xml:id="s183" xml:lang="he">וְהַבָּרָק מְשַׂחֵק עַל עֲנָנִים כְּגִבּוֹר רָץ וְלֹא יִיעַף וְיִיגַע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">And the lightning plays upon the clouds like a warrior who runs and does not weary or tire [Isa 40:31].</ab>
+<ab xml:id="s184" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">The old man answered and said:</ab>
+<ab xml:id="s185" xml:lang="he">כְּשׁוֹמֵר לֵיל אֲשֶׁר נִרְדַּם וְיִפְקַח קְצָת עֵינוֹ וְתִסָּגֵר כְּרֶגַע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">Like a night watchman who has dozed off, and opens his eye a little, and it closes in a moment.</ab>
+<ab xml:id="s186" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל מֵימֵי הַנְּחָלִים וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">And the young man spoke of the waters of the streams and said:</ab>
+<ab xml:id="s187" xml:lang="he">רְאוּ נַחַל כְּטוּרֵי שֹׁהַם רָצוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">&quot;See a stream paved like rows of onyx,</ab>
+<ab xml:id="s188" xml:lang="he">אוֹ כְּצוּר חֶרֶב חָשׂוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">or like the edge of a bared sword [Ps 89:44];</ab>
+<ab xml:id="s189" xml:lang="he">מְקוֹרוֹ עַל פְּנֵי אֶרֶץ יָצוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">its source floats over the face of the earth,</ab>
+<ab xml:id="s190" xml:lang="he">וְטַעְמוֹ נֹפֶת צוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">and its taste is honey of the comb [Ps 19:11].&quot;</ab>
+<ab xml:id="s191" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">The old man said:</ab>
+<ab xml:id="s192" xml:lang="he">יִדְמֶה לְזִרְמֵי גֶשֶׁם עָרוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">&quot;It is like the downpours of dripping rain [Deut 32:2],</ab>
+<ab xml:id="s193" xml:lang="he">אוֹ רְבִיבֵי טַל נָטוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">or showers of falling dew,</ab>
+<ab xml:id="s194" xml:lang="he">אוֹ שַׁרְשְׁרוֹת כֶּסֶף צָרוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">or chains of refined silver,</ab>
+<ab xml:id="s195" xml:lang="he">אוָ בְרַק חֶרֶב שָׁלוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">or the flash of a drawn sword,</ab>
+<ab xml:id="s196" xml:lang="he">אוֹ בְכִי חוֹשֵׁק אָסוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">or a lover&#x27;s pent-up weeping,</ab>
+<ab xml:id="s197" xml:lang="he">יוֹסִיף וְלֹא יָסוּף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">that goes on and does not end.&quot;</ab>
+<ab xml:id="s198" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">And the young man sang and said:</ab>
+<ab xml:id="s199" xml:lang="he">וְנַחַל יֵלְכוּ מֵימָיו לְאִטָּם כְּאִלּוּ שַׁרְשֻרְוֹת כֶּסֶף זְרָמָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">And a stream whose waters go softly [Isa 8:6], as though its currents were chains of silver.</ab>
+<ab xml:id="s200" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">The old man answered and said:</ab>
+<ab xml:id="s201" xml:lang="he">ְוַיד רוּחַ כְּיַד חָרָשׁ וְאָמָּן תְּחַבֵּר טַבְּעוֹת שִׁרְיָן בְּמֵימָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">And the hand of the wind, like the hand of a craftsman and artist [Song 7:2], joins rings of mail in its waters.</ab>
+<ab xml:id="s202" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָרִמּוֹנִים וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">And the young man spoke of the pomegranates and said:</ab>
+<ab xml:id="s203" xml:lang="he">רְאוּ רִמּוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">&quot;See pomegranates,</ab>
+<ab xml:id="s204" xml:lang="he">זַכִּים אַדְמוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">pure and ruddy,</ab>
+<ab xml:id="s205" xml:lang="he">בְּחֵיק הַחֵן אֲמוּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">nursed in the bosom of grace [Lam 4:5],</ab>
+<ab xml:id="s206" xml:lang="he">וּבְאוֹצְרוֹת נֹעַם טְמוּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">and hidden in treasuries of delight.&quot;</ab>
+<ab xml:id="s207" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">The old man said:</ab>
+<ab xml:id="s208" xml:lang="he">יִדְמוּ אֲרוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">&quot;They are like chests</ab>
+<ab xml:id="s209" xml:lang="he">מְלֵאִים מַעֲדַנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s209">full of dainties,</ab>
+<ab xml:id="s210" xml:lang="he">בְּתוֹכָם פְּנִינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s210">in which are pearls</ab>
+<ab xml:id="s211" xml:lang="he">לֶאֱכֹל מְזֻמָּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s211">laid out for eating,</ab>
+<ab xml:id="s212" xml:lang="he">וְהָיוּ נְכוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s212">and standing ready.&quot;</ab>
+<ab xml:id="s213" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s213">And the young man sang and said:</ab>
+<ab xml:id="s214" xml:lang="he">וְרִמּוֹנִים לְחֵיהֶם כַּעֲלָמוֹת וְהֵמָּה מִמְּאוֹר עֵין אִישׁ צְפוּנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s214">And pomegranates, their cheeks like maidens&#x27;, and they are hidden from the light of a man&#x27;s eye.</ab>
+<ab xml:id="s215" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s215">The old man answered and said:</ab>
+<ab xml:id="s216" xml:lang="he">בְּעֵת כִּי תִפְתְּחָה אוֹתָם תְּדַמֶּה אֲרוֹן זָהָב וְהוּא מָלֵא פְנִינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s216">When you open them, you would think them a chest of gold, and it full of pearls.</ab>
+<ab xml:id="s217" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָאֱגוֹזִים וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s217">And the young man spoke of the nuts and said:</ab>
+<ab xml:id="s218" xml:lang="he">מַה נָּעֲמוּ אֱגוֹזִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s218">&quot;How sweet are the nuts,</ab>
+<ab xml:id="s219" xml:lang="he">בְּגִנְזֵי הַחֵן גְּנוּזִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s219">stored in the treasuries of grace!</ab>
+<ab xml:id="s220" xml:lang="he">הֵם תַּאֲוַת מְחַכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s220">They are the longing of those who wait,</ab>
+<ab xml:id="s221" xml:lang="he">וְשִׂמְחַת מְבַכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s221">and the joy of those who weep.&quot;</ab>
+<ab xml:id="s222" xml:lang="he">אָמַר הַזָּקֵן: הֵם קָשִׁים וְרַכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s222">The old man said: &quot;They are hard and soft,</ab>
+<ab xml:id="s223" xml:lang="he">נְעִימִים וְזַכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s223">pleasant and pure,</ab>
+<ab xml:id="s224" xml:lang="he">כַּעֲבָדִים מֻכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s224">like beaten slaves [Exod 5:16],</ab>
+<ab xml:id="s225" xml:lang="he">וּבְכָל יָד מְדֻכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s225">and crushed by every hand,</ab>
+<ab xml:id="s226" xml:lang="he">וְיִתְּנוּ לְחִי לְמַכִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s226">and they give the cheek to those who strike [Isa 50:6].&quot;</ab>
+<ab xml:id="s227" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s227">And the young man sang and said:</ab>
+<ab xml:id="s228" xml:lang="he">וּמַה נָּעִים אֱגוֹז תּוֹכוֹ פְּרִי חֵן וְיִמְנַע הַפְּרִי עַד יִשְׁבְּרוּהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s228">And how pleasant is a nut: its inside is the fruit of grace, but it holds back the fruit until they break it.</ab>
+<ab xml:id="s229" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s229">The old man answered and said:</ab>
+<ab xml:id="s230" xml:lang="he">כְּאִלּוּ הוּא כְסִיל מֵאֵן קְחִת בִּין וּמוּסָר עַד בְּמַכּוֹת יִסְּרוּהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s230">As though it were a fool who refused to take understanding and instruction, until they chastised him with blows.</ab>
+<ab xml:id="s231" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַכִּנּוֹר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s231">And the young man spoke of the lyre and said:</ab>
+<ab xml:id="s232" xml:lang="he">רְאוּ כִנּוֹר אִלֵּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s232">&quot;See a lyre that is mute,</ab>
+<ab xml:id="s233" xml:lang="he">וְיַבִּיעַ אִמְרֵי נֹעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s233">yet pours forth words of delight [Ps 19:3];</ab>
+<ab xml:id="s234" xml:lang="he">וְחֵרֵשׁ וְקוֹלוֹ קוֹל רַעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s234">deaf, and its voice is the voice of thunder.</ab>
+<ab xml:id="s235" xml:lang="he">בְּפִיהוּ טוּב טַעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s235">In its mouth is good sense [Ps 119:66],</ab>
+<ab xml:id="s236" xml:lang="he">וְקוֹלוֹ לְשׁוֹמְעָיו יִנְעָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s236">and its voice is sweet to those who hear it.&quot;</ab>
+<ab xml:id="s237" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s237">The old man said:</ab>
+<ab xml:id="s238" xml:lang="he">דְּמוּתוֹ כְּיָרֵךְ נִצְמַד אֱלֵי פַעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s238">&quot;Its form is like a thigh pressed close against a foot.</ab>
+<ab xml:id="s239" xml:lang="he">יְעוֹרֵר הַטַּעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s239">It awakens good sense,</ab>
+<ab xml:id="s240" xml:lang="he">וְיַשְׁקִיעַ הַזַּעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s240">and sinks wrath,</ab>
+<ab xml:id="s241" xml:lang="he">וְיַכֶּה הַיְגוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s241">and strikes the griefs</ab>
+<ab xml:id="s242" xml:lang="he">כְּפַטִּישׁ וְהוֹלֵם פָּעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s242">like a hammer and one who strikes the anvil [Isa 41:7].&quot;</ab>
+<ab xml:id="s243" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s243">And the young man sang and said:</ab>
+<ab xml:id="s244" xml:lang="he">רְאוּ כִנּוֹר בְּחֵיק עַלְמָה יְרַנֵּן וְיִמְשֹׁךְ לֵב בְּהוֹד קוֹלוֹ וְצִבְיוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s244">See a lyre singing in a maiden&#x27;s lap, and the heart is drawn by the glory of its voice and its beauty.</ab>
+<ab xml:id="s245" xml:lang="he">וַיַּעַן הַזֵּקן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s245">The old man answered and said:</ab>
+<ab xml:id="s246" xml:lang="he">כְּמוֹ יוֹנֵק בְּחֵיק אִמּוֹ מְבַכֶּה וְהִיא תָשִׁיר וְצוֹחֶקֶת לְבִכְיוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s246">Like a suckling who weeps in his mother&#x27;s lap, while she sings and laughs at his weeping.</ab>
+<ab xml:id="s247" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָעֲגֻלָּה הַמְסוֹבֶבֶת בַּמַּיִם וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s247">And the young man spoke of the wheel turned by the water and said:</ab>
+<ab xml:id="s248" xml:lang="he">מַה נָּעֲמָה עֲגֻלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s248">&quot;How lovely is the wheel!</ab>
+<ab xml:id="s249" xml:lang="he">הִיא לְכָל חֶמְדָּה סְגֻלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s249">It is a treasure of every delight,</ab>
+<ab xml:id="s250" xml:lang="he">מְסוֹבֶבֶת כְּגֻלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s250">turning like a bowl,</ab>
+<ab xml:id="s251" xml:lang="he">וְשׁוֹאֶבֶת מִתּוֹךְ הַגֻּלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s251">and drawing from within the spring.&quot;</ab>
+<ab xml:id="s252" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s252">The old man said:</ab>
+<ab xml:id="s253" xml:lang="he">תִּדְמֶה לְיַעֲלַת אֲהָבִים דַּלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s253">&quot;She is like a loving doe [Prov 5:19], wasted thin,</ab>
+<ab xml:id="s254" xml:lang="he">בְּצִירֵי חֵשֶׁק מְחֻלָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s254">sick with the pangs of desire;</ab>
+<ab xml:id="s255" xml:lang="he">וְצוֹעֶקֶת קוֹל כְּחוֹלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s255">she cries aloud like a sick woman,</ab>
+<ab xml:id="s256" xml:lang="he">וְיוֹרֶדֶת וְעוֹלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s256">and goes down and comes up,</ab>
+<ab xml:id="s257" xml:lang="he">וּמִמַּעְיַן אֲהָבִים דְּמָעוֹת דּוֹלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s257">and draws tears from the spring of love.&quot;</ab>
+<ab xml:id="s258" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s258">And the young man sang and said:</ab>
+<ab xml:id="s259" xml:lang="he">וְנוֹשְׂאָה לְמַיִם וְהִיא בָם נְשׂוּאָה טְהוֹרָה וְתִטְבֹּל בְּמֵימֵי נְהָרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s259">She carries water, and in it she is carried; pure, yet she immerses in the waters of rivers.</ab>
+<ab xml:id="s260" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s260">The old man answered and said:</ab>
+<ab xml:id="s261" xml:lang="he">תְּרַנֵּן פְּעָמִים כְּרִנַּת נְבָלִים וְתִשְׁאַג פְּעָמִים כְּשַׁאְגַת כְּפִירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s261">At times she sings like the singing of harps, and at times she roars like the roaring of young lions.</ab>
+<ab xml:id="s262" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הָאֶתְרוֹג וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s262">And the young man spoke of the citron and said:</ab>
+<ab xml:id="s263" xml:lang="he">רְאוּ אֶתְרוֹג נָעִים וְנֶחְמָד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s263">&quot;See a citron, pleasant and lovely,</ab>
+<ab xml:id="s264" xml:lang="he">בּוֹ לְכָל עַיִן מַחְמָד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s264">in which is delight for every eye,</ab>
+<ab xml:id="s265" xml:lang="he">וְיָפְיוֹ לֹא יִמַּד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s265">and its beauty cannot be measured.&quot;</ab>
+<ab xml:id="s266" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s266">The old man said:</ab>
+<ab xml:id="s267" xml:lang="he">כְּאִלּוּ דַרְכֵי חוֹשְׁקִים לָמַד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s267">&quot;As though it had learned the ways of lovers,</ab>
+<ab xml:id="s268" xml:lang="he">וְלִבְנֵי הַחֵן נִצְמַד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s268">and clung to the sons of grace;</ab>
+<ab xml:id="s269" xml:lang="he">לֹא סָר יָפְיוֹ וְלֹא נִשְׁמַד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s269">its beauty has not left it nor been destroyed,</ab>
+<ab xml:id="s270" xml:lang="he">רַק בְּעֵינוֹ עָמַד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s270">but has stayed in its look [Lev 13:5].&quot;</ab>
+<ab xml:id="s271" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s271">And the young man sang and said:</ab>
+<ab xml:id="s272" xml:lang="he">פְּרִי הָדָר יְפֵה מַרְאֶה וְנֶהְדָּר הֲכִי הָאֵל רְבִיד חֵן הֶעֱנִיקוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s272">The fruit of the goodly tree [Lev 23:40], fair to look on and splendid: has not God hung on it a necklace of grace?</ab>
+<ab xml:id="s273" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s273">The old man answered and said:</ab>
+<ab xml:id="s274" xml:lang="he">יְרַקְרַק מִבְּלִי מַחְלָה כְּדִמְיוֹן פְּנֵי חוֹשֵק בְּעֵת יִפְגּשׁ חֲשׁוּקוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s274">Pale green without sickness, like the look of a lover&#x27;s face when he meets his beloved.</ab>
+<ab xml:id="s275" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַנֵּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s275">And the young man spoke of the lamp and said:</ab>
+<ab xml:id="s276" xml:lang="he">מַה נֶּחְמָד אוֹר דּוֹלֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s276">&quot;How lovely is a burning light,</ab>
+<ab xml:id="s277" xml:lang="he">אַחַר גְּדוּד הָאֹפֶל דּוֹלֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s277">that hotly pursues the troop of darkness,</ab>
+<ab xml:id="s278" xml:lang="he">וְחִצָּיו לְהַשְׁמִיד דּוֹלֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s278">and kindles its arrows to destroy [Ps 7:14],</ab>
+<ab xml:id="s279" xml:lang="he">וּלְכָל סְבִיבָיו אוֹר חוֹלֵק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s279">and shares out light to all around it!&quot;</ab>
+<ab xml:id="s280" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s280">The old man said:</ab>
+<ab xml:id="s281" xml:lang="he">בּוֹ לְרוֹאָיו חֶמְדָּה וָחֵשֶׁק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s281">&quot;In it is delight and desire for those who see it,</ab>
+<ab xml:id="s282" xml:lang="he">וְנִיצוֹצָיו כִּכְלֵי נֶשֶׁק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s282">and its sparks are like weapons;</ab>
+<ab xml:id="s283" xml:lang="he">כְּאִלּוּ הַכּוֹכָבִים עוֹשֵׁק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s283">as though it were robbing the stars,</ab>
+<ab xml:id="s284" xml:lang="he">אוֹ לְחִי סַהַר נוֹשֵׁק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s284">or kissing the cheek of the moon.&quot;</ab>
+<ab xml:id="s285" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s285">And the young man sang and said:</ab>
+<ab xml:id="s286" xml:lang="he">הַבֵּט לְנֵר יָאִיר בְּתוֹךְ חשֶׁךְ וִיגַל אֲשֶׁר הַמַּאֲפֵל כָּמָס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s286">Look at the lamp shining in the darkness, and revealing what the gloom had laid up in store [Deut 32:34].</ab>
+<ab xml:id="s287" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s287">The old man answered and said:</ab>
+<ab xml:id="s288" xml:lang="he">עֵת בַּמְּנוֹרָה יַעֲלֶה אוֹרוֹ יִדְמֶה לְשׁוֹן זָהָב אֲשֶׁר נָמָס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s288">When its light rises on the lampstand, it is like a tongue of gold that has melted.</ab>
+<ab xml:id="s289" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל אוֹר הַשֶׁמֶשׁ וַיֹּאמַר: מַה נָּעֲמָה שֶׁמֶשׁ בְּרוּם שַׁחַק זְבוּלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s289">And the young man spoke of the light of the sun and said: &quot;How lovely is the sun, whose dwellings are on the height of the sky,</ab>
+<ab xml:id="s290" xml:lang="he">וּבָאָרֶץ שְׁבִילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s290">and its paths on the earth,</ab>
+<ab xml:id="s291" xml:lang="he">לְהָאִיר מַאֲפֵלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s291">to light up the earth&#x27;s dark places,</ab>
+<ab xml:id="s292" xml:lang="he">וּלְהָסִיר בִּגְדֵי קַדְרוּתָהּ מֵעָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s292">and to strip from it its garments of gloom!&quot;</ab>
+<ab xml:id="s293" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s293">The old man said:</ab>
+<ab xml:id="s294" xml:lang="he">תִּדְמֶה לִגְבֶרֶת תְּגַבֵּר חֲיָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s294">&quot;She is like a lady who musters her strength [Eccl 10:10],</ab>
+<ab xml:id="s295" xml:lang="he">וּבְעֵת תָּסִיר צְעִיפָה מֵעָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s295">and when she takes her veil from upon her,</ab>
+<ab xml:id="s296" xml:lang="he">תְּשַׂמַּח כָּל הַנִכְסָפִים אֵלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s296">she gladdens all who long for her,</ab>
+<ab xml:id="s297" xml:lang="he">וְיָשִׂישׂוּ אִתָּהּ מָשׂוֹשׂ כָּל הַמִּתְאַבְּלִים עָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s297">and all who mourned for her rejoice with her for joy [Isa 66:10].&quot;</ab>
+<ab xml:id="s298" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s298">And the young man sang and said:</ab>
+<ab xml:id="s299" xml:lang="he">רְאוּ שֶׁמֶשׁ אֲשֶר יִפְרֹשׂ כְּנָפָיו עֲלֵי אֶרֶץ לְהָאִיר אֶת נְשָׁפָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s299">See the sun, that spreads its wings over the earth to light up its twilights.</ab>
+<ab xml:id="s300" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s300">The old man answered and said:</ab>
+<ab xml:id="s301" xml:lang="he">כְּעֵץ רַעְנָן אֲשֶׁר צָמַח בְּשַחַק וְהִגִּיעוּ עֲדֵי אֶרֶץ עֲנָפָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s301">Like a fresh tree that has grown in the sky, and its branches have reached down to the earth.</ab>
+<ab xml:id="s302" xml:lang="he">וַיְדַבֵּר הַבָּחוּר עַל הַיָּרֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s302">And the young man spoke of the moon</ab>
+<ab xml:id="s303" xml:lang="he">אֲשֶׁר עַל פְּנֵי הַמַּיִם זוֹרֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s303">that shines on the face of the waters,</ab>
+<ab xml:id="s304" xml:lang="he">וַיֹּאמַר: רְאוּ לְבָנָה לָהּ בַּשְּׁחָקִים מַעֲרֶכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s304">and said: &quot;See the moon, who has her station in the skies,</ab>
+<ab xml:id="s305" xml:lang="he">וְעַל הָאָרֶץ מוֹלֶכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s305">and rules over the earth,</ab>
+<ab xml:id="s306" xml:lang="he">וְכָאֳנִיָּה עַל פְּנֵי הַמַּיִם מְהַלֶּכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s306">and goes like a ship on the face of the waters.&quot;</ab>
+<ab xml:id="s307" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s307">The old man said:</ab>
+<ab xml:id="s308" xml:lang="he">תִּדְמֶה לְשׁוֹן זָהָב נִתֶּכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s308">&quot;She is like a tongue of molten gold,</ab>
+<ab xml:id="s309" xml:lang="he">אוֹ לַהַט הַחֶרֶב הַמִּתְהַפֶּכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s309">or the flame of the turning sword [Gen 3:24];</ab>
+<ab xml:id="s310" xml:lang="he">תַּחְשְׁבֶנָּה עוֹמֶדֶת וְהִיא הוֹלֶכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s310">you would think her standing still, and she is going,</ab>
+<ab xml:id="s311" xml:lang="he">וּבַעֲבוֹת אַהֲבָה נִמְשֶׁכֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s311">drawn by cords of love [Hos 11:4].&quot;</ab>
+<ab xml:id="s312" xml:lang="he">וַיְשׁוֹרֵר הַבָּחוּר וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s312">And the young man sang and said:</ab>
+<ab xml:id="s313" xml:lang="he">רְאוּ סַהַר עֲלֵי מֵימֵי נְחָלִים כְּגִזְרַת פָּז עֲלֵי תַרְשִׁישׁ רְצוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s313">See the moon upon the waters of the streams, like a piece of fine gold set on beryl.</ab>
+<ab xml:id="s314" xml:lang="he">וַיַּעַן הַזָּקֵן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s314">The old man answered and said:</ab>
+<ab xml:id="s315" xml:lang="he">כְּאִלּוּ הַלְּבָנָה גִלְּתָה עַל פְּנֵי מַיִם דְּמוּת חֶרֶב שְׁלוּפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s315">As though the moon had laid bare upon the face of the waters the likeness of a drawn sword.</ab>
+<ab xml:id="s316" xml:lang="he">אָמַר הַמַּגִּיד: וְכַאֲשֶׁר כִּלּוּ שְׁנֵיהֶם מְלִיצות שִׁירוֹתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s316">Said the teller: And when the two of them had finished the flourishes of their poems,</ab>
+<ab xml:id="s317" xml:lang="he">וְנֹעַם תְּשׁוּבָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s317">and the sweetness of their answers,</ab>
+<ab xml:id="s318" xml:lang="he">אָמַר הַבָּחוּר לָּזֵקן: נִשְבַּעְתִּי בְּחֵי הַמְלַמֵּד אָדָם דַּעַת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s318">the young man said to the old man: &quot;I swear by the Living One who teaches man knowledge [Ps 94:10],</ab>
+<ab xml:id="s319" xml:lang="he">וְנַפְשׁוֹ כָּל סוֹד יוֹדַעַת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s319">and whose soul knows every secret,</ab>
+<ab xml:id="s320" xml:lang="he">כִּי לֹא רָאִיתִי עֲרֹךְ אֵלֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s320">that I have not seen your equal [Ps 40:6],</ab>
+<ab xml:id="s321" xml:lang="he">וְאֵין מַשִּׂיג אֲבַק רַגְלֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s321">and there is none who reaches the dust of your feet,</ab>
+<ab xml:id="s322" xml:lang="he">וּמְלִיצוֹת מְשָׁלֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s322">or the flourishes of your parables.&quot;</ab>
+<ab xml:id="s323" xml:lang="he">אָמַר הַזָּקֵן:</ab>
+<ab type="translation" xml:lang="en" corresp="#s323">The old man said:</ab>
+<ab xml:id="s324" xml:lang="he">וְגַם אֲנִי לֹא רָאִיתִי שְׂרִיג אֶזְרָח כְּיָפְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s324">&quot;Nor have I seen a native vine-shoot as lovely as you.</ab>
+<ab xml:id="s325" xml:lang="he">הַחָכְמוֹת מְגָדֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s325">Wisdom is your choice fruit,</ab>
+<ab xml:id="s326" xml:lang="he">וְהַתְּבוּנוֹת פִּרְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s326">and understanding your fruit;</ab>
+<ab xml:id="s327" xml:lang="he">וְעֵינֶיךָ קַשְׁתְּךָ וְתֶלְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s327">your eyes are your bow and your quiver [Gen 27:3],</ab>
+<ab xml:id="s328" xml:lang="he">וְהַלְּבָבוֹת שִׁבְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s328">and hearts are your captives;</ab>
+<ab xml:id="s329" xml:lang="he">וְהַמְּלִיצוֹת הַיָּפוֹת כְּאִלּוּ גְנַבְתָּם מֵהֲדַר צִבְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s329">and the fair turns of speech, as though you stole them from the glory of your beauty,</ab>
+<ab xml:id="s330" xml:lang="he">וְהַמְּשָׁלִים הַחֲמוּדִים כְּאִלּוּ גְזַלְתָּם מִזֹּהַר לֶחְיֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s330">and the lovely parables, as though you robbed them from the radiance of your cheek.&quot;</ab>
+<ab xml:id="s331" xml:lang="he">וַיָאצֶל עָלָיו הַבָּחוּר וַחֲבֵרָיו כָּל אִישׁ מִנִּדְבוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s331">And the young man and his companions set aside for him, each man, of his free gifts [Num 11:25],</ab>
+<ab xml:id="s332" xml:lang="he">עַד נִלְאָה לָשֵׂאת רֹב מַתְּנוֹתָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s332">until he was weary of carrying his many gifts.</ab>
+<ab xml:id="s333" xml:lang="he">אַחֲרֵי כֵן אָמַר לוֹ הַבָּחוּר: הִשְׁבַּעְתִּיךָ בָאֵל הַחוֹלֵק כָּבוֹד וְחֶמְדָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s333">After that the young man said to him: &quot;I adjure you by God, who apportions honor and delight,</ab>
+<ab xml:id="s334" xml:lang="he">וְנָתַן לְךָ שֵׂכֶל בְּלִי מִדָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s334">and has given you intellect without measure,</ab>
+<ab xml:id="s335" xml:lang="he">וַיָּשֶׂם פִּיךָ כְּחֶרֶב חַדָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s335">and made your mouth like a sharp sword [Isa 49:2],</ab>
+<ab xml:id="s336" xml:lang="he">לְהוֹדִיעֵנִי שְׁמֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s336">to make known to me your name,</ab>
+<ab xml:id="s337" xml:lang="he">כִּי הִבְהִילַנִי נָאֳמֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s337">for your speech has astounded me.&quot;</ab>
+<ab xml:id="s338" xml:lang="he">וַיַּעַן וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s338">And he answered and said:</ab>
+<ab xml:id="s339" xml:lang="he">אֲנִי פֶלֶא בְּעֵינֵי הַמְּבִינִים וְלִוְיַת חֵן לְרָאשֵׁי הַתְּעוּדוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s339">I am a wonder in the eyes of the understanding, and a wreath of grace [Prov 1:9] for the heads of the testimonies.</ab>
+<ab xml:id="s340" xml:lang="he">הֲכִי קָרְאוּ שְׁמִי חֶבֶר לְמַעַן אֲחַבֵּר כָּל פְּזוּרֵי הַחֲמוּדוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s340">Did they not call my name Ḥever, so that I might join together all the scattered treasures?</ab>
+<ab xml:id="s341" xml:lang="he">וּכְשָׁמְעִי נָאֳמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s341">And when I heard his speech,</ab>
+<ab xml:id="s342" xml:lang="he">יְדַעְתִּיו בִּשְׁמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s342">I knew him by his name,</ab>
+<ab xml:id="s343" xml:lang="he">וְהֵרַחְתִּי רֵיחַ בָּשְׂמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s343">and smelled the scent of his spices,</ab>
+<ab xml:id="s344" xml:lang="he">וְנָפַלְתִּי עַל שִׁכְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s344">and fell on his neck,</ab>
+<ab xml:id="s345" xml:lang="he">וְנָשַׁקְתִּי שְׂפָמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s345">and kissed his moustache,</ab>
+<ab xml:id="s346" xml:lang="he">וְעָמַדְתִּי יָמִים אֲחָדִים עִמּוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s346">and stayed some days with him,</ab>
+<ab xml:id="s347" xml:lang="he">לְהָסִיר יְגוֹן לִבִּי וְזַעְמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s347">to take away my heart&#x27;s grief and its anger,</ab>
+<ab xml:id="s348" xml:lang="he">עַד הִפְרִידוּ בֵינֵינוּ קוֹרוֹת הַזְּמָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s348">until the turns of Time parted us,</ab>
+<ab xml:id="s349" xml:lang="he">וְעָזַב נְדוֹדוֹ בְּלִבִּי צִיר נֶאֱמָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s349">and his wandering left in my heart a faithful envoy [Prov 25:13],</ab>
+<ab xml:id="s350" xml:lang="he">וְגַם הִשְׁאִיר זִכְרוֹ בְּפִי כְּצִנְצֶנֶת הַמָּן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s350">and he also left his memory in my mouth like the jar of manna [Exod 16:33].</ab>
+</div>
+</body></text>
+</TEI>

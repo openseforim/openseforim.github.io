@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 35</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p035.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p035.html"><head>Page 35</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܵܐ.ܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Seventh Period.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܝܵܘܢܵܝܹ̈ܐ ܚܲܢ̈ܦܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The Kings of the Pagan Greeks.</ab>
+<ab xml:id="s3" xml:lang="syr">ܗ̄ܘ̣ܵܐ ܘܠܵܘ ܒܒܲܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">[he lived, in a tub] and not in a house.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܡܲܪ ܠܹܗ ܐ̄ܢܵܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And someone said to him:</ab>
+<ab xml:id="s5" xml:lang="syr">ܕܐܸܢ ܚܸܙܒܵܐ ܡܸܬ݁ܬ݁ܒܲܪ ܡܵܢܵܐ ܬܸܥܒܸܕ݂؟ ܘܗ݀ܘ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">&quot;If the tub is broken, what will you do?&quot; And he replied:</ab>
+<ab xml:id="s6" xml:lang="syr">ܕܐܸܢ ܚܸܙܒܵܐ ܡܸܬ݁ܬ݁ܒܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">&quot;If the tub is broken,</ab>
+<ab xml:id="s7" xml:lang="syr">ܐܲܬ݂ܪܵܐ ܕܒܹܗ ܗ̄ܘ ܚܸܙܒܵܐ ܠܵܐ ܡܸܬ݁ܬ݁ܒܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">the place where the tub is will not be broken.&quot;</ab>
+<ab xml:id="s8" xml:lang="syr">ܐܲܡܲܪ ܗ̄ܘ̣ܵܐ ܓܹܝܪ ܕܫܘܼܦܪܵܐ ܒܲܪܵܝܵܐ ܕܦܲܓ݂ܪܵܐ ܥܲܠ ܫܘܼܦܪܵܐ ܓܵܘܵܝܵܐ ܕܢܲܦܫܵܐ ܡܫܵܘܕܲܥ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">For he used to say that the outward beauty of the body indicates the inward beauty of the soul.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܟܲܕ݂ ܚ̣ܙܵܘ ܐܵܬܹܢܵܝܹ̈ܐ ܕܠܲܛ̈ܠܵܝܹܐ ܫܲܦܝܼܪܹ̈ܐ ܡܓܲܒܸܐ ܠܡܲܠܵܦܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And when the Athenians saw that he chose handsome youths to teach,</ab>
+<ab xml:id="s10" xml:lang="syr">ܤܲܒܲܪܘ ܥܠܵܘܗܝ ܕܪܵܚܹܡ ܛܠܵܝܹ̈ܐ ܗ̣̄ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">they supposed concerning him that he was a lover of boys.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܡܸܛܠ ܕܤܲܓ݁ܝܼ ܡܟܲܐܲܪ ܗ̄ܘ̣ܵܐ ܘܲܡܩܲܦܲܚ ܓܡܲܠܟܵܐ ܥܲܠ ܫܪܝܼܚܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And because he greatly rebuked and censured the king for his licentiousness,</ab>
+<ab xml:id="s12" xml:lang="syr">ܐܲܠܸܦ ܠܲܒ݂ܢܵܘ̈ܗܝ ܐܵܢܹܛܘܿܣ ܘܡܝܼܠܝܼܛܘܿܣ ܘܩܲܛܪܓ݂ܘܼܗܝ ܒܲܤܕ݂ܘܿܡܵܝܬܵܐ (ܒܲܤܕ݂ܘܿܡܵܝܘܼܬܵܐ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">he instructed his sons Anytus and Meletus, and they accused him of sodomy;</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܩܲܛܠܹܗ ܒܤܲܡܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and thus he killed him with poison.</ab>
+<ab xml:id="s14" xml:lang="syr">ܓܗܵܢܵܐ ܓܹܝܪ ܡܸܬ݂ܥܲܗܲܕ݂ ܩܲܕܝܼܫܵܐ ܓܪܝܼܓ݂ܘܿܪܝܼܘܿܣ ܬܹܐܘܿܠܘܿܓ݂ܘܿܣ ܒܦܵܓܓ̈ܘܼܬ݂ܵܐ ܕܬܲܪܬܲܝܢ ܟܲܕ݂ ܐ̄ܵܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">For this is mentioned by the holy Gregory the Theologian in the second of the Invectives, when he says:</ab>
+<ab xml:id="s15" xml:lang="syr">ܪܸܚܡܲܬ݂ ܫܘܼܦܪܵܐ ܕܤܘܿܩܪܵܛܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">&quot;The love of beauty of Socrates—</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܸܬ݂ܟܲܚܲܕ݂ ܐ̄ܢܵܐ ܓܹܝܪ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">for I blush,&quot; he says,</ab>
+<ab xml:id="s17" xml:lang="syr">ܪܸܚܡܲܬ݂ ܛܠܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">&quot;at the love of boys—</ab>
+<ab xml:id="s18" xml:lang="syr">ܐܵܦܸܢ ܡܸܬ݂ܟ݁ܢܸܟ݂ ܒܫܲܒ̈ܚܵܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">even if it is cloaked in praises.&quot;</ab>
+<ab xml:id="s19" xml:lang="syr">ܒܵܬܲܪ ܦܲܪܤܝܼܣ ܕܲܪܝܵܘܵܫ ܐܠܸܟ݂ܤܲܢܕܪܘܿܣ ܐܲܡ̣ܠܸܟ݂ ܒܐܸܠܵܕܵܐ ܒܲܪ ܥܸܤܪܝܼܢ ܫܢܝ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">After the Persian Darius, Alexander reigned in Hellas at the age of twenty years.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܲܪܝܼܟ݂ ܗ̄ܘ̣ܵܐ ܬܠܵܬ݂ܐ ܬܠܵܬ݂؟) ܐܲܡܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And he was three cubits tall.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܝܼܪܸܒ݂ ܛܵܒ݂ ܡ̣ܢ ܟܠܗܘܿܢ ܡܲܠܟܹ̈ܐ ܕܲܩܕ݂ܵܡܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And he became far greater than all the kings who were before him.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܟ݂ܒܲܫ̣ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And he subdued many countries,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܡܲܠܟܹ̈ܐ ܬܠܵܬ݂ܝܼܢ ܘܚܲܡܫܵܐ ܐܵܘܒܸܕ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and destroyed thirty-five kings.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܡܲܫܪܝܼܬܹܗ ܗܵܘ̇ܝܵܐ ܗ̄ܘ̣ܵܬ݂ ܪܸ̈ܒ݁ܘܵܬ݂ܵܐ ܬܲܪܬܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And his army consisted of one hundred and twenty thousand.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܫܸܬ݂ ܕܕܲܪܝܵܘܵܫ ܐܵܦ ܕܐܵܠܹܟ݂ܤܲܢܕܪܘܿܣ ܐܸܤܬܲܕܲܪܘ ܠܲܩܪܵܒ݂ܵܐ ܒܐܝܼܤܘܿܣ ܡܕܝܼܢ̄ܬܵܐ ܕܲܒ݂ܩܝܼܠܝܼܩܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in the sixth year of Darius, which was also that of Alexander, they drew up for battle in Issus, a city in Cilicia.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܙܟ݂ܵܐ ܐܵܠܹܟ݂ܤܲܢܕܪܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And Alexander conquered,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܸܬ݂ܩܛܸܠ ܕܲܪܝܵܘܵܫ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and Darius was killed,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒܸܛ̣ܠܲܬ݀ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܦܵܪ̈ܤܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and the kingdom of the Persians came to an end.</ab>
+<ab xml:id="s29" xml:lang="syr">x ܘܗܪܟܐ ܡܫܲܪܐ ܝܘܒܠܵܐ ܫܒ݂ܝܼܢܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">And here begins the seventh period,</ab>
+<ab xml:id="s30" xml:lang="syr">ܕܡ̣ܢ ܡܲܠܟ̈ܐ ܕܦܪ̈ܤܵܝܹܐ ܠܘܬܬ ܫܠܟܹ̈ܐ ܕܝܘ̈ܢܵܝܹܐ ܚܲܢ̈ܦܹܐ ܡܫܲܢܸܐ ܝܬܲܪ ܕܲܪܝܬܵܫ ܐ̄ܠܟ݂ܤܲܢܕܪܘܿܣ ܫܸܬ݂ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">which passes from the kings of the Persians to the kings of the pagan Greeks. Alexander survived Darius by six years,</ab>
+<ab xml:id="s31" xml:lang="syr">ܒܵܬܲܪ ܕܲܩ̣ܛܲܠ ܠܕܲܪܝܵܘܵܫ ܘܐܸܫܬܲܡܠܝܲܬ̤ ܢܒ݂ܝܼܘܼܬܹܗ ܕܕܵܢܝܼܐܝܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">after he had killed Darius and the prophecy of Daniel was fulfilled,</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܡܸܛܠ ܨܸܦܪܵܝܵܐ ܕܥܸܪܹ̈ܐ ܕܐܸܬ݂ܵܐ ܘܲܩ̣ܛܲܠ ܠܕܸܟ݂ܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">concerning the he-goat of the goats which came and killed the ram.</ab>
+<ab xml:id="s33" xml:lang="syr">ܐܵܠܹܟ݂ܤܲܢܕܪܘܿܣ ܕܹܝܢ ܟܲܕ݂ ܒܲܛܸܠ̣ ܠܡܲܠܟ݁ܘܼܬܵܐ ܕܒܵܒ̈ܠܵܝܹܐ ܘܲܕ݂ܦܵܪ̈ܤܵܝܹܐ ܒܲܫ̈ܕ݂ܵܚܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Now Alexander, when he had brought to an end the kingdom of the Babylonians and the Persians in peace {OCR?} [or: easily],</ab>
+<ab xml:id="s34" xml:lang="syr">ܒܡܲܫ̈ܟ݁ܚܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">[variant: easily]</ab>
+<ab xml:id="s35" xml:lang="syr">ܟܒܲܪ ܘ̇ܵܥܹܵܐ ܠܘܼܚܪ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">[variant: perhaps it means to others:]</ab>
+<ab xml:id="s36" xml:lang="syr">ܒܝܼܫ̈ܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">[variant: evil things:]</ab>
+<ab xml:id="s37" xml:lang="syr">ܒܲܫܒ݂ܝܼܚܵܬ݂ܵܐ؟ 1</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">[variant: in triumphs?] 1</ab>
+<ab xml:id="s38" xml:lang="syr">1 ܐܲܪܫܵܟ݂ (ܐܲܪܫܵܡ؟ ܫ̈ܢܲܝܵܐ ܫܸܬ݂. ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܩܲܕ݂ܡܵܝܬܵܐ ܕܐܲܡ̣ܠܸܟ݂: ܐܵܦ</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">1 [Manuscript note:] Arshak (Arsham?) six years; and in the very first year that he reigned, also</ab>
+</div>
+</body></text>
+</TEI>

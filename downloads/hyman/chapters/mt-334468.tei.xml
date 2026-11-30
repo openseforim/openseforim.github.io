@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tanḥum bar Yirmeyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334468.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334468.html"><head>R&#x27; Tanḥum bar Yirmeyah</head>
+<ab xml:id="s1" xml:lang="he">נזכר בירושלמי ברכות ס&quot;פד וסוף מעשרות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Berakhot at the end of chapter 4 and at the end of Maaserot.</ab>
+<ab xml:id="s2" xml:lang="he">ויסופר גיטין פ&quot;א סה&quot;ב שהיה בעיר חפר והורה שם א&quot;ל ולא כן אלפן רבי שאסור לתלמיד להורות הלכה לפני רבו עד שיהא רחוק יב&#x27; מיל והא ר&#x27; מנא רבן יתיב בציפורן, א&quot;ל ייתי עלי דלא ידעית, ובסהדרין ה: מובא ר&#x27; תנחום בריה דר&#x27; אמי איקלע לחתר דרש להו - א,ל לאו ר&#x27; מני דמן צור איכא הכא - א&quot;ל לאו אדעתאי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">It is recounted in Yerushalmi Gittin 1, end of halakhah 2, that he was in the city of Ḥefer and issued a halakhic ruling there. They said to him: &quot;Did not our master teach us thus, that it is forbidden for a student to issue a halakhic ruling in the presence of his master until he is twelve mil distant? And behold, R&#x27; Mana, your master, sits in Sepphoris!&quot; He said to them: &quot;May [a curse] come upon me [if I lie], for I did not know!&quot; And in Sanhedrin 5b it is brought: &quot;R&#x27; Tanḥum the son of R&#x27; Ammi happened to come to Ḥatar and expounded to them — they said to him: Is not R&#x27; Mani of Tyre here? — He said to them: It was not on my mind [i.e., I was not aware of it].&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובשביעית פ&quot;ו ה&quot;א איתא המעשה על ר&#x27; תנחום בר חייא, ובתנחומא אחרי-ו הגרסא ר&#x27; נחום בר ירמיה, ובויק&quot;ר פ&quot;כ-ז הגרסא כבירושלמי גיטין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Sheviit 6:1 the incident appears regarding R&#x27; Tanḥum bar Ḥiyya, and in Midrash Tanḥuma Aḥarei Mot 6 the reading is R&#x27; Naḥum bar Yirmeyah, and in Vayikra Rabbah 20:7 the reading is like that of Yerushalmi Gittin.</ab>
+<ab xml:id="s4" xml:lang="he">ונראה בבירור שהצדק כגרסת הירושל&#x27; גיטין כי אי אפשר לומר כגרסת שביעית, כידוע שר&#x27; תנחום בר חייא היה תלמיד ר&#x27; סימון כמבואר בערכו ואיך יהיה תלמיד ר&#x27; מנא, ואי אפשר לומר שהוא ר&#x27; מנא הראשון יען שזה ר&#x27; מנא היה בטבריא ולא בציפורי, ומה שהקשה שר&#x27; מנא היה בציפורי, ל&quot;ק מידי כי באמת היה כמעט כל ימיו בטבריא מקום אביו ר&#x27; יונה ורבו ר&#x27; יוסי, וגם היה הולך תמיד לקיסרין, ואך לעת זקנותו הלך לציפורי מקום ר&#x27; חנינא שהיה שם הראש, ור&#x27; חנינא מחל לו כבודו ור&#x27; מנא נתמנה לראש ולכן לא ידע ר&#x27; תנחום בר ירמיה מזה וזה ברור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And it appears clearly that the correct [version] is like the reading of Yerushalmi Gittin, for it is impossible to say like the reading of Sheviit, as it is known that R&#x27; Tanḥum bar Ḥiyya was a student of R&#x27; Simon, as is explained in his entry, and how could he be a student of R&#x27; Mana? And it is impossible to say that this was R&#x27; Mana the First, because that R&#x27; Mana was in Tiberias and not in Sepphoris. And as for what was raised as a difficulty [by another scholar], that R&#x27; Mana [the Second] was in Sepphoris, this is no difficulty at all, for in truth he was almost all his days in Tiberias, the place of his father R&#x27; Yonah and his master R&#x27; Yose, and he also used to go constantly to Caesarea, and only in his old age did he go to Sepphoris, the place of R&#x27; Ḥanina who was the head there, and R&#x27; Ḥanina forewent his honor for him and R&#x27; Mana was appointed as head; and therefore R&#x27; Tanḥum bar Yirmeyah did not know of this, and this is clear.</ab>
+<ab xml:id="s5" xml:lang="he">ובתנחומא צ&quot;ל ר&#x27; תנחום תחת ר&#x27; נחום.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Midrash Tanḥuma one must read R&#x27; Tanḥum instead of R&#x27; Naḥum.</ab>
+<ab xml:id="s6" xml:lang="he">ונזכרה בב&quot;ר פ&quot;ג-ח דרשה ממנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And an exposition from him is mentioned in Bereishit Rabbah 3:8.</ab>
+</div>
+</body></text>
+</TEI>

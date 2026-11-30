@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Alexandri bar Ḥanai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333700.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333700.html"><head>R&#x27; Alexandri bar Ḥanai</head>
+<ab xml:id="s1" xml:lang="he">נשאר לנו ממנו מאמר יקר בויק&quot;ר פ&quot;יט-ב א&quot;ר אלכסנדרי בר חנאי ר&#x27; אלכסנדרי קרובה, אם מתכנשין כל באי עולם להלבין כנף אחד של עורב אין יכולין כך אם מתכנסין כל או&quot;הע לעקור ד&quot;א מן התורה אין יכולין, וביוחסין גרס ר&#x27; אלכסנדרי בר חגרי, ובשהש&quot;ר פ&quot;ה-יא גרס ר&#x27; אלכסנדרי בר הדרין ור&#x27; אלכסנרדי קרובה, (ופי&#x27; מת&quot;כ שליח ציבור שאמר פיוטים וקרובץ).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A precious statement of his remains to us in Vayikra Rabbah 19:2: R&#x27; Alexandri bar Ḥanai [and] R&#x27; Alexandri Karovba said, &quot;If all the inhabitants of the world were to gather together to whiten one wing of a raven they would not be able to; so too if all the nations of the world were to gather together to uproot one matter from the Torah they would not be able to.&quot; And in Yuḥasin the reading is R&#x27; Alexandri bar Ḥagri, and in Shir HaShirim Rabbah 5:11 the reading is R&#x27; Alexandri bar Hadrin and R&#x27; Alexandri Karovba (and the commentary Matnot Kehunah explained [Karovba as] a prayer leader who recited liturgical poems and *kerovot*).</ab>
+</div>
+</body></text>
+</TEI>

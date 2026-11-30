@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Early Elders</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710703.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710703.html"><head>The Early Elders</head>
+<ab xml:id="s1" xml:lang="he">נזכרו שבת סד: זקנים הראשונים אמרו שלא תכחול וכו&#x27;. ובנזיר נג. מקצתן היו אומרים, ובתוספתא אהלות פ&quot;ד ה&quot;ו, הי&quot;ג. ובתוספתא ידים פ&quot;ב אר&quot;י בן דורמוסקית אני הייתי עם זקנים הראשונים כשבאים מיבנה ללוד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">They are mentioned in Shabbat 64b: &quot;The Early Elders said that she should not apply eye-paint, etc.&quot; And in Nazir 53a: &quot;Some of them used to say,&quot; and in Tosefta Ohalot 4:6, 4:13. And in Tosefta Yadayim Chapter 2, R&#x27; Yosi b. Dormaskit said: &quot;I was with the Early Elders when they were coming from Yavneh to Lod.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובספרא ויקרא פ&#x27; או נפש זקנים הראשונים היו אומרים יכול אפילו אם נגע וכו&#x27;. ובמכלתא בשלח מס&#x27; דעמלק רפ&quot;ב אמרו כך מדה מהלכת ע&quot;פ כל הדורות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Sifra Vayikra, parashat &quot;Or if a person&quot;: &quot;The Early Elders used to say: One might think even if he touched, etc.&quot; And in Mekhilta Beshallaḥ, Massekhta de-Amalek, beginning of Chapter 2, they said: &quot;Such is the measure that prevails throughout all the generations.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן נזכרו במשנה ובגמרא סתם זקנים כעירובין פ&quot;ח מ&quot;ז, יומא פ&quot;א מ&quot;ה, זבחים פ&quot;א מ&quot;ג, ידים פ&quot;ג מ&quot;ה פ&quot;ד מ&quot;ג. תוספתא אהלות פ&quot;יח. מכלתא בשלח מס&#x27; ויסע, זקני ב&quot;ש וב&quot;ה, כעירובין יג: ביצה ד..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly, unspecified &quot;Elders&quot; are mentioned in the Mishnah and Gemara, such as Eruvin 8:7, Yoma 1:5, Zevaḥim 1:3, Yadayim 3:5, 4:3, Tosefta Ohalot Chapter 18, Mekhilta Beshallaḥ, Massekhta de-Vayassa; [and] the Elders of Beit Shammai and Beit Hillel, such as Eruvin 13b, Beitzah 4a.</ab>
+<ab xml:id="s4" xml:lang="he">וכן נקראו הלל ושמאי בשם זקנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And similarly, Hillel and Shammai were called by the name &quot;Elders.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וכן ר&quot;ג הזקן (להבדילו מר&quot;ג נכדו). וכן קראו לריה&quot;ג ור&quot;ט וראב&quot;ע ור&quot;ע ור&quot;י בשם זקנים כמבואר בערכם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And similarly, Rabban Gamliel the Elder (to distinguish him from Rabban Gamliel his grandson). And similarly, they called R&#x27; Yosi ha-Gelili, R&#x27; Tarfon, R&#x27; Elazar b. Azariah, R&#x27; Akiva, and R&#x27; Yehoshua by the name &quot;Elders,&quot; as is explained in their entries.</ab>
+<ab xml:id="s6" xml:lang="he">ורבי אמר תמיד על ר&#x27; יוסי כבר הורה זקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And R&#x27; Yehuda HaNasi always said regarding R&#x27; Yosi: &quot;The Elder has already ruled.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ונראה שהוא תמיד שם תואר לחכם הגדול שבדור. והתואר זקן גדול יותר מחכם כדמוכח תענית טז. אף שהגמרא מתרץ בע&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And it appears that it is always a title for the greatest sage of the generation. And the title &quot;Elder&quot; is greater than &quot;Sage,&quot; as is proven in Ta&#x27;anit 16a, even though the Gemara answers it in another way.</ab>
+</div>
+</body></text>
+</TEI>

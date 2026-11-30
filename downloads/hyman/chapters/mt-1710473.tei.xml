@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Dostai of Biri</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710473.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710473.html"><head>R&#x27; Dostai of Biri</head>
+<ab xml:id="s1" xml:lang="he">(בירי עיר בבבל כעירובין נו.).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(Biri is a city in Babylonia, as in Eruvin 56a).</ab>
+<ab xml:id="s2" xml:lang="he">לענין הלכה נזכר אך ע&quot;ז מ. שרבי-ליה עולא לר&#x27; דוסתאי דמן בירי מדקאמר רב קירבי דגים ועוברן - והשיב לו סמי מכאן עוברן א&quot;ל ר&#x27; זירא לא תיסמי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Regarding halakhah, he is mentioned only in Avodah Zarah 40a, where Ulla raised a contradiction to R&#x27; Dostai of Biri from what Rav said: &quot;Fish entrails and their roe&quot; – and he replied to him: &quot;Delete &#x27;their roe&#x27; from here.&quot; R&#x27; Zeira said to him: &quot;Do not delete [it].&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובאגדה מצינו עירובין מה. שדרש מאי דכתיב ויגידו לדור, וב&quot;ק פג. דרש הפסוק ובנחה יאמר שאין השכינה שורה על ישראל פחות משני אלפים ושני רבבות וכו&#x27;, ובסנהדרין קז. דרש למה דוד דומה לסוחר - שלא יכתב סורחני א&quot;ל ומה יו&quot;ד שנטלתי משרי עומד וצווח כמה שנים עד שבא יהושע והוספתי לו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in aggadah we find in Eruvin 45a that he expounded what is written: &quot;And they told David&quot; [likely a typographical error in Hyman for לדוד, 1 Samuel 23:1; literally &quot;to the generation&quot;], and in Bava Kamma 83a he expounded the verse &quot;And when it rested, he would say&quot; [Numbers 10:36], that the Divine Presence does not rest upon fewer than two thousand and two myriads of Israel, etc., and in Sanhedrin 107a he expounded: &quot;To what may David be compared? To a Gentile merchant&quot; – &quot;that my transgression may not be recorded. He said to him: Now if the [letter] yod that I took from Sarai stood and cried out for so many years until Joshua came and I added it to him, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

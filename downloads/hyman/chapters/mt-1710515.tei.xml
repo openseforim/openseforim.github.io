@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Daru, the slave of Rav Naḥman</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710515.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710515.html"><head>Daru, the slave of Rav Naḥman</head>
+<ab xml:id="s1" xml:lang="he">נזכר כמה פעמים בש&quot;ס, כפסחים קטז. שא&quot;ל ר&quot;נ עבדא דמפיק ליה מריה לחירותא ויהיב ליה כספא ודהבא מאי בעי למימר ליה, א&quot;ל בעי לאודויי ולשבוחי א,ל פטרתן מלומר מה נשתנה, וברכות יג: שצוהו ר&quot;נ בפסוקא קמא (דק&quot;ש) צערן טפי לא, ובשבת נא. א&quot;ל ר&quot;נ אטמין לי צונן ואייתי לי מיא דאחים קפילא ארמאה, ובב&quot;ק צז. אמר רבא עליו כגון דארו עבדיה דר&quot;נ דמרקיד בי כובי, ובדק&quot;ס בברכות יג: גרס שהיה עבדיה דר&quot;נ בר יצחק והוא טעות, כי היה עבדיה דר&quot;נ בר יעקב כי בשבת נא. אמרו שם שמע ר&#x27; אמי ואיקפד והוא היה בזמן ר&quot;נ בר יעקב כידוע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned several times in the Talmud, such as Pesahim 116a, where Rav Naḥman said to him, &quot;A slave whose master brings him out to freedom and gives him silver and gold, what ought he to say to him?&quot; He said to him, &quot;He ought to thank and praise [him].&quot; He said to him, &quot;You have exempted us from saying &#x27;Mah Nishtanah.&#x27;&quot; And [in] Berakhot 13b, where Rav Naḥman commanded him, &quot;During the first verse (of the recitation of the Shema), disturb me [to keep me awake], [and] no more.&quot; And in Shabbat 51a, Rav Naḥman said to him, &quot;Insulate cold [water] for me, and bring me water that the Aramean innkeeper heated.&quot; And in Bava Kamma 97a, Rava said about him, &quot;Such as Daru, the slave of Rav Naḥman, who dances in taverns.&quot; And in Dikdukei Soferim on Berakhot 13b, the reading is that he was the slave of Rav Naḥman bar Yitzḥak, and this is an error, for he was the slave of Rav Naḥman bar Yaakov, because in Shabbat 51a they said there, &quot;R&#x27; Ammi heard and was displeased,&quot; and he was in the time of Rav Naḥman bar Yaakov, as is known.</ab>
+</div>
+</body></text>
+</TEI>

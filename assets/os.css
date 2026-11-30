@@ -222,3 +222,19 @@ html.os-scan-on:not(#os-none) body{margin-right:var(--os-scan-w)}
 @media (hover:none){.row:hover:not(:target),.nl-row:hover:not(:target){background:transparent}}
 @keyframes os-flash{to{background-color:transparent}}
 .row:target,.nl-row:target,section.blk:target,.cell:target{animation:os-flash 1.6s ease-in 1.2s forwards}
+/* print / "Save as PDF" (issue #15, step 1): the text and its translation side by side, light colours, no controls;
+   the footer keeps only the citation, licence and DOI */
+@page{margin:14mm 12mm}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  *{box-shadow:none!important;text-shadow:none!important}
+  .os-strip,.os-disp,.os-disp-btn,.os-scan,.os-scan-btn,.os-passage,.os-vpop,nav.crumb,.ln,.os-copy,
+  .os-foot .os-brand,.os-foot-in>div:not(:nth-child(2)),.os-foot h2,.os-print,.fnback,button{display:none!important}
+  a{color:inherit!important;text-decoration:none!important}
+  a.warn,sup.fn a{color:#555!important}
+  details.about{display:none}
+  .row{display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:16px!important;
+    break-inside:avoid;page-break-inside:avoid;background:none!important;border-color:#ccc!important}
+  h1,h2,.row.head{break-after:avoid;page-break-after:avoid}
+  .os-foot{border-top:1px solid #999;margin-top:18px;background:none!important}
+}

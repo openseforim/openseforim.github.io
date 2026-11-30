@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥilkiyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717135.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717135.html"><head>R&#x27; Ḥilkiyah</head>
+<ab xml:id="s1" xml:lang="he">(אמורא ירושלמי מגדולי בעלי אגדה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(An Amora of Eretz Yisrael, among the greatest masters of Aggadah).</ab>
+<ab xml:id="s2" xml:lang="he">היה תלמידו דר&#x27; סימון כדמצינו שאמר תמיד בשם ר&#x27; סימון כשקלים פ&quot;א ה&quot;ה, יבמות פ&quot;ה ה&quot;ב, ב&quot;ר פ&quot;יח־ה, פס&#x27; רבתי פ&#x27; אנכי מנחמכם ס&quot;ג ס&quot;ה, ס&quot;ט, ובקידושין לג: ר&#x27; חלקיה ור&#x27; סימו ןור&quot;א אמרי קו&quot;ח מפני לומדיה עומדין מפניה לכ&quot;ש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a disciple of R&#x27; Simon, as we find that he constantly spoke in the name of R&#x27; Simon, such as in Yerushalmi Shekalim 1:5, Yerushalmi Yevamot 5:2, Bereishit Rabbah 18:5, Pesikta Rabbati, section Anokhi Menaḥemkhem, subsections 3, 5, 9; and in Kiddushin 33b: R&#x27; Ḥilkiyah, R&#x27; Simon, and R&#x27; Elazar say: &quot;It is an a fortiori inference: if one stands up before those who study it [the Torah], how much more so before [the Torah scroll] itself!&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וכן אמר בשם ר&#x27; אחא כשקלים פ&quot;ב ה&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And likewise he spoke in the name of R&#x27; Aḥa, as in Yerushalmi Shekalim 2:3.</ab>
+<ab xml:id="s4" xml:lang="he">האומרים בשמו מצינו ר&#x27; אבין באגדת בראשית ספ&quot;לא המאמר היקר טפש לבן של שקרנין שהן אומרים יש לו בן להקב&quot;ה, ומה אם בנו של אברהם כשראה שבא לשוחטו – מיד צוח אל תשלח ידך אל הנער, ואילו היה לו בן היה מניחו ולא היה הוא הופך את העולם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Among those who spoke in his name, we find R&#x27; Avin in Aggadat Bereishit, at the end of chapter 31, [stating] the precious dictum: &quot;Foolish is the heart of the liars who say that the Holy One, blessed be He, has a son. For if regarding the son of Abraham, when He saw that he came to slaughter him, He immediately cried out, &#x27;Do not lay your hand upon the lad,&#x27; then if He had a son, would He have abandoned him, and would He not have overturned the world, etc.?&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; אשיין בשמו אגדת בראשית פ&quot;ע,</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Ashyan in his name, in Aggadat Bereishit, chapter 70;</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; פנחס בשמו ב&quot;ר פ&quot;נג־ט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Pinḥas in his name, in Bereishit Rabbah 53:9.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; פנחס הכהן בר חמא בשמו תנחומא וירא־לז. וקרוב לומר שהוא ר&#x27; חלקיה הדרומי (כידוע שר&#x27; סימון היה בדרום בלוד במקום רבו רי&quot;בל), וכדמובא תנחומא קדושים־א ר&#x27; פנחס בשם ר&#x27; חלקיה הדרומי בשם ר&#x27; ראובן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Pinḥas ha-Kohen bar Ḥama in his name, in Tanḥuma Vayera 37. And it is likely to say that he is R&#x27; Ḥilkiyah of the South (as is known, R&#x27; Simon was in the South, in Lod, in the place of his teacher R&#x27; Yehoshua ben Levi), and as is brought in Tanḥuma Kedoshim 1: R&#x27; Pinḥas in the name of R&#x27; Ḥilkiyah of the South in the name of R&#x27; Reuven.</ab>
+</div>
+</body></text>
+</TEI>

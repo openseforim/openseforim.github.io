@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: King Izgur or Izgadar</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333465.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333465.html"><head>King Izgur or Izgadar</head>
+<ab xml:id="s1" xml:lang="he">הוא היה מלך פרס בזמן רב אשי והיה אוהב ומכבד את חכמי ישראל כזבחים יט. אמר רב אשי אמר לי הונא בר נתן זימנא חדא הוה קאימנא קמיה דאזגדר מלכא והיה מדלי לי המיינאי, ובכתובות סא. אמימר ומר זוטרא ורב אשי הוי קיימי אפתחא דבי אזגור מלכא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the king of Persia in the time of Rav Ashi, and he loved and honored the Sages of Israel, as in Zevaḥim 19a: &quot;Rav Ashi said: Huna bar Natan said to me: Once I was standing before King Izgadar, and my belt was raised up.&quot; And in Ketubot 61a: &quot;Ameimar and Mar Zutra and Rav Ashi were standing at the gate of the house of King Izgur.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ויש איזגדר מלכא שהיה רשע בזמן מר בר רב אשי כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ד והוא היה נכדו של הראשון וכאשר האריך בזה הגאון רש&quot;י רפפרט בטוב טעם ודעת בספרו ערך מלין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there is a King Izgadar who was wicked in the time of Mar bar Rav Ashi, as is brought in the Epistle of Rav Sherira Gaon, Part 3, Chapter 4; and he was the grandson of the first, as the Gaon R&#x27; Shlomo Yehuda Rapoport elaborated on this with good taste and knowledge in his book Erekh Millin.</ab>
+</div>
+</body></text>
+</TEI>

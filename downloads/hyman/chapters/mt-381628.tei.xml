@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Gamliel Zuga</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381628.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381628.html"><head>Gamliel Zuga</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי והיה בדור ג-ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi and lived in the third-fourth generation.</ab>
+<ab xml:id="s2" xml:lang="he">וזכה עוד לראות את ר&#x27; יוחנן כחלה פ&quot;ד ה&quot;ג ששאל מר&#x27; יוחנן, ובערלה רפ&quot;ב שר&#x27; יוחנן שאלו אם הם נותנין לחה מן הדמאי וא&quot;ל לא. (ועיין ערך ר&#x27; ברכיה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He merited to still see R&#x27; Yoḥanan, as in Yerushalmi Ḥallah 4:3, where he asked R&#x27; Yoḥanan; and in Yerushalmi Orlah, start of chapter 2, where R&#x27; Yoḥanan asked him whether they give the moist [portion—i.e., terumah] from demai, and he said to him, &quot;No.&quot; (And see the entry for R&#x27; Berekhiah).</ab>
+<ab xml:id="s3" xml:lang="he">וכן קיבל מרשב&quot;ל כע&quot;ז פ&quot;ג הי&quot;א שפ&quot;א הלך אם רשב&quot;ל מטו לע&quot;ז ושאלו אם מותר לעבור קומוי, ובסוכה פ&quot;ג ה&quot;א שעבד סוכה ברשה&quot;ר עבר רשב&quot;ל אמר מאן שרא לך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Similarly, he received [traditions] from Resh Lakish, as in Yerushalmi Avodah Zarah 3:11, where once he walked with Resh Lakish, &quot;they reached an idol,&quot; and he asked him whether it is permitted to pass &quot;before it&quot;; and in Yerushalmi Sukkah 3:1, where &quot;he made a sukkah in the public domain, Resh Lakish passed by [and] said, &#x27;Who permitted [this] to you?&#x27;&quot;</ab>
+<ab xml:id="s4" xml:lang="he">וכן שאל לר&#x27; מנא ר&#x27; כירושלמי סוף ביצה, מו&quot;ק פ&quot;ג ה&quot;ה-יב:. וכן שאל לר&#x27; יסא ירושלמי סוף תרומות (והוא ר&#x27; אסי כשבת רפ&quot;ב) וכן שאל לר&#x27; בא בר כהנא כדמאי ספ&quot;ב, וכן צריך לומר בנדרים פ&quot;ח ה&quot;ד. ובברכות פ&quot;ו ה&quot;ד גמליאל זוגא סלק גבי אילין דבי ר&#x27; ינאי (שישיבתם היה בעיר עכברא) ובפאה פ&quot;ח ה&quot;ג אילין דבית אמי בשלו ירק ושכחו לתקנו סלק גמליאל זוגא ותקניה. וכן מצינו ששאל לר&#x27; יוסי בר רבי בון איזהו המחוור שבכולם א&quot;ל והייתם נקיים וכו&#x27; שקלים פ&quot;ג סה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Similarly, he asked R&#x27; Mana the First [?], as in the Yerushalmi, end of Beitzah, [and] Yerushalmi Moed Katan 3:5 (12b). Similarly, he asked R&#x27; Yassa, Yerushalmi, end of Terumot (and he is R&#x27; Assi, as in Yerushalmi Shabbat, start of chapter 2). Similarly, he asked R&#x27; Ba bar Kahana, as in Yerushalmi Demai, end of chapter 2, and so one must read in Yerushalmi Nedarim 8:4. And in Yerushalmi Berakhot 6:4: &quot;Gamliel Zuga went up to those of the house of R&#x27; Yannai&quot; (whose yeshiva was in the city of Akbara). And in Yerushalmi Peah 8:3: &quot;Those of the house of Immi cooked vegetables and forgot to tithe them; Gamliel Zuga went up and tithed them.&quot; Similarly, we find that he asked R&#x27; Yose bar R&#x27; Bun, &quot;&#x27;Which is the clearest of them all?&#x27; He said to him, &#x27;And you shall be clear [from the Lord and from Israel],&#x27; etc.,&quot; Yerushalmi Shekalim 3, end of halakhah 2.</ab>
+<ab xml:id="s5" xml:lang="he">ומצינו שהיה לו אח בשם הלל כמו&quot;ק פ&quot;ג ה&quot;ה-יב: שמתה אחותו סלק הלל אחיו עימיה, והה&quot;ח ר&quot;ז יעבץ בח&quot;ז צד 187 יאמר שהוא ר&#x27; גמליאל החמישי בנו של ר&#x27; יהודה נשיאה השני ויאמר שם ששאל מאביו כלאים ספ&quot;ב ובמחילה מכבודו כי כל דבריו טעות הם, ושם איתא שר&#x27; הלל בריה דר&#x27; וולס שאל מאביו, ומעולם לא היה נשיא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And we find that he had a brother named Hillel, as in Yerushalmi Moed Katan 3:5 (12b), where his sister died, &quot;Hillel his brother went up with him.&quot; And the scholar R&#x27; Ze&#x27;ev Jawitz in volume 7, page 187, says that he is R&#x27; Gamliel V, the son of R&#x27; Yehuda Nesi&#x27;ah II, and says there that he asked his father [in] Yerushalmi Kilayim, end of chapter 2; and begging his pardon, all his words are an error, for there it is stated that R&#x27; Hillel the son of R&#x27; Vallas asked his father, and he was never a Nasi.</ab>
+</div>
+</body></text>
+</TEI>

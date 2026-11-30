@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Naḥman–Neḥemiah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716913.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716913.html"><head>R&#x27; Ḥiyya bar Naḥman–Neḥemiah</head>
+<ab xml:id="s1" xml:lang="he">בקה&quot;ר פ&quot;יב־ג, ד־ו דרש הפסוק והתעותו אנשי החיל אלו זרועותיו – וחשכו הרואות – אלו כנפי הריאה שמשם יוצא הקול, בויק&quot;ר רפ&quot;יח המאמר ושם בר נחמן, וכן נזכר בשם זה בתנחומא שרה־ז. קה&quot;ר פ&quot;ב־־טו, וב&quot;ב מו. אמר רב חייא בריה דרב נחמן ל&quot;ש אלא הוא, אבל גרסת דק&quot;ס ר&quot;ה בריה דר&quot;נ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Kohelet Rabbah 12:3, 4–6, he expounded the verse &quot;and the strong men shall bow themselves&quot; — &quot;these are his arms&quot; — &quot;and those that look out shall be darkened&quot; — &quot;these are the lobes of the lung from which the voice emerges.&quot; In Vayikra Rabbah, beginning of chapter 18, the statement [appears], and there [he is called] bar Naḥman; and so too he is mentioned by this name in Tanḥuma Chayei Sarah 7, [and] Kohelet Rabbah 2:15. And in Bava Batra 46a, Rav Ḥiyya the son of Rav Naḥman said: &quot;They taught this only regarding him [the husband himself],&quot; but the reading of Dikdukei Soferim is Rav Huna the son of Rav Naḥman.</ab>
+</div>
+</body></text>
+</TEI>

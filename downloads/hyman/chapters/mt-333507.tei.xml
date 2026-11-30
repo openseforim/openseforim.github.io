@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aḥa bar Minyomi</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333507.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333507.html"><head>R&#x27; Aḥa bar Minyomi</head>
+<ab xml:id="s1" xml:lang="he">מע&quot;ז ז: משמע שהיה ממדינות מדי שאמר שם לאביי גברא רבה אתא מאתרין (הוא נחום המדי) כל מלתא דאמר אמרי ליה נשתקע הדבר? (ופרש&quot;י מאתרין ממקומנו ממדי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">From Avodah Zarah 7b it is implied that he was from the provinces of Media, for he said there to Abaye: &quot;A great man came from our place (he is Naḥum the Mede); every matter that he says, do they say to him, &#x27;the matter has been suppressed&#x27;?&quot; (And Rashi explained: &quot;from our place&quot; — from our locality, from Media).</ab>
+<ab xml:id="s2" xml:lang="he">הוא היה תלמידו דר&quot;נ כב&quot;ק קו. שאותיב לר&quot;נ, אר&quot;נ ב&quot;ב קמח:, ושקיל וטרי עם אביי כב&quot;ב קנט: קסח:, ע&quot;ז ז:, ובנדרים מז. מותיב רבא עליו, ונזכר יבמות צד. ובקידושין מו. איתא בר רב מניומי ואפשר שהוא בנו דמניומי חברו דר&quot;נ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He was a student of Rav Naḥman, as in Bava Kamma 106a, where he raised an objection to Rav Naḥman; he said in the name of Rav Naḥman in Bava Batra 148b; and he engaged in give-and-take with Abaye, as in Bava Batra 159b, 168b, Avodah Zarah 7b; and in Nedarim 47a Rava raises an objection against him; and he is mentioned in Yevamot 94a. And in Kiddushin 46a it is written &quot;bar Rav Minyomi,&quot; and it is possible that he was the son of Minyomi, the colleague of Rav Naḥman.</ab>
+</div>
+</body></text>
+</TEI>

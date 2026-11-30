@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava (or Rabbah) bar Itai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709747.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709747.html"><head>Rava (or Rabbah) bar Itai</head>
+<ab xml:id="s1" xml:lang="he">בשבועות לו: רב אחא ב&quot;ה ורב שמואל בריה דרבב&quot;ח ורב יצחק בריה דרב יהודה תנו שבועות בי רבה פגע בהו ר&quot;כ ושאלם, אמר להו רבא בר איתי מאן תנא זדון וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Shevuot 36b: Rav Aḥa the son of Rav Huna and Rav Shmuel the son of Rabbah bar bar Ḥana and Rav Yitzḥak the son of Rav Yehuda studied [tractate] Shevuot in the academy of Rabbah. Rav Kahana met them and asked them [a question]; Rava bar Itai said to them, &quot;Who is the Tanna [who taught the ruling regarding] intentional [transgression],&quot; etc.</ab>
+<ab xml:id="s2" xml:lang="he">וב&quot;מ יד. אמר לרב אידי בר אבין ומי אמר שמואל הכי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And [in] Bava Metzia 14a he said to Rav Idi bar Avin, &quot;And did Shmuel actually say this?&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ובכריתות כד. רבה בר איתי אר&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Keritot 24a: Rabbah bar Itai said in the name of Resh Lakish.</ab>
+</div>
+</body></text>
+</TEI>

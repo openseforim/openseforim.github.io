@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 102</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p102.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p102.html"><head>Page 102</head>
+<ab xml:id="s1" xml:lang="syr">ܡܸܟ݂ܬܵܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܓܘܵܬ݂ ܦܵܪܤܵܝܵܐ ܘܚܲܤ̣ܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">[came] to the Persian and reproached him,</ab>
+<ab xml:id="s3" xml:lang="syr">ܕܐܲܝܟܲܢܵܐ ܐܲܢ̄ܬ݁ ܟܲܕ݂ ܠܒܹܝܼܫ ܐܲܢ̄ܬ݁ ܫܸܪܝܵܢܵܐ ܥܲܡ ܟܠܹܗ ܙܲܝܢܵܐ ܗܵܢܵܐ ܕܥܲܡܵܟ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">saying: &#x27;How is it that you, while clad in mail together with all this armor that is with you,</ab>
+<ab xml:id="s4" xml:lang="syr">ܡ̣ܢ ܚܲܕ݂ ܕܲܫܠܝܼܚ ܥܪܲܩ̣ܬ݁ ܘܠܵܐ ܗܦܲܟ݂ܬ݁ ܢܤܲܒ݂ܬ݁ ܪܲܫܹܗ؟ ܗ݀ܘ ܕܝܹܢ ܦܵܪܤܵܝܵܐ ܐܸܡܲܪ ܠܦܲܠܵܚܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">fled from a single, stripped man and did not turn back to take his head?&#x27; But that Persian said to the soldier:</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܝܬܵܐ ܠܝܼ ܡܲܙܵܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">&#x27;Bring me a bolster.&#x27;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܟܲܕ݂ ܐܲܝܼܬ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And when he brought it,</ab>
+<ab xml:id="s7" xml:lang="syr">ܟܫܲܛ̣ ܒܡܲܙܵܪܵܐ ܘܒܲܙܥܹܗ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">he shot an arrow into the bolster and pierced it, and said:</ab>
+<ab xml:id="s8" xml:lang="syr">ܕܙܲܒ݂ܲܢܵܬ݂ܵܐ ܟܸܫ̇ܛܹܬ݂ ܒܲܙܢܵܐ ܗܵܢܵܐ ܒܡܲܥܕܵܝܵܐ ܕܲܚ̣ܙܲܝܬ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">&#x27;So many times did I shoot in this manner at the Arab whom you saw,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܠܟ݂ܠܗܘܿܢ ܓܹܐܪܹ̈ܐ ܒܦܸܕ̈ܝܵܬܹܗ ܡܟܲܢܸܫ (ܡܲܟܸܫ) ܗ̄ܘ̣ܵܐ ܐܲܝܟ݂ ܕܲܠܕܸܒܵܒܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he brushed away all the arrows with his hands (cuffs) as if they were flies.&#x27;</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܟܢܘܼܫܝܵܐ ܕܲܬ݂ܪܹܝܢ ܟܲܢܸܫ ܝܲܙܕܓܲܪܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And Yazdgerd gathered a second host again,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܦܓܲܥ ܒܛܲܝ̈ܝܹ̈ܐ ܥܲܠ ܦܪܵܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and he encountered the Arabs at the Euphrates.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܲܙܟ݂ܵܘ ܛܲܝ̈ܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And the Arabs were victorious,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܥܲܠܼܘ ܠܲܩܛܝܼܤܦܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and entered Ctesiphon,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܫܩܲܠܼܘ ܓܲܙܹܝ̈ܗ̇ ܘܐ̄ܢܵܫܵܘܼܬܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and carried off its treasures and its people.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܕܲܬ݂ܠܵܬ݂ ܙܲܒ݂ܢܝ̈ܢ ܟܲܢܸܫ ܒܓ݂ܵܐܘܠܵܐ (ܒܲܓ݂ܠܘܼܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And again a third time he gathered [an army] in Jalula,</ab>
+<ab xml:id="s16" xml:lang="syr">ܝܼܐ؟:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">(footnote?)</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܦܓܲܥ ܒܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and he encountered the Arabs,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and was defeated.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܕܐܲܪܒܲܥ ܙܲܒ݂ܢܝܼ̈ܢ ܟܲܢܸܫ ܒܛܘܼܪܹ̈ܐ (ܒܛܘܼܪܵܐ) ܕܡܵܕܲܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And again a fourth time he gathered [an army] in the mountains of Media,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܦ݂ܓܲܥ ܒܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and he encountered the Arabs,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܒܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and was broken.</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܵܠܹܝܢ ܐܲܪܒ݁ܥܵܐ ܟܢܘܼ̈ܫܝܹܐ ܒܲܚܕܵܐ ܫܲܢ̄ܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">These four assemblies took place in a single year.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܟܲܕ݂ ܦܤܲܩ̣ ܤܲܒ݂ܪܵܐ ܗ݀ܘ ܝܲܙܕܓܲܪܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And when this Yazdgerd lost hope,</ab>
+<ab xml:id="s24" xml:lang="syr">ܥ̣ܪܲܩ ܠܲܬ݂ܚܘܼܡܵܐ ܕܛܘܼܪ̈ܩܵܝܹܐ ܒܐܲܬ݂ܪܵܐ ܕܤܝܼܓܝܼܤܬܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">he fled to the border of the Turks in the land of Sijistan.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܚܲܡܸܫ ܫܢܝ̈ܢ ܕܐܸܬ݁ܛܲܫ̣ܝܼ ܬܲܡܵܢ ܐܸܬ݂ܩ̣ܛܸܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And after five years that he was hidden there, he was killed,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܐܸܬ݂ܥܲܛܝܼܲܬ݀ ܡܲܠܟ݁ܘܼܬ݂ܵܐ ܕܦܵܪ̈ܤܵܝܹܐ ܕܡܸܬ݂ܩܲܪܝܵܐ ܕܒܹܝܬ݂ ܤܵܐܤܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and the kingdom of the Persians, which was called the House of Sasan, was brought to an end,</ab>
+<ab xml:id="s27" xml:lang="syr">ܗܵܝ̇ ܕܫܲܪܝܲܬ݀ ܗ̄ܘܵܬ݂ ܡ̣ܢ ܐܲܪܕܵܫܝܼܪ ܒܲܪ ܒܵܐܒܵܟ݂ ܒܲܫܢܲܬ݂ .ܢܠܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">which had begun from Ardashir son of Babak in the year 538</ab>
+<ab xml:id="s28" xml:lang="syr">538 ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">of the Greeks (538),</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܫܸܠܡܲܬ݀ ܒܲܫܢܲܬ݂ ܨܢܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and ended in the year 956.</ab>
+<ab xml:id="s30" xml:lang="syr">ܐܲܫ̣ܩܸܠ ܡ̣ܢ ܐܲܢܛܝܵܟ݂ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ ܟܲܕ݂ ܐܵܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">He set out from Antioch for Constantinople, while saying:</ab>
+<ab xml:id="s31" xml:lang="syr">ܤܘܿܙܘܿ ܤܘܼܪܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">&#x27;Sozo Syria!&#x27;</ab>
+<ab xml:id="s32" xml:lang="syr">ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">that is:</ab>
+<ab xml:id="s33" xml:lang="syr">ܦܘܼܫܝܼ ܒܲܫܠܵܡܵܐ ܤܘܼܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">&#x27;Farewell, Syria!&#x27;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܫܲܡܲܪ ܚܲܝ̈ܠܵܘܵܬܹܗ ܠܡܸܒܲܙ ܠܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܒܢܲܝ̈ ܐܲܬ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And he urged on his troops to plunder the Christians, the inhabitants of the country,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܝܲܬ݁ܝܼܪ ܡ̣ܢ ܛܲܝܵܝܹ̈ܐ ܗܸܢ̣ܘܿܢ ܪ̈ܗܘܿܡܵܝܹܐ ܫ̣ܒ݂ܵܘ ܟܠ ܡܸܕܸܡ ܕܐܸܫܟܲܚ̣ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and more than the Arabs, the Romans themselves plundered everything they found.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܟ݂ܬܲܒ݂ ܗܹܪܲܩܠܝܼ ܠܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ ܘܲܠܡܸܨܪܹܝܢ ܘܠܲܐܪܡܵܢ ܠܘܵܬ݂ ܟܠܗܘܿܢ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And Heraclius wrote to Mesopotamia, Egypt, and Armenia to all the Romans:</ab>
+<ab xml:id="s37" xml:lang="syr">ܕܠܵܐ ܬܘܼܒ݂ ܐ̄ܢܵܫ ܢܲܩܪܸܒ݂ ܥܲܡ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">&#x27;Let no man fight with the Arabs any longer,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܸܠܵܐ ܒܲܠܚܘܿܕ݂ ܗܵܘ̇ ܕܲܡܨܐ ܠܡܸܛܲܪ ܡܲܛܲܪܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">except only that he who is able to keep his post</ab>
+<ab xml:id="s39" xml:lang="syr">ܒܕ݂ܘܼܟ݁ܬܹܗ ܢܟܲܬܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">should remain in his place.&#x27;</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܗܵܝܕܲܝܢ ܥܘܿܡܲܪ ܥܲܠ̣ ܠܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And then &#x27;Umar entered Egypt,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܢܦܲܩ̣ ܠܐܘܼܪܥܹܗ ܩܘܼܪܵܐ ܐܲܦܸܤܩܘܿܦܵܐ ܕܐܵܠܹܟ݂ܤܲܢܕܪܝܼܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and Cyrus the bishop of Alexandria went out to meet him.</ab>
+<ab xml:id="s42" xml:lang="syr">ܲܦ݂ܤܲܩ ܕܢܸܬܸܠ ܠܹܗ ܟܠ ܫܲܢ̄ܬܵܐ ܡܲܐܬܲܝܢ ܐܲܠܦܲܝ̈ܵܐ ܕܹܝܢܵܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">He agreed to give him two hundred thousand dinars every year,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܠܵܐ ܢܸܥܠܘܼܢ ܛܲܝܵܝܹ̈ܐ ܠܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and that the Arabs should not enter Egypt.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܩܲܒܸ݁ܠ ܥܘܿܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And &#x27;Umar accepted,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܠܵܐ ܥܲܠ̣.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and did not enter.</ab>
+<ab xml:id="s46" xml:lang="syr">ܟܲܕ݂ ܕܹܝܢ ܫܡܲܥ̣ ܗܹܪܲܩܠܝܼ ܐܸܬ݂ܟ݁ܫܸܠ ܐܲܟ݂ܡ̇ܢ ܕܲܕ݂ܠܵܐ ܥܨܵܬ݂ܵܐ ܝܵܗܹ̇ܒ݂ ܕܲܗܒ݂ܵܐ ܠܐܲܪ̈ܒ݂ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">Now when Heraclius heard [this], he took offense, as if without constraint he was giving gold to the Arabs,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܫܲܕܲܪ ܠܡܵܢܘܼܐܹܝܠ ܐܢܵܫ ܐܲܪܡܢܵܝܵܐ ܕܲܢܦܲܪܢܸܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and he sent Manuel, an Armenian man, to take charge.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܵܘ ܐܝ̈ܙܓܲܕܹܐ ܕܛܲܝ̈ܝܹ̈ܐ ܕܢܸܤܒ݂ܘܼܢ ܕܲܗܒ݂ܵܐ ܐܲܡܲܪ ܠܗܘܿܢ ܡܵܢܘܼܐܹܝܠ ܟܲܕ݂ ܫܪܸܐ ܗ̄ܘ̣ܵܐ (ܫ̣ܪܵܐ ܐܸܢܘܿܢ) ܥܲܡ ܚܲܝܠܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And when the envoys of the Arabs came to take the gold, Manuel said to them, while he was quartered with the army,</ab>
+<ab xml:id="s49" xml:lang="syr">956 ܕܝܵܘ̈ܢܵܝܹܐ. (645 227 ܠܡܵܪܲܢ؟) ܗܵܟ݂ܘܵܬ݂ ܘܗܹܪܲܩܠܝܼ ܟܲܕ݂ ܦܤܲܩ̣ ܤܲܒ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">956 of the Greeks (645 of our Lord?). Likewise Heraclius also, when he lost hope:</ab>
+</div>
+</body></text>
+</TEI>

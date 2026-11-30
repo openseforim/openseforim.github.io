@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon bar Kahana.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715906.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715906.html"><head>R&#x27; Shimon bar Kahana.</head>
+<ab xml:id="s1" xml:lang="he">הוא היה תלמידו הגדול דר׳ אליעזר (בן הורקנוס).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the senior disciple of R&#x27; Eliezer (ben Hyrcanus).</ab>
+<ab xml:id="s2" xml:lang="he">ורבן שמעון ב״ג היה תלמידו כירושל׳ חלה פ״ד ה״ה ארשב״ג אני ראיתי את שמעון בר כהנא שותה יין של תרומה בעכו — אימתי היה שמעון ב״כ בימי ר׳ לעזר (אליעזר), ומביא שם מעשה שר״ש בר כהנא הוה מסמיך לר״א עברון על חד סייג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And Rabban Shimon ben Gamliel was his disciple, as in Yerushalmi Ḥallah 4:5: Rabban Shimon ben Gamliel said, &quot;I saw Shimon bar Kahana drinking wine of terumah in Akko&quot; — When did Shimon bar Kahana live? In the days of R&#x27; Lazar (Eliezer), and it brings there an incident that R&#x27; Shimon bar Kahana was supporting R&#x27; Eliezer [as] they passed by a certain fence.</ab>
+<ab xml:id="s3" xml:lang="he">וכן מובא בתוספתא שביעית רפ״ה אמר רבן שמעון בן גמליאל אני ראיתי שמעון ב״כ שהיה שותה יין של תרומה בעכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And similarly it is brought in Tosefta Shevi&#x27;it, start of chapter 5: Rabban Shimon ben Gamliel said, &quot;I saw Shimon bar Kahana drinking wine of terumah in Akko.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובתוספתא פרה פ״יב אמר רבן שב״ג משום ר׳ שמעון בן כהנא מימיהן של כהנים וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Tosefta Parah chapter 12: Rabban Shimon ben Gamliel said in the name of R&#x27; Shimon ben Kahana, &quot;From the days of the priests, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובס״הד ישער שהוא ר״ש בן הסגן, וקרוב הדבר מאוד לומר כן, יען כי שניהם היו כהנים ורשב״נ אמר תמיד בשמם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Seder HaDorot he conjectures that he is R&#x27; Shimon ben HaSegan, and it is very plausible to say so, because both of them were priests and Rabban Shimon ben Gamliel always reported in their names.</ab>
+<ab xml:id="s6" xml:lang="he">ואולי מה שמצינו פסחים פ״ג ה״ב רשב״ל בשם ר״ש בר כהנא צ״ל רשב״ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And perhaps that which we find [in Yerushalmi] Pesaḥim 3:2, &quot;Resh Lakish in the name of R&#x27; Shimon bar Kahana,&quot; one must read &quot;Rabban Shimon ben Gamliel.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ובספר מבוא המשנה לר״י ברי״ל יאמר שזה רשב״ג מה שאמר בשם רשב״כ בתוספתא פרה ובירושלמי שביעית הוא רשב״ג נכד רבי היינו שר״ג בר רבי היה לו בן בשם רבן שמעון, ור״א בן פרת הוה סמיך עליה, ובמחילה מכבודו שחכם גדול שכמותו יטעה טעות גדול כל כך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in the book Mevo HaMishnah by R&#x27; Yaakov Brüll, he says that this Rabban Shimon ben Gamliel who said [a statement] in the name of R&#x27; Shimon bar Kahana in Tosefta Parah and in Yerushalmi Shevi&#x27;it is Rabban Shimon ben Gamliel the grandson of R&#x27; Yehuda HaNasi, namely that Rabban Gamliel the son of R&#x27; Yehuda HaNasi had a son named Rabban Shimon, and R&#x27; Elazar ben Parta used to lean on him; and with all due respect to his honor, that a great scholar such as he should make such a great error!</ab>
+<ab xml:id="s8" xml:lang="he">א) שמעולם לא היה לר״ג בר רבי בן בשם רבן שמעון כי היו לו אך שני בנים ר׳ יהודה נשיאה ור׳ הלל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">1) For Rabban Gamliel the son of R&#x27; Yehuda HaNasi never had a son named Rabban Shimon, as he had only two sons: R&#x27; Yehuda Nesi&#x27;ah and R&#x27; Hillel.</ab>
+<ab xml:id="s9" xml:lang="he">ב( אס גם נאמר שהיה לו בן בשם‬ ‫שמעון לא היה מעולם נשיא להקרא‬ ‫בשם ״רבן״‪,‬‬ ‫ג( איך יכול להיות ר׳ שמעון ב״ב‬ ‫תלמיד ר״א בן פרת מי שהיה תלמיד‬ ‫ר&#x27; יוחנן‪ ,‬אס רבן שמעין ב״נ היה תלמידו‬ ‫ולא ראה שבירושלמי נקרא ר&#x27; אליעזר‬ ‫התנא בשם ר&#x27; לעזר במה פעמימ בידוע‪,‬‬ ‫ד( ידוע שנם ר׳ יוחנן לא נזכר‬ ‫בתוספתא וא״כ איך יזכר שמעון בר‬ ‫כהנא תלמיד ר״א בתוספתא ו‬ ‫ומצינו בתוספתא יבמות פ״ר ה״ד‬ ‫וירושלמי יבמות פ״ב םהי״א מעשה‬ ‫בלסטים אחד שנתפס בקיסרין שבקפורקיא‬ ‫וכשהיה‬</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. 2) Even if we were to say that he had a son named Shimon, he was never a Nasi to be called by the title &quot;Rabban.&quot; 3) How could R&#x27; Shimon bar Kahana be the disciple of R&#x27; Elazar ben Parta, who was a disciple of R&#x27; Yoḥanan, if Rabban Shimon ben Gamliel was his disciple? And he did not see that in the Yerushalmi, R&#x27; Eliezer the Tanna is called by the name R&#x27; Lazar several times, as is known. 4) It is known that even R&#x27; Yoḥanan is not mentioned in the Tosefta, and if so, how could Shimon bar Kahana, the disciple of R&#x27; Elazar [the disciple of R&#x27; Yoḥanan], be mentioned in the Tosefta? And we find in Tosefta Yevamot 14:4 and Yerushalmi Yevamot 16, end of halakhah 1: An incident involving a certain bandit who was caught in Caesarea of Cappadocia, and when he was</ab>
+<ab xml:id="s10" xml:lang="he">וכשהיה יוצא ליהרג א״ל צאו ואמרו לאשתו של שמעון בר כהנא שהרגתיו בכניסתו ללוד ובא מעשה לפני חכמים וקיימו את דבריו א״ל ר&#x27; יהודה משם ראיה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and when he was going out to be executed, he said to them, &quot;Go out and tell the wife of Shimon bar Kahana that I killed him upon his entry into Lod.&quot; And the matter came before the Sages and they upheld his words. R&#x27; Yehuda said to them, &quot;Is there a proof from there? etc.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">והשערת סה״ד שאין זה התנא ר״ש בר כהנא אך איש אחר בשם זה ולכן חלקו לשנים, אבל איני יודע למה חלקו לשנים ואדרבא משם משמע ששמעון ב״כ הנהרג הוא התלמיד דר״א כידוע שר״א היה מקום מושבו בלוד וכן ישב שם תלמידו ושם נהרג וצ״ע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And the conjecture of Seder HaDorot is that this is not the Tanna R&#x27; Shimon bar Kahana, but another man of this name, and therefore he divided him into two; however, I do not know why he divided him into two, and on the contrary, from there it is implied that the Shimon bar Kahana who was killed is the disciple of R&#x27; Eliezer, as is known that R&#x27; Eliezer&#x27;s place of residence was in Lod, and so too his disciple resided there and was killed there; and this requires further study.</ab>
+</div>
+</body></text>
+</TEI>

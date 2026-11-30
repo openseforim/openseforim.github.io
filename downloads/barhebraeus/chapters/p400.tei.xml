@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 400</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p400.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p400.html"><head>Page 400</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܒܲܫܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܬ ܥܸܒ݂ܪ̈ܵܝܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡ̣ܢ ܡܵܠܹܟ̇ ܐܲܦܵܨܵܠ ܐܲܚܘܼܗܝ ܪܲܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">from al-Malik al-Afdal, his elder brother.</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܸܙܲܠ̣ ܡܵܠܹܸܟ̇ ܥܵܐܕܸܠ ܕܵܕܵܗܘܿܢ ܘܫܲܝܸܢ ܒܲܝܢܵܬ݂ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And al-Malik al-Adil, their uncle, went and made peace between them,</ab>
+<ab xml:id="s4" xml:lang="syr">ܕܬܸܗܘܸܐ ܐܘܿܪܸܫܠܸܡ ܠܥܲܙܝܼܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">that Jerusalem should belong to al-Aziz,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܓܲܒܵܠܵܐ ܘܠܵܐܘܿܕܝܼܩܝܼܵܐ ܠܡܵܠܹܟ̇ ܛܵܐܗܹܪ ܡܵܪܵܐ ܕܚܵܠܵܒ݁:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and Jabala and Laodicea to al-Malik al-Zahir, the lord of Aleppo,</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܠܥܵܐܕܹܠ ܩܘܼܪ̈ܝܵܐ ܡܸܕܲܡ ܒܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and to al-Adil certain villages in Egypt.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܐܸܫ݂ܬܲܝܲܢܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And they made peace,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܙܲܠ̣ ܟܠܚܲܕ݂ ܠܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and each one went to his own territory.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܬܩܨܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And in the year 591,</ab>
+<ab xml:id="s10" xml:lang="syr">591 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">591 of the Arabs [1195 AD],</ab>
+<ab xml:id="s11" xml:lang="syr">ܫܲܕܲܪ ܟ݂ܲܠܝܼܦܵܗ ܢܵܐܨܪ ܚܲܝܠܵܐ ܥܲܡ ܤܲܝܦ̇ܢ ܐܲܠ̄ܕܝܼܢ ܛܘܼܓ݂ܪܸܠ ܚܲܕ݂ ܡ̣ܢ ܪܵܘܪ̈ܒ݂ܵܢܹܐ ܕܝܼܠܹܗ ܠܐܸܨܦܵܗܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">the Caliph al-Nasir sent an army with Sayf al-Din Tughril, one of his magnates, to Isfahan;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܲܫܠ̱ܡ̣ܘܼܗ̇ ܠܹܗ ܒܢܲܝ̈ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and the citizens surrendered it to him,</ab>
+<ab xml:id="s13" xml:lang="syr">ܡܸܛܠ ܕܤܵܢ̇ܝܢ ܗ̄ܘܵܘ ܠܟ݂ܵܘܵܐܪܲܙ̈ܡܵܝܹܐ ܛܪ̈ܘܼܢܹܐ ܕܐܸܫܬܲܠܲܛ̣ܘ ܗ̄ܘ̣ܵܘ ܥܠܲܝܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">because they hated the Khwarazmian tyrants who had ruled over them.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܬܘܼܒ݂ ܐܸܬ݂ܥܲܬܲܕ݂ ܡܵܠܹܟ݁ ܥܲܙܝܼܙ ܡܵܪܵܐ ܕܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And in this year also, al-Malik al-Aziz, the lord of Egypt, prepared</ab>
+<ab xml:id="s15" xml:lang="syr">ܕܢܹܐܬܸܐ ܢܸܤܒ݂ܝܼܗ̇ (ܕܲܪܡܤܘܿܣ؟ ܡ̣ܢ ܡܵܠܹܟ̇ ܐܲܦܵܨܵܠ ܐܲܚܘܼܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">to come and take Damascus from al-Malik al-Afdal, his brother.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܐܲܦ̇ܨܵܠ ܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And when al-Afdal, his brother, heard this,</ab>
+<ab xml:id="s17" xml:lang="syr">ܐܸܙܲܠ̣ ܩܢܘܿܡܵܐܝܼܬ݂ ܠܩܲܠܥܵܗ̇ ܕܓܲܥܒܵܪ ܠܘܵܬ݂ ܥܵܐܕܹܠ ܕܵܕܹܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">he went in person to the fortress of Ja&#x27;bar to al-Adil, his uncle,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܠܘܵܬ݂ ܛܵܐܗܹܪ ܐܲܚܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and to al-Zahir, his brother,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܩ̣ܪܵܐ ܐܸܢܘܿܢ ܠܥܘܼܕܪܵܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and summoned them to his aid.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܬ݂ܵܘ ܥܲܡܹܗ ܠܕܲܪܡܤܘܿܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And they came with him to Damascus.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݂ܵܐ ܐܵܦ ܡܵܠܹܟ̇ ܥܲܙܝܼܙܐ ܫܲܪܵܐ ܒܩܲܪܝܼܒ݂ܘܼܬܵܐ ܕܕܲܪܡܤܘܿܩ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And al-Malik al-Aziz also came and encamped in the vicinity of Damascus.</ab>
+<ab xml:id="s22" xml:lang="syr">ܗܵܝܕܵܝܢ ܐܸܬ݂ܸܢܟܸܠܼܘ ܥܲܒ̈ܕܹܐ ܤܵܒܹ̈ܐ ܕܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܥܲܠ ܡܵܠܹܟ݁̇ ܥܲܙܝܼܙ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Then the veteran servants of Saladin plotted against al-Malik al-Aziz,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܫܲܕܲܪܘ ܠܘܵܬ݂ ܥܵܐܕ݂ܹܠ ܘܐܲܦܵܨܵܠ ܘܐܲܡܲܪܲܘ ܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and they sent to al-Adil and al-Afdal and said to them:</ab>
+<ab xml:id="s24" xml:lang="syr">ܕܦܘܿܩܘ ܠܘܵܬܲܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">&quot;Come out to us,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܚܢܲܢ ܡܲܫܠܡܝܼܢܲܢ ܗܵܢܵܐ ܠܐܝܼܕܲܝ̈ܟ݁ܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and we will deliver this man into your hands.&quot;</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܟܲܕ݂ ܐܲܪܓܸܲܫ̣ ܥܲܙܝܼܙ ܒܢܸܟ݂ܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And when al-Aziz perceived the treachery,</ab>
+<ab xml:id="s27" xml:lang="syr">ܒܲܥܓܲܠ ܘܩܲܠܝܼܠܵܐܝܼܬ݂ ܗ̣ܦܲܟ݂ ܠܒܸܤܬܪܵܐ ܠܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">he turned back in haste and swiftly to Egypt.</ab>
+<ab xml:id="s28" xml:lang="syr">ܗܵܝܕܲܝܢ ܥܵܐܕܹܠ ܘܐܲܦ݁ܨܵܠ ܪܕܲܦܘ ܒܵܬ݂ܪܹܗ ܘܥܲܠܼܘ ܠܐܝܼܓ݂ܘܼܦܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Then al-Adil and al-Afdal pursued him and entered Egypt,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܫܲܪܵܘ ܥܲܠ ܒܘܼܠܒܲܝܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and encamped against Bilbays.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܟܲܕ݂ ܡܨܝܢ ܗ̄ܘ̣ܵܘ ܕܢܸܟ݂ܒ݁ܫܘܼܢ ܐܵܦ ܠܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And when they were able to conquer Egypt as well,</ab>
+<ab xml:id="s31" xml:lang="syr">ܬܲܗ̣ܝܹܗ ܥܵܐܕܹܠ ܠܐܲܦܨܵܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">al-Adil held al-Afdal back,</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܫܲܝ̇ܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">and made peace;</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ ܐܲܦܨܵܠ ܠܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and al-Afdal returned to Damascus,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܗܘ݀ܵܬ݂ ܐܘܿܪܸܫܠܸܡ ܕܝܼܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and Jerusalem became his.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܥܵܐܕ݂ܹܠ ܥܲܠ̣ ܠܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And al-Adil entered Egypt,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܗܘܵܐ ܡܕܲܒܲܪ ܡܲܠܟ݁ܘܼܬܵܐ ܕܡܵܠܹܟ̇ ܥܲܙܝܼܙܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and became the administrator of the kingdom of al-Malik al-Aziz.</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܬܩܨܒ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">And in the year 592,</ab>
+<ab xml:id="s38" xml:lang="syr">592 ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">592 of the Arabs [1196 AD],</ab>
+<ab xml:id="s39" xml:lang="syr">ܢܦܲܩ̣ ܡܵܠܹܟ̇ ܥܵܐܕܹܠ ܥܲܡ ܡܵܠܹܟ݂ ܥܲܙܝܼܙ ܡ̣ܢ ܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">al-Malik al-Adil set out with al-Malik al-Aziz from Egypt,</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܸܬܵܘ ܫܲܪܵܘ ܥܲܠ ܕܲܪܡܤܘܿܩ ܕܫܸܤܒ݂ܘܼܢܵܗ̇ ܡ̣ܢ ܡܵܠܹܟ̇ ܐܲܦܵܨܵܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">and they came and encamped against Damascus to take it from al-Malik al-Afdal.</ab>
+<ab xml:id="s41" xml:lang="syr">ܐܲܦ݁ܨܵܠ ܕܹܝܢ ܐܸܬ݂ܥܲܬܲܕ݂ ܠܲܩܪܵܒ݂ܵܐ ܕܥܲܠ ܫܘܼܪܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Now al-Afdal prepared for battle on the walls,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܦܲܠܸܓ݂ ܠܬܲܪ̈ܥܹܐ ܘܦܘܼܪ̈ܟܤܹܐ ܥܲܠ ܪܵܘܪ̈ܒ݂ܵܢܵܘܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and divided the gates and towers among his nobles.</ab>
+<ab xml:id="s43" xml:lang="syr">ܗܵܝܕܲܝܢ ܐ̄ܢܵܫ ܕܲܫܡܹܗ ܥܹܙ ܐܲܠ̄ܕܝܼܢ ܝܲܡܨܵܝܵܐ ܕܢܵܛܲܪ ܗ̄ܘ̣ܵܐ ܠܬܲܪܥܵܐ ܕܡܸܬ݂ܩܪܸܐ ܡܲܕ݂ܢ̱ܚܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">Then a certain man named Izz al-Din of Homs {OCR?}, who was guarding the gate called the Eastern Gate,</ab>
+<ab xml:id="s44" xml:lang="syr">ܐܸܬ݂ܢܟܸܠ̣ ܥܲܠ ܐܲܦ݁ܨܵܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">plotted against al-Afdal,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܐܲܥ̣ܠܹܗ ܠܥܵܐܕܹܠ ܠܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and let al-Adil into Damascus;</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܐܸܙܲܠ̣ ܫܲܪܵܐ ܒܕܵܪܬܵܐ ܕܐܲܤܵܕ ܐܲܠܕܝܼܢ ܫܝܼܪܟ݁ܘܼܗ ܕܵܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and he went and took up quarters in the court of Asad al-Din Shirkuh, his uncle,</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܥܲܠܲ ܬܘܼܒ݂ ܡܵܠܹܟ̇ ܥܲܙܝܼܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and al-Malik al-Aziz also entered.</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܢܲܤܒ݁ܘܼܗ̇ ܠܲܡܕܝܼܢ̄ܬܵܐ ܡ̣ܢ ܡܵܠܹܸܟ݂ ܐܲܦ݁ܨܵܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">And they took the city from al-Malik al-Afdal,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܝܲܗ̄ܒ݂ܘ ܠܹܗ ܚܸܤܢܵܐ ܕܨܲܪܟ݂ܵܕ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and gave him the fortress of Salkhad,</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܲܢܦܲܩ ܐܸܙܲܠ̣ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">and he departed and went away.</ab>
+<ab xml:id="s51" xml:lang="syr">ܘܡܵܠܹܟ݂</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">And Malik</ab>
+</div>
+</body></text>
+</TEI>

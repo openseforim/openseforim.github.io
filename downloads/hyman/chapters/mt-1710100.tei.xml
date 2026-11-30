@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Raḥumai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710100.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710100.html"><head>R&#x27; Raḥumai</head>
+<ab xml:id="s1" xml:lang="he">נזכר זהר בהקדמה יא. ר&#x27; פנחס הוה שכיח קמיה דר&#x27; רחומאי בכיף ימא דגנוסר והיה זקן גדול ועיניו כהות ואמר לר&#x27; פנחס ודאי שמענא דיוחאי חברנא אית ליה מרגליות אבן טבא ואסתכלית בנהורא דההיא מרגליות נפקא כנהירו דשמשא – פוק ברי פוק זיל אבתריה דההיא מרגליות דנהיא עלמא דהא שעתא קיימא לך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in the Zohar, in the Introduction 11a: &quot;R&#x27; Pinḥas used to frequent the presence of R&#x27; Raḥumai by the shore of the Sea of Ginosar, and he was a great elder and his eyes were dim. And he said to R&#x27; Pinḥas: &#x27;I have certainly heard that Yoḥai our colleague has a pearl, a precious stone, and I looked at the light of that pearl going forth like the brightness of the sun – go out, my son, go out, go after that pearl which illuminates the world, for the hour stands favorable for you.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ושם ח&quot;א בהשמטות ס&quot;מו א&quot;ר רחומאי כבוד ולב הרי הן אחד אלא שכבוד נקרא ע&quot;ש מעלה ולב אתקרי ע&quot;ש פעולת מטה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there, Part 1, in the Omissions, section 46: R&#x27; Raḥumai said: &quot;Glory and heart are one, except that glory is named on account of [its] supernal aspect, and heart is named on account of [its] lower action.&quot;</ab>
+</div>
+</body></text>
+</TEI>

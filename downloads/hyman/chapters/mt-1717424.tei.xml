@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ḥanina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717424.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717424.html"><head>Ḥanina</head>
+<ab xml:id="s1" xml:lang="he">אבא בר חנינא עירובין פ&quot;ח ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Abba bar Ḥanina, Yerushalmi Eruvin 8:4.</ab>
+<ab xml:id="s2" xml:lang="he">רב אדא בר&#x27; חנינא נדרים כב:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Rav Adda bar R&#x27; Ḥanina, Nedarim 22b.</ab>
+<ab xml:id="s3" xml:lang="he">ר&#x27; אחא בר חנינא ברכות ה..</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">R&#x27; Aḥa bar Ḥanina, Berakhot 5a.</ab>
+<ab xml:id="s4" xml:lang="he">ר&#x27; אחי בר חנינא (תנא) שבת עט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">R&#x27; Aḥai bar Ḥanina (a Tanna), Shabbat 79b.</ab>
+<ab xml:id="s5" xml:lang="he">ר&#x27; אסי בר חנינא ב&quot;ב נו..</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">R&#x27; Assi bar Ḥanina, Bava Batra 56a.</ab>
+<ab xml:id="s6" xml:lang="he">ר&#x27; גמליאל בר&#x27; חנינא קה&quot;ר פ&quot;ה־יב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">R&#x27; Gamliel bar R&#x27; Ḥanina, Kohelet Rabbah 5:12.</ab>
+<ab xml:id="s7" xml:lang="he">ר&#x27; זעירא בר חנינא נדה נ:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">R&#x27; Zeira bar Ḥanina, Niddah 50b.</ab>
+<ab xml:id="s8" xml:lang="he">ר&#x27; חמא בר חנינא ברכות ה: ובדק&quot;ס שם לב: גרס ר&#x27; חייא בר&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">R&#x27; Ḥama bar Ḥanina, Berakhot 5b, and in Dikdukei Soferim there 32b it reads R&#x27; Ḥiyya bar Ḥanina.</ab>
+<ab xml:id="s9" xml:lang="he">ר&#x27; יהודה בר חנינא עירובין יא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">R&#x27; Yehuda bar Ḥanina, Eruvin 11b.</ab>
+<ab xml:id="s10" xml:lang="he">ר&#x27; יוסי בר&#x27; חנינא ב&quot;ק לט..</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">R&#x27; Yosi bar R&#x27; Ḥanina, Bava Kamma 39a.</ab>
+<ab xml:id="s11" xml:lang="he">ר&#x27; יעקב בר חנינא (תנא) שבת עט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">R&#x27; Yaakov bar Ḥanina (a Tanna), Shabbat 79b.</ab>
+<ab xml:id="s12" xml:lang="he">ר&#x27; יצחק בר חנינא כתובות ד:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">R&#x27; Yitzḥak bar Ḥanina, Ketubot 4b.</ab>
+<ab xml:id="s13" xml:lang="he">ר&#x27; ירמיה בר&#x27; חנינא שבת פ&quot;ד ה&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">R&#x27; Yirmeyah bar R&#x27; Ḥanina, Yerushalmi Shabbat 4:1.</ab>
+<ab xml:id="s14" xml:lang="he">מרימר בר חנינא ב&quot;מ צז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Mareimar bar Ḥanina, Bava Metzia 97a.</ab>
+<ab xml:id="s15" xml:lang="he">רבא בר חנינא שבת יט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Rava bar Ḥanina, Shabbat 19b.</ab>
+<ab xml:id="s16" xml:lang="he">רבה בר חנינא ב&quot;ב קיג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Rabbah bar Ḥanina, Bava Batra 113b.</ab>
+<ab xml:id="s17" xml:lang="he">ר&#x27; תנחום בר חנינא ברכות פ&quot;ד ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">R&#x27; Tanḥum bar Ḥanina, Yerushalmi Berakhot 4:4.</ab>
+</div>
+</body></text>
+</TEI>

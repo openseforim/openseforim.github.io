@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ika bar Avin</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333673.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333673.html"><head>Rav Ika bar Avin</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב חננאל כקידושין עב. א&quot;ר איקא ב&quot;א אמר רב חננאל א&quot;ל אביי לא תציתו לו א&quot;ל אטו דידי היא דרב חננאל אמר רב היא, אזיל שיילוה לרב חננאל א&quot;ל וכו&#x27;, וכן מגילה ג. רב איקא ב&quot;א א&quot;ר חננאל, ובנדרים עז. אמר שרב איזדקק לרב חננאל (להתיר לו נדרו) ובגמרא איתא בטעות לרבה, אך ביוחסין איתא כהוגן. ובסה&quot;ד תמה איך שאל אביי לרב חננאל ולכן אומר שהוא אביי קשישא ולא ראה שאביי ראה גם את רב יהודה כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Rav Ḥananel, as in Kiddushin 72a: &quot;Rav Ika bar Avin said that Rav Ḥananel said, etc. Abaye said to them, &#x27;Do not listen to him.&#x27; He said to them, &#x27;Is it mine? It is Rav Ḥananel&#x27;s, who said in the name of Rav!&#x27; They went and asked Rav Ḥananel, and he said to them, etc.&quot; And similarly in Megillah 3a: &quot;Rav Ika bar Avin said that Rav Ḥananel said.&quot; And in Nedarim 77a he said that Rav attended to Rav Ḥananel (to annul his vow); and in the Gemara it is written erroneously &quot;to Rabbah,&quot; but in Yuhasin it is written properly. And in Seder HaDorot he wondered how Abaye could have asked Rav Ḥananel, and therefore he says that he was Abaye Kashisha [the Elder]; and he did not see that Abaye also saw Rav Yehudah, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

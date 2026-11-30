@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Sumkhos bar Yosef</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344853.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344853.html"><head>Sumkhos bar Yosef</head>
+<ab xml:id="s1" xml:lang="he">(תנא דמתניתין).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of the Mishnah).</ab>
+<ab xml:id="s2" xml:lang="he">שם אביו נזכר אך פ&quot;א בירושלמי ברכות פ&quot;ב ה&quot;א שאמרו שם סומכוס בר יוסף אומר כל הסומך באחד מאריכין לו ימיו ושנותיו, והמאמר מובא ברכות יג: ושם סתם סומכוס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">His father&#x27;s name is mentioned only once, in Yerushalmi Berakhot 2:1, where they said: &quot;Sumkhos bar Yosef says: Whoever prolongs [the word] &#x27;eḥad&#x27; [in the recitation of Shema], they prolong his days and his years.&quot; This statement is brought in Berakhot 13b, and there it is simply &quot;Sumkhos.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">והיה בר א&quot;י כמפורש ב&quot;ב עג., ובספר דרכי המשנה נפל טעות שהיה בבלי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He was a native of Eretz Yisrael, as is explicit in Bava Batra 73a; and in the book Darkhei HaMishnah an error fell in [stating] that he was a Babylonian.</ab>
+<ab xml:id="s4" xml:lang="he">הוא היה תלמידו הגדול דר&quot;מ, וכמו רבו שאמרו עליו שלא יכלו חבריו לעמוד על סוף דעתו יען שהיה חריף גודל, כן נאמר על תלמידו כעירובין יג: תלמיד אחד היה לר&quot;מ וסומכוס שמו שהיה אומר על כל דבר ודבר של טומאה מח&#x27; טעמי טומאה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">He was the great disciple of R&#x27; Meir. And just like his master, of whom they said that his colleagues could not fathom the depths of his mind because he was exceedingly sharp, so too it was said of his disciple, as in Eruvin 13b: &quot;R&#x27; Meir had one disciple, and Sumkhos was his name, who would state for every single matter of ritual impurity forty-eight reasons for impurity, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ומה שמצינו סנהדרין רפ&quot;ד תלמיד ותיק היה [לר&quot;מ] והיה מטהר את השרץ וכו&#x27; ההוא תלמידא קטוע מטורא דסיני הוה, לא קאי אסומכוס כי תיבת לר&quot;מ היא הגהה מאיזה מעתיק כי המאמר מובא עירובין יג: ושם תלמיד אחד היה &quot;ביבנה&quot;, וידוע שר&quot;מ היה באושא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And that which we find in Sanhedrin, start of chapter 4 [33b]: &quot;[R&#x27; Meir] had a distinguished disciple who would declare the creeping thing pure, etc. That disciple was a splinter from Mount Sinai,&quot; does not refer to Sumkhos, because the word &quot;to R&#x27; Meir&quot; is a gloss from some copyist; for the statement is brought in Eruvin 13b, and there [it reads]: &quot;There was one disciple &#x27;in Yavneh,&#x27;&quot; and it is known that R&#x27; Meir was in Usha.</ab>
+<ab xml:id="s6" xml:lang="he">ונזכר במשנה שלש פעמים בעירובין פ&quot;ג מ&quot;א שאומר מערבין לישראל (אך) בחולין, ושני פעמים בשם ר&quot;מ כב&quot;מ פ&quot;ו מ&quot;ה וחולין פ&quot;ה מ&quot;ג. וב&quot;ק מו. אר&quot;י אמר שמואל זו (משנתנו) דברי סומכוס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">He is mentioned in the Mishnah three times: in Eruvin, chapter 3, mishnah 1, where he says that one may make an eruv for an Israelite (only) with non-sacred produce; and twice in the name of R&#x27; Meir, as in Bava Metzia, chapter 6, mishnah 5, and Ḥullin, chapter 5, mishnah 3. And in Bava Kamma 46a, Rav Yehudah said in the name of Shmuel: &quot;This (our Mishnah) is the words of Sumkhos.&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ובברייתא אמר משום ר&quot;מ יומא יח., יבמות צ., כתובות לו., ב&quot;מ פ., נדה ח: כא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And in the Baraita he said in the name of R&#x27; Meir: Yoma 18a, Yevamot 90a, Ketubot 36a, Bava Metzia 80a, Niddah 8b, 21b.</ab>
+<ab xml:id="s8" xml:lang="he">והיה גדול כ&quot;כ עד שר&#x27; נתן שאל תואה מפיו ככתובות נג. ששאלו ר&quot;נ איך אמר ר&#x27; יהושע, וזה יען שידע ר&quot;נ שר&quot;מ מסר לו רובי תורתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">He was so great that R&#x27; Natan asked for Torah from his mouth, as in Ketubot 53a, where R&#x27; Natan asked him how R&#x27; Yehoshua said [a certain ruling], and this was because R&#x27; Natan knew that R&#x27; Meir had transmitted to him the majority of his Torah.</ab>
+<ab xml:id="s9" xml:lang="he">וכן חולק עם ר&quot;נ כב&quot;ב עג., ועם ר&quot;א בן יעקב כב&quot;מ כט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And similarly he disputes with R&#x27; Natan, as in Bava Batra 73a, and with R&#x27; Eliezer ben Yaakov, as in Bava Metzia 29b.</ab>
+<ab xml:id="s10" xml:lang="he">ובנזיר מט: יסופר שלאחר פטירתו של ר&quot;מ א&quot;ר יהודה אל יכנסו תלמידי ר&quot;מ לכאן מפני שקנתרנים הן - דחק סומכוס ונכנס אמר להם כך שנה לי ר&quot;מ - כעס ר&#x27; יהודה - א&quot;ר יוסי יאמרו מאיר שכב, יהודה כעס, יוסי שתק, תורה מה תהא עליה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And in Nazir 49b it is recounted that after the passing of R&#x27; Meir, R&#x27; Yehudah said: &quot;Let the disciples of R&#x27; Meir not enter here, because they are disputatious.&quot; Sumkhos forced his way in and entered. He said to them: &quot;Thus R&#x27; Meir taught me.&quot; R&#x27; Yehudah became angry. R&#x27; Yose said: &quot;They will say: Meir lies [dead], Yehudah is angry, Yose is silent—what will become of the Torah?&quot;</ab>
+<ab xml:id="s11" xml:lang="he">דבריו בהלכה מצינו שבת כו. אמר כל היוצא מן הבשר אין מדליקין בו אלא בשמן דגים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">We find his words in halakhah in Shabbat 26a, [where] he said: &quot;With anything that comes from flesh one may not kindle [the Shabbat lamp], except with fish oil.&quot;</ab>
+<ab xml:id="s12" xml:lang="he">ושם כז: סוככת בטווי פסולה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And there, 27b: &quot;If one roofed [a sukkah] with spun [flax], it is invalid.&quot;</ab>
+<ab xml:id="s13" xml:lang="he">וב&quot;ק יז: צרורות וחזיר שהיה נובר באשפה - תרנגולים שהיו מפריחין - מהדסין - והזיקו משלמין נזק שלם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And in Bava Kamma 17b: &quot;Pebbles, and a pig that was rummaging in aela [dunghill]—roosters that were flying—hopping—and caused damage, pay full damages.&quot;</ab>
+<ab xml:id="s14" xml:lang="he">ושם עה. בדין תשלומי ד&quot;וה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And there, 75a, regarding the law of fourfold and fivefold payments.</ab>
+<ab xml:id="s15" xml:lang="he">ושם קיב. הגוזל והניח לבניו, גדולים חייבים להחזיר, קטנים פטורין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And there, 112a: &quot;One who robs and leaves [the stolen object] to his children, if they are adults they are obligated to return it, if they are minors they are exempt.&quot;</ab>
+<ab xml:id="s16" xml:lang="he">ודינו המפורסם בכל הש&quot;ס ממון המוטל בספק חולקין בלא שבועה כב&quot;ק לח: מו., ב&quot;מ ב: ו. צח: ק., ב&quot;ב קמא..</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And his famous ruling throughout the entire Talmud: &quot;Property that lies in doubt is divided without an oath,&quot; as in Bava Kamma 38b, 46a; Bava Metzia 2b, 6a, 98b, 100a; Bava Batra 141a.</ab>
+<ab xml:id="s17" xml:lang="he">והדין בב&quot;מ סט. שחייב לטפל באתונות יח&#x27; חדש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And the ruling in Bava Metzia 69a, that one is obligated to care for [the offspring of] she-asses for eighteen months.</ab>
+<ab xml:id="s18" xml:lang="he">וב&quot;ב סג. האומר תנו חלק לפלוני בכור אין פחות מרביעי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And Bava Batra 63a: &quot;One who says, &#x27;Give a share to so-and-so in a cistern,&#x27; [it is] not less than a quarter.&quot;</ab>
+<ab xml:id="s19" xml:lang="he">ושם יב. אמר סומכוס האומר לחבירו מנת בכרם אני מוכר לך לא יפחות מג&#x27; קבין ור&#x27; יוסי אמר אין אלו אלא דברי נביאות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And there, 12a: Sumkhos said: &quot;One who says to his fellow, &#x27;A portion in a vineyard I am selling to you,&#x27; it shall not be less than three kavs.&quot; And R&#x27; Yose said: &quot;These are nothing but words of prophecy.&quot;</ab>
+<ab xml:id="s20" xml:lang="he">ובהוריחות ג: חולק עם ר&#x27; אלעזר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And in Horayot 3b he disputes with R&#x27; Elazar.</ab>
+<ab xml:id="s21" xml:lang="he">והיה בקי בלשון יון כנזיר ח: שאמר הן אחת, דינון שתים וכו&#x27; והוא לשון יוני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">He was well-versed in the Greek language, as in Nazir 8b, where he said: &quot;&#x27;Hen&#x27; is one, &#x27;digon&#x27; is two, etc.,&quot; and this is the Greek language.</ab>
+<ab xml:id="s22" xml:lang="he">וכן נזכר תענית יז..</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And similarly he is mentioned in Taanit 17a.</ab>
+<ab xml:id="s23" xml:lang="he">האומרים בשמו מצינו אך יהודה בן נקוסה כב&quot;ק לט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Of those who say [traditions] in his name, we find only Yehudah ben Nakosa, as in Bava Kamma 39b.</ab>
+<ab xml:id="s24" xml:lang="he">וכפי הנראה האריך ימים, כי כשבא רב לא&quot;י וזה היה בל&quot;ס כבר כשהיה רבי נשיא אז היה עדיין סומכוס בחיים ככתובות פא. א&quot;ר אבא שאלתי את סומכוס, ופי&#x27; רבינו האי גאון שזה ר&#x27; אבא הוא רב כדמובא בערכו באריכות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And as it appears, he lived a long life, for when Rav came to Eretz Yisrael—and this was without doubt already when R&#x27; Yehuda HaNasi was Nasi—Sumkhos was then still alive, as in Ketubot 81a: &quot;R&#x27; Abba said: I asked Sumkhos,&quot; and Rabbenu Hai Gaon explained that this R&#x27; Abba is Rav, as is brought in his entry at length.</ab>
+</div>
+</body></text>
+</TEI>

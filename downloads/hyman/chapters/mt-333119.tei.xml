@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Abba the son of Rav Minyamin or Minyomi or Binyamin bar Ḥiyya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333119.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333119.html"><head>Abba the son of Rav Minyamin or Minyomi or Binyamin bar Ḥiyya</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דר&quot;ה כחולין פ. שבעי מר&quot;ה, וקרוב מאוד לומר שהוא היה התנא בישיבת ר&quot;ה וכדמצינו תמיד תני אבא בריה דרב מניומי בר חייא כיבמות קב:, נדה יג:, או תני אבא בריה דרב בנימין בר חייא כסוף ר&quot;ה, סוטה לח:, ובדק&quot;ס הגרסא בריה דרב מנימין ב&quot;ח, והמאמר דסוטה מובא ברכות פ&quot;ה ה&quot;ד, וגיטין פ&quot;ה ה&quot;ט בשם אביי בר&#x27; בנימין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple of Rav Huna, as in Ḥullin 80a where he inquired of Rav Huna. It is very plausible to say that he was the reciter of Tannaitic traditions [tanna] in the academy of Rav Huna, just as we always find &quot;Abba the son of Rav Minyomi bar Ḥiyya taught a baraita,&quot; as in Yevamot 102b, Niddah 13b, or &quot;Abba the son of Rav Binyamin bar Ḥiyya taught a baraita,&quot; as at the end of Rosh Hashanah [35a], Sotah 38b—and in Dikdukei Soferim the reading is &quot;the son of Rav Minyamin bar Ḥiyya.&quot; The statement of Sotah is brought in Yerushalmi Berakhot 5:4 and Yerushalmi Gittin 5:9 in the name of Abaye bar R&#x27; Binyamin.</ab>
+<ab xml:id="s2" xml:lang="he">ויש שרוצים לומר שהוא אבא בר מניומי דהוא אבא בר מרתא, ואין זה נכון כי זה אבא נזכר תמיד בשם בריה &quot;דרב&quot; והאחרון בלא תואר רב. וכן אין זה אבא בר בנימין יען שהוא היה בבבל והאחרון היה בא&quot;י כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">There are some who wish to say that he is Abba bar Minyomi who is Abba bar Marta, and this is not correct, because this Abba is always mentioned with the name &quot;the son of Rav,&quot; whereas the latter is without the title Rav. And similarly, this is not Abba bar Binyamin, because he was in Babylonia whereas the latter was in Eretz Yisrael, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

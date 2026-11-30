@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Hamnuna Zuta or Zuti</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399620.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399620.html"><head>Rav Hamnuna Zuta or Zuti</head>
+<ab xml:id="s1" xml:lang="he">נשאר לנו ממנו תפלה יקרה כברכות יז. שהיה אומר אלהי עד שלא נוצרתי איני כדאי ועכשיו שנוצרתי כאלו לא נוצרתי עפר אני בחיי קו&quot;ח במיתתי וכו&#x27;, ושם לא. שא&quot;ל רבנן לרב המנונא זוטי בהלולא דמר בריה דרבינא לישרי לן מר א&quot;ל ווי לן דמיתנן ווי לן דמיתנן א&quot;ל אנן מה נעני אבתריך? א&quot;ל הי תורה והי מצוה דמגנו עלן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A precious prayer remains to us from him, in Berakhot 17a, which he used to say: &quot;My God, before I was formed I was not worthy, and now that I have been formed it is as though I had not been formed; I am dust in my life, how much more so in my death, etc.&quot; And there [Berakhot] 31a, where the Rabbis said to Rav Hamnuna Zuti at the wedding feast of Mar the son of Ravina: &quot;Let the master sing for us.&quot; He said to them: &quot;Woe to us that we die! Woe to us that we die!&quot; They said to him: &quot;What shall we respond after you?&quot; He said to them: &quot;Where is the Torah and where is the commandment that will shield us?&quot;</ab>
+</div>
+</body></text>
+</TEI>

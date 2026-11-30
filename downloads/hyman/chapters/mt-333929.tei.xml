@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Tzadok ben Ḥaluka</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333929.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333929.html"><head>R&#x27; Tzadok ben Ḥaluka</head>
+<ab xml:id="s1" xml:lang="he">ביומא עח. אמר רבב&quot;ח שאלו את ר&#x27; אלעזר (בן פדת) - עמד ר&#x27; צדוק בן חלוקה על רגליו ואמר אני ראיתי את ר&#x27; יוסי בן זמרא זקן ויושב בישיבה הוה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yoma 78a, Rabbah bar bar Ḥana said: &quot;They asked R&#x27; Elazar (ben Pedat) — R&#x27; Tzadok ben Ḥaluka stood on his feet and said: &#x27;I saw R&#x27; Yose ben Zimra, and he was an elder sitting in the academy,&#x27; etc.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ומזה נראה שהיה בדור שאחר רבי כי ר&quot;י בן זמרא היה מחותנו של רבי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">From this it appears that he was in the generation after R&#x27; Yehuda HaNasi, for R&#x27; Yose ben Zimra was the father-in-law of the child of R&#x27; Yehuda HaNasi.</ab>
+<ab xml:id="s3" xml:lang="he">וגרסת דק&quot;ס ר&#x27; יצחק בן חלוקה, וכן לא הביא היוחסין את ר&#x27; צדוק בן חלוקה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And the version of Dikdukei Soferim is &quot;R&#x27; Yitzḥak ben Ḥaluka,&quot; and likewise the Yuḥasin did not bring R&#x27; Tzadok ben Ḥaluka.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Seḥorah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710535.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710535.html"><head>Rav Huna bar Seḥorah</head>
+<ab xml:id="s1" xml:lang="he">אדם גדול בזמן רבא כבכורות ס. תרגמא ר&quot;ה בר סחורה קמיה דרבא בריגלא — אר&quot;נ בר יצחק זכאי אימיה (זכתה אמו שילדה בן כמותו, רש&quot;י) דשני ליה בריגלא. ובחולין קז. ר&quot;ה בר סחורה הוה קא־ם קמיה דרב המנונא ד) בלם ליה אומצא א&quot;ל אי לאו דרב המנונא את לא ספינא לך וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A great man in the time of Rava, as in Bekhorot 60a: &quot;Rav Huna bar Seḥorah explained it before Rava as [referring to] its foot — Rav Naḥman bar Yitzḥak said: Fortunate is his mother (his mother was fortunate to have borne a son like him — Rashi), that he resolved it as [referring to] its foot.&quot; And in Ḥullin 107a: &quot;Rav Huna bar Seḥorah was standing before Rav Hamnuna; 4) he cut up raw meat for him. He said to him: &#x27;Were it not that you are Rav Hamnuna, I would not feed you, etc.&#x27;&quot;</ab>
+</div>
+</body></text>
+</TEI>

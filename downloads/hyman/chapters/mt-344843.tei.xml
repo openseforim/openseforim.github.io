@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: The Elders of Pumbedita</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/344843.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/344843.html"><head>The Elders of Pumbedita</head>
+<ab xml:id="s1" xml:lang="he">בסנהדרין יז: אמרו שהמה רב יהודה ורב עינא, ונזכרו עירובין עט: ופירש&quot;י שם רב יהודה וישיבתו, ופסחים קיז: אמר רבא אשכחתינהו לסבי דפומבדיתא (רב יהודה ורב עינא, רשב&quot;ם), וקשה מאוד להבין דבריו הקדושים, איך יאמר רבא כן על רב יהודה, אבל האמת שישיבת רב יהודה אף לאחר פטירתו היתה נקראת על שמו יען שהוא היה המיסד, וכדמצינו ע&quot;ז מח. אמר אמימר אמו לי סבי דפומבדיתא וידוע שאמימר היה הרבה דורות אחר רב יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Sanhedrin 17b they said that they are Rav Yehuda and Rav Eina. And they are mentioned in Eruvin 79b, and Rashi explained there: &quot;Rav Yehuda and his academy&quot;; and in Pesaḥim 117b: Rava said, &quot;I found the Elders of Pumbedita&quot; (Rav Yehuda and Rav Eina, Rashbam). And it is very difficult to understand his holy words—how could Rava say so about Rav Yehuda? However, the truth is that the academy of Rav Yehuda, even after his passing, was called by his name because he was the founder, and just as we find in Avodah Zarah 48a: Ameimar said, &quot;The Elders of Pumbedita said to me,&quot; and it is known that Ameimar was many generations after Rav Yehuda.</ab>
+<ab xml:id="s2" xml:lang="he">וכן חגיגה יג. רב יוסף הוה גמיר מעשה מרכבה, סבי דפומבדיתא הוו תנו מעשה בראשית א&quot;ל ליגמרוי מר מעשה מרכבה, אמר להו אגמרון לי מע&quot;ב, בתר דאגמרון, לא רצה הוא לגומרן מעשה מרכבה, וזה אי אפשר לומר על רב יהודה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly in Ḥagigah 13a: &quot;Rav Yosef had learned the Account of the Chariot; the Elders of Pumbedita were studying the Account of the Creation. They said to him, &#x27;Let the master teach us the Account of the Chariot.&#x27; He said to them, &#x27;Teach me the Account of the Creation.&#x27;&quot; After they taught him, he did not want to teach them the Account of the Chariot, and this is impossible to say about Rav Yehuda.</ab>
+</div>
+</body></text>
+</TEI>

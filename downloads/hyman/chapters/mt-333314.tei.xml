@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Avin bar Kahana</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333314.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333314.html"><head>R&#x27; Avin bar Kahana</head>
+<ab xml:id="s1" xml:lang="he">הוא היה חברו דר&#x27; אבין בר חייא כמבואר בערכו, ובתמורה כ: בעי ר&#x27; אבון בר חייא מיניה, אך ר&quot;א בר חייא מת בקוצר ימים והוא האריך ימים, והוא קיבל מר&#x27; לא או אילא, ובעירובין פ&quot;ט ס&quot;הא, פסחים רפ&quot;ג, גיטין פ&quot;ז ה&quot;ג, ב&quot;ב פ&quot;ח ה&quot;ח אמר קומי ר&#x27; אילי, וביבמות פי&quot;ג ה&quot;ב ר&#x27; אבין כהנא בשם ר&#x27; הילא וצ&quot;ל בר כהנא כבתרומות פ&quot;א ה&quot;ג אך שם איתא שאמר בשם רבנן, ובתרומות פ&quot;ח ה&quot;ה ר&#x27; יניי בשם בר ישמעאל חלה סלקון לגביה ר&quot;ז ור&#x27; הושיעה ור&#x27; בון בר כהנא ור&#x27; חנניה חברון דרבנן מבקרתיה - כר נחתון קם ר&#x27; אילא עם ר&#x27; בון בר כהנא. וכן מצינו שבעי מר&#x27; אימי כב&quot;ק רפ&quot;ה, ונזכר שקלים פ&quot;ב ה&quot;ב, וכל גדולי הדור הרביעי קבלי ממנו, ר&#x27; יסי (הוא ר&#x27; יוסי) ור&#x27; חזקיה אמרו בשמו כעירובין פ&quot;ז סה&quot;ד, ר&#x27; אחא ככתובות פ&quot;ו ה&quot;א, ר&#x27; יונה כהוריות פ&quot;ב ה&quot;ח, ובזמן ר&#x27; מנא בנו של ר&#x27; יונה היה כבר זקן גדול כמו&quot;ק ספ&quot;א ר&#x27; מנא שאל לר&#x27; יונה אביו א&quot;ל פוק חמי חד סב - נפק ואשכח לר&#x27; בון בר כהנא ושאל לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the colleague of R&#x27; Avin bar Ḥiyya, as is explained in his entry, and in Temurah 20b R&#x27; Avun bar Ḥiyya asked a question of him. However, R&#x27; Avin bar Ḥiyya died at a young age while he lived a long life. He received [traditions] from R&#x27; La or Ila, and in Yerushalmi Eruvin chapter 9 at the end of halakhah 1, Yerushalmi Pesaḥim at the start of chapter 3, Yerushalmi Gittin 7:3, and Yerushalmi Bava Batra 8:8, he said [statements] before R&#x27; Ilai. And in Yerushalmi Yevamot 13:2, [it states] &quot;R&#x27; Avin Kahana in the name of R&#x27; Hila,&quot; and one must read &quot;bar Kahana,&quot; as in Yerushalmi Terumot 1:3, though there it is stated that he said it in the name of the Rabbis. And in Yerushalmi Terumot 8:5: &quot;R&#x27; Yannai in the name of [R&#x27;] Yishmael fell ill; R&#x27; Zeira, R&#x27; Hoshaya, R&#x27; Bun bar Kahana, and R&#x27; Ḥananiah the colleague of the Rabbis went up to visit him — when they went down, R&#x27; Ila stood with R&#x27; Bun bar Kahana.&quot; And similarly we find that he asked a question of R&#x27; Imi, as in Yerushalmi Bava Kamma at the start of chapter 5, and he is mentioned in Yerushalmi Shekalim 2:2. And all the great sages of the fourth generation received [traditions] from him: R&#x27; Yassa (who is R&#x27; Yosi) and R&#x27; Ḥizkiyah said [statements] in his name, as in Yerushalmi Eruvin chapter 7 at the end of halakhah 4; R&#x27; Aḥa, as in Yerushalmi Ketubot 6:1; R&#x27; Yonah, as in Yerushalmi Horayot 2:8. And in the time of R&#x27; Mana the son of R&#x27; Yonah he was already a very old man, as in Yerushalmi Moed Katan at the end of chapter 1: &quot;R&#x27; Mana asked R&#x27; Yonah his father; he said to him, &#x27;Go out and see a certain elder&#x27; — he went out and found R&#x27; Bun bar Kahana and asked him.&quot;</ab>
+</div>
+</body></text>
+</TEI>

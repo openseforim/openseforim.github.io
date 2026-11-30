@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥinena (Ḥanina–Ḥananiah) the son of R&#x27; Assi (Issi, Yassa)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717409.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717409.html"><head>R&#x27; Ḥinena (Ḥanina–Ḥananiah) the son of R&#x27; Assi (Issi, Yassa)</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי גיטין פ&quot;א ה&quot;א־ג. יסופר חיננא בריה דר&#x27; אסי היה מיסן (פלגאה או רופא) וזרק גט לאשתו והתחילה לצוח, ועלו שכנותיה, חטפיה מינה ויהב לה נייר חלק, אתא עובדא קומי רבנן וחשין (ואולי מפני שהיה כהן ואפילו ריח הגט פוסל בו) ובגיטין פ&quot;ג ה&quot;ח חיננא בריה דרב אסי בר ממל בשם ר&#x27; לעזר. ובתרומות פ&quot;ד ה&quot;ג ר&#x27; חנינא בר איסי אמר לא תני בר קפרא אלא וכו&#x27;. ובשבת פ&quot;ז ה&quot;ב־כט. ר&#x27; חנינא בר יסא בשם רב יהודה, וצ&quot;ל שם ר&#x27; חנינא בר יקא בשם ר&quot;י כביצה פ&quot;א סה&quot;י. ובמעשרות פ&quot;א ה&quot;ז חנניה בריה דר&#x27; יסא אמר מה פליגין ר&quot;י ורבנן. וב&quot;ר פ&quot;ד־ד א&quot;ר חנינא בר אסי פעמים שאין העולם ומלואו מחזיקין כבוד אלהותו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Gittin 1:1 (3a) it is recounted: Ḥinena the son of R&#x27; Assi was a Meysan (a contentious man or a physician) and threw a bill of divorce to his wife, and she began to scream, and her female neighbors came up; &quot;he snatched it from her and gave her a blank piece of paper. The case came before the Rabbis and they were concerned [about its validity]&quot; (and perhaps because he was a priest, and even the scent of a bill of divorce disqualifies in his case). And in Yerushalmi Gittin 3:8: Ḥinena the son of Rav Assi bar Mamal in the name of R&#x27; Lazar. And in Yerushalmi Terumot 4:3: R&#x27; Ḥanina bar Issi said, &quot;Bar Kappara did not teach except, etc.&quot; And in Yerushalmi Shabbat 7:2 (29a): R&#x27; Ḥanina bar Yassa in the name of Rav Yehudah, and there one must read R&#x27; Ḥanina bar Yaka in the name of Rav Yehudah, as in Yerushalmi Beitzah 1, end of halakhah 10. And in Yerushalmi Ma&#x27;aserot 1:7: Ḥananiah the son of R&#x27; Yassa said, &quot;In what case do R&#x27; Yehudah [or: R&#x27; Yose] and the Rabbis disagree?&quot; And in Bereishit Rabbah 4:4: R&#x27; Ḥanina bar Assi said, &quot;There are times when the world and its fullness cannot contain the glory of His divinity.&quot;</ab>
+</div>
+</body></text>
+</TEI>

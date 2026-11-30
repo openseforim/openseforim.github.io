@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya bar Avuyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716877.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716877.html"><head>R&#x27; Ḥiyya bar Avuyah</head>
+<ab xml:id="s1" xml:lang="he">היה זקנו דר&#x27; פרידא כסנהדרין פב. אר&quot;ח בר אבויה כל הבא על הכותית כאלו מתחתן בעכ&quot;ום, ואמר ר&quot;ח בר אבוייה כתוב על גלגלתו של יהויקים זאת ועוד אחרת, זקינו דר&#x27; פרידא (הוא ר&#x27; חייא בר אבויה, רש&quot;י) אשכח ההוא גולגולתא דהות שדיא בשערי ירושלים והוה כתוב עילויה &quot;זאת ועוד אחרת&quot; קברה והדר נבוג – אמר האי גולגלתא של יהויקים – אמר מלכא הוא – שקלה כרכה בשיראי ואותיבה בסיפטא (ארגז), ואשכתו כשראתה הראש סיפרה לשכנתה, א&quot;ל ודאי הראש הוא משאתי הראשונה שלא יכול לשכחה, נטלה הראש ושרפה, כי אתא אמר היינו דכתיב עילויה זאת ועוד אחרת, והיה עוד בימי התנאים כי ר&#x27; פרידא ב&quot;ב היה בימי רבי כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the grandfather of R&#x27; Perida, as [in] Sanhedrin 82a: &quot;R&#x27; Ḥiyya bar Avuyah said: Whoever cohabits with a Cuthean woman is as though he marries an idol, and R&#x27; Ḥiyya bar Avuyah said: It was written upon the skull of Jehoiakim, &#x27;This and yet another.&#x27; The grandfather of R&#x27; Perida (who is R&#x27; Ḥiyya bar Avuyah, Rashi) found a certain skull that was cast at the gates of Jerusalem, and upon it was written, &#x27;This and yet another.&#x27; He buried it and it rose up again — he said, &#x27;This is the skull of Jehoiakim&#x27; — he said, &#x27;He is a king&#x27; — he took it, wrapped it in silk, and placed it in a chest (a box).&quot; And when his wife [reading *ve-ishto* for *ve-ashkhato*] saw the head, she told her neighbor, [who] said to her, &quot;Certainly the head is from his first wife, whom he cannot forget.&quot; She took the head and burned it. &quot;When he came, he said, &#x27;This is that which was written upon it: This and yet another.&#x27;&quot; And he lived still in the days of the Tannaim, for R&#x27; Perida, his grandson, lived in the days of R&#x27; Yehuda HaNasi, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

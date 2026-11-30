@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 64</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p064.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p064.html"><head>Page 64</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܒܵܢܘܼܬ݂ ܙܲܒ̈ܢܹܐ ܕܒܲܪ ܥܸܒܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܘܟܲܕ݂ ܪܟ݂ܝܼܒ݂ ܝܘܼܠܝܵܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And while Julian was riding about,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܡܠܲܒ݂ܸܛ ܥܲܠ ܩܪܵܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and urging on the battle,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܡܸܫܬܲܒ݂ܗܲܪ ܒܓܲܕܵܢܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and boasting in his good fortune,</ab>
+<ab xml:id="s5" xml:lang="syr">ܡܸܢܫܹܠܝ ܦܪܲܚ ܓܹܐܪܵܐ ܘܲܡܚܼܵܝܗܝ ܒܕܲܦܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">suddenly an arrow flew and struck him in his side;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܟܲܕ݂ ܢܦܲܠ̣ ܡܝܼܬ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and when he fell, he died.</ab>
+<ab xml:id="s7" xml:lang="syr">ܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">It is said</ab>
+<ab xml:id="s8" xml:lang="syr">ܕܲܡܠܵܐ ܚܘܼܦܢܵܘ̈ܗܝ ܡ̣ܢ ܕܡܹܗ ܘܲܫܕܵܐ ܠܐܲܦܲܝ̈ ܫܡܲܝܵܐ ܟܲܕ݂ ܐܵܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">that he filled his hands with his blood and cast it toward heaven, saying:</ab>
+<ab xml:id="s9" xml:lang="syr">ܙܟܲܝܬܵܢܝ ܫܘܿܥ ܓܠܝܼܠܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">&quot;You have conquered me, Jesus {OCR: [Ye]shua} the Galilean!</ab>
+<ab xml:id="s10" xml:lang="syr">ܝܼܕܲܬ݂ ܡܸܟܲܝܠ ܥܲܡ ܐܲܠܵܗܘܼܬ݂ܵܐ ܐܵܦ ܡܲܠܟ݁ܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Acknowledge henceforth, along with divinity, also kingship.&quot;</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܲܠܐ̄ܢܵܫ ܡ̣ܢ ܩܲܕܝܼ̈ܫܹܐ ܒܓܸܠܝܵܢܵܐ ܐܸܬ݂ܚ̣ܙܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And to one of the holy men it was shown in a vision</ab>
+<ab xml:id="s12" xml:lang="syr">ܕܚܲܕ݂ ܡ̣ܢ ܐܲܪܒ݁ܥܝܼܢ ܤܵܗ̈ܕܹܐ ܩܲܕܝ̈ܫܹܐ ܫ̣ܕܵܝܗܝ ܠܓܹܐܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">that one of the forty holy martyrs had shot the arrow.</ab>
+<ab xml:id="s13" xml:lang="syr">ܟܲܕ ܝܘܼܠܝܵܢܘܿܣ ܡܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">When Julian died,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܚܲܝܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܚܵܒ݂ ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܡ̣ܢ ܟܲܦܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and the Roman army was defeated, especially by famine,</ab>
+<ab xml:id="s15" xml:lang="syr">ܒܗܵܝ̇ ܕܫܵܒ݂ܘܿܪ ܐܸܚܲܕ݂ ܗ̄ܘ̣ܵܐ ܠܡܲܥ̈ܠܵܢܹܐ ܕܬ݂ܘܼܪܤܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">because Shapur had seized the approaches for provisions,</ab>
+<ab xml:id="s16" xml:lang="syr">ܗܵܝܕܲܝܢ ܒܥܵܘ ܠܗܘܿܢ ܡܲܠܟܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">they then sought a king for themselves,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܲܓ݂ܒ݂ܵܘ ܠܝܘܿܒ݂ܝܵܢܘܿܣ ܡܗܲܝܡܢܵܐ ܕܐܝܼܬܵܘܗܝ ܗ̄ܘ̣ܵܐ ܟܝܼܠܝܼܲܪܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and they chose Jovian the believer, who was a chiliarch.</ab>
+<ab xml:id="s18" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܝܵܡܹ̇ܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">He, however, swore,</ab>
+<ab xml:id="s19" xml:lang="syr">ܕܡܲܠܟܵܐ ܠܚܲܢ̈ܦܹܐ ܠܵܐ ܗܵܘܹ̇ܐ ܐ̄ܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">&quot;I will not become a king over pagans.&quot;</ab>
+<ab xml:id="s20" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܩܥܵܘ ܟܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Then they all cried out,</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܲܟ݂ܪܸ̈ܤܛܝܵܢܹܐ ܚܢܲܢ ܟ̱ܠܲܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">&quot;We are all Christians!&quot;</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܕܸܡ̈ܥܹܐ ܒܚܲܕ݂ܘܼܬܵܐ ܚܠܝ̈ܛܵܢ ܗ̄ܘܲܝ̈.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And tears were mingled with joy.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܩܒܲܥܼܘ ܒܲܡܨܲܥܬܵܐ ܨܠܝܼܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And they set up a cross in the midst,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܥܲܠ ܪܹܫܹܗ ܬܵܓ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and upon its top a crown.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܟܲܕ݂ ܒܪܲܟ݂ܘ ܘܲܤ̣ܓܸܕ݂ܘ ܠܹܗ ܠܲܨܠܝܼܒ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And when they had knelt and worshipped the cross,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܢܲܤܒܘܼܗܝ ܠܬ݂ܵܓ݂ܵܐ ܘܤܵܡ̣ܘܼܗܝ ܒܪܹܫܹܗ ܕܝܘܿܒ݂ܝܵܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">they took the crown and placed it upon the head of Jovian.</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܗ݀ܘ ܒܡܲܟ݁ܝܼܟ݂ܘܼܬܹܗ ܐܸܙܲܠ̣ ܠܘܵܬ݂ ܫܵܒ݂ܘܿܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">And he, in his humility, went to Shapur.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܟܲܕ݂ ܫܵܒ݂ܘܿܪ ܐ̄ܵܡܲܪ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And when Shapur said</ab>
+<ab xml:id="s29" xml:lang="syr">ܕܲܥܕܲܡܵܐ ܓܲܦܪܵܬ݂ ܟܲܕ݂ ܝܵܗ̇ܒ݁ܝܼܢ ܪ̈ܗܘܿܡܵܝܹܐ ܠܦܵܪ̈ܤܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">that until the Romans gave up to the Persians as far as the Euphrates,</ab>
+<ab xml:id="s30" xml:lang="syr">ܠܵܐ ܡܸܬ݂ܦܪܲܥ ܚܲܪܒܵܐ ܕܲܗܘ݀ܵܐ ܒܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">the slaughter that had occurred among them would not be avenged,</ab>
+<ab xml:id="s31" xml:lang="syr">ܗ݀ܘ ܠܲܢܨܝܼܒ݂ܝܼܢ ܒܲܠܚܘܿܕ݂ ܕܠܵܐ ܥܲܡܵܐ(ܥܲܡܠܵܐ) ܝܲܗ̣̄ܒ݂ ܠܹܗ ܘܪܲܥ̣ܝܼܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">he gave him Nisibis alone without its people {OCR?}, and appeased him.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܲܥܒܲܕ݂ ܫܲܝܢܵܐ ܥܕܲܡܵܐ ܠܲܬ݂ܠܵܬ݂ܝܼܢ ܫܢܝܼ̈ܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And he made peace for thirty years.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܲܚܕܝܼܘ ܬܪ̈ܲܝܗܘܿܢ ܓܲܒܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And both sides rejoiced,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܸܬ݂ܚܲܠܲܛ ܡܲܫܪ̈ܝܵܬ݂ܵܐ ܒܲܚ̈ܕܵܕܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and the camps mingled with one another.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܬܘܼܒ݂ ܒܛܝܼܠܘܼܬܵܐ ܥܲܠ ܝܘܼܠܝܵܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And he also showed care for Julian,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܐܲܤ̣ܩܹܗ ܥܲܡܹܗ ܒܲܓ݂ܠܘܼܤܩܡܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and carried him up with him in a coffin,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܩܲܒ݂ܪܹܗ ܒܛܲܪܤܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and buried him in Tarsus,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܲܝܟ݂ ܕܐܵܡܲܪ ܤܘܿܩܪܵܛܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">as Socrates says;</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܒ݂ܬܲܪܟܸܢ ܐܸܬܬܵܘܒܲܠ ܠܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and afterwards he was transferred to Constantinople.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܥܲܠܗܵܕܹܐ ܓܲܢ̣ܝܼ ܬܸܐܡܝܼܤܛܝܼܘܿܣ ܦܝܼܠܵܤܘܿܦܵܐ ܠܲܒ̈ܢܲܝ ܕܵܪܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And because of this, Themistius the philosopher blamed the people of his generation,</ab>
+<ab xml:id="s41" xml:lang="syr">ܕܠܵܘ ܠܐܲܠܵܗܵܐ ܐܸܠܵܐ ܠܐܲܪ̈ܓܘܵܢܹܐ ܡܗܲܕܪܝܼܢ ܘܲܡܕܲܒܪܝܼܢ (ܘܡܲܟ݂ܒ݁ܪܝܼܢ؟ ܗ݀ܘ ܕܹܝܢ ܝܘܿܒ݂ܝܵܢܘܿܣ ܟܲܕ݂ ܗܦܲܟ݂ ܡ̣ܢ ܦܵܪܹܣ ܥ̣ܒܲܪ ܒܩܝܼܠܝܼܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">because they did not honor God, but the purple, and served {OCR: and honored?} it. Jovian, however, when he returned from Persia, passed through Cilicia,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܲܡܛܵܐ ܠܦܲܤܦܘܿܪܘܿܣ (ܠܒܘܿܤܦܘܿܪܘܿܣ؟ ܒܲܩܪܝܼܬ݂ܵܐ ܕܲܫܡܵܗ̇ ܕܲܤܬܵܢܝܼܵܐ (ܕܵܕܲܤܬܵܢܵܐ؟ ܒܲܬ݂ܚܘܼܡܵܐ ܕܒ݂ܹܬ݂ܘܿܢܝܼܵܐ ܘܓܵܠܵܛܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and reached the Bosporus {OCR?}, in a village named Dadastana {OCR?}, on the border of Bithynia and Galatia;</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܲܬ݂ܟ݁ܪ̈ܲܗ ܒܟܹܐܒ݂ ܟܘܿܠܝܵܬ݂ܵܐ ܒܲܙܒܲܢ ܤܲܬ݂ܘܵܐ ܘܬܲܡܵܢ ܥ̣ܢܲܕ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">he fell ill with a disease of the kidneys in the wintertime, and died there.</ab>
+<ab xml:id="s44" xml:lang="syr">ܒܵܬܲܢ ܢܘܿܣ .1.) ܘܐܘܐܠܝܣ (ܘܘܵܠܲܝܢܣ؟)ܐܲܚܹ̈ܐ ܫ̈ܢܲܝܵܐ ܘܵܠ ܬܠܵܬܲܥܸܤܪܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">Valentinian {OCR?} and Valens {OCR?}, brothers, thirteen years.</ab>
+<ab xml:id="s45" xml:lang="syr">ܗܵܢܵܐ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܦܲܢܢܘܿܢܝܵܐ ܐܝܼܬܵܘܗܝ ܡ̣ܢ ܡܕܝܼܢ̄ܬܵܐ ܩܝܼܒܵܐܠܘܿܢ 8</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">This one was from the country of Pannonia, from the city of Cibalae.</ab>
+</div>
+</body></text>
+</TEI>

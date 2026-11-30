@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Aḥiyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333560.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333560.html"><head>Aḥiyah</head>
+<ab xml:id="s1" xml:lang="he">(אחיה בן אחיטוב הכהן, שמואל-א פיד-ג).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(Aḥiyah son of Aḥituv the Kohen, I Samuel 14:3).</ab>
+<ab xml:id="s2" xml:lang="he">אדם גדול בבבל וריש לבני גולה בזמן חנניה בן אחי ר&#x27; יהושע כשהיה בנהר פקוד כברכות סג: וקרוב מאוד לומר שהוא הנזכר מו&quot;ק כ. כשמת בנו של ר&#x27; אחייא בגולה ישב עליו ז&#x27;, ובגמרא רצו לומר שהוא ר&#x27; חייא אך אח&quot;כ אמרו ר&#x27; חייא לחוד ור&#x27; אחייה לחוד. ובזבחים מח: דתניא ר&#x27; אחיה אומר ובמנחות נו. גרס ר&#x27; אחייה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">A great man in Babylonia and head of the Exiles in the time of Ḥananyah the nephew of R&#x27; Yehoshua when he was in Nehar Pekod, as in Berakhot 63b. And it is very plausible to say that he is the one mentioned in Moed Katan 20a: &quot;When the son of R&#x27; Aḥiyya died in the Exile, he sat [in mourning] for him seven [days],&quot; and in the Gemara they wanted to say that he was R&#x27; Ḥiyya, but afterward they said: &quot;R&#x27; Ḥiyya is one person and R&#x27; Aḥiyyah is another person.&quot; And in Zevaḥim 48b, where it is taught in a baraita: &quot;R&#x27; Aḥiyah says,&quot; and in Menaḥot 56a the reading is R&#x27; Aḥiyyah.</ab>
+</div>
+</body></text>
+</TEI>

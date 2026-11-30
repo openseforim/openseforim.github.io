@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Isur the Convert</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333669.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333669.html"><head>Isur the Convert</head>
+<ab xml:id="s1" xml:lang="he">לדעת הרש&quot;בם ב&quot;ב קמט. היה בעל בת שמואל שנישבית והוא נשאה בעדן היותו בגיותו ואח&quot;כ נתגייר וכן פיר&quot;שי ברכות טז. וב&quot;מ עג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">According to the opinion of Rashbam on Bava Batra 149a, he was the husband of the daughter of Shmuel who was taken captive, and he married her while he was still in his gentile state and afterward converted; and so Rashi explained on Berakhot 16a and Bava Metzia 73b.</ab>
+<ab xml:id="s2" xml:lang="he">ורב מרי בריה היתה הורתו שלא בקדושה ולידתו בקדושה אך בתוס&#x27; שם ד&quot;ה רב מרי מיאנו בזה שנשא בת שמואל כי בכתובות כג. יסופר שם המעשה שנשבו בנתיה דמר שמואל והביאום לא&quot;י לפני ר&#x27; חנינא ור&#x27; חנינא אמר לרב שמן בר אבא זיל איטפל בקרובתך, ומה גם שלדעת הירושלמי שרב שמן ב&quot;א נשא שתיהן זא&quot;ז. אבל האמת אין שום קושיא על הרש&quot;בם, כי כבר בארנו בערך רב מרי שג&#x27; בנות נשבו, ושתים מהן הובאו לא&quot;י והשלישית נשאת לאיסור, וכפי הנראה נעשה איסורי אח&quot;כ צורבא מרבנן, וכמו שמרו ע&quot;ז ע. אמר רבא אמר לי איסור גיורא כי הוינן בארמיותן אמרינן יהודאי לא מנטרא שבתא. והיה לו עסק עם רב ספרא כב&quot;מ לא: שרב ספרא פלג בלא דעתיה דאיסור דבאו לפני רבה בר ר&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And Rav Mari his son was conceived not in holiness and born in holiness. However, in Tosafot there, s.v. &quot;Rav Mari,&quot; they rejected this [view] that he married the daughter of Shmuel, for in Ketubot 23a the story is told there that the daughters of Mar Shmuel were taken captive and they brought them to Eretz Yisrael before R&#x27; Ḥanina, and R&#x27; Ḥanina said to Rav Shemen bar Abba: &quot;Go take care of [marry] your relatives&quot;; and all the more so since according to the opinion of the Yerushalmi, Rav Shemen bar Abba married both of them one after the other. But in truth there is no difficulty against Rashbam, for we have already explained in the entry on &quot;Rav Mari&quot; that three daughters were taken captive, and two of them were brought to Eretz Yisrael and the third was married to Isur. And as it appears, Isur afterward became a rabbinic scholar, as they said in Avodah Zarah 70a: Rava said: Isur the convert said to me, &quot;When we were in ourgentile state we used to say that the Jews do not observe the Sabbath.&quot; And he had a business partnership with Rav Safra, as in Bava Metzia 31b, where Rav Safra divided [the partnership assets] without the knowledge of Isur, and they came before Rabbah bar Rav Huna.</ab>
+<ab xml:id="s3" xml:lang="he">וב&quot;ב יסופר שהיה לו לאיסור יב&#x27; אלפי זוזי בי רבא ויען שרב מרי בריה לא היה לו זכות בירושת אביו מן התורה דגר שנתגייר כקטן שנולד דמי לכן רצה רבא לזכות בהמעות ואך ע&quot;י רב איקא בריה דרב אמי מצאו עצה איך לזכות הכסף לרב מרי בריה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Bava Batra [149a] it is told that Isur had twelve thousand zuz deposited with Rava, and because Rav Mari his son had no right to the inheritance of his father by Torah law—for a convert who converted is like a newborn child—therefore Rava wanted to take possession of the money; and only through Rav Ika the son of Rav Ami did they find a way how to transfer title of the money to Rav Mari his son.</ab>
+<ab xml:id="s4" xml:lang="he">ובשבת קנד. שהיה לרב מרי אח בשם רבא או רבה, וכבר הארכתי בערך רב מרי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Shabbat 154a [it is stated] that Rav Mari had a brother named Rava or Rabbah, and I have already elaborated in the entry on &quot;Rav Mari.&quot;</ab>
+</div>
+</body></text>
+</TEI>

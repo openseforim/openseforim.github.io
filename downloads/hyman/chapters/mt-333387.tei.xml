@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Adda Dayyala</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333387.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333387.html"><head>Adda Dayyala</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו ושמשו דרב יהודה בפומבדיתא והיה ארוך בדורו ומגיע לכתפו דרב יהודה כנדה כח. ואפשר שלכן קראוהו דיילא ע&quot;ש שהיה ארוך מלשון דלה, וב&quot;ק קיט. אורי ליה רב יהודה לאדא דיילא ופירש&quot;י שמש הרגיל להיות שכיר לעושה סעודה לתקן תבשילין. ובשבת קמח. שרב יהודה שלחו לקרא לרבב&quot;ח, ופרש&quot;י דיילא ממונה, וברכות נג: שרב יהודה היה מברך במוצ&quot;ש אדבי אדא דיילא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the disciple and attendant of Rav Yehuda in Pumbedita. He was the tallest in his generation, and he reached up to the shoulder of Rav Yehuda, as in Niddah 28a [actually 24b]. And it is possible that for this reason they called him Dayyala, because he was tall, from the root *dalah* [to draw up]. And in Bava Kamma 119a: &quot;Rav Yehuda instructed Adda Dayyala,&quot; and Rashi explained: &quot;an attendant who is accustomed to being hired by one who makes a banquet to prepare cooked dishes.&quot; And in Shabbat 148a, that Rav Yehuda sent him to summon Rabbah bar bar Ḥana, and Rashi explained: &quot;*Dayyala*—an appointed official.&quot; And in Berakhot 53b, that Rav Yehuda used to recite the blessing at the conclusion of Shabbat over [the light of] the house of Adda Dayyala.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon bar Nezira.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715939.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715939.html"><head>R&#x27; Shimon bar Nezira.</head>
+<ab xml:id="s1" xml:lang="he">נזכר שבת לג: על המאמר שאמר ר׳ גוריון ואיתימא רב יוסף בר שמעיה בזמן שהצדיקים בדור — א״ר יצחק בר זעירא ואמרי לה ר&#x27; שמעון בן נזירא מאי קראה וכו׳‬</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Shabbat 33b on the statement that R&#x27; Gurion — and some say Rav Yosef bar Shemayah — said: &quot;At a time when the righteous are in the generation&quot; — R&#x27; Yitzḥak bar Zeira — and some say it was R&#x27; Shimon ben Nezira — said: &quot;What is its verse?&quot; etc.</ab>
+<ab xml:id="s2" xml:lang="he">וביבמות צז. א״ר יוחנן משום רש״בי כל ת״ח שאומרים שמועה מפיו בע״הז שפתותיו וכו׳ א״ר יצחק בן זעירא ואיתימא שמעון נזירא מאי קראה וכו&#x27;, והמאמר הזה מובא שקלים ספ״ב שמעון בן נזירא בשם ר׳ יצחק אמר כל ת״ח וכו׳.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Yevamot 97a: R&#x27; Yoḥanan said in the name of R&#x27; Shimon bar Yoḥai: &quot;Every Torah scholar in whose name a tradition is recited in this world, his lips [move in the grave],&quot; etc.; R&#x27; Yitzḥak ben Zeira — and some say Shimon Nezira — said: &quot;What is its verse?&quot; etc. And this statement is brought in Yerushalmi Shekalim at the end of chapter 2: Shimon ben Nezira in the name of R&#x27; Yitzḥak said: &quot;Every Torah scholar,&quot; etc.</ab>
+<ab xml:id="s3" xml:lang="he">‫ובירושלמי מו״ק פ״ג סה״ז בר טירא אמר האומר שמועה משם אומרה שפתותיו רוחשות בקבר וכו׳ ובל״ס צ״ל בר נזירא ומנו״ן וזי״ן נעשה טי״ת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yerushalmi Moed Katan chapter 3, end of halakhah 7: Bar Tira said: &quot;One who recites a tradition in the name of the one who said it, his lips whisper in the grave,&quot; etc. And without doubt one must read &quot;Bar Nezira&quot;, and from the nun and zayin a tet was formed.</ab>
+<ab xml:id="s4" xml:lang="he">ומזה אנו רואין שבר נזירא הוא ר״ש בר נזירא, ובשם זה מצינו אותו שקלים ספ״ב בר נזירא אומר כהדין דשתי קונדיטון, ר׳ יצחק אומר כהדין וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And from this we see that Bar Nezira is R&#x27; Shimon bar Nezira, and by this name we find him in Yerushalmi Shekalim at the end of chapter 2: Bar Nezira says: &quot;Like this one who drinks spiced wine [konditon]&quot;; R&#x27; Yitzḥak says: &quot;Like this one,&quot; etc.</ab>
+<ab xml:id="s5" xml:lang="he">וכן נזכר בשם זה בשהש״ר פ״א־יד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And likewise he is mentioned by this name in Shir HaShirim Rabbah 1:14.</ab>
+<ab xml:id="s6" xml:lang="he">ונזכר בהלכה בשבת פ״ב ה״ג ר&#x27; אחא ר׳ סימון בשם ר׳ שמעון נזירא עשאה מזור טהורה וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he is mentioned in halakhah in Yerushalmi Shabbat 2:3: R&#x27; Aḥa, R&#x27; Simon in the name of R&#x27; Shimon Nezira: &quot;If he made it into a compress, it is ritually pure,&quot; etc.</ab>
+</div>
+</body></text>
+</TEI>

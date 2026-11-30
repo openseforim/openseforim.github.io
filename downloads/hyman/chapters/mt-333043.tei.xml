@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Avina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333043.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333043.html"><head>R&#x27; Abba bar Avina</head>
+<ab xml:id="s1" xml:lang="he">(ובירושלמי ר&#x27; בא בר בונא או בינא ולפעמים מינא כי בי&quot;ת מתחלף במי&quot;ם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(And in the Yerushalmi: R&#x27; Ba bar Buna, or Bina, and sometimes Mina, because the letter *bet* interchanges with the letter *mem*).&#x27;</ab>
+<ab xml:id="s2" xml:lang="he">כפי הנראה היה ירושלמי ולמד תורה מרב בהיותו עוד בא&quot;י וזה שמצינו ב&quot;מ פ&quot;ד ה&quot;א. סנהדרין פ&quot;ג ה&quot;ג שאמר בשם רב. וב&quot;מ פ&quot;א סה&quot;ד שהיה לו שדות נתן באריסות, ופ&quot;א סליק אריסיה לדיקלא ואשכח גוזלין ונסתון אזל שאיל לרב ולא א&quot;ל כלום אזל חזר הגוזלין למקומן אמר ר&#x27; בא בר מינא - למה מהרת להחזיר טרם שהגדנו לך דין ברור. והיה דיין בעירו כב&quot;מ פ&quot;ה ה&quot;א חד בר נש אשאל לחבריה דינרין - אתא עובדא קומי ר&#x27; בא בר מינא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Apparently, he was from Eretz Yisrael [lit., a Jerusalemite] and studied Torah from Rav while he [Rav] was still in Eretz Yisrael. And this is what we find in Yerushalmi Bava Metzia 4:1 [and] Yerushalmi Sanhedrin 3:3, that he spoke in the name of Rav. And [in] Yerushalmi Bava Metzia 1, end of halakhah 4, [we find] that he had fields that he gave out in sharecropping, and &quot;once his sharecropper went up a palm tree and found young birds and took them. He went [and] asked Rav [the rabbinic authority], and he did not say anything to him. He went [and] returned the young birds to their place. R&#x27; Ba bar Mina said&quot;—Why did you hurry to return [them] before we told you a clear ruling? And he was a judge in his city, as in Yerushalmi Bava Metzia 5:1: &quot;A certain man lent dinars to his fellow—the case came before R&#x27; Ba bar Mina, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וזכה להעמיד תלמידים גדולי הדור כדמצינו שבת ס: שר&#x27; אבא בר זבדא בעי מיניה עשאו שמין כלבוס מהו א&quot;ל מותר. וכן מצינו ר&#x27; ברכיה בשמו יומא ספ&quot;ח. ר&#x27; פטרוקי אחוה דר&#x27; דרוסא בשמו יומא פ&quot;ד ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he merited to raise up students who were the great men of the generation, as we find in Shabbat 60b that R&#x27; Abba bar Zavda asked of him: &quot;If one made it [a belt] like a kind of *kolbos*, what is the law? He said to him: It is permitted.&quot; And similarly we find R&#x27; Berekhiah [reporting] in his name [in] Yerushalmi Yoma, end of chapter 8; [and] R&#x27; Patroki the brother of R&#x27; Derosa [reporting] in his name [in] Yerushalmi Yoma 4:4.</ab>
+<ab xml:id="s4" xml:lang="he">ומצינו שהיה לו אח בשם חגרא כמגילה פ&quot;א ה&quot;ט יב., מאמריו נמצאו שבת פ&quot;ב ה&quot;ו שאין השטן מקטרג אלא בשעת הסכנה, יומא פ&quot;א רה&quot;א אמר למה סמך הכתוב פ&#x27; מרים לפ&#x27; פרה, וכן מובא המאמר הזה בויק&quot;ר ספ&quot;ך על שמו, ובפס&#x27; דר&quot;כ קע&quot;ד. בטעות ע&quot;ש אבא בר זבינא וצ&quot;ל בינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And we find that he had a brother named Ḥagra, as in Yerushalmi Megillah 1:9 (12a). His sayings are found [in] Yerushalmi Shabbat 2:6: &quot;for Satan prosecutes only at a time of danger&quot;; [and in] Yerushalmi Yoma 1, beginning of halakhah 1, he said: &quot;Why did Scripture juxtapose the section of [the death of] Miriam to the section of the [Red] Heifer?&quot; And similarly this saying is brought in Vayikra Rabbah, end of chapter 20, in his name, and in Pesikta de-Rav Kahana 174a mistakenly in the name of Abba bar Zevina, and one must read Bina.</ab>
+<ab xml:id="s5" xml:lang="he">ובכתובות פ&quot;א רה&quot;ב חונה בשם שמואל בשקל הקודש ר&#x27; בא בר בינא אמר מטבע יוצא. וכן נזכר ד&quot;ר רפ&quot;ט מנין לאבל ז&#x27; ימים אמר שכן מצינו ביוסף וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Yerushalmi Ketubot 1, beginning of halakhah 2: &quot;Ḥuna in the name of Shmuel: According to the sacred shekel; R&#x27; Ba bar Bina said: Current coin.&quot; And similarly he is mentioned [in] Devarim Rabbah, beginning of chapter 9: &quot;From where [do we know] that mourning is seven days? He said: For so we find regarding Joseph, etc.&quot;</ab>
+</div>
+</body></text>
+</TEI>

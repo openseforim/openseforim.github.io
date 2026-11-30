@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Ḥinena or Ḥanina</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399648.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399648.html"><head>Rav Huna bar Ḥinena or Ḥanina</head>
+<ab xml:id="s1" xml:lang="he">הוא זכה עוד לישב לפני רב חסדא כמו&quot;ק ט: ושם טז. אמר לרב יהודה בריה דרב שמואל. בר שילת הכי אמר רב חסדא. וכן בעי מרב ששת קידושין כ:, וכן קיבל הרבה מרב נחמן כרמצינו ר&quot;ה בר חיננא אר&quot;נ ככתובות ק., קידושין מב., ב&quot;ב קנה., ע&quot;ז כד., תמורה ל:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He still merited to sit before Rav Ḥisda, as in Moed Katan 9b, and there on 16a he said to Rav Yehudah the son of Rav Shmuel bar Shilat: &quot;Thus said Rav Ḥisda.&quot; And likewise he inquired of Rav Sheshet (Kiddushin 20b), and likewise he received much from Rav Naḥman, as we find &quot;Rav Huna bar Ḥinena said in the name of Rav Naḥman,&quot; as in Ketubot 100a, Kiddushin 42a, Bava Batra 155a, Avodah Zarah 24a, Temurah 30b.</ab>
+<ab xml:id="s2" xml:lang="he">וכן היה תלמיד רב יוסף כעירובין יד: שאמר לרב יוסף בהילמי אמרת לן בלחיין לא אמרת לן (כי רב יוסף חלה ושכח תלמודו והוא היה מזכירו איך שלמד קודם שחלה).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he was a disciple of Rav Yosef, as in Eruvin 14b, where he said to Rav Yosef: &quot;Regarding brine you said [it] to us; regarding side-posts you did not say [it] to us&quot; (for Rav Yosef fell ill and forgot his learning, and he used to remind him of how he had taught before he fell ill).</ab>
+<ab xml:id="s3" xml:lang="he">אבל מה שמצינו ברכות ל. ר&quot;ה בר חיננא א&quot;ר חייא בר רב, נראה יותר גרסת דק&quot;ס שצ&quot;ל א&quot;ר אבא בר חנינא ואיתימא ר&#x27; חייא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">However, regarding what we find in Berakhot 30a: &quot;Rav Huna bar Ḥinena said in the name of R&#x27; Ḥiyya bar Rav,&quot; the reading of Dikdukei Soferim seems more likely, that one must read: &quot;R&#x27; Abba bar Ḥanina said, and some say R&#x27; Ḥiyya.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובזמן שהיה רבא הריש במחוזא אז היה ר&quot;ה בר חיננא הריש בסיכרא (שתיהן הן סמוכות זו לזו כחולין צד:) כע&quot;ז מ. ההוא ארבא דצחנתא דאתי לסיברא נפק ר&quot;ה בר חיננא וחזא בה קלפא ושרייה נפק שיפורי דרבא ואסר. ושם נז. ההוא עובדא דחוה דמחוזא — שרייה רבא — איפליג עליה ר&quot;ה בר חיננא ור&quot;ה ברית דר&quot;נ נפקי שיפורי דרבא ושרו ונפקי שיפורי דר&quot;ה בר חיננא ור&quot;ה בר&quot;נ ואסרי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And at the time when Rava was the head in Maḥoza, Rav Huna bar Ḥinena was then the head in Sikhra (both of them are adjacent to one another, as in Ḥullin 94b), as in Avodah Zarah 40a: &quot;A certain boat of small salted fish that came to Sikhra — Rav Huna bar Ḥinena went out and saw scales on them and permitted them; Rava&#x27;s shofars went out [to announce] and he forbade [them].&quot; And there on 57a: &quot;That incident that occurred in Maḥoza — Rava permitted it — Rav Huna bar Ḥinena and Rav Huna the son of Rav Naḥman disagreed with him; Rava&#x27;s shofars went out and permitted, and the shofars of Rav Huna bar Ḥinena and Rav Huna bar Naḥman went out and forbade.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וגם היה לו פירקא שמה כנדרים כג: שא&quot;ל רבא ואת דרשת ליה בפירקא? ובסנהדרין פז. א&quot;ל רבא לר&quot;פ פוק תרגמא לר&quot;ה בר חיננא, ובעירובין כו: שהריש גלותא ביקשו שיתקן תקנתא לאבוורנקא שהיה לו בבוסתניה שיכול לאכול שם בשבת אזל ר&quot;ה בר חיננא ועבר קנה קנה פחות משלשה, אזל רבא שלפינהו ור&quot;פ ור&quot;ה בריה דרב יהושע השתדלו שלא יבא ויתקן שנית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he also had a public discourse [pirka] there, as in Nedarim 23b, where Rava said to him: &quot;And did you expound it at the public discourse?&quot; And in Sanhedrin 87a, Rava said to Rav Papa: &quot;Go out and interpret for Rav Huna bar Ḥinena.&quot; And in Eruvin 26b, where the Exilarch requested of him that he make an enactment for the pavilion that he had in his orchard so that he could eat there on Shabbat, Rav Huna bar Ḥinena went and made [a fence of] reed after reed less than three [handbreadths apart]; Rava went and pulled them out, and Rav Papa and Rav Huna the son of Rav Yehoshua made efforts so that he would not come and fix it a second time.</ab>
+<ab xml:id="s6" xml:lang="he">ושם סז. מתיב על דברי עולא אמר רבא מאן דלא ידע תרוצי מתנייתא תיובתא קא מותיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And there on 67a, he raised an objection against the words of Ulla; Rava said: &quot;One who does not know how to resolve baraitot raises a refutation!&quot;</ab>
+<ab xml:id="s7" xml:lang="he">חביריו היו רחבה כעירובין כו: אמר רחבה (וגרסת דקס רבא) אנא ור&quot;ה ב&quot;ח תרגימנא, ובן רב ספרא ורב אחא בר הונא כשבת קכד:, וב&quot;ב קסז: יתיב רב ספרא ורב אחא בר הונא ור&quot;ה בר חיננא ויתיב אביי גבייהו — א&quot;ל ר&quot;ה בר חיננא הכי אמר רב, ומו&quot;ק יב. איקלע רב ספרא ור&quot;ה בר חיננא לבי מר זוטרא בריה דר&quot;נ ולא עלו לגביה, ור&quot;ה בריה דר&quot;ג כע&quot;ז נז:, חולין מט:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">His colleagues were: Raḥavah, as in Eruvin 26b: Raḥavah said (and the reading of Dikdukei Soferim is Rava): &quot;I and Rav Huna bar Ḥinena explained it&quot;; and likewise Rav Safra and Rav Aḥa bar Huna, as in Shabbat 124b, and Bava Batra 167b: &quot;Rav Safra and Rav Aḥa bar Huna and Rav Huna bar Ḥinena were sitting, and Abaye was sitting with them — Rav Huna bar Ḥinena said to them: &#x27;Thus said Rav&#x27;&quot;; and Moed Katan 12a: &quot;Rav Safra and Rav Huna bar Ḥinena happened to come to the house of Mar Zutra the son of Rav Naḥman, and they did not go in to him&quot;; and Rav Huna the son of Rav Naḥman, as in Avodah Zarah 57b, Ḥullin 49b.</ab>
+<ab xml:id="s8" xml:lang="he">רב חייא בר אבין חבירו כברכות ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Rav Ḥiyya bar Avin [was] his colleague, as in Berakhot 30a.</ab>
+<ab xml:id="s9" xml:lang="he">רב פפא היה כמו תלמידו ככתובות סא: שאר&quot;פ בדיק לן ר&quot;ה בר חיננא (כן הוא גרסת הראש) ובילקוט בראשית רמז לג גרס בדיק לן רבא, ובע&quot;ז מ. אמר רב אשי לדידי אמר לי ר&quot;פ, כי שרא ר&quot;ה בר חיננא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Rav Papa was like his disciple, as in Ketubot 61b, where Rav Papa said: &quot;Rav Huna bar Ḥinena tested us&quot; (so is the reading of the Rosh), and in Yalkut Bereishit, remez 33, the reading is: &quot;Rava tested us&quot;; and in Avodah Zarah 40a: Rav Ashi said: &quot;Rav Papa told me personally, when Rav Huna bar Ḥinena permitted, etc.&quot;</ab>
+<ab xml:id="s10" xml:lang="he">והיה לו בן גדול בתורה שאביו שלחו ללמוד לפני ר&#x27; זריקא כפסחים טז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he had a son great in Torah, whom his father sent to study before R&#x27; Zerika, as in Pesaḥim 16a.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Hillel</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399572.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399572.html"><head>Rav Hillel</head>
+<ab xml:id="s1" xml:lang="he">(תלמיד דרב כהנא רבו דרב אשי).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A disciple of Rav Kahana, the teacher of Rav Ashi).</ab>
+<ab xml:id="s2" xml:lang="he">הוא לקח חלק גדול בישיבת רב אשי כדמצינו תמיד א&quot;ל רב הלל לרב אשי כי הוינא בי רב כהנא כשבת קט., ביצה מ., יבמות כא: כו., ב&quot;ב צח., חולין נג. וכן אמר לרב אשי הוה עובדא בי רב כהנא כע&quot;ז סט. ואמר לו לדידי חזי לי שניית מר בריה דרבנא כיבמות כא:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He took a large part in the academy of Rav Ashi, as we always find: Rav Hillel said to Rav Ashi, &quot;When we were in the study hall of Rav Kahana,&quot; as in Shabbat 109a, Beitzah 40a, Yevamot 21b [and] 26a, Bava Batra 98a, Ḥullin 53a. And similarly he said to Rav Ashi, &quot;There was an incident in the study hall of Rav Kahana,&quot; as in Avodah Zarah 69a. And he said to him, &quot;I myself saw the list of secondary forbidden relations of Mar breih de-Ravana,&quot; as in Yevamot 21b.</ab>
+</div>
+</body></text>
+</TEI>

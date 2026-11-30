@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rafram bar Pappa I</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710119.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710119.html"><head>Rafram bar Pappa I</head>
+<ab xml:id="s1" xml:lang="he">הוא היה תלמיד רב חסדא כשבת פב. שתרגם קמיה דר&quot;ח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav Ḥisda, as in Shabbat 82a, where he served as speaker [meturgeman] before Rav Ḥisda.</ab>
+<ab xml:id="s2" xml:lang="he">רפרם ב&quot;פ אמר רב חסדא כברכות כו. נט., שבת פא., עירובין פג., תענית יג., כתובות ד., קידושין פא:, ב&quot;מ פ:, ב&quot;ב כה:, סנהדרין מח..</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">&quot;Rafram bar Pappa said in the name of Rav Ḥisda&quot;: as in Berakhot 26a, 59a; Shabbat 81a; Eruvin 83a; Taanit 13a; Ketubot 4a; Kiddushin 81b; Bava Metzia 80b; Bava Batra 25b; Sanhedrin 48a.</ab>
+<ab xml:id="s3" xml:lang="he">ובנדה סא: אמר רפרם ב&quot;פ אר&quot;ח בגד שאבד בו כלאים צובעו ומותר א&quot;ל רבא לרפרם ב&quot;פ מנא ליה לסבא הא א&quot;ל מתניתין היא, (ובדו&quot;ד ח&quot;ג ספט&quot;ז טעה וסבר שמה שאמר רבא מנא ליה לסבא הא קאי על רפרם, והוא טעות כי מפורש שקאי על ר&quot;ח שהיה אז באמת זקן גדול),</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Niddah 61b: Rafram bar Pappa said in the name of Rav Ḥisda: &quot;A garment in which kilayim [forbidden mixture of wool and linen] was lost, one dyes it and it is permitted.&quot; Rava said to Rafram bar Pappa: &quot;From where did the elder derive this?&quot; He said to him: &quot;It is a Mishnah.&quot; (And in Dor Dor ve-Dorshav Part 3, end of chapter 16, he erred and thought that what Rava said, &quot;From where did the elder derive this,&quot; refers to Rafram; and it is an error, for it is explicit that it refers to Rav Ḥisda, who was then in truth of great old age),</ab>
+<ab xml:id="s4" xml:lang="he">ובכתובות ח. א&quot;ל רבא לימא לן מר מהני מילי מעלייתא דאמרת משמיה דרב חסדא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Ketubot 8a, Rava said to him: &quot;Let the Master tell us some of those excellent things that you said in the name of Rav Ḥisda.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וזכה עוד להכיר את רב הונא כתענית כ. שא&quot;ל רבא לימא לן מר מהני מילי מעלייתא דהוה עביד ר&quot;ה א&quot;ל בינקותיה לא דכירנא, בסיבותיה דכירנא, וסיפור לו כל מעשיו הגדולים. ומזה משמע שידע את רב הונא עוד קודם זקנותו הגדולה, ואמר אך שאינו זוכר מעשיו מה שעשה אז, ולכן אי אפשר לומר שהוא רפרם בר פפא שמלך בפומבדיתא ונפטר תשו, שזה היה קרוב למאה שנה אחר פטירת רב הונא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he merited still to know Rav Huna, as in Taanit 20a, where Rava said to him: &quot;Let the Master tell us some of those excellent things that Rav Huna used to do.&quot; He said to him: &quot;Of his youth I do not remember, of his old age I do remember,&quot; and he recounted to him all his great deeds. And from this it is implied that he knew Rav Huna even before his great old age, and said only that he did not remember his deeds that he did then; and therefore it is impossible to say that he is Rafram bar Pappa who reigned [as head of the academy] in Pumbedita and died in 706 [of the Seleucid era = 395 CE], for that was close to a hundred years after the passing of Rav Huna.</ab>
+<ab xml:id="s6" xml:lang="he">ונזכר ביבמות כ. שאמר כלל לאתויי צרת איילונית ודלא כרב אסי, וב&quot;ב קס: נזכר קודם רמי בר יחזקאל, ובשתי המקומות נזכר בשם סתם רפרם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he is mentioned in Yevamot 20a, where he said: &quot;It is a general rule to include the rival-wife of an aylonit [a sexually underdeveloped woman], and not in accordance with Rav Assi&quot;; and in Bava Batra 160b he is mentioned before Rami bar Yeḥezkel; and in both places he is mentioned simply by the name Rafram.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Aḥa Bardela</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333491.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333491.html"><head>Rav Aḥa Bardela</head>
+<ab xml:id="s1" xml:lang="he">היה תלמידו דרב כסוכה כו. שרב שרא ליה למגנא בכילתא בסוכה משום בקי, וביצה יד. אמר לו רב אחא ברדלא לבריה, וגרסת דק&quot;ס א&quot;ל רב לרב אחא ברדלא, ובגיטין יד. א&quot;ל רב קבא דמוריקא אית לי גבך יהביה לפלוני.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a disciple of Rav, as in Sukkah 26a, where Rav permitted him to sleep in a mosquito net in the sukkah because of gnats. And in Beitzah 14a: Rav Aḥa Bardela said to his son, and the reading of Dikdukei Soferim is: Rav said to Rav Aḥa Bardela. And in Gittin 14a: Rav said to him, &quot;I have a kav of saffron with you; give it to so-and-so.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Elazar b. R&#x27; Yannai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333742.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333742.html"><head>R&#x27; Elazar b. R&#x27; Yannai</head>
+<ab xml:id="s1" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(A Tanna of the Baraitot).</ab>
+<ab xml:id="s2" xml:lang="he">רבותיו מצינו אך בתוספתא זבים פ&quot;א ה&quot;ב שאמר משום ר&#x27; אלעזר חסמא לפני רבי, ור&#x27; ינאי אביו אין זה ר&#x27; ינאי תלמידו דרבי יען שגם ר&#x27; ינאי לא נזכר בשום ברייתא ואיך יזכר בנו, אך קרוב לומר שהוא בן ר&#x27; ינאי הנזכר אבות פ&quot;ד מט&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">We find his teachers only in Tosefta Zavim 1:2, where he stated [a teaching] in the name of R&#x27; Elazar Ḥisma before R&#x27; Yehuda HaNasi. And his father, R&#x27; Yannai, is not the R&#x27; Yannai who was the student of R&#x27; Yehuda HaNasi, because R&#x27; Yannai himself is not mentioned in any Baraita, so how could his son be mentioned? However, it is plausible to say that he is the son of R&#x27; Yannai mentioned in Avot 4:15.</ab>
+<ab xml:id="s3" xml:lang="he">הלכותיו נשארו לנו ע&quot;י תלמידו ר&#x27; אלעזר בן אנטיגנוס שאמר תמיד בשמו כמבואר בערכו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">His halakhot have been preserved for us by means of his student R&#x27; Elazar b. Antigonus, who always stated [teachings] in his name, as is explained in his entry.</ab>
+</div>
+</body></text>
+</TEI>

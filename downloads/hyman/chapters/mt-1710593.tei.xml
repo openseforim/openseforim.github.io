@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zevida</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710593.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710593.html"><head>R&#x27; Zevida</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי מע&quot;ש ספ&quot;א ר&#x27; זבידא הוה יתיב ומתני לבריה - עבר ר&#x27; קרוספא א&quot;ל לא תתניה הכי וכו&#x27;, ובסוטה פ&quot;ז ה&quot;ד א&quot;ר יוחנן - א&quot;ר זבידא ויאות, ובערלה פ&quot;א ה&quot;ה הורי ר&#x27; זבידא באילין פגין תמרה שיקברו, ר&#x27; יונה בעי עבד ופדיו שמא אינו פדוי? ותימר טעון קבורה, משמע מזה שהיה גדול מר&#x27; יונה וביומא פ&quot;ח ה&quot;ז ר&#x27; זבידא אמר ר&#x27; יסא מקשי, וב&quot;ק פ&quot;ט ה&quot;ז אמר בשם ר&#x27; אבא בר ממל, ובש&quot;ר פ&quot;מד-ט א&quot;ר זבידא ארי&quot;בל, וכן נזכר יבמות פ&quot;י ה&quot;ד שאמר מתניתא מסייע לר&#x27; יוחנן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Yerushalmi Ma&#x27;aser Sheni, end of chapter 1: &quot;R&#x27; Zevida was sitting and teaching his son — R&#x27; Kruspa passed by and said to him, &#x27;Do not teach him thus,&#x27; etc.&quot; And in [Yerushalmi] Sotah 7:4: &quot;R&#x27; Yoḥanan said — R&#x27; Zevida said, &#x27;And that is right.&#x27;&quot; And in [Yerushalmi] Orlah 1:5: &quot;R&#x27; Zevida ruled regarding those unripe dates that they should be buried. R&#x27; Yonah asked: &#x27;If one transgressed and redeemed them, is it perhaps not redeemed? And you say it requires burial!&#x27;&quot; It is implied from this that he was greater than R&#x27; Yonah. And in [Yerushalmi] Yoma 8:7: &quot;R&#x27; Zevida said, R&#x27; Yasa objected.&quot; And in [Yerushalmi] Bava Kamma 9:7 he spoke in the name of R&#x27; Abba bar Memel, and in Shemot Rabbah 44:9: &quot;R&#x27; Zevida said in the name of R&#x27; Yehoshua ben Levi.&quot; And similarly he is mentioned in [Yerushalmi] Yevamot 10:4, where he said: &quot;A tannaitic teaching supports R&#x27; Yoḥanan.&quot;</ab>
+</div>
+</body></text>
+</TEI>

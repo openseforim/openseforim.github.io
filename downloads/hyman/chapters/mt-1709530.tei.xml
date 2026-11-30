@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Ḥananiah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709530.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709530.html"><head>Rav Ḥananiah</head>
+<ab xml:id="s1" xml:lang="he">בב&quot;מ ו: ההוא מסותא דהוה מנצי עליה בי תרי – קם חד מינייהו אקדשה פרשה מינה רב חנניה ורב אושעיא וכולהו רבנן, א&quot;ל רב אושעיא לרבה כי אזלת קמיה דרב חסדא לכפרי בעי מיניה – ורב חנניה אמר לרבה תניא דמסייע לך – א&quot;ל אביי וכו&#x27;, וכן שבועות לז: א&quot;ל לרבה תניא דמסייע לך, וב&quot;מ לא. אמר לרבא תניא דמסייע לך, ובפי&#x27; ר&quot;ח וברא&quot;ש ובדק&quot;ס גרסי שאמר לרבה. ובמנחות צג. תני רב חנניה קמיה דרבא יורש אינו סומך וגרסת דק&quot;ס קמיה דרבה. ובכריתות ז. תני רב חנניה קמיה דרבא מנין לכ&quot;הג וכו נראה שצ&quot;ל קמיה דרבה, ובעירובין נא. אר&quot;פ תני רב חנניה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Bava Metzia 6b: &quot;There was a certain bathhouse over which two people were disputing – one of them arose and consecrated it. Rav Ḥananiah, Rav Oshaia, and all the rabbis withdrew from it. Rav Oshaia said to Rabbah: When you go before Rav Ḥisda to Kafri, ask him – and Rav Ḥananiah said to Rabbah: A baraita was taught that supports you – Abaye said to him, etc.&quot; And similarly in Shevuot 37b, he said to Rabbah: &quot;A baraita was taught that supports you.&quot; And in Bava Metzia 31a, he said to Rava: &quot;A baraita was taught that supports you,&quot; and in the commentary of Rabbenu Ḥananel, in the Rosh, and in Dikdukei Soferim, the reading is that he said [it] to Rabbah. And in Menaḥot 93a: &quot;Rav Ḥananiah taught a baraita before Rava: An heir does not lay hands [on a sacrifice],&quot; and the reading of Dikdukei Soferim is &quot;before Rabbah.&quot; And in Keritot 7a: &quot;Rav Ḥananiah taught a baraita before Rava: From where [do we know] regarding the High Priest, etc.,&quot; it appears that one must read &quot;before Rabbah.&quot; And in Eruvin 51a: Rav Papa said, &quot;Rav Ḥananiah taught a baraita.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">מכל זה אנו רואין שהוא היה התנא השונה ברייתות בישיבת רבה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">From all this we see that he was the reciter of baraitot [tanna] who taught baraitot in the academy of Rabbah.</ab>
+</div>
+</body></text>
+</TEI>

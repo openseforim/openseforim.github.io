@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Huna bar Avya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/399627.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/399627.html"><head>Rav Huna bar Avya</head>
+<ab xml:id="s1" xml:lang="he">נזכר ב&quot;ב קמג. שאמר רב אשי לרב מרדכי היינו דחזאי ר&quot;ה בר אויא בחלמא, ואפשר שהוא הנזכר חולין מז. רב הונא מר בר אויא שאמר לרב אשי כל הני חיוי ברייתא הכי אית להו, ושם מט. הונא מר בריה דרב אידי, גרסת דק&quot;ס בר אויא וחולק עם רב אדא בר מניומי אתו שיילוה לרבינא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Bava Batra 143a, where Rav Ashi said to Rav Mordekhai: &quot;This is why I saw Rav Huna bar Avya in a dream.&quot; And it is possible that he is the one mentioned in Ḥullin 47a: Rav Huna Mar bar Avya, who said to Rav Ashi, &quot;All these wild animals of the field have it so.&quot; And there [Ḥullin] 49a: Huna Mar the son of Rav Idi—the reading of Dikdukei Soferim is &quot;bar Avya&quot;—and he disputes with Rav Adda bar Minyomi, &quot;and they came and asked Ravina.&quot;</ab>
+</div>
+</body></text>
+</TEI>

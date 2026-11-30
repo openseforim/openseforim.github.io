@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ben Zaza</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/380507.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/380507.html"><head>Ben Zaza</head>
+<ab xml:id="s1" xml:lang="he">(ומבני יונתן פלת וזזא, ד&quot;ה א&#x27; פ&quot;כ-לג).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(&quot;And the sons of Jonathan: Peleth and Zaza,&quot; I Chronicles 20:33 [perhaps 2:33]).</ab>
+<ab xml:id="s2" xml:lang="he">נזכר ר&quot;ה כה. מעשה שמתה אמו של בן זזא והספידה ר&quot;ג הספד גדול, לא מפני שראויה לכך אלא כדי שידעו העם שלא קדשו ב&quot;ד את החדש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">He is mentioned in Rosh Hashanah 25a: &quot;An incident occurred in which the mother of Ben Zaza died, and Rabban Gamliel eulogized her with a great eulogy—not because she was worthy of this, but so that the people would know that the court had not sanctified the new moon.&quot;</ab>
+</div>
+</body></text>
+</TEI>

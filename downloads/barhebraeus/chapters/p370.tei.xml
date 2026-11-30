@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 370</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p370.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p370.html"><head>Page 370</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬܵܒ݂ܲܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪ̈ܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܝܲܗ̣̄ܒ݂ܘ ܠܹܗ ܐܲܪ̈ܡܢܵܝܹܐ ܬܠܵܬ݂ܝܼܢ ܐܲܠܦܲܝ̈ܵܐ ܕܹܝܼܢܵܪܹ̈ܐ ܘܲܡܨܝܼܨܬܵܐ ܘܐܲܕܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the Armenians gave him thirty thousand dinars, and Mopsuestia and Adana,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܫܲܒ݂ܩܹܗ ܠܪܘܼܦܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he released Roupen.</ab>
+<ab xml:id="s4" xml:lang="syr">ܗ݀ܘ ܕܝܹܢ ܪܘܼܦܝܼܢ ܟܲܕ݂ ܐܸܫ̣ܬܵܘܙܲܒ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Then Roupen, when he was delivered,</ab>
+<ab xml:id="s5" xml:lang="syr">ܗ̣ܦܲܟ݂ ܢ̣ܤܲܒ݂ ܐܸܢܹܝܢ ܠܕ݂ܘ̈ܟ݁ܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">went back and took those places;</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܫܲܪܝܼ ܦܪܲܝܢܣ ܡܚܲܒ݁ܠ ܠܐܲܬ݂ܪܵܐ ܟܠܹܗ ܕܩܝܼܠܝܼܩܝܼܵܐ ܒܲܒ݂ܙܘ̈ܙܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">and the Prince began to ravage the whole country of Cilicia with plundering.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܐܸܬ݂ܩ̣ܛܸܠ ܦܲܗܠܘܼܵܐܢ ܫܲܠܝܼܛܵܐ ܕܦܵܪܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And at that time Pahlawan, the ruler of Persia, was killed,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܩܸܛ̈ܠܹܐ ܤܲܓ݁ܝ̈ܐܹܐ ܐܸܫܬܲܡܲܫܼܘ ܒܲܡܨܲܥܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and many slaughters took place in the midst.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܵܦ ܟܘܼܪ̈ܫܵܝܹܐ ܘܬ݂ܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ ܐܸܬ݂ܓܲܪܝܼܘ ܒܲܚ̈ܕܵܕܹܐ ܥܲܠ ܓܹܢ̄ܒ݂ ܢܨܝܼܒ݂ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And also the Kurds and the Turcomans clashed with one another near Nisibis,</ab>
+<ab xml:id="s10" xml:lang="syr">ܒܥܸܠܲܬ݂ ܗܵܝ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">for the reason</ab>
+<ab xml:id="s11" xml:lang="syr">ܕܬ݂ܘܼܪܟܡܵܢܵܝܵܐ ܐ̄ܢܵܫ ܐܸܙܲܠ̣ ܢ̣ܤܲܒ݂ ܐܲܢ̄ܬ݁ܬ݂ܵܐ ܡ̣ܢ ܬܘܼܪ̈ܟܡܵܢܵܝܹܐ ܐ̄ܚܪ̈ܵܢܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">that a certain Turcoman man went and took a wife from other Turcomans;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܟܲܕ݂ ܥܲܒܲܪܘ ܚ̈ܕ݂ܘܿܓܹܐ ܥܲܠ ܚܲܕ݂ ܡ̣ܢ ܚܸܤ̈ܢܹܐ ܕܟ݂ܘܼܪ̈ܕܵܝܹܐ ܕܒܲܐܬ݂ܪܵܐ ܕܙܵܘܙܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and when the wedding guests passed by one of the fortresses of the Kurds in the land of Zawzan,</ab>
+<ab xml:id="s13" xml:lang="syr">ܩܵܡ̣ܘ ܟܘܼܪ̈ܕܵܝܹܐ ܥܲܠ ܝܲܕ݂ ܐܘܼܪܚܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">the Kurds stood by their way</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܬ݂ܒܲܥܼܘ ܡܸܢܗܘܿܢ ܫܵܪܘܼܬ݂ ܡܸܫܬܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and demanded from them the wedding feast toll.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܟܲܕ ܐܸܬ݂ܚ̣ܪܝܼܘ ܬܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And when the Turcomans resisted,</ab>
+<ab xml:id="s16" xml:lang="syr">ܥܫܸܢܼܘ ܥܠܲܝܗܘܿܢ ܟܘܼܪ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">the Kurds overpowered them,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܚܲܛ̣ܦܘܼܗ̇ ܠܟܲܠܬ݂ܵܐ ܘܲܤܠܸܩܼܘ ܠܚܸܤܢܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and snatched the bride and went up to their fortress.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܡ̣ܢ ܗܵܪܟܵܐ ܫܲܪܝܼ ܩܪܵܒ݂ܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And from this a great war began,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܐܸܬ݂ܦ݂ܤܸܩ ܐܘܼܪ̈ܚܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and the roads were cut off,</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܐܸܬ݂ܒ݁ܙܸܙ ܬܹܐܓ݂ܪ̈ܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and caravans were plundered,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݂ܩ̣ܛܸܠܘ ܡ̣ܢ ܬܪ̈ܲܝܗܘܿܢ ܓܲܒܹ̈ܐ ܐܲܝܟ݂ ܥܸܤܪܵܐ ܐܲܠܦܲܝ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and from both sides about ten thousand were killed.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܐܸܬ݂ܟܲܢܲܫܼܘ ܟܘܼܪ̈ܕܵܝܹܐ ܐܲܝܟ݂ ܬܠܵܬ݂ܝܼܢ ܐܲܠܦܲܝ̈ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And again the Kurds assembled, about thirty thousand,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܲܦܓܲܥܼܘ ܒܬ݂ܘܼܪ̈ܟܡܵܢܵܝܹܐ ܥܲܠ ܓܹܢ̄ܒ݂ ܚܲܒܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and encountered the Turcomans near the Khabur;</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼܘ ܟܘܼܪ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and the Kurds were defeated,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܢܦܲܠܼܘ ܩܛܝܼܠܲܝ̈ܗܘܿܢ ܡ̣ܢ ܤܦܵܪ̈ܲܝ ܢܲܗܪܵܐ ܕܚܲܒܘܼܪܵܐ ܥܕܲܡܵܐ ܠܲܢܨܝܼܒ݂ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and their slain fell from the banks of the river Khabur as far as Nisibis.</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܬܲܪܬܹܝܢ ܙܲܒ݂ܲܢܝܼܢ ܦܓܲܥܼܘ ܒܲܚ̈ܕܵܕܹܐ ܒܐܲܬ݂ܪܵܐ ܕܡܵܘܨܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">And again twice they encountered one another in the region of Mosul,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܐܸܙܕܟ݂ܝܼܘ ܟܘܼܪ̈ܕܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and the Kurds were defeated.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܙܲܒ݂ܲܢܵܬ݂ܵܐ ܒܤܘܼܪܝܵܐ ܙܟ݂ܵܘ ܬܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ ܠܟ݂ܘܼ̈ܪ̈ܕܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And again several times in Syria the Turcomans defeated the Kurds,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܲܪܕܲܦ݂ܘ ܒܵܬܲܪܗܘܿ ܥܕܲܡܵܐ ܠܩܝܼܠܝܼܩܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and pursued after them as far as Cilicia,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܩܛܲܠܼܘ ܠܓܲܒ݂ܪܹ̈ܐ ܘܢܸܫܹ̈ܐ ܥܕܲܡܵܐ ܠܝܲܠܘܼ̈ܕܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and killed men and women, down to infants.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܟܲܕ݂ ܓܲܡܲܪܘ ܬܘܼܪ̈ܟ݁ܡܵܢܵܝܹܐ ܠܟ݂ܘܼܪ̈ܕܵܝܹܐ ܡ̣ܢ ܟܠܵܗ̇ ܤܘܼܪܝܵܐ ܘܒܹܝܬ݂ ܢܲܗܪ̈ܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And when the Turcomans had wiped out the Kurds from all Syria and Mesopotamia,</ab>
+<ab xml:id="s32" xml:lang="syr">ܥܲܠܼܘܼ ܠܐܲܪܡܵܢܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">they entered Armenia,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܥܸܤܪܝܼܢ ܘܸܫܬܵܐ ܐܲܠܦܲܝ̈ܵܐ ܡ̣ܢ ܐܲܪ̈ܡܢܵܝܹܐ ܢ̣ܤܲܒ݂ܘ ܥܲܒ̈ܕܹܐ ܘܙܲܒܸ݁ܢܼܘ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and took twenty-six thousand of the Armenians as slaves and sold them.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܲܠܕܲܝܪܵܐ ܪܲܒ݁ܬ݂ܵܐ ܕܓܲܪܒܝܼܕ (ܕܓܝܼܪܒܝܼܕ) ܐܵܘܼܩܸܕ݂ܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And the great monastery of Garbid (or Girbid) they burned down,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܠܕܲܝܪܵܝܹ̈ܐ ܩܲܛܸܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and the monks they killed.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܡ̣ܢ ܬܸܠܒܸܤܡܝܼ ܕܒܲܐܬ݂ܪܵܐ ܕܡܲܪܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And from Telbesmi, which is in the region of Mardin,</ab>
+<ab xml:id="s37" xml:lang="syr">ܡܵܐܐ ܘܫܲܒ݂ܥܝܼܢ ܓܲܒ݂ܪܹ̈ܐ ܤܘܼܪ̈ܚܹܵܐ ܡ̣ܢ ܗܵܠܹܝܢ ܕܝܼܠܲܢ ܐܸܬ݂ܩܲܛܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">one hundred and seventy Syrian men from among our people were killed.</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܡ̣ܢ ܐܲܡܪܘܿܢ ܩܪܝܼܬ݂ܵܐ ܕܒܲܐܬ݂ܪܵܐ ܕܲܩܠܵܘܼܕܝܵܐ ܕܲܒ݂ܫܘܼܠܛܵܢܵܐ ܕܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">And from Amron, a village in the region of Claudia in the domain of Melitene,</ab>
+<ab xml:id="s39" xml:lang="syr">ܡܲܐܬܹܝܢ ܛܠܵܝܹ̈ܐ ܛܥܝܼ̈ܢܲܝ ܙܲܝܢܵܐ ܡ̣ܢ ܗܵܠܹܝܢ ܕܝܼܠܲܢ ܬ݂ܩܲܛܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">two hundred young men bearing arms from among our people were killed.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܲܒ݂ܟ݂ܠܵܗ̇ ܩܵܦܵܕ݂ܘܿܩܝܼܵܐ ܘܒܲܐܬ݂ܪܵܐ ܕܡܝܼܠܝܼܛܝܼܢܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And in all Cappadocia and in the region of Melitene,</ab>
+<ab xml:id="s41" xml:lang="syr">ܩܪܵܒܹܐ ܩܫܲܝ̈ܵܐ ܘܩܸܛ̈ܠܹܐ ܤܲܓ݁ܝ̈ܐܹܐ ܗܘ݀ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">fierce battles and many slaughters took place.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܵܦ ܛܲܝܵܝܹ̈ܐ ܘܐܸܤܡܵܥܠܵܝܹ̈ܐ ܦܓܲܥܼܘ ܒܲܚ̈ܕ݂ܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And also the Arabs and the Ismailis encountered one another,</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܤܲܓ݁ܝܹ̈ܐܹܐ ܐܸܬ݂ܩܲܛܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and many were killed.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܢܸܦ݂ܠܲܬ݀ ܦܠܝܼܓ݂ܘܼܬܵܐ ܒܲܝܢܵܬ݂ (ܒܹܝܬ) ܦܪܲܢܓ̈ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And in that same year division fell among the Franks,</ab>
+<ab xml:id="s45" xml:lang="syr">ܒܥܸܠܲܬ݂ ܗܵܝ̇ ܕܟܲܕ݂ ܡܵܐܹܬ݂ ܗ̄ܘ̣ܵܐ ܡܵܪܵܗ̇ ܕܛܒܲܪܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">for the reason that when the lord of Tiberias died,</ab>
+<ab xml:id="s46" xml:lang="syr">ܠܩܘܿܡܝܼܣ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">to the Count</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 100</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p100.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p100.html"><head>Page 100</head>
+<ab xml:id="s1" xml:lang="syr">ܡܲܟ݂ܬ݁ܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂ܲܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܦ ܐܲܢ̄ܬ݁ܘܿܢ ܥܲܡܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">[page 100 / ... You with me.]</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܐܲܕ݂ܪܟ݂ܘܼܗܝ ܛܲܝܵܝܹ̈ܐ ܘܩܲܛ̣ܠܘܼܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And thus the Arabs overtook him and killed him,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ܘ ܒܙܵܟ݂ܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and returned in victory.</ab>
+<ab xml:id="s5" xml:lang="syr">ܗܵܟ݂ܘܵܬ݂ ܘܗܵܢ̇ܘܿܢ ܕܲܠܦܸܢ̈ܝܵܬ݂ܵܐ ܕܫܲܪܟܵܐ ܐܸܙܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Likewise, those who had gone to the remaining quarters [also triumphed].</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܢܸܦ݂ܠܲܬ݀ ܕܸܚܠܲܬ݂ܗܘܿܢ ܥܲܠ ܟܠܗܘܿܢ ܡܲܠܟܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And fear of them fell upon all the kings.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܒܹܗ ܒܙܲܒ݂ܢܵܐ ܢܦܲܩ̣ܘ ܦܵܪ̈ܤܵܝܹܐ ܡ̣ܢ ܡܸܨܪܹܝܢ ܘܡ̣ܢ ܦܵܠܸܤܛܝܼܢܝܼ ܘܡ̣ܢ ܟܠܗܘܿܢ ܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And at that time the Persians departed from Egypt, and from Palestine, and from all the territories of the Romans.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܫ̣ܠܲܚ̣ ܫܲܗܪܒܲܪܵܙ ܠܗܹܪܲܩܠܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And Shahrbaraz sent word to Heraclius,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܠܹܗ ܚܲܝܠܵܐ ܘܩܲܛ̣ܠܹܗ ܠܩܲܪܕܝܼܓܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and took an army for himself and killed Qardigan.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܗ݀ܘ ܫܲܢ̄ܬܵܐ ܚܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he himself reigned for one year,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܬ݂ܩܛܸܠ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and was killed.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܒ݂ܵܬ݂ܪܹܗ ܐܲܡ̣ܠܟܲܬ݀ ܥܲܠ ܦܵܪ̈ܤܵܝܹܐ ܒܵܐܪܵܡ (ܒܘܼܪܵܐܢ؟ ܒܲܪ̄ܬ݂ ܟܸܤܪܘܼ ܩܲܠܝܼܠ ܝܲܪ̈ܚܹܐ ܘܡܝܼܬܲܬ݀.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And after him, Baram (Boran?) daughter of Khosrow reigned over the Persians for a few months and died.</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܐܲܡ̣ܠܟܲܬ݀ ܚܵܬ݂ܵܗ̇ ܙܵܕܝܼܡܝܼܕܘܼܟ݂ܬ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">And her sister Azarmidokht reigned.</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܲܒ݂ܓ݂ܵܘ ܬܲܪܬܹ݁ܝܢ ܫܢܝ̈ܢ ܤܲܓ݁ܝ̈ܐܹܐ ܐܲܡ̣ܠܸܟ݂ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">And within two years, many reigned.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܒ݂ܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܐܘܼܪ̈ܗܵܝܹܐ ܕܓܲܓܘܝܼ ܗ̄ܘܵܐ ܟܸܤܪܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And at this time, the Edessenes whom Khosrow had exiled</ab>
+<ab xml:id="s16" xml:lang="syr">ܦܢܵܘ ܡ̣ܢ ܦܵܪܹܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">returned from Persia.</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܗܪܲܩܠܝܼ ܥܒܲܪ ܥܲܠ ܢܵܡܘܿܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">And Heraclius transgressed the law,</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܢܤܲܒ݂ ܠܡܲܪܛܝܼܢܵܐ ܒܲܪ̄ܬ݂ ܐܲܚܘܼܗܝ ܒܢ̈ܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">and took Martina, the daughter of his brother, as his wife,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܐܵܘܠܸܕ݂ ܡܸܢܵܗ̇ ܗܹܪܲܩܠܘܼܢܵܐ ܒܪܵܐ ܠܵܐ ܢܵܡܘܿܤܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and begot from her Heraclonas, an illegitimate son.</ab>
+<ab xml:id="s20" xml:lang="syr">ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܗ݀ܘܵܐ ܪܸܥܠܵܐ ܒܐܝܼܠܘܿܠ ܝܲܪܚܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">At this time an earthquake occurred in the month of Elul.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݂ܚܲܙܝܲܬ݀ ܐܵܬܵܐ ܒܲܫܡܲܝܵܐ ܕܐܵܬ݂ܝܵܐ ܡ̣ܢ ܬܲܝܡܢܵܐ ܠܓܲܪܒ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And a sign was seen in the sky coming from the south to the north,</ab>
+<ab xml:id="s22" xml:lang="syr">ܕܡܘܼܬ݂ ܢܲܝܙܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">resembling a spear,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܟܲܬ݂ܪܲܬ݀ ܬܠܵܬ݂ܝܼܢ ܘ̈ܡܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and it remained for thirty days.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܗܵܕܐ ܓܲܓܠܝܵܐܝܼܬ݂ ܫܵܘܕܥܲܬ̤ ܙܵܟ݂ܘܼܬ݂ܵܐ ܕܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And this clearly portended the victory of the Arabs.</ab>
+<ab xml:id="s25" xml:lang="syr">ܒܵܬܲܪ ܲܪ݂ ܐܲܛܵܐܒ̇ ܫ̈ܢܲܝܵܐ ܥܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">After Abu Bakr, &#x27;Umar ruled {OCR?} for ten years.</ab>
+<ab xml:id="s26" xml:lang="syr">ܗܵܢܵܐ ܫܲܕܲܪ ܓܲܝܤܵܐ ܠܐܲܪܵܒ݂ܝܼܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">This man sent a raiding force into Arabia,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܲܫ̣ܒ݂ܵܐ ܠܒ݂ܘܿܨܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and took Bostra captive.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܢ̄ܬܵܐ ܫܲܕܲܪ ܚܲܝܠܵܐ ܠܦܵܪܹܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And after a year he sent an army to Persia,</ab>
+<ab xml:id="s29" xml:lang="syr">ܟܲܕ݂ ܦܵܪ̈ܤܵܝܹܐ ܦܠܝܼܓ݂ܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">while the Persians were divided,</ab>
+<ab xml:id="s30" xml:lang="syr">ܡܸܢܗܘܿܢ ܡ̇ܢ ܒܲܬܲܪ ܝܲܙܕܓܲܪܕ ܒܲܪ ܟܸܤܪܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">some of them indeed following Yazdegerd, the son of Khosrow,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܡܸܢܗܘܿܢ ܒܵܬܲܪ ܗܘܿܪܡܹܝܙܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and some of them following Hormizd.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܐܸܬ݂ܥܲܫܲܢܼܘ ܥܠܲܝܗܘܿܢ ܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And thus the Arabs prevailed over them,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܗܘܿܪܡܹܝܙܕ ܐܸܬ݂ܩܛܸܠ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and Hormizd was killed,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܝܲܙܕܓܲܪܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and Yazdegerd reigned.</ab>
+<ab xml:id="s35" xml:lang="syr">ܗܲܪܲܩܠܝܼ ܕܹܝܢ ܫܲܕܲܪ ܚܲܝܠܵܐ ܥܲܡ ܬܹܐܘܿܕܘܿܪܝܼܩܝܼ ܐܲܚܘܼܗܝ ܥܲܠ ܛܲܝܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Now Heraclius sent an army with Theodoric his brother against the Arabs.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܟܲܕ݂ ܐܬܵܘ ܠܟ݂ܘܿܪܵܐ ܕܐܲܢܛܝܵܟ݂ ܒܲܩܪܝܼܬ݂ܵܐ ܓܵܘܤܝܼܬ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And when they came to the district of Antioch, to the village of Gausit,</ab>
+<ab xml:id="s37" xml:lang="syr">ܐܝܼܬ݂ ܗ̄ܘ̣ܵܐ ܬܲܡܵܢ ܐ̄ܢܵܫ ܐܸܤܛܘܿܢܵܝܵܐ ܘܲܠܩܝܼܕܘܿܢܵܝܵܐ ܗܵܘ̇ ܕܐܸܡܲܪ ܠܬܹܐܘܿܕܘܿܪܝܼܩܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">there was there a certain stylite and Chalcedonian, who said to Theodoric:</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܸܫܬܵܘܕܵܐ ܕܬܸܥܛܸܐ ܠܲܕ݂ܒܹܝܬ ܤܹܐܘܹܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">&quot;Promise that you will wipe out those of the house of Severus,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܐܸܢܵܐ ܥܵܪܹܒܲ ܐ̄ܢܵܐ ܠܵܟ݂ ܙܵܟ݂ܘܼܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and I will guarantee you victory.&quot;</ab>
+<ab xml:id="s40" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">He, however, replied:</ab>
+<ab xml:id="s41" xml:lang="syr">ܕܐܸܢܵܐ ܘܲܤܛܲܪ ܡ̣ܢܢ ܡܸܠܬܵܟ݂ ܤܝܼܡܵܐ ܠܝܼ ܠܡܸܪܕܲܦ ܠܝܲܥ݂ܩܘܿܒܝ̈ܛܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">&quot;Even apart from your word, it is determined by me to persecute the Jacobites.&quot;</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܟܲܕ݂ ܡܲܢܲܥܼܘ ܠܘܼܩܒܲܠ ܛܲܝܵܝܹ̈ܐ ܢܩܲܫܼܘ ܪ̈ܗܘܿܡܵܝܹܐ ܦܘܿܤܵܐܛܘܿܢ (ܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And when they arrived against the Arabs, the Romans struck camp (that is,</ab>
+<ab xml:id="s43" xml:lang="syr">ܡܲܫܪܝܼܬ݂ܵܐ؟) ܟܠܵܗ̇ ܕܝܼܠܹܗ ܕܝܼܠܗܘܿܢ؟) ܒܩܘܼܪܒܵܐ ܕܛܲܝ̈ܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">a camp?) entirely of his (of theirs?) near the Arabs.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܟܲܕ݂ ܐܸܤܬܲܕܲܪܘ ܠܘܼܩܒܲܠ ܚܕܵܕܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And when they drew up in ranks against each other,</ab>
+<ab xml:id="s45" xml:lang="syr">ܐܝܟ݂ ܢܘܼܪ̈ܒܹܐ ܡܲܤ̈ܠܲܝܵܐ ܡܸܬ݂ܦܲܤܩܝܼܢ ܗ̄ܘ̣ܵܘ ܘܡܸܬ݁ܬ݁ܕܝܼܫܝܼܢ ܡ̣ܢ ܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">like rejected twigs they were cut off and trampled by the Arabs,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܕܫܲܪܟܵܐ ܥ̣ܪܲܩܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and the rest fled.</ab>
+<ab xml:id="s47" xml:lang="syr">ܛܲܝܵܝܹ̈ܐ ܕܹܝܢ ܒܲܙܘ ܠܦܘܿܤܵܐܛܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And the Arabs plundered the camp,</ab>
+<ab xml:id="s48" xml:lang="syr">ܘܲܥܬܲܪܘ ܛܵܒ݂ ܡ̣ܢ ܕܲܗܒ݂ܵܐ ܘܤܹܐܡܵܐ ܘܥܲܒ̈ܲ̈ܕܹܐ ܘܩܸܢܝܵܢܹ̈ܐ ܕܐܸܫܟܲܚܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">and grew very rich from the gold, silver, servants, and possessions that they found.</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܲܪܒܲܥ ܕܥܘܿܡܲܪ</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And in the fourth year of &#x27;Umar,</ab>
+</div>
+</body></text>
+</TEI>

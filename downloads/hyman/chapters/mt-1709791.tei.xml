@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava of Parzaki</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709791.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709791.html"><head>Rava of Parzaki</head>
+<ab xml:id="s1" xml:lang="he">גם הוא לקח חלק גדול עם רב אשי בסידור הש&quot;ס כי שקיל וטרי עם רב אשי כיבמות נט: (ושם מפרקין בטעות) כתובות לט:, נזיר לח: (ושם איתא רבינא בטעות), ב&quot;ק לו., ב&quot;ב ד:, זבחים י: קח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He also took a large part with Rav Ashi in the redaction of the Talmud, for he engaged in give-and-take with Rav Ashi, as in Yevamot 59b (and there it is &quot;of Parkin&quot; by mistake), Ketubot 39b, Nazir 38b (and there it reads &quot;Ravina&quot; by mistake), Bava Kamma 36a, Bava Batra 4b, Zevaḥim 10b, 108a.</ab>
+<ab xml:id="s2" xml:lang="he">ומצינו עירובין ג. מתרץ דין רבה, ורבינא תרץ בע&quot;א.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And we find in Eruvin 3a that he resolves a ruling of Rabbah, and Ravina resolved it in another way.</ab>
+<ab xml:id="s3" xml:lang="he">והיה מורה הוראות כפסחים עו: ההיא ביניתא דאיטווא בהדי בשרא אסרה רבא מפרזיקיא למיכליה בכותחא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he used to issue halakhic rulings, as in Pesaḥim 76b: &quot;A certain fish that was roasted with meat, Rava of Parzikia forbade eating it with kutḥa [a dairy dip].&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ומצינו הונא מר בריה דרבא מפרזקי ככתובות י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And we find Huna Mar the son of Rava of Parzaki, as in Ketubot 10a.</ab>
+</div>
+</body></text>
+</TEI>

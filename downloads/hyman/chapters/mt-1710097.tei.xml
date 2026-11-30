@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Reḥumei 2)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710097.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710097.html"><head>Rav Reḥumei 2)</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד רבינא (חבר רב אשי) כזבחים עז. שיתיב קמיה דרבינא ויתיב וקאמר משמיה דר&quot;ה בר תחליפא – א&quot;ל רבינא תורה תורה, ובחולין פט. אותיב לרבינא, וביומא עח. אמר אנא חזיתיה לרבינא דעבר דרך מלבוש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a student of Ravina (the colleague of Rav Ashi), as in Zevaḥim 77a, where &quot;he sat before Ravina and sat and said in the name of Rav Huna bar Taḥlifa—Ravina said to him: &#x27;Are you stringing [words of] Torah together?&#x27;&quot;, and in Ḥullin 89a he raised an objection to Ravina, and in Yoma 78a he said: &quot;I saw Ravina cross [water while wearing his] sandals as clothing.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">וזה רב רחומי מלך אחר רפרם בפומבדיתא משנת תשנד עד תשנז או תשס כמפורש באגרת דרש&quot;ג.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And this Rav Reḥumei reigned [as head of the academy] after Rafram in Pumbedita from the year [4]754 [Seleucid era] until [4]757 or [4]760, as is stated explicitly in the Epistle of Rav Sherira Gaon.</ab>
+</div>
+</body></text>
+</TEI>

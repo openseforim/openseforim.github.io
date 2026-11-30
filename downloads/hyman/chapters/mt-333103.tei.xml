@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Abba bar Yaakov</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333103.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333103.html"><head>R&#x27; Abba bar Yaakov</head>
+<ab xml:id="s1" xml:lang="he">תלמיד של ר&#x27; יוחנן שתמיד מצינו שאומר בשם ר&#x27; יוחנן ככתובות עז., גיטין נט,. ב&quot;מ לח: (שם ר&#x27; אבא ברבי יעקב), שביעית פ&quot;א ה&quot;א, תרומות ס&quot;פה, כלאים פ&quot;ז ה&quot;ד, מעשרות פ&quot;א ה&quot;ב, מע&quot;ש פ&quot;א ה&quot;א, חגיגה ס&quot;פא, יבמות פ&quot;ב ה&quot;יב, סוטה פ&quot;ח ה&quot;ב, ב&quot;מ פ&quot;ג ה&quot;ד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A disciple of R&#x27; Yoḥanan, for we always find that he states [teachings] in the name of R&#x27; Yoḥanan, as in Ketubot 77a, Gittin 59a, Bava Metzia 38b (there [he is called] R&#x27; Abba b&#x27;Rabbi Yaakov), Yerushalmi Shevi&#x27;it 1:1, Yerushalmi Terumot at the end of chapter 5, Yerushalmi Kil&#x27;ayim 7:4, Yerushalmi Ma&#x27;aserot 1:2, Yerushalmi Ma&#x27;aser Sheni 1:1, Yerushalmi Ḥagigah at the end of chapter 1, Yerushalmi Yevamot 2:12, Yerushalmi Sotah 8:2, Yerushalmi Bava Metzia 3:4.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו אומר בשם ר&#x27; יצחק רובא כברכות פ&quot;ו ה&quot;א מא., אבל לא מצינו שידבר עמהם פ&quot;אפ. ומה שמצינו סנהדרין כז. שהיה בבבל דאמר שם בר חמא קטל נפשא א&quot;ל ריש גלותא לרב אבא בר יעקב פוק עיין ביה והוא רצה לחייבו ורב פפי מצא זכות עבורו, נראה בברור שצ&quot;ל רב אחא בר יעקב כגרסת דק&quot;ס כי רב פפי היה מאוחר תלמודו דרבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly we find him stating [a teaching] in the name of R&#x27; Yitzḥak Rubba, as in Yerushalmi Berakhot 6:1 [and Berakhot] 41a, but we do not find that he spoke with them face to face. And as for what we find in Sanhedrin 27a that he was in Babylonia—for it says there: &quot;Bar Ḥama killed a person. The Exilarch said to Rav Abba bar Yaakov: &#x27;Go out and examine it,&#x27;&quot; and he wanted to find him liable and Rav Papi found merit on his behalf—it appears clearly that one must read &quot;Rav Aḥa bar Yaakov&quot; according to the version of Dikdukei Soferim, because Rav Papi was later, a disciple of Rava.</ab>
+</div>
+</body></text>
+</TEI>

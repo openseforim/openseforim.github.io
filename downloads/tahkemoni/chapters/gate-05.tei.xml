@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Judah al-Ḥarizi, Taḥkemoni: The Fifth Gate</title>
+<author>Judah al-Ḥarizi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/tahkemoni/gate-05.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Maḥbarot le-Sifrut with Mosad ha-Rav Kook, Tel Aviv; text from Project Ben-Yehuda <ref target="https://archive.org/details/tahkemoni00hari">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/tahkemoni/gate-05.html"><head>The Fifth Gate</head>
+<ab xml:id="s1" xml:lang="he">נְאֻם הֵימָן הָאֶזְרָחִי: הָיִיתִי בְּמַעֲמַד יְדִידִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Thus says Heman the Ezrahite: I was in a gathering of friends,</ab>
+<ab xml:id="s2" xml:lang="he">חֲמוּדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">lovely ones,</ab>
+<ab xml:id="s3" xml:lang="he">בְּיַד הַיֳפִי צְמוּדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">held fast in the hand of beauty,</ab>
+<ab xml:id="s4" xml:lang="he">וְהָיוּ לַאֲחָדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and they became one [Ezek 37:17].</ab>
+<ab xml:id="s5" xml:lang="he">כֻּלָּם אֲצִילִים וּנְגִידִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">All of them were nobles and princes;</ab>
+<ab xml:id="s6" xml:lang="he">יָפִיצוּ מִלְּשׁוֹנָם אִמְרֵי נְגִידִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">from their tongues they scattered princely words,</ab>
+<ab xml:id="s7" xml:lang="he">וּמְלִיצוֹתָם כְּרִשְׁפֵּי יְקוֹדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and their eloquence was like sparks of burning coals,</ab>
+<ab xml:id="s8" xml:lang="he">בּוֹעֲרוֹת כְּמַרְאֵה הַלַּפִּידִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">burning like the appearance of torches [Ezek 1:13].</ab>
+<ab xml:id="s9" xml:lang="he">וְהָיָה הַזְּמַן חֹדֶשׁ הָאָבִיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And the time was the month of Aviv [Exod 13:4],</ab>
+<ab xml:id="s10" xml:lang="he">הוּא חֹדֶשׁ נִיסָן הָאָהוּב וְהֶחָבִיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">that is, the month of Nisan, the beloved and the dear.</ab>
+<ab xml:id="s11" xml:lang="he">וּמִדִּמְעוֹת הַטַּל בִּלְחִי הַשּׁוֹשָׁן רָבִיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">From the tears of the dew there were showers on the cheek of the lily,</ab>
+<ab xml:id="s12" xml:lang="he">וְהַגַּן מֵרִקְמַת הַשּׁוֹשַׁנִּים שָׂפָה יִהְיֶה לְפִיו סָבִיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and the garden had a binding of embroidered lilies round about its opening [Exod 28:32].</ab>
+<ab xml:id="s13" xml:lang="he">וְהָאֲדָמָה לָבְשָׁה מִן הַצִּצִּים בִּגְדֵי רִקְמָתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">The earth had put on her embroidered garments of blossoms,</ab>
+<ab xml:id="s14" xml:lang="he">וַתַּעַד נִזְמָהּ וְחֶלְיָתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and decked herself with her ring and her jewels [Hos 2:15].</ab>
+<ab xml:id="s15" xml:lang="he">וְהַשּׁוֹשָׁן כַּנֵּר יַזְהִיר לְעֵינֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">The lily, like a lamp, shone before her eyes,</ab>
+<ab xml:id="s16" xml:lang="he">וְהֵאִיר אֶל עֵבֶר פָּנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">and gave light over against her face [Exod 25:37],</ab>
+<ab xml:id="s17" xml:lang="he">וְעַל גַנֶּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and upon her gardens,</ab>
+<ab xml:id="s18" xml:lang="he">פְּרָחֶיהָ וְנִצָּנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">her flowers and her buds,</ab>
+<ab xml:id="s19" xml:lang="he">וְעַל שָׁרוֹנֶיהָ שְׂשׂוֹנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and upon her meadows, her joys;</ab>
+<ab xml:id="s20" xml:lang="he">וְיָרָק יָרַק בְּפָנֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">and greenery greened in her face [Num 12:14].</ab>
+<ab xml:id="s21" xml:lang="he">וּבָשְׂמֵי הַגַּן לְאַפֵּינוּ יִמָּשֵׁכוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">The spices of the garden were drawn to our noses;</ab>
+<ab xml:id="s22" xml:lang="he">אֶל אֲשֶׁר יִהְיֶה שָׁמָּה הָרוּחַ לָלֶכֶת יֵלֵכוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">wherever the wind would go, they went [Ezek 1:12].</ab>
+<ab xml:id="s23" xml:lang="he">וְהַחַמָּה הוֹסִיפָה אוֹרָהּ וַיִּגָּלֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">The sun increased her light and was revealed,</ab>
+<ab xml:id="s24" xml:lang="he">וְחָנְתָה בְּמַזַּל טָלֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and encamped in the sign of the Ram.</ab>
+<ab xml:id="s25" xml:lang="he">וְהַצְּמָחִים יָצְאוּ מֵעִמְקֵי אָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">The plants came out from the depths of the earth,</ab>
+<ab xml:id="s26" xml:lang="he">וּפָרְצוּ פָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and broke through a breach,</ab>
+<ab xml:id="s27" xml:lang="he">וְשָׂמוּ לָהֶם רֹאשׁ אֶחָד וְעָלוּ מִן הָאָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and appointed themselves one head, and went up out of the land [Hos 2:2],</ab>
+<ab xml:id="s28" xml:lang="he">וְכִסּוּ פְּנֵי תֵבֵל בְּמִפְרְשֵׂי נֹעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and covered the face of the world with spreads of delight.</ab>
+<ab xml:id="s29" xml:lang="he">וְהָעָב צֻוְּתָה לְבַשֵּׂר הָאֲדָמָה שְׁלוּחֵי הָרַעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">The cloud commanded the messengers of the thunder to bring good tidings to the earth;</ab>
+<ab xml:id="s30" xml:lang="he">וַתִּשְׁלַח וַתִּקְרָא לְבָרָק בֶּן אֲבִינֹעַם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">she sent and called Barak the son of Abinoam [Judg 4:6],</ab>
+<ab xml:id="s31" xml:lang="he">וַתֹּאמֶר לוֹ: שְׁלֹף עַל הָאָרֶץ חַרְבְּךָ וְתֶלְיְךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and said to him: &quot;Draw your sword and your quiver upon the earth;</ab>
+<ab xml:id="s32" xml:lang="he">קוּם בָּרָק וּשְׁבֵה שֶׁבְיְךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">arise, Barak, and lead your captives captive [Judg 5:12],</ab>
+<ab xml:id="s33" xml:lang="he">וְלֵךְ לְבַשֵּׂר הָאֲדָמָה כִּי חֵילִי עָלֶיהָ עָרַכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and go, bring the earth tidings that I have set my host in array against her.&quot;</ab>
+<ab xml:id="s34" xml:lang="he">וַיֹּאמֶר אֵלֶיהָ בָּרָק: אִם תֵּלְכִי עִמִּי וְהָלַכְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And Barak said to her: &quot;If you will go with me, I will go [Judg 4:8].&quot;</ab>
+<ab xml:id="s35" xml:lang="he">וַתֹּאמֶר לוֹ: לֹא אֶרֶף יָדִי מִמְּךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">She said to him: &quot;I will not let my hand go from you;</ab>
+<ab xml:id="s36" xml:lang="he">וְהָלוֹךְ אֵלֵךְ עִמְּךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">I will surely go with you [Judg 4:9].&quot;</ab>
+<ab xml:id="s37" xml:lang="he">וַיִּשְׂאוּ קוֹלָם הָרְעָמִים וְהָאָרֶץ תַּעֲנֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">The thunders lifted up their voice, and the earth answered,</ab>
+<ab xml:id="s38" xml:lang="he">וּגְדוּד הַגֶּשֶׁם לְמִלְחַמְתָּהּ חוֹנֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and the troop of the rain encamped for her battle,</ab>
+<ab xml:id="s39" xml:lang="he">וּבָרָק רָדַף אַחֲרֵי הָרֶכֶב וְאַחֲרֵי הַמַּחֲנֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and Barak pursued after the chariots and after the host [Judg 4:16].</ab>
+<ab xml:id="s40" xml:lang="he">וְהַגַּנָּה לָבְשָׁה בִּגְדֵי יָפְיָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">The garden put on her garments of beauty,</ab>
+<ab xml:id="s41" xml:lang="he">וְהַשּׁוֹשַׁנָּה מִשִּׁמְחָתָהּ בְּשִׁכְבַת הַטַּל אֲשֶׁר הֶחְיָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and the lily, for joy at the layer of dew [Exod 16:13] that had revived her,</ab>
+<ab xml:id="s42" xml:lang="he">בָּכוֹ תִבְכֶּה בַּלַּיְלָה וְדִמְעָתָהּ עַל לֶחְיָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">weeps sore in the night, and her tear is on her cheek [Lam 1:2].</ab>
+<ab xml:id="s43" xml:lang="he">וְהַגַּנָּה הִשְׁקִיפָה כְעַלְמָה מֵאֶשְׁנַבֵּי הֵיכָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">The garden looked out like a maiden from the windows of her palaces,</ab>
+<ab xml:id="s44" xml:lang="he">וַתָּסַר צְעִיפָהּ מֵעָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and put her veil off from upon her [Gen 38:19];</ab>
+<ab xml:id="s45" xml:lang="he">וּמִשְׁבְּצוֹת זָהָב מְעִילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">her robes were of chequered gold [Ps 45:14],</ab>
+<ab xml:id="s46" xml:lang="he">וּמֶרְקְחוֹת הַמּוֹר בְּשׁוּלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">the perfumes of myrrh were on her hems,</ab>
+<ab xml:id="s47" xml:lang="he">וּלְשׁוֹנוֹת הַהֲדַס רְכִילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">and the tongues of the myrtle were her talebearers,</ab>
+<ab xml:id="s48" xml:lang="he">כִּי בְכָל פִיּוֹת יְרַגְּלוּ עָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">for with every mouth they went about telling of her.</ab>
+<ab xml:id="s49" xml:lang="he">וְהַיַּיִן יַחֲלִיץ הָעֲצָמוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">And the wine revived the bones [Isa 58:11]</ab>
+<ab xml:id="s50" xml:lang="he">אַחֲרֵי מוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">after death [Lev 16:1],</ab>
+<ab xml:id="s51" xml:lang="he">וִישַׂמַּח הַנְּשָׁמוֹת הַנְשַׁמּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">and gladdened the souls that were desolate.</ab>
+<ab xml:id="s52" xml:lang="he">וְהָיָה עִמָּנוּ רֹאשׁ הַחֲכָמִים וְהַגְּאוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">And with us was the head of the sages and the geonim,</ab>
+<ab xml:id="s53" xml:lang="he">וּמֵסִיר שָׂפָה לְנֶאֱמָנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">who takes away the speech of the trusted [Job 12:20],</ab>
+<ab xml:id="s54" xml:lang="he">וְלוֹקֵחַ בְּשִׂכְלוֹ טַעַם זְקֵנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">and with his mind takes away the discernment of the elders [Job 12:20],</ab>
+<ab xml:id="s55" xml:lang="he">מִזֶּרַע הַקֵּינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">of the seed of the Kenites:</ab>
+<ab xml:id="s56" xml:lang="he">הוּא חֲבֵרֵנוּ חֶבֶר הַקֵּינִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">he was our friend, Ḥever the Kenite,</ab>
+<ab xml:id="s57" xml:lang="he">הַמְחַבֵּר טוּרֵי הַסַּפִּירִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">who strings rows of sapphires</ab>
+<ab xml:id="s58" xml:lang="he">בְּצַוְּארֵי הַסְּפָרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">on the necks of books,</ab>
+<ab xml:id="s59" xml:lang="he">וּמוֹשֶׁה הַפְּנִינִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">and draws out pearls</ab>
+<ab xml:id="s60" xml:lang="he">מִמְּצוּלֹות הָרַעְיוֹנִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">from the deeps of thought.</ab>
+<ab xml:id="s61" xml:lang="he">וַיַּעַן וַיֹּאמֶר לָהֶם: הִנְּכֶם כְּעֵץ חַיִּים וּמַה טּוֹב צִלְּכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">He answered and said to them: &quot;You are like a tree of life, and how good is your shade!</ab>
+<ab xml:id="s62" xml:lang="he">וְעַל־כִּסֵּא הַיְקָר אַתֶּם נִצָּבִים הַיּוֹם כֻּלְּכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">At the throne of glory you are standing this day, all of you [Deut 29:9].</ab>
+<ab xml:id="s63" xml:lang="he">וְהַיָּמִים בְּאוֹר פְּנֵיכֶם יָאִירוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">The days shine by the light of your faces,</ab>
+<ab xml:id="s64" xml:lang="he">וּכְזֹהַר הָרָקִיעַ יַזְהִירוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">and gleam like the brightness of the firmament [Dan 12:3].</ab>
+<ab xml:id="s65" xml:lang="he">וְהַזְּמַנִּים צָהֲלוּ הַיּוֹם פְּנֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">The times have made their faces shine today,</ab>
+<ab xml:id="s66" xml:lang="he">וְנִפְקְחוּ עֵינֵיהֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">and their eyes are opened [Gen 3:7].</ab>
+<ab xml:id="s67" xml:lang="he">וְעַתָּה הֵחָלְצוּ מֵאִתְּכֵם גִּבּוֹרֵי חָיִל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">Now let men of valor be armed from among you [Num 31:3],</ab>
+<ab xml:id="s68" xml:lang="he">כְּכוֹכְבֵי לָיִל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">like the stars of the night,</ab>
+<ab xml:id="s69" xml:lang="he">בַּעֲלֵי שֵׂכֶל וּתְבוּנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">masters of mind and understanding,</ab>
+<ab xml:id="s70" xml:lang="he">וּמְסַפְּרִים בְּחָדְשֵׁי הַשָּׁנָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">as many as the months of the year,</ab>
+<ab xml:id="s71" xml:lang="he">וְכָל אֶחָד מֵהֶם יְשַׁבַּח חָדְשׁוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">and let each of them praise his month,</ab>
+<ab xml:id="s72" xml:lang="he">וְיָשֵׂם נֵזֶר תְּהִלּוֹת עַל רֹאשׁוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">and set a crown of praises on its head.</ab>
+<ab xml:id="s73" xml:lang="he">יַתְחִיל הִראשׁוֹן לְשַׁבֵּחַ חֹדֶשׁ נִיסָן הַנֶּאְדָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">Let the first begin by praising the glorious month of Nisan,</ab>
+<ab xml:id="s74" xml:lang="he">וְיַשְׁלִים הָאַחֲרוֹן בְּחֹדֶשׁ אֲדָר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">and let the last complete it with the month of Adar.</ab>
+<ab xml:id="s75" xml:lang="he">וּבַדָּבָר הַזֶּה יִוָּדַע כֹּחַ שִׁירְכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">By this the power of your poetry will be known,</ab>
+<ab xml:id="s76" xml:lang="he">וְיִבָּחֲנוּ דִבְרֵיכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">and your words will be proved,</ab>
+<ab xml:id="s77" xml:lang="he">הַאֱמֶת אִתְּכֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">whether there is truth in you [Gen 42:16].&quot;</ab>
+<ab xml:id="s78" xml:lang="he">אָמְרוּ לוֹ כָל הָעָם: אַתָּה הַחִלּוֹתָ לְהַרְאוֹת אֶת עַבְדְּךָ חָכְמָתְךָ הָעֲמֻקָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">All the people said to him: &quot;You have begun to show your servant your deep wisdom</ab>
+<ab xml:id="s79" xml:lang="he">וְאֶת יָדְךָ הַחֲזָקָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">and your strong hand [Deut 3:24].</ab>
+<ab xml:id="s80" xml:lang="he">וְעַתָּה הָחֵל אַתָּה בִּמְלִיצוֹת אֲמָרֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">Now begin you with the eloquence of your sayings,</ab>
+<ab xml:id="s81" xml:lang="he">וַאֲנַחְנוּ נָבוֹא אַחֲרֶיךָ. וּמִלְּאֵנוּ אֶת דְּבָרֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">and we will come after you, and fill out your words.&quot;</ab>
+<ab xml:id="s82" xml:lang="he">וַיִּגַּשׁ חֶבֶר הַקֵּינִי וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">And Ḥever the Kenite came near and said:</ab>
+<ab xml:id="s83" xml:lang="he">חֹדֶשׁ נִיסָן רֹאשׁ הָרָאשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">&quot;The month of Nisan is the head of heads,</ab>
+<ab xml:id="s84" xml:lang="he">וּמֶלֶךְ עַל הֶחֳדָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">and king over the months;</ab>
+<ab xml:id="s85" xml:lang="he">כִּי בוֹ הַזְּמַן מְקֻדָּשׁ וְהָעוֹלָם מְחֻדָּשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">for in it the time is hallowed and the world made new,</ab>
+<ab xml:id="s86" xml:lang="he">וַיָּקָם מֶלֶךְ חָדָשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">and there arose a new king [Exod 1:8].</ab>
+<ab xml:id="s87" xml:lang="he">וּבוֹ יְצַפְצְפוּ הַסִּיסִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">In it the swallows chirp,</ab>
+<ab xml:id="s88" xml:lang="he">וְיִטְּפוּ הָרְסִיסִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">and the dewdrops drip [Song 5:2],</ab>
+<ab xml:id="s89" xml:lang="he">וְיִפְרְחוּ הַהֲדַסִּים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">and the myrtles blossom.</ab>
+<ab xml:id="s90" xml:lang="he">וְהַזְּמַן יַזְהִירוּ שְׁחָרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">Time&#x27;s dawns gleam,</ab>
+<ab xml:id="s91" xml:lang="he">וְיָאִירוּ מְאוֹרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">and its lights shine,</ab>
+<ab xml:id="s92" xml:lang="he">וִיחַדֵּשׁ כַּנֶּשֶׁר נְעוּרָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">and it renews its youth like the eagle [Ps 103:5].</ab>
+<ab xml:id="s93" xml:lang="he">וְיָסִיר מֵעָלָיו הַשַּׂקִּים הַשְּׁחוֹרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">It puts off from itself the black sackcloth,</ab>
+<ab xml:id="s94" xml:lang="he">וּפָשַׁט אֶת בְּגָדָיו וְלָבַשׁ בְּגָדִים אֲחֵרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">and takes off its garments and puts on other garments [Lev 6:4],</ab>
+<ab xml:id="s95" xml:lang="he">וְרָחַץ בְּמַיִם טְהוֹרִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">and bathes in pure water.</ab>
+<ab xml:id="s96" xml:lang="he">וְאַחֲרֵי זִקְנָתוֹ וְאֹרֶךְ יָמָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">After its old age and length of days,</ab>
+<ab xml:id="s97" xml:lang="he">יָשׁוּב לִימֵי עֲלוּמָיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">it returns to the days of its youth [Job 33:25].</ab>
+<ab xml:id="s98" xml:lang="he">וְאָז הַגַּנִּים יִפְרָחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">Then the gardens blossom,</ab>
+<ab xml:id="s99" xml:lang="he">וְהַלֵּילוֹת יִזְרָחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">and the nights shine,</ab>
+<ab xml:id="s100" xml:lang="he">וְהַיְגוֹנִים יִבְרָחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">and the sorrows flee,</ab>
+<ab xml:id="s101" xml:lang="he">וְהַשְּׂשׂוֹנִים יִצְמָחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">and the joys spring up,</ab>
+<ab xml:id="s102" xml:lang="he">וְהַשּׁוֹשַׁנִּים יִשְׂמָחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">and the lilies rejoice.</ab>
+<ab xml:id="s103" xml:lang="he">וְהָאָרֶץ תּוֹצִיא צִמְחָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">The earth brings forth her growth [Isa 61:11],</ab>
+<ab xml:id="s104" xml:lang="he">וּתְגַלֶּה פִּרְחָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">and uncovers her flower,</ab>
+<ab xml:id="s105" xml:lang="he">וְתוֹסֵף תֵּת כֹּחָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">and yields her strength again [Gen 4:12].</ab>
+<ab xml:id="s106" xml:lang="he">וַאֲחֵרי הֱיוֹת הָאֲדָמָה לַסְּתָו בְּעוּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">And after the earth has been wedded to autumn,</ab>
+<ab xml:id="s107" xml:lang="he">וּבְעֶרֶשׂ דּוֹדִים כְּלוּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">and joined as a bride on the bed of love,</ab>
+<ab xml:id="s108" xml:lang="he">תְּגָרֵשׁ בַּעְלָהּ אֲשֶׁר נוֹשָׂן יָשָׁן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">she divorces her husband, who is old and stale [Lev 26:10],</ab>
+<ab xml:id="s109" xml:lang="he">וְתִכְסֹף לְחֹדֶשׁ נִיסָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">and longs for the month of Nisan,</ab>
+<ab xml:id="s110" xml:lang="he">אֲשֶׁר הוּא מַחְמַד כָּל אִישׁוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">who is the delight of every eye,</ab>
+<ab xml:id="s111" xml:lang="he">וְאָמְרָה אֵלְכָה וְאָשִׁיבָה אֶל אִישִׁי הָרִאשׁוֹן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">and says: &#x27;I will go and return to my first husband [Hos 2:9].&#x27;</ab>
+<ab xml:id="s112" xml:lang="he">וְאַחֲרֵי נִתְגָּרְשָׁה מִזְּמַן הַקֹּר אֲשֶׁר הָיָה אִתָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">And after she has been divorced from the season of cold that was with her,</ab>
+<ab xml:id="s113" xml:lang="he">יוּכַל בַּעְלָהּ הָרִאשׁוֹן אֲשֶׁר שִׁלְּחָהּ לָשׁוּב לְקַחְתָּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">her first husband, who sent her away, may return to take her [Deut 24:4].</ab>
+<ab xml:id="s114" xml:lang="he">וְהוּא חֹדֶשׁ הַפְּלָאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">It is the month of wonders</ab>
+<ab xml:id="s115" xml:lang="he">וְהַנִּסִּים הַנּוֹרָאִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">and of awesome miracles,</ab>
+<ab xml:id="s116" xml:lang="he">וְרֹאשׁ לְחָדְשֵׁי הַמּוֹעֲדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">and the head of the months of the festivals;</ab>
+<ab xml:id="s117" xml:lang="he">כִּי בּוֹ נִגְאֲלוּ יְדִידִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">for in it the beloved were redeemed</ab>
+<ab xml:id="s118" xml:lang="he">מִבֵּית עֲבָדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">from the house of bondage,</ab>
+<ab xml:id="s119" xml:lang="he">וְיָצְאוּ לְכוּדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">and the captives went out</ab>
+<ab xml:id="s120" xml:lang="he">מִידֵי לוּדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">from the hands of the Ludim,</ab>
+<ab xml:id="s121" xml:lang="he">וְאוֹיְבֵיהֶם רָדְפוּ אַחֲרֵיהֶם גְּדוּדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">and their enemies pursued after them in troops,</ab>
+<ab xml:id="s122" xml:lang="he">וְנִבְקַע לָהֶם הַיָּם בְּרוּחַ קָדִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">and the sea was split for them by an east wind [Exod 14:21],</ab>
+<ab xml:id="s123" xml:lang="he">וְשָׁקְעוּ הַמִּצְרִים בִּמְצוּלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">and the Egyptians sank in the depths,</ab>
+<ab xml:id="s124" xml:lang="he">וְשִׁירָה חֲדָשָׁה שִׁבְּחוּ גְאוּלִים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">and the redeemed gave praise with a new song.</ab>
+<ab xml:id="s125" xml:lang="he">וּפַרְעֹה טָבַע בְּיַם־סוּף וְנָפַל מִשָּׁמַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">Pharaoh drowned in the Red Sea [Exod 15:4] and fell from heaven</ab>
+<ab xml:id="s126" xml:lang="he">לְמַעֲמַקֵּי מָיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">to the depths of the waters,</ab>
+<ab xml:id="s127" xml:lang="he">וּמִצּוֹאָתוֹ רֻחַץ בְּלִי יָדַיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">and was washed of his filth without hands,</ab>
+<ab xml:id="s128" xml:lang="he">וּמֹרַק וְשֻׁטַּף בַּמָּיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">and scoured and rinsed in water [Lev 6:21],</ab>
+<ab xml:id="s129" xml:lang="he">וְהַקֶּרֶב וְהַכְּרָעַיִם יִרְחַץ בַּמַּיִם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">and the entrails and the legs he shall wash in water [Lev 1:9].</ab>
+<ab xml:id="s130" xml:lang="he">וְזֶרַע יְשֻׁרוּן עַל בָּמֳתֵי אֶרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">And the seed of Jeshurun, upon the high places of the earth [Deut 32:13],</ab>
+<ab xml:id="s131" xml:lang="he">רָכַב וַיַּהֲלֹךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">rode and went on,</ab>
+<ab xml:id="s132" xml:lang="he">כִּי מִבֵּית הָאֲסוּרִים יָצָא לִמְלֹךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">for out of prison he came forth to reign [Eccl 4:14].</ab>
+<ab xml:id="s133" xml:lang="he">וְאָז הַשֶּמֶשׁ תִּקְרַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">Then the sun draws near,</ab>
+<ab xml:id="s134" xml:lang="he">וְהַיַּיִן יֶעֱרַב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">and the wine is sweet,</ab>
+<ab xml:id="s135" xml:lang="he">וּבַת הָאֲשִׁישָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">and the daughter of the flagon,</ab>
+<ab xml:id="s136" xml:lang="he">הִיא בְּיָפְיָהּ נַעֲרָה וּבְאֹרֶךְ יָמֶיהָ יְשִׁישָׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">in her beauty a girl, and in her length of days aged,</ab>
+<ab xml:id="s137" xml:lang="he">וָאֶקַּח אוֹתָהּ לִי לְאִשָּׁה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">I took her to me for a wife.</ab>
+<ab xml:id="s138" xml:lang="he">וְכָל־הַלַּיְלָה לְצִדִּי שׁוֹכֶנֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">All the night she lies at my side,</ab>
+<ab xml:id="s139" xml:lang="he">וַתְּהִי לִי סוֹכֶנֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">and she has become my nurse [1 Kgs 1:4].</ab>
+<ab xml:id="s140" xml:lang="he">וּבַעֲלוֹת הַכּוֹס בְּכַפִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">When the cup goes up in my hand,</ab>
+<ab xml:id="s141" xml:lang="he">תִּשְׁלַח בְּשָׂמֶיהָ לְאַפִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">she sends her spices to my nose,</ab>
+<ab xml:id="s142" xml:lang="he">וְנוֹשֶׁקֶת עַל פִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">and kisses my mouth;</ab>
+<ab xml:id="s143" xml:lang="he">וּבְשׁוּבָהּ רֵיקָם מִלְפָנַי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">and when she goes back empty from before me,</ab>
+<ab xml:id="s144" xml:lang="he">אוֹמֶרֶת בְּאָזְנַי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">she says in my ears:</ab>
+<ab xml:id="s145" xml:lang="he">אֲנִי מְלֵאָה הָלַכְתִּי וְרֵיקָם הֱשִׁיבַנִי אֲדֹנַי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">&#x27;I went out full, and my lord has brought me back empty [Ruth 1:21].&#x27;&quot;</ab>
+<ab xml:id="s146" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">And he took up his parable and said:</ab>
+<ab xml:id="s147" xml:lang="he">בֵּינוֹת עֲרוּגוֹת שֵׁב יְמֵי נִיסָן עֵת יַעֲלֶה נִצָּן וְרָם נִסָּן</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">Sit among the garden beds in the days of Nisan, when the bud comes up, and its banner is raised high,</ab>
+<ab xml:id="s148" xml:lang="he">וַעְלֹז לְקוֹל זָמִיר עֲלֵי אָמִיר גַּם שִׂישׂ לְהוֹד הַצִּיץ וְהַסַּנְסָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">and exult at the voice of the songbird on the treetop, and rejoice too at the splendor of the blossom and the palm branch.</ab>
+<ab xml:id="s149" xml:lang="he">שִׂמְחַת נְפָשׁוֹת בַּאֲשִׁישׁוֹת, כִּי מֵהַזְּמָן מַתָּן מְנָת כּוֹסָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">The joy of souls is in flagons [Song 2:5], for from Time is given the portion of their cup [Ps 11:6].</ab>
+<ab xml:id="s150" xml:lang="he">וַיַּעַן אֶחָד מִן הַחֲבֵרִים וְהוּא שֵׁנִי לְחֶבֶר הַקֵּינִי וַיֹּאמַר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">One of the companions, who was second to Ḥever the Kenite, answered and said:</ab>
+<ab xml:id="s151" xml:lang="he">חֹדֶשׁ אִיָּר מַחְמַד הֶחֳדָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">&quot;The month of Iyyar is the delight of the months,</ab>
+<ab xml:id="s152" xml:lang="he">כִּי בוֹ רִפְאוּת אֲנָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">for in it is healing for men</ab>
+<ab xml:id="s153" xml:lang="he">וְּגבוּרַת חַלָּשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">and strength for the weak,</ab>
+<ab xml:id="s154" xml:lang="he">הַמְשַׂמַּחַת אֱלֹהִים וַאֲנָשִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">which cheers God and men [Judg 9:13].</ab>
+<ab xml:id="s155" xml:lang="he">וְאִםִ חֹדֶשׁ נִיסָן עַל הֶחֳדָשִׁים מֶלֶךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">If the month of Nisan is king over the months,</ab>
+<ab xml:id="s156" xml:lang="he">הֲלֹא חֹדֶשׁ אִיָּר מִשְׁנֶה לַמֶּלֶךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">is not the month of Iyyar second to the king [Esth 10:3]?</ab>
+<ab xml:id="s157" xml:lang="he">וְעַל כֵּן לְצִדּוֹ יֵשֵׁב וְיַחֲנֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">Therefore it sits and encamps at his side,</ab>
+<ab xml:id="s158" xml:lang="he">וַיַּרְכֵּב אוֹתוֹ בְּמִרְכֶּבֶת הַמִּשְׁנֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">and he made it ride in the second chariot [Gen 41:43].</ab>
+<ab xml:id="s159" xml:lang="he">וְאָז הַגַּן יִפְרַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">Then the garden blossoms,</ab>
+<ab xml:id="s160" xml:lang="he">וְהַיּוֹם יִזְרַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">and the day dawns,</ab>
+<ab xml:id="s161" xml:lang="he">וְהַחֹם יִסְרַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">and the heat spreads out,</ab>
+<ab xml:id="s162" xml:lang="he">וְהַקֹר יִבְרַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">and the cold flees,</ab>
+<ab xml:id="s163" xml:lang="he">וְלִפְנֵי גְדוּדֵי הַחֹם מַר יִצְרַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">and before the troops of the heat it cries out bitterly [Zeph 1:14],</ab>
+<ab xml:id="s164" xml:lang="he">וְחֵיל הַחֹם יִרְדְּפֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">and the army of the heat pursues it</ab>
+<ab xml:id="s165" xml:lang="he">עַדִ יִגֳפֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">until it strikes it down.</ab>
+<ab xml:id="s166" xml:lang="he">וְאָז יְדֵי הַגֶּשֶׁם יִפְתְּחוּ גִנְזֵי אֲדָמוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">Then the hands of the rain open the hidden stores of the soil</ab>
+<ab xml:id="s167" xml:lang="he">וְאוֹצְרֵי תְהוֹמוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">and the treasuries of the deeps,</ab>
+<ab xml:id="s168" xml:lang="he">לְהוֹצִיא מִתַּחַת הָאָרֶץ בִּגְדֵי רְקָמוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">to bring out from beneath the earth embroidered garments,</ab>
+<ab xml:id="s169" xml:lang="he">וּלְכַסּוֹת פְּנֵי אֲדָמָה בְּמִשְׁבְּצוֹת נְעִימוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">and to cover the face of the ground with pleasant chequer-work,</ab>
+<ab xml:id="s170" xml:lang="he">שְׁקַעֲרוּרוֹת יְרַקְרְקּוֹת אוֹ אֲדַמְדַּמּוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">hollow streaks, greenish or reddish [Lev 14:37],</ab>
+<ab xml:id="s171" xml:lang="he">לְהַלְבִּישׁ הָעֲרוּגוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">to clothe the garden beds</ab>
+<ab xml:id="s172" xml:lang="he">בְּכָתְנוֹת מֶשִׁי אֲרוּגוֹת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">in woven tunics of silk.</ab>
+<ab xml:id="s173" xml:lang="he">וְאַחֲרֵי הֶיוֹת הָאֲדָמָה לוֹבֶשֶׁת בֶּגֶד אַלְמְנוּתָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">And after the earth has worn the garment of her widowhood,</ab>
+<ab xml:id="s174" xml:lang="he">וּמִתְאַבֶּלֶת בְּרֹב עֱנוּתָהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">mourning in her great affliction</ab>
+<ab xml:id="s175" xml:lang="he">עַל מוֹת זְמַן הַסְּתָו בְּעָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">for the death of the autumn season, her husband,</ab>
+<ab xml:id="s176" xml:lang="he">יִקָּחֶנָּה זְמַן הַחֹם לְאִשָּׁה וְיִתְחַבֵּר אֵלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">the season of heat takes her to wife and joins himself to her:</ab>
+<ab xml:id="s177" xml:lang="he">יְבָמָהּ יָבוֹא עָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">her husband&#x27;s brother shall go in to her [Deut 25:5].</ab>
+<ab xml:id="s178" xml:lang="he">וְאָז תִּפְשֹׁט שַׂקִּים בְרֹב גִּילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">Then she puts off sackcloth in her great rejoicing,</ab>
+<ab xml:id="s179" xml:lang="he">וְתָסֵר בִּגְדֵי אַלְמְנוּתָהּ מֵעָלֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">and puts away the garments of her widowhood from upon her [Gen 38:14],</ab>
+<ab xml:id="s180" xml:lang="he">וְתָשֵׂם בְּרֹאשָׁהּ כְּלִילָהּ וּבְאְזְנֶיהָ עֲגִילֵיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">and sets her crown on her head and her earrings in her ears,</ab>
+<ab xml:id="s181" xml:lang="he">וּבִזְרוֹעֶיהָ פְּתִילֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">and her cords upon her arms.</ab>
+<ab xml:id="s182" xml:lang="he">וְהַיַּיִן יִקְרָא לְשׁוֹתָיו: הָכִינוּ בַגַּן סֻכִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">And the wine calls to its drinkers: &#x27;Prepare my booth in the garden,</ab>
+<ab xml:id="s183" xml:lang="he">וּמַהֲרוּ לִשְׁתּוֹתִי כִּי צוּף תִּמְצְאוּ בְחִכִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">and hurry to drink me, for you will find honey in my palate;</ab>
+<ab xml:id="s184" xml:lang="he">וְאַל תְּאַחֲרוּ אוֹתִי וַה&#x27; הִצְלִיחַ דַּרְכִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">and do not hinder me, since the Lord has prospered my way [Gen 24:56].&#x27;</ab>
+<ab xml:id="s185" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">And he took up his parable and said:</ab>
+<ab xml:id="s186" xml:lang="he">רְאֵה הַגַּן בְּטוּרֵי צִיץ מְצֻיָּר וְרוּץ לִשְׁתּוֹת לְאוֹר יָפְיוֹ בְּאִיָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">See the garden, painted with rows of blossom, and run to drink by the light of its beauty in Iyyar.</ab>
+<ab xml:id="s187" xml:lang="he">וְשׁוּר כִּי הַזְּמַן כָּתַב רְקָמוֹת עֲלֵי הַצִּיץ בְּלִי קֶלֶף וְנַיָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">And look: Time has written embroideries upon the blossom, without parchment or paper.</ab>
+<ab xml:id="s188" xml:lang="he">וְאָז יִגְבַּר גְּדוּד מָשׂוֹשׂ. וְנִתְפַּשׂ גְּדוּד יָגוֹן וְלֹא יִהְיֶה מְתֻיָּר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">Then the troop of joy prevails, and taken is the troop of grief, and it will not be set free.</ab>
+<ab xml:id="s189" xml:lang="he">וַיַּעַן הַשְּׁלִישִׁי וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">The third answered and said:</ab>
+<ab xml:id="s190" xml:lang="he">חֹדֶשׁ סִיוָן רֹאשׁ הַשָּׁלִישִׁים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">&quot;The month of Sivan is the head of the thirds,</ab>
+<ab xml:id="s191" xml:lang="he">וּמַחְמַד הֱחֳדָשִׁים בּוֹ יָאִירוּ פְּנֵי עוֹלָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">and the delight of the months; in it the face of the world shines,</ab>
+<ab xml:id="s192" xml:lang="he">וְיִגָּלֶה כָּל נֶעְלָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">and all that was hidden is revealed,</ab>
+<ab xml:id="s193" xml:lang="he">וְהַשָּׁמַיִם יִתְּנוּ טַלָּם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">and the heavens give their dew [Zech 8:12],</ab>
+<ab xml:id="s194" xml:lang="he">וְנִצָּנֵי הַגַּן יִשְׂאוּ חֵילָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">and the buds of the garden yield their strength.</ab>
+<ab xml:id="s195" xml:lang="he">וְהַיּוֹם יָפוּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">The day breathes [Song 2:17],</ab>
+<ab xml:id="s196" xml:lang="he">וְיִשָּׂא מֶרְקְחוֹתָיו לְאַפֵּנוּ עַל כַּנְפֵי רוּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">and carries its perfumes to our noses on the wings of the wind [Ps 18:11].</ab>
+<ab xml:id="s197" xml:lang="he">וְהַתַּפּוּחַ בְּשֶׁמֶן הַמּוֹר מָשׁוּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">The apple is anointed with oil of myrrh,</ab>
+<ab xml:id="s198" xml:lang="he">וְהַשּׁוֹשָׁן כְּאִלּוּ בְּמַחְתַת אַהֲרֹן רָקוּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">and the lily is as if compounded in Aaron&#x27;s censer,</ab>
+<ab xml:id="s199" xml:lang="he">אוֹ מִגַּן אֱלֹהִים לָקוּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">or taken from the garden of God [Ezek 28:13].</ab>
+<ab xml:id="s200" xml:lang="he">וְהַפֵּרוֹת לְכָל פֶּה יֶעֱרָבוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">The fruits are sweet to every mouth,</ab>
+<ab xml:id="s201" xml:lang="he">וּמִזֶּרֶם הָרִים יִרְטָבוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">and are wet with the shower of the mountains [Job 24:8].</ab>
+<ab xml:id="s202" xml:lang="he">וְהַזְּמַן יְקַדְּמֵנוּ בְּמַעֲדַנָּיו וְהוֹדוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">Time comes to meet us with its delicacies and its splendor,</ab>
+<ab xml:id="s203" xml:lang="he">וְכָל טוּב אֲדוֹנָיו בְּיָדוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">with all the goods of its master in its hand [Gen 24:10].</ab>
+<ab xml:id="s204" xml:lang="he">וּבוֹ מִבְחַר מוֹעֲדֵי ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">In it is the choicest of the festivals of the Lord,</ab>
+<ab xml:id="s205" xml:lang="he">וְהַיּוֹם אֲשֶׁר בָּחַר ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">and the day which the Lord chose,</ab>
+<ab xml:id="s206" xml:lang="he">וַיֵּרֶד עַל הַר סִינַי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">when He came down upon Mount Sinai [Exod 19:20],</ab>
+<ab xml:id="s207" xml:lang="he">וְהִנְחִיל דָּתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">and gave His law as an inheritance</ab>
+<ab xml:id="s208" xml:lang="he">לְלוֹמְדֵי תְעוּדָתוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">to those who learn His testimony.</ab>
+<ab xml:id="s209" xml:lang="he">וּכְשָׁמְעָם הוֹד קוֹלוֹ יָצְאָה נִשְׁמָתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s209">When they heard the majesty of His voice, their souls went out [b. Shabbat 88b],</ab>
+<ab xml:id="s210" xml:lang="he">וְהוֹרִיד טַל אוֹרוֹת וְהֶחֱלִיץ עַצְמוֹתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s210">and He brought down a dew of lights [Isa 26:19] and revived their bones,</ab>
+<ab xml:id="s211" xml:lang="he">לְהַצִּיל מִמָּוֶת נַפְשָׁם וּלְחַיּוֹתָם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s211">to deliver their soul from death and to keep them alive [Ps 33:19].</ab>
+<ab xml:id="s212" xml:lang="he">עַל כֵּן בָּזֶה הַחֹדֶשׁ יִשְׂמַח כָּל לֵב וְיָגִיל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s212">Therefore in this month every heart rejoices and exults,</ab>
+<ab xml:id="s213" xml:lang="he">בְּעֵת הָעֲרוּגָה כְּכַלָּה לוֹבֶשֶׁת פְתִיגִיל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s213">when the garden bed, like a bride, puts on a rich robe [Isa 3:24],</ab>
+<ab xml:id="s214" xml:lang="he">וְעָלֶיהָ טַבַּעַת וְעָגִיל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s214">with ring and earring upon her.</ab>
+<ab xml:id="s215" xml:lang="he">וְכָל עֵץ פְּרִי פּוֹרֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s215">Every fruit tree blossoms,</ab>
+<ab xml:id="s216" xml:lang="he">וְהַגְּפָנִים סְמָדַר נָתְנוּ רֵיחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s216">and the vines in blossom give their fragrance [Song 2:13],</ab>
+<ab xml:id="s217" xml:lang="he">וְהַזְּמַן סוֹרֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s217">and Time overflows,</ab>
+<ab xml:id="s218" xml:lang="he">וְהַלֵּב שָׂמֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s218">and the heart is glad,</ab>
+<ab xml:id="s219" xml:lang="he">וְהַיַּיִן מְקֻטָּר בְּרָאשֵׁי בְּשָׂמִים מַעֲשֵׂה רוֹקֵחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s219">and the wine is perfumed with the chief spices [Song 4:14], the work of the perfumer [Exod 30:25].</ab>
+<ab xml:id="s220" xml:lang="he">וְהַכּוֹס תִּקְרָא לֵאמֹר: אִם תִּרְצֶה לְכַבּוֹת אֵשׁ צְלָעֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s220">And the cup calls, saying: &#x27;If you wish to quench the fire in your sides,</ab>
+<ab xml:id="s221" xml:lang="he">וּלְרַפֵּא נְגָעֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s221">and to heal your wounds,</ab>
+<ab xml:id="s222" xml:lang="he">שִׂימֵנִי כַּחוֹתָם עַל לִבֶּךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s222">set me as a seal upon your heart,</ab>
+<ab xml:id="s223" xml:lang="he">וְכַחוֹתָם עַל זְרוֹעֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s223">as a seal upon your arm [Song 8:6].&#x27;&quot;</ab>
+<ab xml:id="s224" xml:lang="he">וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s224">And he took up his parable and said:</ab>
+<ab xml:id="s225" xml:lang="he">מֵעַל פְּנֵי כוֹסוֹת מְכֻסּוֹת דַּר הָסֵר לְאַט מַסְוֶה בְּבוֹא סִיוָן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s225">From the faces of the cups, covered with pearl, take off the veil slowly when Sivan comes.</ab>
+<ab xml:id="s226" xml:lang="he">כי הנפשות בחזות הכוס יחיו למען בה צרי מדון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s226">For at the sight of the cup souls come to life, since in it is the balm for strife.</ab>
+<ab xml:id="s227" xml:lang="he">אם ישרפם החם והצמא תמיד לשון הכוס בצוף הרן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s227">If heat and thirst should burn them, the cup&#x27;s tongue ever sets them singing with its honey.</ab>
+<ab xml:id="s228" xml:lang="he">ויען הרביעי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s228">The fourth answered and said:</ab>
+<ab xml:id="s229" xml:lang="he">חדש תמוז נחמד, כי בו היגון נשמר, והששון נצמד, והחן עליו עמד, ויפיו לא ימד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s229">&quot;The month of Tammuz is lovely, for in it grief is held in check and gladness clings close; grace stands over it, and its beauty cannot be measured;</ab>
+<ab xml:id="s230" xml:lang="he">בעת יעזוב איש בית מדות, ויצא מן הבתים ומן החצרות אל השדות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s230">the time when a man leaves his spacious house [Jer 22:14], and goes out from houses and courtyards to the fields,</ab>
+<ab xml:id="s231" xml:lang="he">לשום בתוך הגן משכנו, ובערוגה שלחנו, להתרונן על אגנו בגנו, ולשמח רעיונו ביינו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s231">to set his dwelling within the garden and his table in the garden bed, to sing over his basin in his garden, and gladden his thoughts with his wine.</ab>
+<ab xml:id="s232" xml:lang="he">בכל ענף, כל בעל כנף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s232">On every branch is every winged thing,</ab>
+<ab xml:id="s233" xml:lang="he">וקול התור, על פרח וכפתור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s233">and the voice of the turtledove [Song 2:12] over flower and bud [Exod 25:33],</ab>
+<ab xml:id="s234" xml:lang="he">ועל כל אמיר, קול הזמיר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s234">and on every treetop, the voice of the songbird,</ab>
+<ab xml:id="s235" xml:lang="he">ועל הציץ, העגור והסיס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s235">and over the blossom, the crane and the swift [Jer 8:7].</ab>
+<ab xml:id="s236" xml:lang="he">ואם הוא חדש המקרה אשר הלב יבעיר, והיגון יעיר, כי בו נשתברו הלוחות והבקעה העיר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s236">And though it is the month of the mishap that sets the heart ablaze and stirs up grief, for in it the tablets were broken and the city was breached [m. Taanit 4:6],</ab>
+<ab xml:id="s237" xml:lang="he">וכל הקהלות בחדש הזה נזרם גזוז, וכבודם בזוז, יושבות מבכות את התמוז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s237">and in this month all the congregations have their crown shorn [Jer 7:29] and their glory plundered, and sit weeping for the Tammuz [Ezek 8:14],</ab>
+<ab xml:id="s238" xml:lang="he">הלא בכוס ישכח אדם עצבונו, ויסיר יגונו ואונו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s238">yet with the cup a man forgets his sorrow, and puts away his grief and his trouble.</ab>
+<ab xml:id="s239" xml:lang="he">וכל מי נשכהו נחש היגון יביט לכוסו ודי, והיה כל הנשוך וראה אותו וחי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s239">Whoever the serpent of grief has bitten need only look at his cup, and everyone who is bitten, when he sees it, shall live [Num 21:8].&quot;</ab>
+<ab xml:id="s240" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s240">And he took up his parable and said:</ab>
+<ab xml:id="s241" xml:lang="he">חלקך אשר מטוב זמן אחוז לשתות בגן נעול ימי תמוז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s241">Your portion, held fast from the good things of Time, is to drink in a garden locked up [Song 4:12] in the days of Tammuz.</ab>
+<ab xml:id="s242" xml:lang="he">כל הונך על יינך הוצא עד לא ביד קורות יהי בזוז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s242">Spend all your wealth upon your wine, before it becomes a plunder in the hands of events.</ab>
+<ab xml:id="s243" xml:lang="he">ושמח בעודך חי עלי עפר טרם אשר תחתיו תהי גנוז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s243">And rejoice while you are alive upon the dust, before you are stored away beneath it.</ab>
+<ab xml:id="s244" xml:lang="he">ויען החמישי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s244">The fifth answered and said:</ab>
+<ab xml:id="s245" xml:lang="he">חדש אב, רפואת כל נכאב, ושמחה ללב ידאב, כי יומי ארוך, וטובו ערוך, ופריו ברוך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s245">&quot;The month of Av is healing for all who are in pain, and joy for the heart that languishes; for its days are long, its goodness laid out, and its fruit blessed.</ab>
+<ab xml:id="s246" xml:lang="he">וכל מגדיו חשוקים, ופירותיו מתוקים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s246">All its choice things are desired, and its fruits are sweet:</ab>
+<ab xml:id="s247" xml:lang="he">והתאנים דשנים, והענבים ערבים, והרמונים אדמונים, והתפוחים רקוחים, והשקדים משקדים, והתמרים חמרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s247">the figs are rich, the grapes pleasant, the pomegranates ruddy, the apples spiced, the almonds in almond-bloom [Exod 25:33], the dates heady as wine.</ab>
+<ab xml:id="s248" xml:lang="he">ואם הוא החדש המר, אשר הלב המר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s248">And though it is the bitter month that has made the heart bitter,</ab>
+<ab xml:id="s249" xml:lang="he">כי בו חרב הבית, ועלה שמיר ושית, וקננו בו עורבים גם צפור מצאה בית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s249">for in it the Temple was destroyed, and briers and thorns came up [Isa 5:6], and ravens nested in it [Isa 34:11], and the sparrow too found a house [Ps 84:4];</ab>
+<ab xml:id="s250" xml:lang="he">וזה אלף ומאה וחמשים שנים גורשנו בצפור מקן, ומשלו בנו אדונים זה ימכור וזה יקן, ועל כן בזה החדש נתאבל כי ארכו שניו ועיניו כבדו מזקן, ויש לנו אב זקן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s250">and these thousand one hundred and fifty years we have been driven out like a bird from the nest [Prov 27:8], and masters rule over us, one sells and another buys; therefore we mourn in this month, for its years have grown long and its eyes are heavy with age [Gen 48:10], and we have an old father [Gen 44:20].</ab>
+<ab xml:id="s251" xml:lang="he">הוא האיש אשר כלנו, ואשר דמה לנו, ומהסתפח בנחלת ה&#x27; גרשנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s251">He is the man who consumed us and who devised against us [2 Sam 21:5], and drove us out from sharing in the inheritance of the Lord [1 Sam 26:19].</ab>
+<ab xml:id="s252" xml:lang="he">הלא ביין ישכח אדם יגונו, וישקע שאונו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s252">Yet in wine a man forgets his grief, and his turmoil subsides.</ab>
+<ab xml:id="s253" xml:lang="he">לכן אם לבבכם בזה ידאב, שמעו בנים מוסר אב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s253">So if your heart languishes over this, hear, O sons, the instruction of a father [Prov 4:1].</ab>
+<ab xml:id="s254" xml:lang="he">קחו לכם מזרק, מזהב אופיר לטש ומרק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s254">Take yourselves a bowl, of the gold of Ophir, burnished and polished,</ab>
+<ab xml:id="s255" xml:lang="he">ושימו בו מן היין אש מלהטת, בחדרי הלב משוטטת, והיגון מקלטת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s255">and put in it of the wine a blazing fire [Ps 104:4], that roams through the chambers of the heart and takes up grief.</ab>
+<ab xml:id="s256" xml:lang="he">כי בן הגפנים משכיל וחכם, ולגרש היגונים חבר חברים מתחכם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s256">For the son of the vines is prudent and wise, and in driving out griefs a skilful caster of spells [Ps 58:6].</ab>
+<ab xml:id="s257" xml:lang="he">וכן ישכח איש יגון החדש ולא ידאב, ובן חכם ישמח אב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s257">So a man forgets the grief of the month and does not languish, and a wise son makes a glad father [Prov 10:1].&quot;</ab>
+<ab xml:id="s258" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s258">And he took up his parable and said:</ab>
+<ab xml:id="s259" xml:lang="he">הכוס תנה אצלך בעת תכאב והפוך לנס ניסן תלאות אב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s259">Keep the cup beside you when you are in pain, and turn the hardships of Av into the wonder of Nisan.</ab>
+<ab xml:id="s260" xml:lang="he">יען בעוד תרוה בצוף פיהו יסור רזון גופך ולא תדאב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s260">For while you drink your fill of the honey of its mouth, the leanness of your body departs, and you will not languish.</ab>
+<ab xml:id="s261" xml:lang="he">תשכח יגונות אב במתק בן שורק ובן חכם ישמח אב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s261">You will forget the griefs of Av in the sweetness of the son of the choice vine [Isa 5:2]: a wise son makes a glad father [Prov 10:1].</ab>
+<ab xml:id="s262" xml:lang="he">ויען הששי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s262">The sixth answered and said:</ab>
+<ab xml:id="s263" xml:lang="he">חדש אלול, נחמד וכלול, כנס על הר גבוה ותלול.</ab>
+<ab type="translation" xml:lang="en" corresp="#s263">&quot;The month of Elul is lovely and perfect, like a banner on a high and lofty mountain [Ezek 17:22].</ab>
+<ab xml:id="s264" xml:lang="he">כי אז הלב ישיש, ויטפו הרים עסיס.</ab>
+<ab type="translation" xml:lang="en" corresp="#s264">For then the heart rejoices, and the mountains drip sweet wine [Amos 9:13].</ab>
+<ab xml:id="s265" xml:lang="he">ומלאו הגרנות בר, וברכת ה&#x27; שטף ועבר, על פני המדבר, ובערבה ובנהר, והשיקו היקבים תירוש ויצהר, וכל לב אל טוב ה&#x27; ינהר, כי בא כנהר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s265">The threshing floors are full of grain [Joel 2:24], and the blessing of the Lord overflows and passes through [Isa 8:8] over the face of the wilderness, the plain and the river; the vats overflow with new wine and oil [Joel 2:24], and every heart flows to the goodness of the Lord [Jer 31:12], for it comes like a river [Isa 59:19].</ab>
+<ab xml:id="s266" xml:lang="he">והגנים דבש יזובו, ותנובות השדה ינובו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s266">The gardens flow with honey, and the produce of the field flourishes.</ab>
+<ab xml:id="s267" xml:lang="he">ועסיסי הגפן טל אורות נוטפים, ומתוקים מדבש ונפת צופים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s267">The juices of the vine drip a dew of lights [Isa 26:19], and are sweeter than honey and the honeycomb [Ps 19:11].</ab>
+<ab xml:id="s268" xml:lang="he">ואז תתחיל יד הקר רוח קרה להשיב, והנשמות להשיב, ונוה השמחה להושיב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s268">Then the hand of the cold begins to blow a cool wind, to restore the souls, and to resettle the abode of joy.</ab>
+<ab xml:id="s269" xml:lang="he">ואז יתעוררו הרוחות, מארבע רוחות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s269">Then the winds awake from the four winds [Ezek 37:9],</ab>
+<ab xml:id="s270" xml:lang="he">והיום יפוח, ויאמר הזמן הנבא אל הרוח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s270">and the day breathes [Song 2:17], and Time says: Prophesy to the wind [Ezek 37:9].</ab>
+<ab xml:id="s271" xml:lang="he">והמשקה אומר לכוסו עוררי מתי היגון ובצופך ירויו, ופחי בהרוגים האלה ויחיו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s271">And the cupbearer says to his cup: Awaken those dead of grief, and let them drink their fill of your honey; breathe upon these slain, that they may live [Ezek 37:9].&quot;</ab>
+<ab xml:id="s272" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s272">And he took up his parable and said:</ab>
+<ab xml:id="s273" xml:lang="he">בינך ובין יגון תנה הכוס גבול אך בערוגה סב שתה בימי אלול.</ab>
+<ab type="translation" xml:lang="en" corresp="#s273">Set the cup as a border between you and grief, but recline in the garden bed and drink in the days of Elul.</ab>
+<ab xml:id="s274" xml:lang="he">ופרע בכל רגע לענפי עץ פרי וסגוד לציץ הגן והשתחוה לבול.</ab>
+<ab type="translation" xml:lang="en" corresp="#s274">Bow every moment to the branches of the fruit tree, worship the blossom of the garden and do homage to its produce [Isa 44:19].</ab>
+<ab xml:id="s275" xml:lang="he">ורוה במי שורק אשר לו נזלו מימיו בעץ יבש אזי נתן יבול.</ab>
+<ab type="translation" xml:lang="en" corresp="#s275">And drink your fill of the water of the choice vine, whose waters, if they flowed into dry wood, would make it yield its fruit.</ab>
+<ab xml:id="s276" xml:lang="he">ויען השביעי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s276">The seventh answered and said:</ab>
+<ab xml:id="s277" xml:lang="he">ראש החדשים תשרי, בעת כל טוב יפריא, וכל לב במרום השמחה ימריא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s277">&quot;The head of the months is Tishri, when every good thing bears fruit, and every heart soars [Job 39:18] to the height of joy.</ab>
+<ab xml:id="s278" xml:lang="he">והאל בראהו סוד החדשים לפרוש, ויהי להם לראש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s278">God created it to lay open the secret of the months, and it became their head.</ab>
+<ab xml:id="s279" xml:lang="he">ובו הכין האל שנת היהודים, ועשה ירח למועדים, וממנו יודעו הימים הפסולים והכשרים, ושאר הצומות והמועדים הנזכרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s279">In it God established the year of the Jews, and made the moon for appointed seasons [Ps 104:19]; from it the days that are unfit and fit are known, and the rest of the fasts and feasts that are named.</ab>
+<ab xml:id="s280" xml:lang="he">ובו יהיו חשבונות החגים והזמנים, והיו לאותות ולמועדים ולימים ושנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s280">In it are the reckonings of the festivals and the seasons, and they shall be for signs and for seasons, and for days and years [Gen 1:14].</ab>
+<ab xml:id="s281" xml:lang="he">וכיומו הראשון יום פקודה וזכרון, יום מעלה ויתרון, יום יעברו היצורים לפני האל כבני מרון, זה יספר וזה ירון, וזה ימצא רצון וזה חרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s281">Its first day is a day of visitation and remembrance, a day of rank and advantage, a day when creatures pass before God like sheep in single file [m. Rosh Hashanah 1:2]; one recounts and one sings, one finds favor and one finds wrath.</ab>
+<ab xml:id="s282" xml:lang="he">והאל הזהיר נביאיו במחזה, להיות היהודים עתידים ליום הזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s282">God charged His prophets in a vision that the Jews should be ready against this day [Esth 8:13].</ab>
+<ab xml:id="s283" xml:lang="he">יום יהיו ספורים לשלום ומנויים, כל הכתוב לחיים, ואשר הם למות ראוים, ימחו מספר חיים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s283">A day when all who are written for life [Isa 4:3] are counted and numbered for peace, and those who deserve death are blotted out of the book of life [Ps 69:29].</ab>
+<ab xml:id="s284" xml:lang="he">יום ידין האל יצוריו עשיר והלך, ויאמר להביא את ספר הזכרונות דברי הימים ויהיו נקראים לפני המלך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s284">A day when God judges His creatures, rich man and wayfarer [2 Sam 12:4], and commands to bring the book of records, the chronicles, and they are read before the King [Esth 6:1].</ab>
+<ab xml:id="s285" xml:lang="he">יום יהמה כל איש בציר ועצבון, ובתתו חשבון על מעשיו ויהי באש לרקבון, כי אש יצאה מחשבון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s285">A day when every man moans in pangs and sorrow, and when he gives account of his deeds he becomes rot in the fire, for a fire has gone out from Heshbon [Num 21:28].</ab>
+<ab xml:id="s286" xml:lang="he">ואשרי איש אשר ביום הזה תהי נפשו נקיה, ולראות פני המלך ראויה, כי אז תפרח כגפן פוריה, ויהי שלחנה מלא דשן וכוסה ראויה, ואז תערב ותיטב השתיה, לכל נפש הומיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s286">Happy the man whose soul on this day is clean and worthy to see the face of the King, for then it blossoms like a fruitful vine [Ps 128:3], and its table is full of fatness [Job 36:16] and its cup as it should be; and then the drinking is sweet and good for every soul that moans.</ab>
+<ab xml:id="s287" xml:lang="he">בעת הימים יקצרו, והשעות יחסרו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s287">When the days grow short and the hours grow fewer,</ab>
+<ab xml:id="s288" xml:lang="he">והיין יקרא ליצורים, ראו כי הימים קצרים, והרגעים חסרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s288">the wine calls to creatures: See, the days are short and the moments few;</ab>
+<ab xml:id="s289" xml:lang="he">לכן מהרו לשתות במסכה, כי היום קצר והמלאכה מרובה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s289">so hurry to drink of the mixed wine, for the day is short and the work is great [m. Avot 2:15].&quot;</ab>
+<ab xml:id="s290" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s290">And he took up his parable and said:</ab>
+<ab xml:id="s291" xml:lang="he">תנה הכוס לפניך בתשרי ותפרח בה כעץ רענן ותפריא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s291">Set the cup before you in Tishri, and by it you will blossom like a fresh tree and bear fruit.</ab>
+<ab xml:id="s292" xml:lang="he">ואם אתה רפה הלב ונעצב ביינך תהיה חזק ובריא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s292">And if you are faint of heart and sad, by your wine you will be strong and sound.</ab>
+<ab xml:id="s293" xml:lang="he">והשמחה קנה אותה לשפחה ולא תמשול למכרה לנכרי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s293">Acquire joy for a handmaid, and you shall have no power to sell her to a foreigner [Exod 21:8].</ab>
+<ab xml:id="s294" xml:lang="he">ויען השמיני ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s294">The eighth answered and said:</ab>
+<ab xml:id="s295" xml:lang="he">חדש מרחשון יפה וטוב, והוא במיני מעדנים דשן ורטוב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s295">&quot;The month of Marḥeshvan is fair and good, and rich and moist with all kinds of delicacies.</ab>
+<ab xml:id="s296" xml:lang="he">כי אז החום ירף, ולנוס יפנה ערף, וירדפוהו גדודי החרף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s296">For then the heat slackens and turns its back to flee [Josh 7:12], and the troops of winter pursue it,</ab>
+<ab xml:id="s297" xml:lang="he">לעשות בגדודי החום נקמה, ויכום ויכתום עד החרמה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s297">to take vengeance on the troops of the heat; they smite them and beat them down as far as Hormah [Num 14:45].</ab>
+<ab xml:id="s298" xml:lang="he">כי זכרו אשר עשה חדש ניסן להם, בעת הצביא חייליו עליהם, והכניע חייליהם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s298">For they remember what the month of Nisan did to them, when it mustered its forces against them and subdued their forces.</ab>
+<ab xml:id="s299" xml:lang="he">על כן ישיבו לו גמולו, כי פעל אדם ישלם לו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s299">Therefore they pay it back its due, for the work of a man He will repay him [Job 34:11].</ab>
+<ab xml:id="s300" xml:lang="he">ואם גדודי הגשם על הארץ נחתים, והקור יחביא בני איש ויעש להם בתים, והדרכים מן הגשם והשלג תתחתים, והזמן יעביר קול להניס את עבדיו ואת מקנהו אל הבתים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s300">And though the troops of the rain come down upon the earth, and the cold hides men away and makes them houses [Exod 1:21], and the roads are full of terrors [Eccl 12:5] from rain and snow, and Time sends a proclamation to make his servants and his cattle flee into the houses [Exod 9:20],</ab>
+<ab xml:id="s301" xml:lang="he">ואז האש תערב, לכל איש אשר אליה יקרב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s301">then the fire is pleasant to every man who draws near to it,</ab>
+<ab xml:id="s302" xml:lang="he">להתחמם בחומה, ולחזות בנעימה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s302">to warm himself in its heat and to gaze upon its loveliness,</ab>
+<ab xml:id="s303" xml:lang="he">ולצלות בשר, והמזג אל יחסר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s303">and to roast meat; and let the mixed wine not be lacking [Song 7:3].</ab>
+<ab xml:id="s304" xml:lang="he">על ימינך הצלי, ולשמאלך הכלי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s304">The roast at your right, and the vessel at your left:</ab>
+<ab xml:id="s305" xml:lang="he">בטוב זה התימר, ובנעם זה תתאמר, זה מתוק וזה מר, עוד זה מדבר וזה בא ויאמר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s305">boast yourself in the goodness of the one and take pride in the sweetness of the other; this one sweet and that one bitter; while this one was yet speaking, that one came and said [Job 1:16].</ab>
+<ab xml:id="s306" xml:lang="he">ואתה מתענג ביניהם, ועומד במלך בין שניהם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s306">And you take your delight between them, standing like a king between the two.</ab>
+<ab xml:id="s307" xml:lang="he">ובת הגפנים תשק על פיך מעת אל עת, ואם מרוב יגונך לבך יבעת, דדיה ירווך בכל עת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s307">The daughter of the vines kisses your mouth from time to time, and if your heart takes fright at the greatness of your grief, her breasts will satisfy you at all times [Prov 5:19].</ab>
+<ab xml:id="s308" xml:lang="he">וטעמה ימתק וימר כי הוא הציר והצרי, מה מתוק מדבש ומה עז מארי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s308">Her taste is sweet and bitter, for she is both the pang and the balm: What is sweeter than honey, and what is stronger than a lion [Judg 14:18]?&quot;</ab>
+<ab xml:id="s309" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s309">And he took up his parable and said:</ab>
+<ab xml:id="s310" xml:lang="he">אם יינך תשתה במרחשון החלץ עצמיך וגם הרון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s310">If you drink your wine in Marḥeshvan, strengthen your bones [Isa 58:11], and sing out too.</ab>
+<ab xml:id="s311" xml:lang="he">או חטאו לך תולדות ימים בכוס מחול פשען ושא מעון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s311">Or if the offspring of the days have sinned against you, with the cup forgive their transgression and pardon their iniquity [Exod 34:7].</ab>
+<ab xml:id="s312" xml:lang="he">כי בה תפלם לך נתיבות גיל בידי יגונות הזמן ענן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s312">For by it you will level for yourself the paths of joy that were made hard by the hands of Time&#x27;s griefs.</ab>
+<ab xml:id="s313" xml:lang="he">ויען התשיעי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s313">The ninth answered and said:</ab>
+<ab xml:id="s314" xml:lang="he">מיטב החדשים כסלו, כי בו הלב שאנן ושלו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s314">&quot;The best of the months is Kislev, for in it the heart is at ease and at rest.</ab>
+<ab xml:id="s315" xml:lang="he">ואז ידי הגשם יטוו חוטן ספיר ולשם, לנטע ארז ולגדל גשם, והשלג דגליו ירים, על כל עברים, ויקשור מצנפת אור בראשי ההרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s315">Then the hands of the rain spin their threads of sapphire and jacinth [Exod 28:19], to plant the cedar and the rain to make it grow [Isa 44:14]; and the snow raises its banners on every side, and binds a turban of light on the heads of the mountains.</ab>
+<ab xml:id="s316" xml:lang="he">ולפניך כושית מבנות חם, לובשת מעשה פחם, ולבה לחיל הקור יכעס ויחם, וחילה בחילו נלחם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s316">And before you is a Cushite woman of the daughters of Ham, clothed in the work of coal; her heart is angry and hot against the army of the cold, and her army fights against his army,</ab>
+<ab xml:id="s317" xml:lang="he">עד תביא בלבו מרשפיה צניניה, וחצי שנוניה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s317">until she drives into his heart her thorns from her sparks, and her sharp arrows [Ps 45:6].</ab>
+<ab xml:id="s318" xml:lang="he">והוא חדש הפלאים והנסים, אשר עשה האל לזרע עמוסים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s318">It is the month of the wonders and miracles that God did for the seed of those He has borne [Isa 46:3],</ab>
+<ab xml:id="s319" xml:lang="he">בבוא היונים על בית ה&#x27; ונסבו על הבית, ויוציאו לחוץ הטמא השוכב בבית, וצוה הכהן ופנו את הבית, ובקשו שמן להדליק נר ולא נמצא בבית, כי נטמאו כל השמנים אשר בבית, עד קרא הכהן ללשכת הבית, לאמר הגידי לי מה יש לך בבית, ותאמר לבד אסוך שמן אין לשפחתך כל בבית, ותהי השמחה גדולה ויהי גדול כבוד הבית, והללו לאל ושררו שיר חנכת הבית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s319">when the Greeks came against the house of the Lord and surrounded the house [Gen 19:4]; and they carried outside the unclean thing that lay in the house, and the priest commanded, and they emptied the house [Lev 14:36]; and they sought oil to light the lamp and none was found in the house, for all the oils in the house had been defiled; until the priest called to the chamber of the house, saying: Tell me, what have you in the house? And she said: Your handmaid has nothing in the house except a jar of oil [2 Kgs 4:2]. And the joy was great, and great was the glory of the house [Hag 2:9], and they praised God and sang the song at the dedication of the house [Ps 30:1].</ab>
+<ab xml:id="s320" xml:lang="he">ועל כן ראוי לכל משכיל בימים האלה לשמוח, ולברך האל פרי הגפן ולברך נח, אשר ביין המציאנו מנוח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s320">Therefore it is fitting for every wise man to rejoice in these days, and to bless God for the fruit of the vine, and to bless Noah, who found us rest in wine,</ab>
+<ab xml:id="s321" xml:lang="he">ועליו התנבאו יולדיו ויולדינו, לאמר זה ינחמנו ממעשינו ומעצבון ידינו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s321">of whom his parents, our parents, prophesied, saying: This one shall comfort us for our work and for the toil of our hands [Gen 5:29].&quot;</ab>
+<ab xml:id="s322" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s322">And he took up his parable and said:</ab>
+<ab xml:id="s323" xml:lang="he">בעת יקד יקד יגון בלבבך תכבדהו במי הכוס בכסלו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s323">When grief kindles a burning [Isa 10:16] in your heart, quench it with the water of the cup in Kislev.</ab>
+<ab xml:id="s324" xml:lang="he">ואם ירבו חרדות מזמן רע בכוסך תהיה שקט ושלו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s324">And if terrors multiply from evil Time, with your cup you will be quiet and at ease.</ab>
+<ab xml:id="s325" xml:lang="he">ובכוסות שמח וחשוב דמיהם כמו נפש ולהם רוחך גו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s325">Rejoice in cups, and count their blood as the soul [Deut 12:23], and your spirit as a body for them.</ab>
+<ab xml:id="s326" xml:lang="he">ויען העשירי ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s326">The tenth answered and said:</ab>
+<ab xml:id="s327" xml:lang="he">חדש טבת, מרפא לנפש נדאבת, ולרוח נעצבת, השוכבת למעצבת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s327">&quot;The month of Tevet is healing for the languishing soul and for the grieving spirit that lies down in sorrow [Isa 50:11],</ab>
+<ab xml:id="s328" xml:lang="he">בעת הקור יצביא חיליו, ויתקע על פני האדמה אהליו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s328">when the cold musters its armies and pitches its tents on the face of the ground.</ab>
+<ab xml:id="s329" xml:lang="he">והוא הולך וחזק מאד, ולפני קרתו מי יעמוד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s329">It grows stronger and stronger [Exod 19:19], and before its cold who can stand [Ps 147:17]?</ab>
+<ab xml:id="s330" xml:lang="he">יפוצץ בכחו סלעי הצלעות, ויקיר מן העינים מקורי הדמעות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s330">With its strength it shatters the rocks of the ribs, and makes the springs of tears well up [Jer 6:7] from the eyes.</ab>
+<ab xml:id="s331" xml:lang="he">והשלג דגליו ירים, על ראש ההרים, וגדודיו על פני המדבר חמרים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s331">The snow raises its banners on the tops of the mountains, and its troops lie in heaps [Exod 8:10] over the face of the wilderness.</ab>
+<ab xml:id="s332" xml:lang="he">והמדורות כמגורות נצבות, ויעלו מהם להבות, כאלו הם שולפי חרבות, לערוך עם הקור קרבות, ולשמח בה הלבבות, ולעורר האהבות.</ab>
+<ab type="translation" xml:lang="en" corresp="#s332">And the fires stand like granaries, and flames go up from them, as though they were men that draw the sword [Judg 20:2], to set battle in array against the cold, to gladden the hearts with it, and to stir up love [Song 2:7].</ab>
+<ab xml:id="s333" xml:lang="he">ואם הוא חדש התלאה הנוראה, אשר איש כמוה לא ראה, וחשכו לה כל מאורי אור בשמים, יום סמך מלך בבל על ירושלים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s333">And though it is the month of the dreadful hardship whose like no man has seen, when all the bright lights in heaven grew dark [Ezek 32:8], the day the king of Babylon laid siege to Jerusalem [Ezek 24:2],</ab>
+<ab xml:id="s334" xml:lang="he">ובעשור לחדש הזה, כל עין דמע בדם יזה, וכל לב ירזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s334">and on the tenth of this month every eye sprinkles tears with blood, and every heart wastes away,</ab>
+<ab xml:id="s335" xml:lang="he">הלא בכוס ישכח אדם יגונו וידחהו, ומעל לוח לבו ימחהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s335">yet with the cup a man forgets his grief and thrusts it away, and wipes it off the tablet of his heart [Prov 3:3].</ab>
+<ab xml:id="s336" xml:lang="he">ואם בכל יום אידו יגדל ואין לו כובש, בלילה יהי צירו ביין חובש, והיגון בבקר יציץ וחלף ולערב ימולל ויבש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s336">And if his calamity grows every day and nothing subdues it, at night he binds up his pain with wine; and grief in the morning flourishes and passes, in the evening it is cut down and withers [Ps 90:6].</ab>
+<ab xml:id="s337" xml:lang="he">והיין ינים יגון הלב, בהיותו סמוך לצלעות וסמוך ללב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s337">Wine lulls to sleep the grief of the heart, for it lies close to the ribs and close to the heart;</ab>
+<ab xml:id="s338" xml:lang="he">ובחמו ישרף היגונים עד כלותם, ותצא אש מלפני ה&#x27; ותאכל אותם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s338">in its heat it burns up the griefs until they are consumed, and fire comes out from before the Lord and devours them [Lev 10:2].&quot;</ab>
+<ab xml:id="s339" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s339">And he took up his parable and said:</ab>
+<ab xml:id="s340" xml:lang="he">שים בת גפנים אצלך נצבת ושמח בכל טובה בחדש טבת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s340">Keep the daughter of the vines standing beside you, and rejoice in every good thing in the month of Tevet.</ab>
+<ab xml:id="s341" xml:lang="he">וחשוב לך הכוס במי נהר מימיו דבש ולשונך שואבת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s341">Think of the cup as the water of a river whose waters are honey, and your tongue draws them up.</ab>
+<ab xml:id="s342" xml:lang="he">מימיו כאלו מלשון דוד יזלו או כוסך מלחייו נחצבת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s342">Its waters flow as though from a beloved&#x27;s tongue, or as though your cup were hewn from his cheeks [Song 5:13].</ab>
+<ab xml:id="s343" xml:lang="he">ויען העשתי עשר ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s343">The eleventh answered and said:</ab>
+<ab xml:id="s344" xml:lang="he">חדש שבט, מעוז לכל איש ומבט, הוא מן היגונים מפלט, ומגדודי התוגה עיר מקלט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s344">&quot;The month of Shevat is a stronghold and a hope for every man; it is an escape from griefs, and a city of refuge from the troops of sorrow.</ab>
+<ab xml:id="s345" xml:lang="he">נעימות בימינו, וכל טוב יתחדש בזמנו, ויאיר חשכו ואישונו, ונפקחה עינו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s345">Pleasures are at its right hand [Ps 16:11], and every good thing is renewed in its time; its darkness and its blackness [Prov 7:9] grow light, and its eye is opened.</ab>
+<ab xml:id="s346" xml:lang="he">ואז האפיקים על פני ארץ יפוצו, והנחלים על רצפת שש ירוצו, והצמחים מתחת הארץ יציצו, וישני השמחה יקיצו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s346">Then the streams spread over the face of the earth, and the brooks run over a pavement of marble [Esth 1:6], and the plants peep out from beneath the earth, and the sleepers of joy awake [Dan 12:2].</ab>
+<ab xml:id="s347" xml:lang="he">והארץ תוציא צמחיה, וגרש ירחיה, וכפתריה ופרחיה, והשמש תפרש כנפיה, להאיר נשפיה, ותפיץ רשפיה, להחיות נגופיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s347">The earth brings forth her growth [Isa 61:11], the yield of her months [Deut 33:14], her buds and her flowers; and the sun spreads her wings [Mal 3:20] to light up her twilights, and scatters her sparks to revive her stricken.</ab>
+<ab xml:id="s348" xml:lang="he">והאור יגדל, והקור ידל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s348">The light grows great, and the cold grows weak.</ab>
+<ab xml:id="s349" xml:lang="he">והשמש תקרב, והאור יערב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s349">The sun draws near, and the light is pleasant.</ab>
+<ab xml:id="s350" xml:lang="he">והערוגות יגלו פניהם, ונפקחו עיניהם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s350">The garden beds uncover their faces, and their eyes are opened [Gen 3:7].</ab>
+<ab xml:id="s351" xml:lang="he">והכוס ביינה תשמח נוגיה, ותמית היגונים להחיות דואגיה, כי רבים חללים הפילה ועצומים כל הרוגיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s351">And the cup with her wine gladdens those who grieve, and slays the griefs to bring her worriers back to life; for many are the slain she has cast down, and mighty are all her slain [Prov 7:26].&quot;</ab>
+<ab xml:id="s352" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s352">And he took up his parable and said:</ab>
+<ab xml:id="s353" xml:lang="he">כוסך בידך שבטך בימי שבט מכה בראש יגון עדי יברח ומט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s353">The cup in your hand is your rod in the days of Shevat, striking grief on the head until it flees and totters.</ab>
+<ab xml:id="s354" xml:lang="he">לכן פשוט סות איד והשמחה לבש וחלוץ מעיל יגון והשלוה תעט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s354">So strip off the garment of calamity and put on joy; take off the cloak of grief and wrap yourself in ease.</ab>
+<ab xml:id="s355" xml:lang="he">דע כי ימותיך עלי ארץ כצל לכן שמח בה כי ישיבתך מעט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s355">Know that your days upon earth are a shadow [Job 8:9]; so rejoice in it, for your stay is short.</ab>
+<ab xml:id="s356" xml:lang="he">ויען השנים עשר ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s356">The twelfth answered and said:</ab>
+<ab xml:id="s357" xml:lang="he">חדש אדר, נאה ונהדר, בענק ממולא בדר, כי אז חיל השמחות מסודר, ופרץ האנחות נגדר, וחיל היגון אבד ונעדר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s357">&quot;The month of Adar is comely and glorious, like a necklace filled with pearls; for then the army of joys is set in array, the breach of sighs is fenced up, and the army of grief is lost and gone.</ab>
+<ab xml:id="s358" xml:lang="he">והקור ידל גאונו, וחדל קצף שאונו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s358">The cold&#x27;s pride grows weak, and the fury of its tumult ceases.</ab>
+<ab xml:id="s359" xml:lang="he">ויעביר קול במחנהו: הכינו צדה לדרך וארוחה, וקומו נברחה, כי לא זאת המנוחה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s359">It sends a proclamation through its camp [Exod 36:6]: Prepare provisions for the way [Josh 1:11] and an allowance, and arise, let us flee [2 Sam 15:14], for this is not the resting place [Mic 2:10].</ab>
+<ab xml:id="s360" xml:lang="he">והעב תפזר לשמיה, ותטוה חוטי גשמיה, והשמש תאריך ללכת בשמיה, והגנה יפיחו בשמיה וסמיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s360">The cloud scatters across her skies and spins the threads of her rain; the sun lengthens her course in her heavens, and the garden breathes out [Song 4:16] her spices and perfumes.</ab>
+<ab xml:id="s361" xml:lang="he">חדש הפלאות והנסים, אשר עשה האל לבנים עמוסים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s361">It is the month of the wonders and miracles that God did for the children He has borne [Isa 46:3],</ab>
+<ab xml:id="s362" xml:lang="he">בקום המן האגגי להרגי, והאל שמע שועי והבין הגיגי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s362">when Haman the Agagite rose up to kill me, and God heard my cry and understood my meditation [Ps 5:2].</ab>
+<ab xml:id="s363" xml:lang="he">וגמלהו כרשעו, ונתלה הוא וכל זרעו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s363">He repaid him as his wickedness deserved, and he was hanged, he and all his seed.</ab>
+<ab xml:id="s364" xml:lang="he">ושועי לכסא האל עלה, אותי השיב על כני ואותו תלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s364">My cry went up to the throne of God; me He restored to my office, and him He hanged [Gen 41:13].</ab>
+<ab xml:id="s365" xml:lang="he">ועשרת בניו עלו על עץ כחתנים, והעץ קרא להמן הסר מלבך יגונים, כי נשאתיך על כנפי עננים, ואם אתה ובניך עלי נתונים, הלא אנכי טוב לך מעשרה בנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s365">His ten sons went up on the tree like bridegrooms, and the tree called to Haman: Put griefs away from your heart, for I have borne you on the wings of the clouds; and if you and your sons are set upon me, am I not better to you than ten sons [1 Sam 1:8]?</ab>
+<ab xml:id="s366" xml:lang="he">ועל כן ראוי לכל משכיל לשמוח בו, ולשכוח בו עצבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s366">Therefore it is fitting for every wise man to rejoice in it, and in it to forget his sorrow,</ab>
+<ab xml:id="s367" xml:lang="he">ולשתות מהכוסות דמן, עד לא ידע בין ברוך מרדכי לארור המן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s367">and to drink the blood of the cups until he cannot tell ‘blessed be Mordecai’ from ‘cursed be Haman’ [b. Megillah 7b].</ab>
+<ab xml:id="s368" xml:lang="he">ויקרא לבת גפנים מהרי ואותי הושיעי, ועדיי בטוב השביעי, ויצקת על כל הכלים האלה והמלא תסיעי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s368">And he calls to the daughter of the vines: Hurry and save me, satisfy my mouth with good [Ps 103:5], and pour into all these vessels, and set aside the full ones [2 Kgs 4:4].&quot;</ab>
+<ab xml:id="s369" xml:lang="he">וישא משלו ויאמר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s369">And he took up his parable and said:</ab>
+<ab xml:id="s370" xml:lang="he">בין צללי שושן ופרח נהדר מה נאדר יין כוסך בימי אדר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s370">Among the shadows of the lily and the splendid blossom, how glorious is the wine of your cup in the days of Adar!</ab>
+<ab xml:id="s371" xml:lang="he">לכן שתה יין אשר ידמה בכוס שהם לטור אדם אשר מלא בדר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s371">So drink wine that in the cup looks like onyx set by a row of carnelian [Exod 28:17] filled with pearl.</ab>
+<ab xml:id="s372" xml:lang="he">הנה לך מנין חדשיך והו- צאתים במספר לך ואיש לא נעדר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s372">Here is the count of your months; I have brought them out by number for you, and not one is missing [Isa 40:26].</ab>
+<ab xml:id="s373" xml:lang="he">אמר המגיד: וכשמוע השומעים זה המהלל הנעים, שמחו לחק ולשעשועים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s373">Said the teller: When the listeners heard this pleasant praise, they rejoiced in it as a statute and a delight.</ab>
+<ab xml:id="s374" xml:lang="he">ומדי חדש בחדשו, ישוררו מהלל החדש וישימו כבגדי תהלה לבושו, וכתר מלכות בראשו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s374">And month by month [Isa 66:23] they would sing the praise of the month, and put on it garments of praise [Isa 61:3] for its clothing, and a royal crown on its head [Esth 2:17].</ab>
+<ab xml:id="s375" xml:lang="he">ובריתם לו שמורה ונאמנה, חדשה גם ישנה, מראשית השנה ועד אחרית שנה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s375">Their covenant with it was kept and faithful [Ps 89:29], new and old [Song 7:14], from the beginning of the year to the end of the year [Deut 11:12].</ab>
+<ab xml:id="s376" xml:lang="he">אמר המגיד: וכאשר נשמעה בכל הארץ זאת המחברת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s376">Said the teller: And when this composition was heard throughout the land,</ab>
+<ab xml:id="s377" xml:lang="he">נתנוה הסובאים על ראשם לעטרת, ועל לבם למשמרת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s377">the drinkers set it on their heads for a crown, and on their hearts for safekeeping.</ab>
+<ab xml:id="s378" xml:lang="he">ובעת הקול בדמשק נשמע, למדוה הקהלה כאשר ילמדו קריאת שמע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s378">And when the report was heard in Damascus, the congregation learned it as they learn the reading of the Shema.</ab>
+<ab xml:id="s379" xml:lang="he">והם נשמרים במצותיה, ומדקדקים באותיותיה, ולומדים על פה הלכותיה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s379">They keep its commandments, are exact in its letters, and learn its laws by heart.</ab>
+<ab xml:id="s380" xml:lang="he">ובכל יום משכימים לקרותה, כגן הביתן, בטרם יכיר איש בין תכלת לכרתן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s380">Every day they rise early to read it, as in the garden of the palace [Esth 1:5], before a man can tell blue from leek-green [b. Berakhot 9b].</ab>
+<ab xml:id="s381" xml:lang="he">ויהגו בה בשחריתם, קודם תפלתם, ובלילה לא תערב שנתם, עד יקראוה על מטתם, וילמדו אותה מקטנם ועד גדולם, המה ובניהם ובני בניהם עד עולם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s381">They meditate on it in their morning, before their prayer, and at night their sleep is not sweet until they have read it on their beds; and they teach it from the least of them to the greatest [Jer 31:34], they and their children and their children&#x27;s children for ever [Ezek 37:25].</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥunya</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/375110.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/375110.html"><head>R&#x27; Ḥunya</head>
+<ab xml:id="s1" xml:lang="he">נזכר בנדרים פ&quot;ג ה&quot;ב אמר בשם ר&#x27; שמואל בר נחמן. וב&quot;ר פצח-ה ר&#x27; חוניא ור&#x27; עזריה בשם ר&#x27; יוחנן. ובשהש&quot;ר פ&quot;ד פ&quot;ח-ב בשם ר&#x27; יוסטא ,ובשבת פי&quot;ד ה&quot;ג ר&#x27; חוניא יעקב מעפרתים בשם רבי, ומד&#x27; תהלים פ&quot;ב-טז ר&#x27; חונייא בשם רב אידי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Nedarim 3:2, where he said [a statement] in the name of R&#x27; Shmuel bar Naḥman. And in Bereshit Rabbah 98:5: R&#x27; Ḥunya and R&#x27; Azariah in the name of R&#x27; Yoḥanan. And in Shir HaShirim Rabbah 4:8:2 in the name of R&#x27; Yusta, and in Yerushalmi Shabbat 14:3: R&#x27; Ḥunya Yaakov of Efratayim in the name of R&#x27; Yehuda HaNasi, and in Midrash Tehillim 2:16: R&#x27; Ḥunya in the name of Rav Idi.</ab>
+<ab xml:id="s2" xml:lang="he">ונראה כי הוא ר&#x27; הונא, כב&quot;ר פ&quot;א-יד ר&#x27; חונייא בשם רבי והמאמר הזה בירושלמי פאה פ&quot;א ה&quot;א-ב: גרס ר&#x27; חונה בשם רבי, ובתנחומא במדבר-י ר&#x27; חוניא והמאמר הזה מובא בילקוט שם בשם ר&#x27; הונא. וכן במ&quot;ר פיג-ב ר&#x27; חוניא - ובאסתר רבה פ&quot;ב-יד גרס ר&#x27; הונא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And it appears that he is R&#x27; Huna, as in Bereshit Rabbah 1:14: R&#x27; Ḥunya in the name of R&#x27; Yehuda HaNasi, and [in] this statement in Yerushalmi Peah 1:1 (2b) the reading is R&#x27; Ḥuna in the name of R&#x27; Yehuda HaNasi, and in Tanḥuma Bamidbar 10: R&#x27; Ḥunya, and this statement is brought in the Yalkut there in the name of R&#x27; Huna. And likewise in Midrash Rabbah [Bamidbar Rabbah] 13:2: R&#x27; Ḥunya – and in Esther Rabbah 2:14 the reading is R&#x27; Huna.</ab>
+</div>
+</body></text>
+</TEI>

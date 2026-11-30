@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Zakkai</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710643.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710643.html"><head>R&#x27; Zakkai</head>
+<ab xml:id="s1" xml:lang="he">(בני זכי, עזרא פ&quot;ב-ט).</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">(The sons of Zaccai, Ezra 2:9).</ab>
+<ab xml:id="s2" xml:lang="he">(תנא דברייתא).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">(A Tanna of a baraita).</ab>
+<ab xml:id="s3" xml:lang="he">היה תלמידו דר&#x27; שמעון כשבת עט: שאמר משמו, ובסה&quot;ד מביא לשון היוחסין וז&quot;ל ר&#x27; זכאי פ&#x27; המוציא יין תנא דברייתא תלמיד ר&#x27; שמעון ברבי, והוא ט&quot;ס, וביוחסין השלם איתא תלמיד ר&quot;ש בן יהודה והוא ג&quot;כ טעות והיה כתוב תלמיד ר&quot;ש ברב&quot;י ונפלו הקווין ובאמת הוא ר&quot;ש בן יוחאי, וברכות כה. חולק עם רש&quot;בג, ובנדה כג: חולק עם רבי וזה שכתב ביוחסין השלם שהיה חבר רבינו הקדוש, ובירושלמי נדה פ&quot;ג סה&quot;ב אמר ר&#x27; יוחנן בשמו (המאמר דנדה), ובמגילה כז: שאלוהו תלמידיו במה הארכת ימים א&quot;ל מימי – ולא בטלתי קידוש היום, אימא זקינה היתה לי פ&quot;א מכרה כפה שבראשה והביאה לי קידוש היום, תנא כשמתה הניחה לו ג&#x27; מאות גרבי יין, כשמת הוא הניח לבניו ג&#x27; אלפים גרבי יין.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">He was the disciple of R&#x27; Shimon, as in Shabbat 79b, where he reported in his name. And in Seder HaDorot he quotes the wording of Sefer Yuḥasin, and these are his words: &quot;R&#x27; Zakkai, in chapter HaMotzi Yayin, a Tanna of a baraita, disciple of R&#x27; Shimon bar Rabbi,&quot; and this is a scribal error. And in Yuḥasin HaShalem it is found: &quot;disciple of R&#x27; Shimon ben Yehuda,&quot; and this is also an error; it was written &quot;disciple of R&#x27; Shimon b. Rabb. Y.&quot; [bar Rabbi Yoḥai], and the abbreviation marks fell out [so that ברב&quot;י was misread as ברבי], and in truth it is R&#x27; Shimon ben Yoḥai. And in Berakhot 25a he disagrees with Rabban Shimon ben Gamliel, and in Niddah 23b he disagrees with Rabbi [R&#x27; Yehuda HaNasi], and this is what he wrote in Yuḥasin HaShalem, that he was a colleague of Rabbenu ha-Kadosh. And in Yerushalmi Niddah chapter 3, end of halakhah 2, R&#x27; Yoḥanan said in his name (the statement of Niddah [23b]). And in Megillah 27b his disciples asked him: &quot;By virtue of what have you merited longevity?&quot; He said to them: &quot;In all my days — and I have never neglected the sanctification of the day [Kiddush]. I had an elderly mother; once she sold the headdress that was on her head and brought me [wine for] the sanctification of the day.&quot; It was taught: When she died, she left him three hundred barrels of wine; when he died, he left his sons three thousand barrels of wine.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Adda Shamasha</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333426.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333426.html"><head>Adda Shamasha</head>
+<ab xml:id="s1" xml:lang="he">בירושלמי סוף תרומות ושבת פ&quot;ב ה&quot;א אדא שמשא שאל לר&#x27; אמי בגין דאנא צבע פתילה מן חולה א&quot;ל בטל הוא ע&quot;ג פתילות, ופי&#x27; הפני משה ששאל לענין שמן שריפה, וכן משמע שם הענין, ובקרבן העדה מפרש שהיה משמש חולים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In the Yerushalmi, end of Terumot and Yerushalmi Shabbat 2:1: Adda Shamasha [the attendant] asked R&#x27; Ammi, &quot;Since I dip a wick in [oil of] hullin [after dipping it in terumah oil, what is the law]?&quot; He said to him, &quot;It is nullified on the wicks.&quot; And the Penei Moshe explained that he asked regarding [contaminated terumah] oil that must be burned, and so the context implies there; and in the Korban HaEdah he explains that he used to attend to the sick [reading חולה as &#x27;a sick person&#x27;].</ab>
+<ab xml:id="s2" xml:lang="he">ויש שרוצים לומר שהוא אדא דיילא, אבל אדא דיילא היה בבבל וזה בא&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And there are some who wish to say that he is Adda Dayyala [the attendant], but Adda Dayyala was in Babylonia and this one was in Eretz Yisrael.</ab>
+</div>
+</body></text>
+</TEI>

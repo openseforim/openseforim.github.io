@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 247</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p247.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p247.html"><head>Page 247</head>
+<ab xml:id="s1" xml:lang="syr">ܘ̣ܒܠܐ .ܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Year {OCR?} 8.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡ̣ܠܟܹܐ ܐ3ܒܝܹܐ ܬ݂ܓܵܘܝܼ ܠܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ ܥܕܲܡܵܐ ܕܲܫ̣ܪܵܐ ܥܲܠ ܤܦܵܪ ܝܲܡܵܐ ܕܥܵܒܲܪ ܥܲܠ ܫܘܼܪܵܗ̇ ܕܩܘܼܤܛܲܢܛܝܼܢܵܦܘܿܠܝܼܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the Arab kings, invaded the territory of the Romans until he encamped on the seashore which passes by the wall of Constantinople,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܲܫܒ݂ܵܐ ܘܒܲܙ ܘܲܢ݂ܦܲܩ ܠܡܵܩܹܕ݂ܘܿܢܝ̈ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he took captives, and plundered, and went out to Macedonia.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܟܲܕ݂ ܡܛ̣ܵܵܐ ܠܐܲܬ݂ܪܵܐ ܕܤܝܼܡܢܲܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And when he reached the region of Synnada,</ab>
+<ab xml:id="s5" xml:lang="syr">ܐܲܕ݂ܪܟܹܗ ܤܲܬ݂ܘܵܐ ܘܬܲܠܓܵܐ ܤܲܓ݁ܝܵܐܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">winter and heavy snow overtook him.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܫܲܕܲܪ ܠܘܵܬ݂ ܐܢ̄ܬ݁ܬ݂ܵܐ ܐ̄ܢܵܫ ܝܵܘܢܵܝܬܵܐ ܕܲܫܡܵܗ̇ ܡܲܪܝܲܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he sent to a certain Greek woman whose name was Maria,</ab>
+<ab xml:id="s7" xml:lang="syr">ܕܗܹܝ ܡܫܲܠܛܵܐ ܗ̄ܘܵܬ݂ ܥܲܠ ܚܸܤܢܵܐ ܕܤܝܼܡܢܲܕܘܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">who was ruling over the fortress of Synnada,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܒ݂ܥܵܐ ܡܸܢܵܗ̇ ܕܢܸܥܠܘܼܢ ܚܲܝ̈ܠܵܘܵܬ݂ܵܐ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܠܲܡܕܝܼܢ̄ܬܵܐ ܘܩܘܼܪ̈ܝܵܐ ܕܝܼܠܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and asked of her that the forces of the Turks might enter into her city and villages,</ab>
+<ab xml:id="s9" xml:lang="syr">ܕܢܸܙܒܢܘܼܢ ܠܗܘܿܢ ܤܲܝܒܲܪܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">so that they might purchase provisions for themselves.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܠܡܲܚܤܸܢ ܐܲܦ݂ܤܲܬ݀:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And with difficulty she permitted [them],</ab>
+<ab xml:id="s11" xml:lang="syr">ܒܵܬܲܪ ܕܓܲܙܡܵܗ̇ ܕܲܡ̇ܦܲܤܸܩ ܐܝܼܠܵܢܹ̈ܐ ܘܥܵܩܲܪ ܟܲܪ̈ܡܹܐ ܘܓܲܢܹ̈ܐ ܕܒܲܐܬ݂ܪܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">after he threatened her that he would cut down the trees and uproot the vineyards and gardens in her region.</ab>
+<ab xml:id="s12" xml:lang="syr">ܡܲܠܟܵܐ ܕܹܝܢ ܕܝܘܿܓ݂ܹܢܝܼܣ ܟܲܢܸܫ ܚܲܝܠܵܐ ܤܲܓ݁ܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Now King Diogenes gathered a large army,</ab>
+<ab xml:id="s13" xml:lang="syr">ܘܲܢ݂ܦܲܩ ܡ̣ܢ ܦܢܝܼܬ݂ܵܐ ܕܐܲܪܡܵܢܝܼܵܐ ܒܫܘܼܒ݂ܗܵܪܵܐ ܪܲܒܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">and went forth from the region of Armenia with great pride,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܐܸܬ݂݂ܵܐ ܥܲܠ ܡܹܢܵܐܙܓܸܪܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and came against Manzikert.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܛ̣ܪܲܕ݂ ܠܐ̄ܢܵܫܲܝ̈ ܤܘܼܠܛܵܐܢ ܡܸܢܵܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And he drove out the Sultan&#x27;s men from it,</ab>
+<ab xml:id="s16" xml:lang="syr">ܡܸܩܛܲܠ ܕܹܝܢ ܠܵܐ ܩ̣ܛܲܠ ܐܸܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">yet he did not kill them,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܐܸܫ݂ܬܲܠܲܛ ܥܠܹܝܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and took control of it.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܟܲܕ݂ ܫܡܲܥ̣ ܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And when the Sultan heard [this],</ab>
+<ab xml:id="s19" xml:lang="syr">ܐܲܦܢ̣ܝܼ ܚܝܵܪܹܗ ܓܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">he turned his attention toward the Romans.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܡܸܛܠ ܕܬ݂ܘܼܪ̈ܟܵܝܹܐ ܙܥܘܼܪ̈ܲܝ ܒܡܸܢܝܵܢܵܐ ܗ̄ܘ̣ܵܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And because the Turks were few in number,</ab>
+<ab xml:id="s21" xml:lang="syr">ܕܚܸܠ̣ ܤܘܼܠܛܵܐܢ ܐܲܠܒ̇ ܐܲܪܤܠܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Sultan Alp Arslan became afraid,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܫܲܕܲܪ ܐܝܼܙܓܲܕܵܐ ܠܘܵܬ݂ ܕܝܘܿܓ݂ܢܝܼܣ ܠܐ̄ܢܵܫ ܡ̣ܢ ܪ̈ܵܘܪܒ݂ܵܢܹܐ ܕܲܫܡܹܗ ܤܲܐܘܬܲܟܝܼܢ ܕܢܸܥܒ݁ܕ݂ܘܼܢ ܫܲܝܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and sent an envoy to Diogenes, a certain man from the grandees whose name was Sawtakin, that they might make peace,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܢܹܐܡܘܿܢ ܠܲܚ̈ܕܵܕܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and give oaths to one another,</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܢܸܗܦܘܿܟ݂ ܟܠ ܚܲܕ݂ ܠܐܲܬ݂ܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and that each one should return to his own country.</ab>
+<ab xml:id="s25" xml:lang="syr">ܕܝܘܿܓܹܢܝܼܣ ܕܹܝܢ ܐܸܬ݂ܚ̣ܬܲܪ ܒܢܲܦ̮ܫܹܗ ܘܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Diogenes, however, became arrogant in himself and said:</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܗܵܫܵܐ ܕܤܲܦܩܹ̇ܬ݂ ܓܲܙܲܝ̈ ܘܟܲܢܫܹܬ݂ ܟܠܗܘܿܢ ܗܵܠܹܝܢ ܚܲܝ̈ܠܵܘܵܬ݂݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">&quot;Now that I have emptied my treasuries and gathered all these forces,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܕܝܼܠܝ ܗܘ݀ܵܬ݂ ܙܵܟ݂ܘܼܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and victory is mine,</ab>
+<ab xml:id="s28" xml:lang="syr">ܦܵܢܹܐ ܐ̄ܢܵܐ؟ ܠܲܝܬ݁ ܠܟ݂ܘܿܢ ܠܘܿܬܹܝ ܐܸܠܵܐ ܤܲܝܦܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">shall I turn back? You have nothing from me except the sword!&quot;</ab>
+<ab xml:id="s29" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܐܲܠܵܗܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Then God,</ab>
+<ab xml:id="s30" xml:lang="syr">ܫܘܼܒ݂ܚܵܐ ܠܛܲܝܒ݁ܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">praise be to His grace,</ab>
+<ab xml:id="s31" xml:lang="syr">ܗܵܘ̇ ܕܲܡ̇ܫܲܦܸܠ ܠܪܵܡܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">He Who humbles the proud,</ab>
+<ab xml:id="s32" xml:lang="syr">ܥܲܫ̣ܢܹܗ ܠܤܘܼܠܛܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">strengthened the Sultan.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܥܲܬܸܕ݂ ܚܲܝ̈ܠܵܘܵܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And he prepared his forces,</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܡܲܠܸܠ̣ ܥܲܡܗܘܿܢ ܡܸܠܹ̈ܐ ܡܠܲܒ݁ܒ݂ܵܢ̈ܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and spoke encouraging words to them,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܐܲܪܡ̣ܝܼ ܠܩܸܫܬ݂ܐ ܘܓܹܐܪܹ̈ܐ ܡ̣ܢ ܐܝܼܕܵܘ̈ܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and cast the bow and arrows from his hands,</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܲܠ̱ܒܸܫ ܙܲܝܢܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">and put on his armor,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܢܤܲܒ݂ ܢܹܐܢܪܵܐ ܘܩܘܼܢܛܵܪܵܐ ܒܐܝܼܕܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and took a mace and a spear in his hand,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܐܸܤܲܪ ܕܘܼܢܒܵܐ ܕܤܘܼܤܝܼܗ ܘܲܪܟܸܒ݂.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and tied up his horse&#x27;s tail and mounted.</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ܘ ܐܵܦ ܟܠܗܘܿܢ ܬܘܼܪ̈ܟܵܝܹܐ ܗܵܟܲܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">And all the Turks likewise did the same.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܪܗܸܛ̣ܘ ܥܲܠ ܪ̈ܗܘܿܡܵܝܹܐ ܝܘܿܡ ܥܪܘܼܒ݂ܬܵܐ ܒܥܸܕܵܢ ܛܲܗܪܵܐ ܒܲܝܢܵܬ݂ ܟܲܵܠܵܐܛ ܠܡܹܢܵܐܙܓܸܪܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And they rushed upon the Romans on Friday at the time of noon between Akhlat and Manzikert,</ab>
+<ab xml:id="s41" xml:lang="syr">ܘܲܩܥܵܘ ܩܥܵܬ݂ܵܐ ܥܲܫܝܼܢܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">and they raised a mighty shout,</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܸܬ݂ܚܲܠܲܛ̣ܘ ܒܗܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">and mingled with them.</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܢܸܦ݂ܠܲܬ݀ ܪܗܸܒ݂ܬܵܐ ܒܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">And terror fell upon the Romans,</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܫܲܪܝܼܘ ܠܡܸܥܪܲܩ ܡ̣ܢ ܒܵܬܲܪ ܕܤܲܓ݁ܝ̈ܐܹܐ ܡܸܢܗܘܿܢ ܐܸܬ݂ܩܲܛܲܠܼܘ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">and they began to flee after many of them were killed,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܲܐ̄ܚܪܵܢܹܐ ܐܸܬ݂ܐܤܲܪܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and others were taken prisoner.</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܲܒ݂ܥܸܕܵܢ ܪܲܡܫܵܐ ܐܸܬ݂ܵܐ ܐܸܘܢܘܿܟ݂ܤܵܐ ܐ̄ܢܵܫ ܡ̣ܢ ܪܵܘܪܒ݂ܵܢܹܐ ܬܘܼܪ̈ܟܵܝܹܐ ܕܲܫܡܹܗ ܟܵܗܲܪܝܵܐ ܘܐܸܡܲܪ ܠܤܘܼܠܛܵܐܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">And at evening time, a certain eunuch among the Turkish grandees whose name was Gawhara came and said to the Sultan:</ab>
+<ab xml:id="s47" xml:lang="syr">ܕܚܲܕ݂ ܡ̣ܢ ܥܲܒ̈ܕܲܝ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">&quot;One of my slaves said</ab>
+<ab xml:id="s48" xml:lang="syr">ܕܲܠܡܲܠܟܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܐܸܤܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">that he has captured the king of the Romans,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܗܵܐ ܠܘܵܬܹܗ ܗ̣̄ܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and behold, he is with him.&quot;</ab>
+<ab xml:id="s50" xml:lang="syr">ܘܲܠܗܵܢܵܐ ܥܲܒ݂ܕܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">Now as for this slave,</ab>
+<ab xml:id="s51" xml:lang="syr">ܟܲܕ݂ ܡܸܬ݂ܡܢܹܝܢ ܗ̄ܘ̣ܵܘ ܦܲܪܵܫܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">when the horsemen were being mustered,</ab>
+<ab xml:id="s52" xml:lang="syr">ܫܲܛܹܗ ܐܲܡܝܼܪܵܐ ܕܡܵܢܹ̈ܐ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">the emir of the wardrobe had despised him,</ab>
+<ab xml:id="s53" xml:lang="syr">ܘܠܵܐ ܟܬܲܒ݂ ܠܹܗ ܐܲܦܤ̈ܘܿܢܝܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">and did not write down his rations.</ab>
+<ab xml:id="s54" xml:lang="syr">ܘܟܲܕ݂ ܡܲܗܸܠ ܒܹܗ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">And mocking him, he had said:</ab>
+</div>
+</body></text>
+</TEI>

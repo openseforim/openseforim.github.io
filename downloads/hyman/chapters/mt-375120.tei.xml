@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Ḥonyo the Second Son of Shimon ha-Tzaddik</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/375120.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/375120.html"><head>Ḥonyo the Second Son of Shimon ha-Tzaddik</head>
+<ab xml:id="s1" xml:lang="he">במנחות קט: יסופר ששמעון הצדיק קודם פטירתו צוה שחוניו בנו השני ישמש תחתיו ונתקנא בו שמעי אחיו שהיה גדול ממנו ב&#x27; שנים ומחצה, א&quot;ל שמעי בא ואלמדך סדר עבודה והלבישו באונקלי וחגרו בצילצול והעמידו אצל המזבח ואמר שמעי לאחיו הכהנים ראו מה נדר זה וקיים לאהובתו - ורצו הכהנים להרגו וברח לאלכסנדריא של מצרים ובנה שם מזבח - דברי ר&quot;מ, ור&quot;י יספר שהמשעה היה שחוניו לא קיבל עליו ואעפ&quot;כ נתקנא וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Menaḥot 109b it is recounted that Shimon ha-Tzaddik, prior to his passing, commanded that Ḥonyo his second son should serve in his stead. Shimei his brother, who was older than him by two and a half years, was jealous of him. Shimei said to him, &quot;Come and I will teach you the order of the Temple service.&quot; He dressed him in a sleeveless tunic and girded him with a belt [worn by women], and stood him by the altar, and Shimei said to his brothers the priests, &quot;See what this one vowed and fulfilled for his beloved&quot; — and the priests wanted to kill him, and he fled to Alexandria of Egypt and built an altar there — the words of R&#x27; Meir. And R&#x27; Yehudah recounts that the incident was that Ḥonyo did not accept it upon himself, and even so [Shimei] was jealous, etc.</ab>
+<ab xml:id="s2" xml:lang="he">ובקדמוניות היהודים יסופר ששמעון הצדיק נהניח בן קטן בשם חוניו ושימש אלעזר אחיו של שמעון תחיתו. אבל המעשה מחניו שבנה מזבח במצרים הוא בנו של שמעון בן חניו בן שמעון הצדיק, ובע&quot;כ צריכים אנו לומר שכונת הגמרא על שמעון נכד שמעון הצדיק, ושם הצדיק נשתבש מן המעשה שקודם זה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Antiquities of the Jews it is recounted that Shimon ha-Tzaddik left a young son named Ḥonyo, and Elazar the brother of Shimon served in his stead. However, the incident of Ḥonyo who built an altar in Egypt concerns the son of Shimon b. Ḥonyo b. Shimon ha-Tzaddik, and perforce we must say that the intention of the Gemara is regarding Shimon the grandson of Shimon ha-Tzaddik, and the title &quot;ha-Tzaddik&quot; was corrupted [and crept in] from the incident preceding this.</ab>
+<ab xml:id="s3" xml:lang="he">וכבר הארכתי בערך שמעון הצדיק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And I have already elaborated in the entry on Shimon ha-Tzaddik.</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥiyya the son of Rav Huna</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1716891.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1716891.html"><head>R&#x27; Ḥiyya the son of Rav Huna</head>
+<ab xml:id="s1" xml:lang="he">היה תלמיד מובהק לאביי ורבא כברכות לד: אמר חזינא לאביי ורבא דמצלי אצלוי, (ובמגילה כב. איתא בטעות בר אבין), וכן יומא נג: אמר חזינא לאביי ורבא דפסעי להו ג&#x27; פסיעות בכריעה אחת, ובנדה מ. אמר משמיה דרבא. ובכריתות כה. תני ר&#x27; חייא קמיה דרבא אולי צ&quot;ל בריה דר&quot;ה, וכן כתובות לה: א&quot;ל רב חייא לרבא אפשר שצ&quot;ל ר&quot;ח בריה דר&quot;ה, וברכות לד: אמר רב חייא אמר רב ספרא אפשר שהוא ר&quot;ח בריה דר&quot;ה. ונזכר שבת ה. שמתרץ דברי ר&quot;ז כגון שקלט מע&quot;ג הכותל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was a prominent disciple of Abaye and Rava, as in Berakhot 34b he said: &quot;I saw Abaye and Rava leaning to the side&quot; (and in Megillah 22a it appears erroneously as &quot;bar Avin&quot;); and similarly in Yoma 53b he said: &quot;I saw Abaye and Rava taking three steps with one bow&quot;; and in Niddah 40a he reported in the name of Rava. And in Keritot 25a: &quot;R&#x27; Ḥiyya taught a baraita before Rava&quot;—perhaps one must read &quot;[R&#x27; Ḥiyya] the son of Rav Huna&quot;; and similarly in Ketubot 35b: &quot;Rav Ḥiyya said to Rava&quot;—it is possible that one must read &quot;R&#x27; Ḥiyya the son of Rav Huna&quot;; and in Berakhot 34b: &quot;Rav Ḥiyya said that Rav Safra said&quot;—it is possible that he is R&#x27; Ḥiyya the son of Rav Huna. And he is mentioned in Shabbat 5a, where he resolves the words of R&#x27; Zeira: &quot;such as where he caught [rainwater] from on top of the wall.&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובפסחים מד: אמר לא אסרה תורה אלא בקדרה בת יומא, ובע&quot;ז סז: נשתבש על ר&quot;ה בר חייא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Pesaḥim 44b he said: &quot;The Torah only forbade a pot used that same day&quot;; and in Avodah Zarah 67b it was corrupted to &quot;Rav Huna bar Ḥiyya.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">וביבמות קיט: רב פפא אמר – ר&quot;ח בריה דר&quot;ה אמר באמרה אני והוא נחבאנו במערה, ושם פא: מתרץ בנימוחה, ומנחות מב: שלח משמיה דר&#x27; יוחנן על תפלה של יד אומר – להניח תפלין וכו&#x27;, ובדק&quot;ס מביא גרסה רב אחא בר הונא והוא יותר נכון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Yevamot 119b: &quot;Rav Pappa said — [and] R&#x27; Ḥiyya the son of Rav Huna said: Where she said, &#x27;I and he hid in a cave&#x27;&quot;; and there on 81b he resolves: &quot;where it dissolved&quot;; and in Menaḥot 42b he sent in the name of R&#x27; Yoḥanan: &quot;Over the hand-tefillah one says: &#x27;...to put on tefillin,&#x27; etc.&quot;, and in Dikdukei Soferim he brings a variant reading &quot;Rav Aḥa bar Huna,&quot; and that is more correct.</ab>
+</div>
+</body></text>
+</TEI>

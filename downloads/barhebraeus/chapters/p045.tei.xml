@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 45</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p045.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p045.html"><head>Page 45</head>
+<ab xml:id="s1" xml:lang="syr">ܝܘܼܒܵܠܐ .ܚ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Eighth Jubilee.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܲܠܟܹ̈ܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Kings of the Romans.</ab>
+<ab xml:id="s3" xml:lang="syr">ܓ̰ܲܩܠܹܐܘܿܦܲܛܪܵܐ ܡܲܠܟ݁ܬ݂ܵܐ ܕܡܸܨܪܹܝܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">[... and] Cleopatra, queen of Egypt.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܸܙܲܠ̣ ܥܠܵܘܗܝ ܐܵܓ݂ܘܼܤܛܘܿܣ ܘܲܙܟ݂ܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And Augustus went against him and defeated him.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܦܝܵܤܵܐ ܕܤܘܼܢܩܠܹܝܛܘܿܣ ܐܸܫܬܲܝܲܢ ܐܵܓ݂ܘܼܤܛܘܿܣ ܥܲܡ ܐܲܢܛܘܿܢܝܼܢܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And after the intercession of the Senate, Augustus was reconciled with Antoninus [Mark Antony].</ab>
+<ab xml:id="s6" xml:lang="syr">ܩܠܹܐܘܿܦܲܛܪܵܐ ܕܹܝܢ ܫܸܐܠܲܬ݀ ܡܸܢܹܗ ܕܐܲܢܛܘܿܢܝܼܢܘܿܣ ܫܘܼܠܛܵܢܵܐ ܥܲܠ ܡܲܠܟ݁ܘܼܬܵܐ ܕܲܝܗܘܼ̈ܕܵܝܹܐ ܘܕܲܐܪ̈ܒ݂ܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Cleopatra, however, asked Antoninus for dominion over the kingdom of the Jews and of the Arabs,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܫ̣ܠܸܡ ܠܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and he granted it to her.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܲܒ݂ܗܵܕܹܐ ܥܸܠܬ݂ܵܐ ܐܸܬ݂ܟ݁ܫܸܠ̣ ܐܵܓ݂ܘܼܤܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And for this reason Augustus took offense,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܸܙܲܠ̣ ܡܸܢܕܪܹܫ ܥܲܠ ܐܲܢܛܘܿܢܝܼܢܘܿܣ ܘܲܙܟ݂ܵܝܗܝ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and went again against Antoninus and defeated him.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܲܟ݂ܒܲܫ̣ ܬܘܼܒ݂ ܠܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And he subdued Egypt again,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܸܚܲܕ݂ ܠܲܬ݂ܪ̈ܲܝܗܘܿܢ ܒܢܹܝ̈ܗ̇ ܕܲܩܠܹܐܘܿܦܲܛܪܵܐ ܕܡܸܬ݂ܩܪܹܝܢ ܗ̄ܘ̣ܵܘ ܫܸܡܫܵܐ ܘܤܲܗܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and captured both sons of Cleopatra who were called Helios and Selene (the Sun and the Moon),</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܩܲܛܸܠ̣ ܐܸܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and killed them.</ab>
+<ab xml:id="s13" xml:lang="syr">ܗܵܝܕܲܝܢ ܩܠܹܐܘܿܦܲܛܪܵܐ ܘܐܲܢܛܘܿܢܝܼܢܘܿܣ ܗܸܢ̣ܘܿܢ ܠܗܘܿܢ ܩܛܲܠܼܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Then Cleopatra and Antoninus killed themselves.</ab>
+<ab xml:id="s14" xml:lang="syr">ܟܲܕ ܒܸܛܠܲܬ݂ ܡܲܠܟ݁ܘܼܬܵܐ ܕܲܦܛܘܿܠܘܿܡܵܝܹ̈ܐ ܐܵܘܟܹܝܬ݂ ܕܝܵܘ̈ܢܵܝܹܐ ܐܵܦ ܡ̣ܢ ܡܸܨܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Thus the kingdom of the Ptolemies, that is, of the Greeks, also ceased from Egypt,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܲܗܘ݀ܵܬ݂ ܟܠܵܗ̇ ܐܝܼܓ݂ܘܼܦܛܘܿܣ ܥܲܡ ܟܠܵܗ̇ ܤܘܼܪܝܼܵܐ ܬܚܹܝܬ݂ ܐܘܼܚܕܵܢܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and all Egypt, together with all Syria, came under the dominion of the Romans.</ab>
+<ab xml:id="s16" xml:lang="syr">ܒܵܬܲܪ ܩܠܹܐܘܿܦܲܛܪܵܐ ܐܵܓ݂ܘܼܤܛܘܿܣ ܩܸܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">After Cleopatra, Augustus Caesar.</ab>
+<ab xml:id="s17" xml:lang="syr">ܗܵܢܵܐ ܟܲܕ݂ ܐܲܡ̣ܠܸܟ݂ ܥܲܠ ܡܸܨܪܹܝܢ ܤܹܒܲܤܛܘܿܣ ܐܸܫܬܲܡܲܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">When he became king over Egypt, he was named Sebastos.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܐܵܦ ܤܹܟ݁ܤܛܝܼܠܝܼܣ (ܝܲܪܚܵܐ؟ ܐܓ݂ܘܼܤܛܘܿܣ ܐܸܬ݂ܩܲܪܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And Sextilis also (the month) was named Augustus.</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܬܡܵܢܲܥܸܤܪܹ̈ܐ ܕܐܵܓ݂ܘܼܤܛܘܿܣ ܫܲܕܲܪ ܠܛܸܒܲܪܝܼܘܿܣ ܪܲܒ݁ ܚܲܝܠܵܐ ܠܐܲܪܡܵܢܝܼܵܐ ܘܫܲܥܒ݁ܕܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And in the eighteenth year of Augustus, he sent Tiberius, the general, to Armenia and subdued it.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܗܹܪܘܿܕܸܣ ܒܢܵܐ ܠܫܵܡܪܹܝܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And Herod built Samaria,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܠܐܝܼܩܵܪ ܤܒܲܤܛܘܿܣ ܤܒܲܤܛܝܵܐ ܩܲܪܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and in honor of Sebastos named it Sebastia.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܬܘܼܒ݂ ܠܡܲܓܕܠܵܐ ܕܐܸܤܛܪܵܛܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And he also built the Tower of Straton,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܩܸܤܲܪܝܵܐ ܫܲܡܗܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and named it Caesarea.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܒܲܓ݂ܠܝܼܠܵܐ ܬܘܼܒ݂ ܒܢܵܐ ܠܓܲܒܵܠܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And in Galilee he also built Gabala [Gaba? {OCR?}].</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒܲܫܢܲܬ݂ ܐܲܪܒ݁ܥܝܼܢ ܘܲܬ݂ܲܠܵܬ݂ ܕܐܵܓ݂ܘܼܤܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in the forty-third year of Augustus,</ab>
+<ab xml:id="s26" xml:lang="syr">ܘܲܕܗܹܪܘܿܕܣ ܬܠܵܬ݂ܝܢ ܘܲܬ݂ܠܵܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">and the thirty-third of Herod,</ab>
+<ab xml:id="s27" xml:lang="syr">ܕܗ݀ܝ ܫܢܲܬ݂ ܬܠܵܬ݂ܡܵܐܐ ܘܲܬ݂ܫܲܥ ܕܝܵܘ̈ܢܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">which is the year three hundred and nine of the Greeks [Seleucid: 309? OCR/chronology error for 309 or 311/others],</ab>
+<ab xml:id="s28" xml:lang="syr">ܒܥܸܤܪܝܼܢ ܘܚܲܡܫܵܐ ܒܟ݂ܵܢܘܿܢ ܩܕܸܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">on the twenty-fifth of the First Kanun (December),</ab>
+<ab xml:id="s29" xml:lang="syr">ܒܠܸܠܝܵܐ ܕܢܵܓܲܗ ܬܠܵܬ݂ܐ (ܬܠܵܬ݂ܒ݁ܫܲܒܵܐ؟ ܐܸܬ݂ܝܼܠܸܕ݂ ܡܵܪܲܢ ܝܼܫܘܿܥ ܡܫܝܼܚܵܐ ܒܪܹܗ ܕܐܲܠܵܗܵܐ ܡ̣ܢ ܒܬ݂ܘܼܠܬܵܐ ܡܲܪܝܲܡ ܒܲܪ̄ܬ݂ ܕܵܘܝܼܕ݂ ܒܲܒ݂ܤܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">in the night dawning on Tuesday, our Lord Jesus Christ, the Son of God, was born in the flesh of the Virgin Mary, daughter of David.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܥܸܠܲܬ݀ ܫܲܢ̄ܬܵܐ ܗܵܝ̇ ܘܿܡ ܬܪܹܝܢܒ݁ܫܲܒܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And that year began on a Monday.</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܫܲܢ̄ܬܵܐ ܐܸܫܬܲܕܲܪ ܩܸܘܪܝܼܢܘܿܣ ܗܓ݂ܡܘܿܢܵܐ ܡ̣ܢ ܤܘܼܢܩܠܹܝܛܘܿܣ ܕܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">And in that same year, Quirinius the governor was sent by the Roman Senate,</ab>
+<ab xml:id="s32" xml:lang="syr">ܕܢܸܟ݂ܬܘܿܒ݂ ܠܥܲܡܵܐ ܕܲܝܗܘܼ̈ܕܵܝܹܐ ܒܲܟ݂ܤܸܦ ܪܹܫܵܐ ܒܥܸܠܲܬ݂ ܝܼܗܘܼܕܵܐ ܓܠܝܼܠܵܝܵܐ ܕܲܡ̣ܪܲܕ݂ ܗ̄ܘܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">to register the people of the Jews for the poll-tax on account of Judas the Galilean who had rebelled.</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܤܲܓ݂ܝ̈ܐܹܐ ܡ̣ܢ ܝܗ̄ܘܼ̈ܕܵܝܹܐ ܐܵܡ̇ܪܝܼܢ</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">And many of the Jews say</ab>
+</div>
+</body></text>
+</TEI>

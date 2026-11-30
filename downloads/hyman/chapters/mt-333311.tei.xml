@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Avin (Ravin) bar [Rav] Ḥisda</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333311.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333311.html"><head>Avin (Ravin) bar [Rav] Ḥisda</head>
+<ab xml:id="s1" xml:lang="he">בגיטין ה: רבין בר רב חסדא הביא גט לקמיה דר&#x27; יוחנן וכן הוא בגיטין פ&quot;א ה&quot;א-ב, וב&quot;ר פ&quot;יא-ב אבין בר חסדאי אמר צריך לשלשל, ובש&quot;השר פ&quot;ז-ג אבון בר חסדי אמר אית אתרין דקריין וצווחין לזהרא סהרא, ובתנחומא תשא-א המאמר הזה בשם אבין בר רב חסדא, ובפסקתא אבתי תשא ס&quot;ב אבין בר חסדא, ובש&quot;השר פ&quot;ז-ט אבון בר חסדי אמר באתרין צווחין לאלבנייה סנסנייה, ובשבת קמז: לגרסת הרי&quot;ף והרא&quot;ש ודק&quot;ס אבון בר רב חסדא א&quot;ר יוחנן צריך לקשר וכו&#x27;. וזה כונת היוחסין שמביא אבין בר חסדא אר&quot;י בסוף חבית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Gittin 5b: Ravin bar Rav Ḥisda brought a bill of divorce before R&#x27; Yoḥanan, and so it is in Yerushalmi Gittin 1:1–2. And in Bereshit Rabbah 11:2: Avin bar Ḥisdai said, &quot;One must let [one&#x27;s garment] hang down.&quot; And in Shir HaShirim Rabbah 7:3: Avun bar Ḥisdi said, &quot;There are places where they call and pronounce &#x27;zihara&#x27; as &#x27;sihara&#x27; [the moon].&quot; And in Tanḥuma Ki Tissa 1, this statement is in the name of Avin bar Rav Ḥisda; and in Pesikta Rabbati Ki Tissa (section 2), Avin bar Ḥisda. And in Shir HaShirim Rabbah 7:9: Avun bar Ḥisdi said, &quot;In our place they call the heart-leaves [of a palm] &#x27;sansaniyyah.&#x27;&quot; And in Shabbat 147b, according to the reading of the Rif, the Rosh, and Dikdukei Soferim: Avun bar Rav Ḥisda said in the name of R&#x27; Yoḥanan, &quot;One must tie, etc.&quot; And this is the intention of the Yuḥasin, who cites &quot;Avin bar Ḥisda said in the name of R&#x27; Yoḥanan&quot; at the end of chapter Ḥavit [Shabbat chapter 22].</ab>
+</div>
+</body></text>
+</TEI>

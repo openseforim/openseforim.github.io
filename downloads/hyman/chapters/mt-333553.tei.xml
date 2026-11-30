@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Aḥi bar R&#x27; Yoshiah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/333553.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/333553.html"><head>R&#x27; Aḥi bar R&#x27; Yoshiah</head>
+<ab xml:id="s1" xml:lang="he">אביו ר&#x27; יאשיה היה חבירו דר&#x27; יונתן תנאים בזמן רבי והיה ראש בעיר הוצל בבבל, וכן בנו ר&#x27; אחי, ונזכר תמיד בברייתות ובקידושין עב. יסופר שרבי קודם פטירתו אמר בירתא דסטיא איכא בבבל היום סרו מאחרי המקום - ושמתינהו ר&#x27; אחי בר&#x27; יאשיה. ובגיטין מה. חולק עם אבין, ובספר קדושים-קב חולק עם ר&#x27; חנינא בר אידי, ושם חסר תיבת בר&#x27; יאשיה וקראו שם ר&#x27; אחאי. ובמכילתא תשא פ&quot;א חולק עם ר&#x27; יהודה בן בתירא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">His father, R&#x27; Yoshiah, was the colleague of R&#x27; Yonatan — Tannaim in the time of R&#x27; Yehuda HaNasi — and he was the head in the city of Hutzal in Babylonia, and so too his son R&#x27; Aḥi. He is always mentioned in baraitot. And in Kiddushin 72a it is recounted that R&#x27; Yehuda HaNasi, prior to his passing, said: &quot;There is Birta de-Satya in Babylonia; today they have turned away from following the Omnipresent&quot; — and R&#x27; Aḥi bar R&#x27; Yoshiah excommunicated them. And in Gittin 45a he disputes with Avin [reading uncertain; perhaps &quot;with his father&quot;], and in Sifra Kedoshim 102 he disputes with R&#x27; Ḥanina bar Idi, and there the words &quot;bar R&#x27; Yoshiah&quot; are missing and they called him there R&#x27; Aḥai. And in Mekhilta Ki Tissa chapter 1 he disputes with R&#x27; Yehuda ben Beteira.</ab>
+<ab xml:id="s2" xml:lang="he">ונזכר בשם ר&#x27; אחי בר&#x27; יאשיה עירובין יג., סוטה ב:, מכילתא בר פ&quot;ג, ספרי נשא-ע, חקת-מז. ובשם ר&#x27; אחא בר&#x27; יאשיה מכלתא בא פ&quot;ג, נדרים כ., ובשם ר&#x27; אחאי בר&quot;י אדר&quot;נ רפל&quot;א כלה רבתי פ&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And he is mentioned by the name R&#x27; Aḥi bar R&#x27; Yoshiah in Eruvin 13a, Sotah 2b, Mekhilta Bo chapter 3, Sifrei Naso 70, and Ḥukkat 47. And by the name R&#x27; Aḥa bar R&#x27; Yoshiah in Mekhilta Bo chapter 3, Nedarim 20a; and by the name R&#x27; Aḥai bar R&#x27; Yoshiah in Avot de-Rabbi Natan start of chapter 31, and Kallah Rabbati chapter 2.</ab>
+<ab xml:id="s3" xml:lang="he">ובגיטין יד: יסופר שר&#x27; אחי בר&quot;י היה לו איספקא דכספא בנהרדעא א&quot;ל לר&#x27; דוסתאי בר&#x27; ינאי ולר&#x27; יוסי בר כיפר שיביאו לו, ור&#x27; יוסי ב&quot;כ קראו לו מר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Gittin 14b it is recounted that R&#x27; Aḥi bar R&#x27; Yoshiah had a silver goblet in Nehardea. He said to R&#x27; Dostai bar R&#x27; Yannai and to R&#x27; Yose bar Kippar that they should bring it to him, and R&#x27; Yose bar Kippar called him &quot;Master.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובל&quot;ס שהיה במקום אביו בעיר הוצל ואך עשה מסחר עם אנשי נהרדעא, אבל מנוחתו כבוד בעי נהרדעא כשבת קנב: שהנהו קפולאי דהוו קלפי בארעא דר&quot;נ נחר בהו רב אחאי בר&#x27; יאשיה אתו וא&quot;ל לר&quot;נ - ושאלו ר&quot;נ מאן ניהו מר א&quot;ל אנא אחאי בר יאשיה וכו&#x27;, וגרסת דק&quot;ס רב אחי בר יאשיה. ונשאר אחריו בית מדרשו שהיה נקרא בית ר&#x27; אחי. ורב כשבא לבבל היה שם המפקח כדמובא בירושלמי מעשרות פ&quot;ד ה&quot;ד, סוכה פ&quot;ד ה&quot;ב, קידושין פ&quot;א סה&quot;ז, ע&quot;ז פ&quot;ד ה&quot;א, רב מפקד לבית רב אחי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And without doubt he was in his father&#x27;s place in the city of Hutzal, and only conducted commerce with the people of Nehardea, though his final resting place was in the city of Nehardea, as in Shabbat 152b: &quot;Certain diggers who were digging in the land of Rav Naḥman — Rav Aḥai bar R&#x27; Yoshiah snorted at them. They came and told Rav Naḥman&quot; — and Rav Naḥman asked him, &quot;Who is the Master?&quot; He said to him, &quot;I am Aḥai bar Yoshiah, etc.&quot;, and the version of Dikdukei Soferim is &quot;Rav Aḥi bar Yoshiah.&quot; And his study hall remained after him, which was called the House of R&#x27; Aḥi. And when Rav came to Babylonia he was the supervisor there, as is brought in Yerushalmi Ma&#x27;aserot 4:4, Yerushalmi Sukkah 4:2, Yerushalmi Kiddushin 1:7 (at the end of the halakhah), and Yerushalmi Avodah Zarah 4:1: &quot;Rav instructed the House of Rav Aḥi.&quot;</ab>
+</div>
+</body></text>
+</TEI>

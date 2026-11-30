@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon ben Levi.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715931.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715931.html"><head>R&#x27; Shimon ben Levi.</head>
+<ab xml:id="s1" xml:lang="he">‫נזכר קידושין מ ‪ , :‬אבל המאמר מיבא‬ ‫סוכה נב‪ .‬ושם ר״ש בן לקיש‪,‬‬ ‫ובחולין נז: (לגרסת דק&quot;ס) שאל ר&#x27; יוסי בן נהוראי את ר״ש בן לוי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. He is mentioned in Kiddushin 40b, but the statement is brought in Sukkah 52a, and there [it reads] R&#x27; Shimon ben Lakish; and in Ḥullin 57b (according to the version of Dikdukei Soferim) R&#x27; Yosi ben Nehorai asked R&#x27; Shimon ben Levi.</ab>
+<ab xml:id="s2" xml:lang="he">וכן נזכר תנחומא בהר־ז, ויק״ר פט״ז־ז,</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And likewise he is mentioned in Tanḥuma Behar 7, Vayikra Rabbah 16:7,</ab>
+<ab xml:id="s3" xml:lang="he">‫ומדי שמואל פי״ח־ד מאמרו היק״ כל‬ ‫שהוא רחמן על אכזרים סוף שהוא נעשה‬ ‫אכזר על רחמנים (כצ&quot;ל), ‬ובילקוט שם‬ ‫מובא המאמר ע״ש ריב״ל‪.‬‬ ‫ובילקוט ישעיה רמז שלו ר׳ אבא בשם‬ ‫ר״ש בן לוי ובילקוט שהש״ר רמז תתקפ״ח‬ ‫ר׳ תחליפא דקסרין בש״ר שטעון בן לוי‪,‬‬ ‫וצ״ל בבשהש״ר פ״ד פ׳ נפת בשם ר&#x27;‬ ‫שמעון בן לקיש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">The Hebrew of this paragraph on Wikisource is uncorrected OCR (columns mixed, letters confused). The translation is not reliable; read the scan. and Midrash Shmuel 18:4 [brings] his precious statement: &quot;Whoever is merciful to the cruel, in the end becomes cruel to the merciful&quot; (so one must read), and in the Yalkut there the statement is brought in the name of R&#x27; Yehoshua ben Levi. And in Yalkut Isaiah remez 336 [it reads] R&#x27; Abba in the name of R&#x27; Shimon ben Levi, and in Yalkut Shir HaShirim Rabbah remez 988 [it reads] R&#x27; Taḥlifa of Caesarea in the name of R&#x27; Shimon ben Levi, and one must read as in Shir HaShirim Rabbah chapter 4, on the verse &quot;Your lips drip flowing honey&quot; [Song of Songs 4:11], in the name of R&#x27; Shimon ben Lakish.</ab>
+</div>
+</body></text>
+</TEI>

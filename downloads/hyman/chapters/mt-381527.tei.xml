@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Beroka Ḥoza&#x27;ah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/381527.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/381527.html"><head>R&#x27; Beroka Ḥoza&#x27;ah</head>
+<ab xml:id="s1" xml:lang="he">בתענית כב. יסופר שאליהו היה שכיח גביה, ופ&quot;א היה עומד בשוקא דבי לפט, ושאל לאליהו אם ימצא בשוקא בר עלמא דאתי, א&quot;ל לא, אדהכי והכי חזא לההוא גברא דהוו סיים מסאני אוכמי - א&quot;ל האי בר עלמא דאתי הוא, רהט אבתריה - ובקשו שיספר לו מה מעשיו, אדכי והכי אתו תרי אחי א&quot;ל אליהו הנך נמי בני עלמא דאתי נינהו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Ta&#x27;anit 22a it is recounted that Elijah used to frequent him, and once he was standing in the marketplace of Bei Lapat, and he asked Elijah if there was to be found in the marketplace a son of the World to Come. He said to him, &quot;No.&quot; &quot;Meanwhile, he saw a certain man who was wearing black shoes — he said to him, &#x27;This one is a son of the World to Come.&#x27; He ran after him&quot; — and asked him to tell him what his deeds were. &quot;Meanwhile, two brothers came. Elijah said to him, &#x27;These are also sons of the World to Come.&#x27;&quot;</ab>
+<ab xml:id="s2" xml:lang="he">ובסה&quot;ד מביא מיוחסין ר&#x27; ברוקא אמר רב, וכותב &quot;לא מצאתי&quot; ובמחילה שגגה יצתה מלפני השליט כי ביוחסין מביא הלשון ר&#x27; ברוקא אמר רב ברוקה חוזאה, וסה&quot;ד סבר שהמה ב עניינים ר&#x27; ברוקא אמר רב, ואח&quot;כ ברוקא חזואה, אבל האמת שכונת היוחסין הוא כן, ר&#x27; ברוקה: (אמר) רב ברוקה חוזאה, וכן מובא ביוחסין השלם, אך שם הגרסא שהוה קאי בשוקא ר&#x27; אלישפט.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And in Seder HaDorot he brings from Yuḥasin &quot;R&#x27; Beroka said in the name of Rav,&quot; and writes &quot;I have not found it.&quot; And with all due respect, an error went forth from before the ruler, for in Yuḥasin he brings the wording &quot;R&#x27; Beroka said Rav Beroka Ḥoza&#x27;ah,&quot; and Seder HaDorot thought that they were two matters: &quot;R&#x27; Beroka said in the name of Rav,&quot; and afterward &quot;Beroka Ḥoza&#x27;ah.&quot; However, the truth is that the intention of the Yuḥasin is thus: &quot;R&#x27; Beroka: (he said) Rav Beroka Ḥoza&#x27;ah,&quot; and so it is brought in Yuḥasin HaShalem, except that there the reading is that &quot;he was standing in the marketplace of R&#x27; Elishafat.&quot;</ab>
+</div>
+</body></text>
+</TEI>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥizkiyah bar Yirmeyah</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710741.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710741.html"><head>R&#x27; Ḥizkiyah bar Yirmeyah</head>
+<ab xml:id="s1" xml:lang="he">נזכר במד&#x27; תהילים פצ&quot;ב. ונראה שהוא ר&#x27; חזקיה בשם ר&#x27; ירמיה. וכן קידושין פ&quot;א ה&quot;ז ר&#x27; חזקיה בר ירמיה אם יכול את לשלשל שמועה עד משה וכו&#x27;, וצ&quot;ל בשם ר&#x27; ירמיה כשבת פ&quot;א ה&quot;א־ג:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Midrash Tehillim 92. And it appears that it is R&#x27; Ḥizkiyah in the name of R&#x27; Yirmeyah. And similarly, [in] Yerushalmi Kiddushin 1:7: R&#x27; Ḥizkiyah bar Yirmeyah [said], &quot;If you can trace a tradition back to Moses, etc.,&quot; and one must read &quot;in the name of R&#x27; Yirmeyah,&quot; as in Yerushalmi Shabbat 1:1 (3b).</ab>
+</div>
+</body></text>
+</TEI>

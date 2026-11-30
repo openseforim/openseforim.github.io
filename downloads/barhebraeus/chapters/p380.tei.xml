@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 380</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p380.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p380.html"><head>Page 380</head>
+<ab xml:id="s1" xml:lang="syr">386 ܡܲܟ݂ܬܒܲܢܘܼܬ݂ ܐܲܒ݂ܢܹܐ ܕܒܲܪ ܬܸܒܪ̈ܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">386 Chronography of Bar Hebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܸܕܲܡ ܒܲܝܢܵܬ݂(ܡܸܨܥܲܬ݂) ܬܪܹܝܢ ܢܲܚ̈ܠܝܼܢ ܥܲܡܝ̈ܩܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">something between (in the middle of) two deep ravines,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܠܹܝܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and he attacked it,</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܲܫܠܼܡ̣ܘܼܗ ܡܵܪܹ̈ܝܗ̇ ܒܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and its masters surrendered it in peace.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܝܲܗ̣ܒܵܗ̇ ܠܢܵܐܨܸܪ ܐܲܠ̄ܕܝܼܢ ܡܲܢܓܘܼܪܵܣ ܒܲܪ ܟܘܼܡܵܐܪܬܲܟ݁ܝܼܢ ܥܲܒ݂ܕܵܐ ܕܡܘܼܓܵܐܗܹܕ ܐܲܠ̄ܕܝܼܢ ܒܲܪ ܒܘܼܙܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And he gave it to Nasir al-Din Manguras bar Kumartakin, the slave of Mujahid al-Din bar Buzan.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܐܵܦ ܠܫܘܼܓ݂ܪܒܲܟܵܐܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And he also took Shughr-Bakas.</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܙܲܠ̣ ܠܕ݂ܸܪܒ݁ܤܵܐܓ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And from there he went to Darbsak,</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܲܩ̣ܪܸܒ݂ ܥܠܹܝܗ̇ ܘܢܲܤ̣ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">and he attacked it and took it.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܐܸܙܲܠ̣ ܬܘܼܒ݂ ܥܲܠ ܒܲܓ݂ܪܵܐܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And he went again against Baghras;</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܠܲܝܬ ܗ̄ܘ̣ܵܐ ܒܵܗ̇ ܡܲܩܪ̈ܒ݂ܵܢܹܐ ܕܤܵܦ̇ܩܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">and there were not enough warriors in it,</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܐܲܫܠܡܵܗ̇ ܪܹܫܵܐ ܕܕܵܘܲܝ̈ܵܐ ܕܒ݂ܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">and the chief of the Templars who was in it surrendered it.</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܟܲܕ݂ ܟܠܗܹܝܢ ܗܵܠܹܝܢ ܕܘܼ̈ܟ݁ܝܵܬ݂ܵܐ ܥܲܡ ܛܲܝܵܝܹ̈ܐ ܗ݀ܘܲܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">And when all these places fell to the Arabs,</ab>
+<ab xml:id="s13" xml:lang="syr">ܕܚܸܠܼܘ ܐܲܢܛܝ̈ܘܿܟ݂ܵܝܹܐ ܤܲܓ݁ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">the people of Antioch were very afraid,</ab>
+<ab xml:id="s14" xml:lang="syr">ܝܲܬ݁ܝܼܪܵܐܝܼܬ݂ ܥܲܠ ܕܐܸܤ̣ܬ݁ܟܲܪ ܐܘܼܪ̈ܚܵܬ݂ܵܐ ܒܐܲܦܲܝ̈ܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">especially because the roads were blocked before them,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܸܬ݂ܟ݁ܠ̣ܝܼ ܥܒ݂ܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and grain was cut off.</ab>
+<ab xml:id="s16" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܐܸܬ݂ܡܲܟܲܟ݂ ܦܪܲܝܢܣ ܠܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Therefore the Prince humbled himself before Saladin,</ab>
+<ab xml:id="s17" xml:lang="syr">ܘܫܲܕܲܪ ܒܥ̣ܵܐ ܫܲܝܢܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">and sent requesting peace.</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܲܥ̣ܒܲܕ݂ ܥܲܡܹܗ ܫܲܝܢܵܐ ܡܸܬ݂ܚܵܐ ܕܲܬ݂ܡܵܢܝܵܐ ܝܲܪ̈ܚܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And he made peace with him for a period of eight months,</ab>
+<ab xml:id="s19" xml:lang="syr">ܘܲܫܒܲܩ̣ ܘܐܸܙܲܠ̣ ܠܚܵܠܵܒܲ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">and left and went to Aleppo.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܐܸܙܲܠ ܠܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And from there he went to Damascus,</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܐܸܬ݁ܬ݁ܢܝܼܚ̣ ܩܲܠܝܼܠ ܝܵܘ̈ܡܵܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">and rested for a few days.</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܲܢܦܲܩ̣ ܐܸܙܲܠ̣ ܫ̣ܪܵܐ ܥܲܠ ܨ̇ܦܵܕ ܘܐܲܩ̣ܪܸܒ݂ ܥܠܹܝܗ̇ ܩܲܫܝܵܐܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">And he set out and went and encamped against Safed and attacked it fiercely,</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܐܲܫܠ̱ܡ̣ܘܼܗ̇ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">and they surrendered it to him.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܢ̣ܤܲܒ݂ ܐܦ ܠܡܵܚܘܼܙ ܟܵܘܟ݁ܒ݂ܵܐ ܒܵܬܲܪ ܐܘܼܠܨܵܢܵܐ ܤܲܓ݁ܝܵܐܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And he also took the fortress of Kawkab after great distress.</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܒ݂ܵܗ̇ ܒܗܵܕܹܐ ܫܲܢ̄ܬܵܐ ܡܝܼܬ݂ ܡܘܼܵܦܲܩ ܐܲܤܥܵܕ ܐܵܤܝܵܐ ܕܲܪܡܤܘܿܩܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">And in this same year died Muwaffaq As&#x27;ad, the physician of Damascus,</ab>
+<ab xml:id="s26" xml:lang="syr">ܕܡܸܬ݂ܝܼܕܲܥ ܒܲܪ ܡܝܼܛܪܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">who was known as Ibn al-Mitran.</ab>
+<ab xml:id="s27" xml:lang="syr">ܗܵܢܵܐ ܓܹܝܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">For this man,</ab>
+<ab xml:id="s28" xml:lang="syr">ܡܸܛܠ ܐܝܼܩܵܪܵܐ ܕܥܵܠܡܵܐ ܥܵܒ݂ܘܿܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">because of the honor of the passing world,</ab>
+<ab xml:id="s29" xml:lang="syr">ܫܒܲܩ̣ ܬܵܘܕܝܼܬܹܗ ܘܐܲܗܓܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">abandoned his faith and converted to Islam.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܲܗܘ݀ܵܘ ܠܹܗ ܢܸܟ݂ܤܹ̈ܐ ܤܘܿܓܵܐܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And he acquired great wealth,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܐܲܡ̣ܟ݂ܪܹܗ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܒܲܚܕ݂ܵܐ ܡ̣ܢ ܐܲܡ̈ܗܵܬܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and Saladin betrothed him to one of his maidservants.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܙܲܒ݂ܢܵܐ ܙܥܘܿܪܵܐ ܡܝܼܬ݂:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And after a short time he died,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܐܸܒܲܕ݂ ܫܡܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and his name perished.</ab>
+<ab xml:id="s34" xml:lang="syr">ܐܵܦ ܓܹܝܪ ܘܒ݂ܵܬܲܪ ܡܵܘܬܹܗ ܕܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܐܸܬ݂ܚܲܙܝܲܬ݀ ܐܲܢ̄ܬ݁ܬܹܗ ܥܲܡ ܛܲܠܝܵܐ ܕܲܪܚܝܼܡ ܗ̄ܘܵܐ ܥܠܵܘܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">For even after the death of Saladin his wife was seen with a boy who was dear to him,</ab>
+<ab xml:id="s35" xml:lang="syr">ܟܲܕ݂ ܟܵܪܟ݁ܝܼܢ ܥܲܠ ܒܵܬܹ̈ܐ ܕܐܲܚܝ̈ܕܹܐ ܘܫܵܐ̇ܠܝܼܢ ܙܸܕ݂ܩܬ݂ܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">as they went round to the houses of the notables and begged for alms.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܒܲܫܢܲܬ݂ .ܬܩܦܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And in the year 585</ab>
+<ab xml:id="s37" xml:lang="syr">ܕܚܵܐܪܹܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">of Harim,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܡܛܵܐ ܥܕܲܡܵܐ ܠܫܝܼܚ(ܠܫ̣ܚܝ):</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and reached as far as Shayzar (al-Shih):</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܩܲܛܸܠ ܛܲܝܵܝܹ̈ܐ ܥܲܡ ܟܪܸ̈ܤܛܝܵܢܹܐ ܐܲܟ݂ܚ̄ܕܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and he killed Arabs together with Christians.</ab>
+<ab xml:id="s40" xml:lang="syr">ܘܐܲܪܢܵܐܛ ܡܵܪܵܐ ܕܨܲܝܕܵܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">And Reynald, the lord of Sidon,</ab>
+<ab xml:id="s41" xml:lang="syr">ܗܵܘ̇ ܕܟܲܕ݂ ܐܸܬ݂ܢܲܤ̣ܒܲܬ݀ ܡܸܢܹܗ ܐܸܙܲܠ̣ ܥ̣ܡܲܪ ܒܲܫܩܝܼܦܵܐ ܕܐܲܪܢܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">who, when it had been taken from him, went and dwelt in the cliff of Arnun (Beaufort),</ab>
+<ab xml:id="s42" xml:lang="syr">ܟܲܕ݂ ܢ̣ܤܲܒ݂ ܡܸܠܬ݂ܵܐ ܡ̣ܢ ܨܲܠܵܐܚ ܐܲܠܕܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">having received a promise from Saladin,</ab>
+<ab xml:id="s43" xml:lang="syr">ܢܦܲܩ ܠܘܵܬܹܗ ܘܲܒ݂ܥܵܐ ܡܸܢܹܗ ܬܸܢܘܲܝ ܥܕܲܡܵܐ ܠܲܬ݂ܠܵܬ݂ܐ ܝܲܪ̈ܚܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">came out to him and requested of him a condition for up to three months,</ab>
+<ab xml:id="s44" xml:lang="syr">ܕܢܲܦ̮ܸܩ ܐ̄ܢܵܫܵܘ̈ܗܝ ܡ̣ܢ ܨܘܿܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">so that he might bring out his people from Tyre,</ab>
+<ab xml:id="s45" xml:lang="syr">ܘܗܵܝܕܲܝܢ ܢܸܤܲܒ݂ ܕܘܼܟ݁ܬ݂ܵܐ ܕܤܵܦܵܩܵܐ ܠܹܗ ܒܐܲܬ݂ܪܵܐ ܕܕܲܪܡܤܘܿܩ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">and then take a place that would be sufficient for him in the territory of Damascus,</ab>
+<ab xml:id="s46" xml:lang="syr">ܘܢܲܫܠܸܡ ܫܩܝܼܦܵܐ ܗܵܘ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">and surrender that cliff.</ab>
+<ab xml:id="s47" xml:lang="syr">ܐܲܦܸܣ̣ ܠܹܗ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">Saladin permitted him.</ab>
+<ab xml:id="s48" xml:lang="syr">ܗܵܝܕܲܝܢ ܐܲܪܓܸܫ̣ ܨܲܠܵܐܚ ܐܲܠ̄ܕܝܼܢ ܕܲܡܫܲܕܵܠܘܼ ܡܫܲܕ݂ܸܠ ܠܹܗ ܐܲܪܢܵܐܛ ܒܲܥܪܝܼܡܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">Then Saladin perceived that Reynald was deceitfully flattering him in his craftiness,</ab>
+<ab xml:id="s49" xml:lang="syr">ܘܲܕܠܵܐ ܫܵܠ̈ܵܐ ܡ̣ܢ ܚܦܵܪ ܚܹܐܪܝܼܬ݂ܵܐ ܘܒܸܢܝܵܢ ܫܘܼܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and that he did not cease from digging the ditch and building the wall.</ab>
+<ab xml:id="s50" xml:lang="syr">ܒܲܕ݂ܓ݂ܘܿܢ ܒܚܲܕ݂ ܡ̣ܢ ܝܵܘ̈ܡܵܬ݂ܵܐ ܟܲܕ݂ ܢܦܲܩ̣ ܠܘܵܬ݂ ܨܲܠܵܐܚ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">Therefore, on one of the days when he came out to Saladin</ab>
+<ab xml:id="s51" xml:lang="syr">585 ܕܛܲܝܵܝܹ̈ܐ؟) ܢܦܲܩ̣ ܒܘܿܗܵܝܡܘܿܢܕ̄ ܦܪܲܝܢܣ ܕܐܲܢܛܝܵܟ݂: ܘܲܫܒ݂ܵܐ ܠܐܲܬ݂ܪܵܐ</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">[Footnote:] 585 of the Arabs? Bohemond, the Prince of Antioch, went out and took captives in the territory</ab>
+</div>
+</body></text>
+</TEI>

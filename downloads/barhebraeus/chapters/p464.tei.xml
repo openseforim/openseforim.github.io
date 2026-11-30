@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 464</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p464.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p464.html"><head>Page 464</head>
+<ab xml:id="s1" xml:lang="syr">ܡܸܟ݂ܬܵܒ݂ܵܢܘܼܬ݂ ܙܲܒ݂̈ܢܹܐ ܕܒܲܪ ܥܸܒ݂ܪܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">The Chronography of Barhebraeus.</ab>
+<ab xml:id="s2" xml:lang="syr">ܐܲܩ̣ܪܸܒ݂ܘ ܥܠܹܝܗ̇ ܐܲܪܒ݁̇ܥܝܼܢ ܝܵܘ̈ܡܝܼܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">They fought against it for forty days,</ab>
+<ab xml:id="s3" xml:lang="syr">ܚܲܒ݂ܘ ܓܵܘܵܝܹ̈ܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and those within were defeated.</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܲܢܦܲܩܼܘ ܐ̄ܢܵܫ̈ܝܼܢ ܡ̣ܢ ܪܵܘܼܪ̈ܒ݂ܵܢܹܐ ܕܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And some of the magnates of the city went out,</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܲܢ݂ܤܲܒ݂ܘ ܡܸܠܬ݂ܵܐ ܠܚܲܝܼ̈ܝ̈ܗܘܿܢ ܡ̣ܢ ܟ݂ܵܐܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">and received a promise of safety for their lives from the Khan.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܗܵܢܘܿܢ ܡܲܩܪ̈ܒ݂ܵܢܹܐ ܟܠܗܘܿܢ ܝܼܬܸܒ݂ܘ ܒܲܤܦܝܼ̈ܢܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And all those warriors embarked in boats,</ab>
+<ab xml:id="s7" xml:lang="syr">ܘܲܥܪܲܩܼܘ ܒܢܲܗܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">and fled down the river.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܐܸܫܬܲܠܲܛ̣ ܟܵܐܢ ܥܠܹܝܗ̇ ܕܲܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And the Khan took control of the city,</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܲܠܐ̄ܢܵܫ ܠܵܐ ܐܲܗܲܪ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">and he did not harm anyone in it.</ab>
+<ab xml:id="s10" xml:lang="syr">ܘܡ̣ܢ ܬܲܡܵܢ ܫܲܪܝܼ ܠܡܸܬ݂ܓܵܘܵܝܘܼ ܒܐܲܬ݂ܪ̈ܵܘܵܬ݂ܵܐ ܗܵܢܘܿܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">And from there he began to penetrate into those countries.</ab>
+<ab xml:id="s11" xml:lang="syr">ܡܲܠܟܵܐ ܕܹܝܢ ܕܟ݂ܵܬܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Now the king of the Cathayans,</ab>
+<ab xml:id="s12" xml:lang="syr">ܗܵܘ̇ ܕܐܲܠܬܘܿܢ ܟ݂ܵܐܢ ܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">the one who was called Altan Khan, that is,</ab>
+<ab xml:id="s13" xml:lang="syr">ܡܵܠܹܟ ܕܲܗܒ݂ܵܐ ܡܸܬ݂ܩܪܸܐ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&#x27;the Golden King&#x27;,</ab>
+<ab xml:id="s14" xml:lang="syr">ܟܲܢܸܫ̣ ܚܲܝܠܹܗ ܡܵܐܐ ܐܲܠܦܲܝ̈ܐ ܓܲܒ݂ܪܹ̈ܐ ܚܠܝܼܨܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">gathered his army, one hundred thousand seasoned men,</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܫܲܕܲܪ ܐܸܢܘܿܢ ܠܐܘܼܪܥܵܐ ܕܬ݂ܵܬܵܪ̈ܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">and sent them to confront the Tatars.</ab>
+<ab xml:id="s16" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܵܘ ܚܕܲܪܘ ܐܸܢܘܿܢ ܠܬܵܬܵܪ̈ܵܝܹܐ ܐܲܝܵܟ݂ ܥܸܙܲܩܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">And when they arrived, they surrounded the Tatars like a ring,</ab>
+<ab xml:id="s17" xml:lang="syr">ܡܸܛܠ ܕܤܲܓ݁ܝܼ ܚܲܝ̈ܠܬ݂ܵܢܹܐ ܗ̄ܘ̣ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">because they were very mighty.</ab>
+<ab xml:id="s18" xml:lang="syr">ܟܵܐܢ ܕܹܝܢ ܟܲܕ݂ ܚ̣ܙܵܐ ܬܘܼܩܦܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Now when the Khan saw their strength,</ab>
+<ab xml:id="s19" xml:lang="syr">ܒܦܘܼܪܤܵܐ ܐ̄ܚܪܹܢܵܐ ܐܸܬ݂ܚܲܫܲܚ̣:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">he made use of another stratagem:</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܠܚܲܪܵܫܹܐ ܘܐܵܫ̈ܘܿܦܹܐ ܕܥܲܡܹܗ ܠܡܲܦܵܩܘܼ ܟܹܐܦܵܐ ܕܡܸܛܪܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">he commanded the sorcerers and enchanters who were with him to bring out the rain-stone.</ab>
+<ab xml:id="s21" xml:lang="syr">ܘܟܲܕ݂ ܐܲܦܩܼܘܼܗ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">And when they brought it out,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܫܲܡ̣ܠܝܼܘ ܐ̄ܪ̈ܵܙܲܝܗܘܿܢ ܬܠܵܬ݂ܵܐ ܐܝܼܡܵܡ̈ܝܼܢ ܘܲܬ݂ܠܵܬ݂ܐ ܠܲܝ̈ܠܵܘܿܵܢ ܫܲܪܝܼܘ ܡܸܛܪܹ̈ܐ ܘܙܵܪ̈ܝܼܦ̮ܝܵܬܵܐ ܥܲܫܝܼ̈ܢܵܬ݂ܵܐ ܠܡܸܚܲܬ݂ ܥܲܠ ܟ݂ܵܬܵܝܹ̈ܐ ܥܲܡ ܬܲܠܓܵܐ ܬܘܼܒ݂ ܩܲܫܝܵܐ ܘܩܘܼܪܵܐ ܘܥܲܪܝܵܐ ܒܝܵܘ̈ܡܵܬ݂ܵܐ ܕܬܲܡܘܼܙ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and performed their rituals for three days and three nights, heavy rains and violent downpours began to fall upon the Cathayans, together with severe snow, cold, and frost, in the days of Tammuz (July).</ab>
+<ab xml:id="s23" xml:lang="syr">ܗܵܝܕܹܲܝܢ ܬܵܬܵܪܵܝܹܐ ܐܲܝܟ݂ ܕܐܒܹ̈ܐ ܕܲܡܒܲܤܒ݁ܤܝܼܢ ܠܥܵܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Then the Tatars, like wolves that tear sheep to pieces,</ab>
+<ab xml:id="s24" xml:lang="syr">ܒܲܤܒܸܤܘ ܐܸܢܘܿܢ ܠܟ݂ܵܬܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">tore the Cathayans to pieces,</ab>
+<ab xml:id="s25" xml:lang="syr">ܘܲܬ݂ܒܲܪܘ ܐܸܢܘܿܢ ܬܒ݂ܵܪܬ݂݂ܵܐ ܒܝܼܫܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">and crushed them with a terrible defeat.</ab>
+<ab xml:id="s26" xml:lang="syr">ܐܲܠܬܘܿܢ ܟܵܐܢ ܕܹܝܹܢ ܥ̣ܪܲܩ ܠܲܡܕܝܼܢܲܬ݂ ܡܲܠܟ݁ܘܼܬܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Then Altan Khan fled to his royal city,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܟܲܢܸܫ̣ ܢܸܫܵܘ̈ܗܝ ܘܝܲܠܕܵܘ̈ܗܝ ܘܐܲܚܵܘ̈ܗܝ ܘܲܐ̄ܚܝܵܢܵܘ̈ܗܝ ܟܠܗܘܿܢ ܠܦܵܠܵܛܝܼܢ ܕܝܼܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and gathered his wives, his children, his brothers, and all his kinsmen into his palace.</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܦ݂ܩܲܕ݂ ܠܥܲܒ݂ܕܵܘ̈ܗܝ ܟܠܗܘܿܢ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">And he commanded all his servants,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܟܵܫܘ ܟܵܫ̈ܝܵܬ݂ܵܐ ܤܲܓ݁ܝ̈ܐܬܵܐ ܕܩܲܝ̈ܤܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and they heaped up many piles of wood,</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܐܵܘܼܚܸܕܘ ܒܗܘܿܢ ܢܘܼܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">and set fire to them,</ab>
+<ab xml:id="s31" xml:lang="syr">ܘܝܼܩܸܕ݂ ܗ݀ܘ ܘܟܲܠܗܘܿܢ ܗܵܢܘܿܢ ܕܝܼܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">and he and all those belonging to him were burned.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܐܸܬܵܘ ܚܲܝ̈ܠܵܘܵܬ݂݂ܵܐ ܕܲܡܓ݂ܘܼܠܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And the armies of the Mongols came,</ab>
+<ab xml:id="s33" xml:lang="syr">ܘܒܲܙܘܼܗ̇ ܠܗܵܝ̇ ܡܕܝܼܢ̄ܬܵܐ ܕܲܫܡܵܗ̇ ܢܲܐܡܟܝܼܢܲܓ ܘܤܘܿܓ݂ܵܐܐ ܐܡܕܝܼܢܵܬ݂ܵܐ ܐ̄ܚܪ̈ܵܢܵܝܵܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">and plundered that city, which was called Namking {OCR? / Nanjing / Zhongdu}, and many other cities;</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܩܲܛܸܠܼܘ ܒܗܹܝܢ ܤܲܓ݁ܝ̈ܐܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">and they killed many in them,</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܲܢܲܤܲܒ݂ܘ ܒܢܲܝ̈ܵܐ ܘܲܒ݂ܲܢܵܬܵܐ ܐܲܤܝܼܪܹ̈ܐ ܪ̈ܓ݂ܝܼܓܹܐ ܘܫܲܦܝܼܪܹ̈ܐ ܕܠܵܐ ܡܸܢܝܵܢ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">and took countless desirable and handsome boys and girls as captives.</ab>
+<ab xml:id="s36" xml:lang="syr">ܘܗܵܟܲܢܵܐ ܗ̣ܦܲܟ݂ ܡ̣ܢ ܬܲܡܵܢ ܟ݂ܵܐܢ ܒܚܲܕܘܼܬܵܐ ܪܲܒ݁ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">And so the Khan returned from there with great joy,</ab>
+<ab xml:id="s37" xml:lang="syr">ܘܲܡܛܵܐ ܠܛܘܼܪܹ̈ܐ ܕܩܵܪܵܐ ܩܘܼܪܵܡ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">and reached the mountains of Karakorum,</ab>
+<ab xml:id="s38" xml:lang="syr">ܘܲܒ݂ܢܵܐ ܡܕܝܼܢ̄ܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">and built a city,</ab>
+<ab xml:id="s39" xml:lang="syr">ܘܲܩ݂ܪܵܗ̇ ܐܘܲܪܕܘܼܒܵܐܠܝܼܩ ܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">and called it Ordu-Balik, that is,</ab>
+<ab xml:id="s40" xml:lang="syr">ܡܕܝܼܢܲܬ݂ ܡܲܫܪܝܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">&#x27;the City of the Camp&#x27;;</ab>
+<ab xml:id="s41" xml:lang="syr">ܝܵܘܡܵܢܵܐ ܕܲܝܢ ܡܕܝܼܢ̄ܬܵܐ ܕܩܵܪܵܐ ܩܘܼܪܵܡ ܡܸܬ݂ܝܲܕ݂ܥܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">today, however, it is known as the city of Karakorum.</ab>
+<ab xml:id="s42" xml:lang="syr">ܘܐܲܝܼܬ݁ܝܼ ܠܵܗ̇ ܐܘܼܡܵܢܹ̈ܐ ܘܥܵܡ̇ܘܿܪܹ̈ܐ ܡ̣ܢ ܐܲܬ݂ܪܵܐ ܕܟ݂ܵܬܵܝܹ̈ܐ ܘܐܲܬ݂ܪ̈ܵܘܵܬ݂݂ܵܐ ܕܛܲܝܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">And he brought craftsmen and inhabitants to it from the land of the Cathayans and from the lands of the Arabs (Muslims),</ab>
+<ab xml:id="s43" xml:lang="syr">ܘܐܲܥ̣ܡܲܪ ܒܵܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">and settled them in it.</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܟܲܕ݂ ܒܵܗ̇ ܒܚܲܕ݂ܘܼܬ݂ܵܐ ܕܙܵܟ݂ܘܼܬܵܐ ܕܲܗܘܵܬ݂ ܠܹܗ ܠܟ݂ܐܢ ܥܢܸܐ ܗ̄ܘ̣ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And while the Khan was occupied with the joy of the victory that had been granted to him,</ab>
+<ab xml:id="s45" xml:lang="syr">ܥ̣ܢܲܕ݂ ܬܘܼܠܝܼ ܐܲܚܘܼܗܝ ܙܥܘܿܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">his younger brother Tolui passed away,</ab>
+<ab xml:id="s46" xml:lang="syr">ܗܵܘ̇ ܕܤܲܓ݁ܝܼ ܪܚܝܼܡ 86a</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">the one who was very much beloved...</ab>
+</div>
+</body></text>
+</TEI>

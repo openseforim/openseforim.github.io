@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Taḥlifa of Caesarea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/334443.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/334443.html"><head>R&#x27; Taḥlifa of Caesarea</head>
+<ab xml:id="s1" xml:lang="he">נזכר ר&quot;ה פ&quot;ד ה&quot;ח, תענית רפ&quot;ב, נדרים פ&quot;א ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Yerushalmi Rosh Hashanah 4:8, Yerushalmi Ta&#x27;anit at the start of chapter 2, [and] Yerushalmi Nedarim 1:2.</ab>
+<ab xml:id="s2" xml:lang="he">ור&#x27; זעירא הקשה לו סוטה ספ&quot;ה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And R&#x27; Zeira raised a difficulty against him in Yerushalmi Sotah at the end of chapter 5.</ab>
+<ab xml:id="s3" xml:lang="he">ובש&quot;ר רפכ&quot;ה אמר כשם ר&#x27; פילא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And in Shemot Rabbah at the start of chapter 25 he spoke in the name of R&#x27; Pila.</ab>
+<ab xml:id="s4" xml:lang="he">ובפדר&quot;כ ז. ר&#x27; יודין ור&#x27; לוי ור&#x27; תחליפא קיסריא ור&quot;ל חד אמר וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Pesikta de-Rav Kahana 7a: &quot;R&#x27; Yudan and R&#x27; Levi and R&#x27; Taḥlifa of Caesarea and Resh Lakish, one said, etc.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">ובמ&quot;ר פ&quot;יב-טו ר&#x27; תחליפא דמן קסרין ורשב&quot;ל וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Bamidbar Rabbah 12:15: &quot;R&#x27; Taḥlifa from Caesarea and R&#x27; Shimon ben Lakish, etc.&quot;</ab>
+<ab xml:id="s6" xml:lang="he">ובסה&quot;ד מביא שאמר בשם ר&#x27; שמעון בן לוי מילקטו שה&quot;ש רמז תתקפ&quot;ח וצ&quot;ל כבשהש&quot;ר פ&quot;ד פסוק נפת ר&#x27; הונא ור&#x27; תחליפא קיסריי בש&quot;ר שמעון בן לקיש.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And in Seder ha-Dorot he brings that he spoke in the name of R&#x27; Shimon ben Levi from Yalkut Shir ha-Shirim remez 988, and one must read as in Shir ha-Shirim Rabbah chapter 4 on the verse &quot;Your lips drip flowing honey&quot; [4:11]: &quot;R&#x27; Huna and R&#x27; Taḥlifa of Caesarea in the name of R&#x27; Shimon ben Lakish.&quot;</ab>
+</div>
+</body></text>
+</TEI>

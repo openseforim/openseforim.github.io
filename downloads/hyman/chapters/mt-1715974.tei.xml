@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Shimon ben Netanel.</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1715974.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1715974.html"><head>R&#x27; Shimon ben Netanel.</head>
+<ab xml:id="s1" xml:lang="he">הוא היה תלמיד הרביעי מחמשה תלמידיו הגדולים דרבי יוחנן בן זכאי, כאבות פ״ב מ״ח, ורבו אמר עליו שהוא ירא שמים, וכשאמר להם צאו וראו איזהו דרך ישרה שיבור לו האדם אמר ר״ש בן נתנאל הרואה את הנולד, ואיזהו</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the fourth disciple among the five great disciples of R&#x27; Yoḥanan ben Zakkai, as in Avot 2:8, and his teacher said of him that he was a fearer of Heaven. And when he said to them, &quot;Go out and see which is the straight path that a person should choose for himself,&quot; R&#x27; Shimon ben Netanel said, &quot;One who foresees the consequences.&quot; And [when he asked,] &quot;Which is</ab>
+<ab xml:id="s2" xml:lang="he">דרך רעה שיתרחק ממנה האדם אמר הלוה ואינו משלם וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">the evil path from which a person should distance himself,&quot; he said, &quot;One who borrows and does not repay, etc.&quot;</ab>
+<ab xml:id="s3" xml:lang="he">ונשאר לנו ממנו מאמרו היקר שם מ״יג הוי זהיר בק״ש ובתפלה, וכשאתה מתפלל אל תעש תפלתך קבע אלא רחמים — ואל תהי רשע בפני עצמך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And there remains to us from him his precious saying there, mishnah 13: &quot;Be careful in the recitation of Shema and in prayer, and when you pray, do not make your prayer a fixed routine, rather [a plea for] mercy — and do not be wicked in your own eyes.&quot;</ab>
+<ab xml:id="s4" xml:lang="he">ובירושלמי חגיגה פ&quot;ב ה&quot;א שרי&quot;בז ותלמידיו הלכו בדרך ור&quot;א בן ערך דרש במעשה מרכבה וכיון ששמעו ר&#x27; יוסף הכהן ור״ש בן נתנאל אף הם פתחו במעשה מרכבה — ויצתה ב״ק וא&quot;ל הרי המקום פנוי לכם והטרקלין מוצע לכם אתם ותלמידיכם מזומנין לכת שלישית, ובחגיגה יד. מובא המעשה ושם הגרסא ר׳ יהושע ולא ר״ש בן נתנאל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And in Yerushalmi Ḥagigah 2:1, [it is related] that R&#x27; Yoḥanan ben Zakkai and his disciples were walking on the road, and R&#x27; Elazar ben Arakh expounded the Account of the Chariot, and when R&#x27; Yosef ha-Kohen and R&#x27; Shimon ben Netanel heard, they too began [to expound] the Account of the Chariot — and a heavenly voice went forth and said to them, &quot;Behold, the place is cleared for you and the dining hall is spread out for you; you and your disciples are designated for the third class.&quot; And in Ḥagigah 14a the incident is brought, and there the reading is R&#x27; Yehoshua and not R&#x27; Shimon ben Netanel.</ab>
+<ab xml:id="s5" xml:lang="he">ומצינו בתוספתא ע״ז פ״ג מעשת בר״ג הזקן שהשיא את בתו לשמעון בן נתנאל הכהן ופסק עמו ע״מ שלא תעשה טהרות על גביו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And we find in Tosefta Avodah Zarah chapter 3 an incident concerning Rabban Gamliel the Elder, that he married his daughter to Shimon ben Netanel ha-Kohen and stipulated with him on condition that she would not prepare pure things in reliance on him.</ab>
+</div>
+</body></text>
+</TEI>

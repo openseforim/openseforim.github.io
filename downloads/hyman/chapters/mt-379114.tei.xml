@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Bunyas ben Bunyas</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/379114.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/379114.html"><head>Bunyas ben Bunyas</head>
+<ab xml:id="s1" xml:lang="he">בעירובין פה: שאתא לקמיה דרבי אמר להו פנו מקום לבן מאה שנה - א&quot;ל ריבר&quot;י רבי, אביו של זה יש לו אלף ספינות בים וכנגדם אלף עיירות ביבשה א&quot;ל רבי לכשתגיע אצל אביו של זה אמור לו אל תשגרהו בכלים הללו לפני, ובערוך ערך סבן גורס בן ננס, וברש&quot;י כתב יש גורסין שהיה תלמידו דרבי, ובעירובין פג. כי אתא רב דימי אמר, שיגר בוניוס לרבי מודיא דקונדיס דמן נאוסא וגרסת דק&quot;ס בן בוניס, ובגיטין נט. בונייס בן בונייס שלח לרבי כלי פשתן יקרים, ופירש&quot;י ישראל עשיר היה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">In Eruvin 85b, that &quot;he came before R&#x27; Yehuda HaNasi. He said to them: &#x27;Clear a place for the owner of a hundred maneh [worth of fine garments]&#x27; — R&#x27; Yishmael bar R&#x27; Yose said to him: &#x27;My master, the father of this one has a thousand ships on the sea, and corresponding to them a thousand towns on dry land.&#x27; R&#x27; Yehuda HaNasi said to him: &#x27;When you reach the father of this one, say to him: Do not send him before me in these garments.&#x27;&quot; And in the Arukh, entry &quot;Saban&quot;, he reads &quot;Ben Nanas&quot;, and in Rashi he wrote: &quot;There are those who read that he was a disciple of R&#x27; Yehuda HaNasi.&quot; And in Eruvin 83a: &quot;When Rav Dimi came, he said: Bunyus sent to R&#x27; Yehuda HaNasi a modius of artichokes that came from Nausa,&quot; and the reading of Dikdukei Soferim is &quot;Ben Bunyas&quot;. And in Gittin 59a: &quot;Bunyas ben Bunyas sent to R&#x27; Yehuda HaNasi precious linen garments,&quot; and Rashi explained: &quot;He was a wealthy Israelite.&quot;</ab>
+</div>
+</body></text>
+</TEI>

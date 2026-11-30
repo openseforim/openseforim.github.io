@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Barhebraeus, Chronography: Page 131</title>
+<author>Gregory Barhebraeus</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/barhebraeus/p131.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. Paul Bedjan, Paris 1890 (scan: University of Toronto) <ref target="https://archive.org/details/ketabademadatbez00barhuoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Kraken OCR with Beth Mardutho&#x27;s Qoruyo models for East Syriac. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/barhebraeus/p131.html"><head>Page 131</head>
+<ab xml:id="s1" xml:lang="syr">ܒܠܐ ܝܚ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Page 131.</ab>
+<ab xml:id="s2" xml:lang="syr">ܡܠܹ̈ܐ ܐܲܪܒܝܐ ܘܟܲܕ݂ ܐܸܙܲܠ̣ ܠܬܲܪܩܝܼ ܒܲܩܪܵܒ݂ܵܐ ܕܥܲܡ ܒܘܼܠܓܵܪܵܝܹ̈ܐ ܐܵܦ ܬܲܡܵܢ ܪܵܘܹ̇ܐ ܘܡܸܫܬܲܪܲܚ ܒܲܕܓ݂ܘܿܢ ܪܹ̈ܫܵܢܹܐ ܐܸܬ݂ܐܵܘܝܼܘ ܥܲܡ ܐܸܡܹܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">fourteen years. And when he went to Thrace in the war with the Bulgars, there too he drank and caroused; therefore the leaders agreed with his mother,</ab>
+<ab xml:id="s3" xml:lang="syr">ܘܟܲܕ݂ ܗ̣ܦܲܟ݂ ܟܸܚܠܲܬ݀ ܐܸܢܹܝܢ ܠܥܲܝܢܵܘ̈ܗܝ ܘܐܸܤܬ݁ܡܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">and when he returned, she put antimony into his eyes, and he was blinded;</ab>
+<ab xml:id="s4" xml:lang="syr">ܘܐܲܡܠ̣ܟܲܬ̤ ܗ݀ܝܼ ܠܚܘܿܕܝܹܗ̇.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">and she reigned alone.</ab>
+<ab xml:id="s5" xml:lang="syr">ܘܥܸܒ݂ܕܲܬ̤ ܬܪܲܝܵܢܵܗ̇ ܘܪܹܫܵܐ ܕܦܲܛܪ̈ܝܼܩܝܘܿ ܠܐܸܛܝܼܣ ܐܸܘܢܘܿܟ݂ܤܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And she made her second-in-command and the head of the patricians Aetios the eunuch.</ab>
+<ab xml:id="s6" xml:lang="syr">ܘܟܲܕ݂ ܥܲܠܼܘ ܛܲܝܵܝܹ̈ܐ ܠܒܹܝܬ݂ ܪ̈ܗܘܿܡܵܝܹܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And when the Arabs invaded the territory of the Romans,</ab>
+<ab xml:id="s7" xml:lang="syr">ܙܟ݂݂ܵܐ ܐܸܢܘܿܢ ܐܸܛܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Aetios defeated them.</ab>
+<ab xml:id="s8" xml:lang="syr">ܘܒ݂ܵܬܲܪ ܫܲܢ̄ܬܵܐ ܟܲܕ݂ ܥܲܠܼܘ ܛܲܝܵܝܹ̈ܐ ܐܸܙܕܟ݂ܝܼ ܐܵܐܹܛܝܼܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And after a year, when the Arabs invaded, Aetios was defeated.</ab>
+<ab xml:id="s9" xml:lang="syr">ܘܬ݂ܘܼܒ݂ ܥܲܠܼܘ ܛܲܝܵܝܹ̈ܐ ܘܲܙܟ݂ܵܘ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And again the Arabs invaded and were victorious.</ab>
+<ab xml:id="s10" xml:lang="syr">ܗܵܝܕܲܝܢ ܪ̈ܗܘܿܡܵܝܹܐ ܐܸܨܛܒ݂ܝܼܘ ܕܢܲܡܠܟ݂ܘܼܢ ܠܢܝܼܩܝܼܦܘܿܪܘܿܣ ܠܘܿܓ݂ܝܼܬܝܼܛ ܩܵܦܵܕ݂ܘܿܩܵܝܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Then the Romans desired to make Nikephoros Logothete the Cappadocian king.</ab>
+<ab xml:id="s11" xml:lang="syr">ܘܟܲܕ݂ ܫܸܡ̣ܥܲܬ݀ ܐܝܼܪܝܼܢܝܼ ܦܸܩ̣ܕܲܬ݀ ܕܢܸܟ݂ܚܠܘܼܢܵܝܗܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And when Irene heard, she commanded that they should put antimony into his eyes;</ab>
+<ab xml:id="s12" xml:lang="syr">ܘܐܵܐܹܛܝܼܣ ܐܸܘܢܘܿܟ݂ܤܵܐ ܛܲܫܝܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">and Aetios the eunuch hid him.</ab>
+<ab xml:id="s13" xml:lang="syr">ܢܝܼܩܝܼܛܵܐ ܕܹܝܢ ܦܲܛܪܝܼܩܝܘܿܣ ܘܦܵܛܪܝܼܵܪܟܵܐ ܢܤܲܒ݂ ܡܸܠܟܵܐ ܥܲܡ ܤܘܼܢܩܠܹܝܛܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Then Niketas the patrician and patriarch took counsel with the senate,</ab>
+<ab xml:id="s14" xml:lang="syr">ܘܫܸܦ݂ܪܲܬ݀ ܠܟ݂ܠܗܘܿܢ ܕܢܲܡܠܸܟ݂ ܢܝܼܩܝܼܦܘܿܪܘܿܣ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">and it seemed good to all of them that Nikephoros should reign.</ab>
+<ab xml:id="s15" xml:lang="syr">ܘܐܲܡ̣ܠܸܟ݂ ܒܫܲܢ̄ܬܵܐ .ܐܩܝܕ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">And he began to reign in the year 1114</ab>
+<ab xml:id="s16" xml:lang="syr">(1114 ܕܝܵܘܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">(1114 of the Greeks,</ab>
+<ab xml:id="s17" xml:lang="syr">803 ܠܡܵܪܲܢ؟.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">803 of our Lord).</ab>
+<ab xml:id="s18" xml:lang="syr">ܘܒ݂ܐܝܼܩܵܪܵܐ ܐܲܚܝܼܕ݂ ܗ̄ܘ̣ܵܐ ܠܐܝܼܪܝܼܢܝܼ ܡܲܠܟ݁ܬ݂ܵܐ ܘܠܵܐܐܹܛܝܼܣ ܐܸܘܢܘܿܟ݂ܤܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And he held Queen Irene and Aetios the eunuch in honor;</ab>
+<ab xml:id="s19" xml:lang="syr">ܗܸܢ̣ܘܿܢ ܕܹܝܢ ܥܲܬܸܕܘ ܥܠܵܘܗܝ ܩܸܛܠܵܐ ܒܝܲܕ݂ ܐ̄ܢܵܫܝ̈ܢ ܕܲܝܪܵܝܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">they, however, prepared his murder by means of certain monks.</ab>
+<ab xml:id="s20" xml:lang="syr">ܘܟܲܕ݂ ܐܸܬ݂ܓ݁ܠܝܼ ܐܵܦܲܪܤܢܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">And when the plot was revealed,</ab>
+<ab xml:id="s21" xml:lang="syr">ܐܝܼܪܝܼܢܝܼ ܠܐܸܟ݂ܤܘܿܪܝܼܵܐ ܐܸܫܬܲܕܪܲܬ̤݀ ܠܐܵܬܹܢܘܿܣ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Irene was sent into exile to Athens,</ab>
+<ab xml:id="s22" xml:lang="syr">ܘܬܲܡܵܢ ܗܘ݀ܵܬ݂ ܕܲܝܪܵܝܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">and there she became a nun.</ab>
+<ab xml:id="s23" xml:lang="syr">ܘܠܵܐܐܸܛܝܼܣ ܦܲܪܲܥ ܚܘܼܒܵܐ (ܚܵܘܒܵܐ) ܐܲܝܟ݂ ܕܲܥ̣ܒܲܕ݂ ܠܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">And to Aetios he repaid the kindness {OCR?} according to what he had done for him.</ab>
+<ab xml:id="s24" xml:lang="syr">ܘܲܠܕܲܝܪܵܝܹ̈ܐ ܠܵܐ ܐܲܗܲܪ ܡܲܠܟܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">And the king did not harm {OCR?} the monks.</ab>
+<ab xml:id="s25" xml:lang="syr">ܒܗܵܢܵܐ ܙܲܒ݂ܢܵܐ ܟܲܕ݂ ܗܵܪܘܿܢ ܪܲܫܝܼܕ ܒܒܸܢܝܵܢ ܙܘܿܒܲܛܪܵܐ ܡܕܝܼܢ̄ܬܵܐ ܕܒܲܐܪܡܵܢܝܵܐ ܙܥܘܿܪܬܵܐ ܥܲܠ ܓܹܢ̄ܒ݂ ܡܝܼܠܝܼܛܝܼܢܝܼ ܫܓ݂ܝܼܡ ܗ̄ܘܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">At this time, while Harun Rashid was occupied with the building of the city of Zibatra in Lesser Armenia near Melitene,</ab>
+<ab xml:id="s26" xml:lang="syr">ܥܲܠ ܤܵܛܘܼܪܸܩܝܘܿܣ ܪܲܫܚܲܝܠܵܐ ܕܪ̈ܗܘܿܡܵܝܹܐ ܠܐܲܬ݂ܪܵܐ ܕܦܹܐܠܘܿܦܘܿܢܝܼܤܘܿܣ ܕܲܠܛܲܝܵܝܹ̈ܐ ܗ̄ܘ̣ܵܐ ܡ̣ܢ ܢܘܼܓ݂ܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Staurakios, the commander of the army of the Romans, invaded the land of the Peloponnese, which had belonged to the Arabs for a long time,</ab>
+<ab xml:id="s27" xml:lang="syr">ܘܫܲܥ̣ܒ݁ܕܹܗ ܘܤܵܡ̣ ܒܹܗ ܡܲܛܲܪܬܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">and he subjugated it and placed a garrison in it,</ab>
+<ab xml:id="s28" xml:lang="syr">ܘܲܗ̣ܦܲܟ݂ ܟܲܕ݂ ܕܒ݂ܝܼܪ ܫܒ݂ܝܼܬܵܐ ܪܲܒ݁ܬ݂ܵܐ ܕܥܲܡܵܐ ܕܛܲܝܢܵܝܹ̈ܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">and he returned, driving off a great multitude of captives of the Arab people,</ab>
+<ab xml:id="s29" xml:lang="syr">ܘܥ̈ܢܵܬ݂ܵܐ (ܘܥܵܢ̈ܐ؟) ܘܪ̈ܲܡܟܹܐ ܕܪ̈ܲܟ݂ܫܵܐ ܘܲܕܓܲܡ̈ܠܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">and flocks of sheep {OCR?} and herds of horses and camels.</ab>
+<ab xml:id="s30" xml:lang="syr">ܘܡܸܬ݂ܐܲܡܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">And it is said</ab>
+<ab xml:id="s31" xml:lang="syr">ܕܓܲܒܵܠܵܐ ܐ̄ܢܵܫ ܐܲܪܒ݂ܵܝܵܐ ܡܲܠܟܵܐ ܗ̄ܘܵܐ ܕܛܲܝܵܝܹ̈ܐ ܟܪܸ̈ܤܛܝܵܢܹܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">that a certain Arab, Jabala, was king of the Christian Arabs.</ab>
+<ab xml:id="s32" xml:lang="syr">ܘܟܲܕ݂ ܒܐܝܼܼ̈ܕܲܝ ܥܘܿܡܲܪ ܒܲܪ ܕܵܛܵܐܒ݁̇ ܐܲܗ̣ܓܲܪ ܘܐܸܬ݁ܛܲܝܲܒ݂ ܥܲܡܹܗ ܒܡܲܤܓܕܵܐ ܒܝܲܬܪܸܒ̇:</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">And when, through Umar ibn al-Khattab, he became a Muslim and was present with him in the mosque in Yathrib,</ab>
+<ab xml:id="s33" xml:lang="syr">ܕܵܫܹܗ ܐ̄ܢܵܫ ܡ̣ܢ ܫܲܪܒ݁ܬ݂ܵܐ ܕܡܸܬ݂ܩܲܪܝܵܐ ܦܙܵܐܪܵܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">a man from the tribe called Fazara stepped on him.</ab>
+<ab xml:id="s34" xml:lang="syr">ܘܗ݀ܘ ܐܲܦ݂ܢܝܼ ܘܲܡܚܵܝܗܝ ܘܬܲܒ݂ܪܹܗ ܠܲܢܚܝܼܪܹܗ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">And he turned and struck him and broke his nose.</ab>
+<ab xml:id="s35" xml:lang="syr">ܘܟܲܕ݂ ܩܒܲܠ̣ ܦܙܵܐܪܵܝܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">And when the Fazari complained,</ab>
+<ab xml:id="s36" xml:lang="syr">ܐܸܡܲܪܲ ܥܘܿܡܲܪ ܠܓܲܒܵܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Umar said to Jabala,</ab>
+<ab xml:id="s37" xml:lang="syr">ܪܲܥܵܝܗ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">&quot;Appease him,</ab>
+<ab xml:id="s38" xml:lang="syr">ܐܵܘ ܐܲܫܠܸܡ ܠܹܗ ܢܚܝܼܪܵܟ݂ ܕܢܸܬ݂ܒܲܪ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">or surrender your nose to him to be broken.&quot;</ab>
+<ab xml:id="s39" xml:lang="syr">ܗ݀ܘ ܕܹܝܢ ܦܲܢ̣ܝܼ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">He, however, answered,</ab>
+<ab xml:id="s40" xml:lang="syr">ܕܐܲܝܟܲܢ ܠܲܡ ܡܲܠܟܵܐ ܕܐܲܟ݂ܘܵܬ݂ܝ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">&quot;How can a king like me</ab>
+<ab xml:id="s41" xml:lang="syr">ܢܲܫܸܦ ܠܲܒ݂ܨܝܼܪܵܐ ܕܢܸܡܚܹܝܘܗܝ؟ ܘܥܘܿܡܲܪ ܐܸܡܲܪ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">permit an inferior to strike him?&quot; And Umar said,</ab>
+<ab xml:id="s42" xml:lang="syr">ܕܐܵܦܸܢ ܡܝܲܩܲܪ ܐܲܢ̄ܬ݁ ܡܸܢܗ ܒܡܲܠܟ݁ܘܼܬ݂ܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">&quot;Even though you are more honored than he in royalty,</ab>
+<ab xml:id="s43" xml:lang="syr">ܐܸܠܵܐ ܫܘܸܐ ܐܲܢ̄ܬ ܠܹܗ ܒܡܲܗܓܪܘܼܬܵܐ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">yet you are equal to him in Islam.&quot;</ab>
+<ab xml:id="s44" xml:lang="syr">ܘܐܸܡܲܪ ܓܲܒܵܠܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">And Jabala said,</ab>
+<ab xml:id="s45" xml:lang="syr">ܫܒ݂ܘܿܩܲܝܢܝ ܥܕܲܡܵܐ ܠܨܲܦܪܵܐ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">&quot;Leave me until morning,</ab>
+<ab xml:id="s46" xml:lang="syr">ܕܐܸܬ݂ܚܲܫܲܒ݂ ܚܕܵܐ ܡ̣ܢ ܬܲܪܬܹܝܢ ܕܐܸܡܲܪܲܬ݁ ܠܝܼ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">that I may consider one of the two things that you have told me.&quot;</ab>
+<ab xml:id="s47" xml:lang="syr">ܘܲܒ݂ܠܸܠܝܵܐ ܩܵܡ̣</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">And at night he arose</ab>
+</div>
+</body></text>
+</TEI>

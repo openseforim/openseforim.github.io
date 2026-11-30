@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rabbah bar Rav Huna Zuta of Nehardea</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709845.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709845.html"><head>Rabbah bar Rav Huna Zuta of Nehardea</head>
+<ab xml:id="s1" xml:lang="he">הוא היה הדיין שם ככתובות סט. ששלח לו רב נחמיה בריה דרב יוסף כי אתיא ההיא איתתא לקמך אגבה עישור ניכסי, וידוע שרב נחמיה היה תלמיד רבא א&quot;כ היה רבה בר&quot;ה זוטא הריש בנהרדעא בזמן ר&quot;פ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was the judge there, as in Ketubot 69a, that Rav Neḥemiah the son of Rav Yosef sent to him: &quot;When that woman comes before you, collect for her a tenth of the estate.&quot; And it is known that Rav Neḥemiah was a student of Rava; if so, Rabbah bar Rav Huna Zuta was the head in Nehardea in the time of Rav Papa.</ab>
+<ab xml:id="s2" xml:lang="he">וכן ביצה כט: דרש רבא [צ&quot;ל רבה כבדפוס שונציני ובשאלתות פ&#x27; אמור] בר&quot;ה זוטי אפתחא דנהרדעא, א&quot;ל רב נחמן פוקו וא&quot;ל לאבא (חברי, רש&quot;י) שקילא טיבותך וכו&#x27;, (ותיבת ר&quot;נ הוא ט&quot;ס וצ&quot;ל כגרסת דק&quot;ס רב חמא והיא גרסא אמיתית כי רב חמא היה ג&quot;כ הריש בנהרדעא אחר רנב&quot;י כדמובא באגרת דרש&quot;ג ח&quot;ג פ&quot;ב).</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly in Beitzah 29b: Rava [one must read Rabbah, as in the Soncino printing and in the She&#x27;iltot, Parashat Emor] bar Rav Huna Zuti expounded at the gate of Nehardea, Rav Naḥman said to them: &quot;Go out and say to Abba (my colleague, Rashi), &#x27;Take your favor, etc.&#x27;&quot; (And the words &quot;Rav Naḥman&quot; are a scribal error, and one must read as the reading of Dikdukei Soferim: &quot;Rav Ḥama&quot;; and it is a true reading, because Rav Ḥama was also the head in Nehardea after Rav Naḥman bar Yitzḥak, as is brought in the Epistle of Rav Sherira Gaon, Part 3, Chapter 2).</ab>
+</div>
+</body></text>
+</TEI>

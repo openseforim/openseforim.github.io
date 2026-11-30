@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: R&#x27; Ḥinena (or Ḥanina - Ḥananiah) bar Yitzḥak</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1717415.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1717415.html"><head>R&#x27; Ḥinena (or Ḥanina - Ḥananiah) bar Yitzḥak</head>
+<ab xml:id="s1" xml:lang="he">נזכר אך בירושלמי ומדרשים באגדה, בברכות פ&quot;ו ה&quot;א־לט: ר&#x27; חיננא בר יצחק ור&#x27; שמואל בר אימי חד אמר לפת לא פת היתה וכו&#x27;. ובתענית פ&quot;ב ה&quot;ד ר&#x27; חונה בשם ר&#x27; חיננא בר יצחק כל אותו היום היה אברהם רואה את האיל וכו&#x27;. וכן בויק&quot;ר פ&quot;י־ה ומד&#x27; תהלים פ&quot;ק־כ ר&#x27; הונה בשמו. והמאמר בב&quot;ר פכ&quot;ב־יג ר&#x27; חמא בשמו וצ&quot;ל ר&quot;ה. וכן נזכר ב&quot;ר פמ&quot;א־ו ר&#x27; חנינא בר&#x27; יצחק אמר ואשמאלה אין כתיב כאן אלא ואשמאילה מן כל אתר אנא משמאיל (והוא פשטות כונת הכתוב), ושם פנ&quot;ו־ט אמר כל ימות השנה וכו&#x27;. ושם פ&quot;ח־יא, פי&quot;ד־ג, פל&quot;ז־ב ר&#x27; יהושע בר נחמיה בשמו, ובקה&quot;ר פ&quot;א־ט א&quot;ר חנינא בר יצחק מקרן כתיב וצ&quot;ל רנב&quot;י, ובאס&quot;ר רפ&quot;ג א&quot;ר חנינא ב&quot;י יקר עצמך וכו&#x27;. ובתנחומא וישלח־ב אמר אשריו לילוד אשה שכך שמע מבוראו. ומד&#x27; תהלים פ&quot;צ־טו אמר אפילו בית מלכותו (של דוד) עמל ואון. ושם פ&quot;צ־טז אמר כל מי שקדמו יסורין בעה&quot;ז יש לו חלע&quot;הב. ובתנחומא תלדות־כג נזכר בשם ר&#x27; חנניה בר יצחק. וכן נזכר קה&quot;ר פ&quot;א־יב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned only in the Yerushalmi and midrashim in aggadah. In Yerushalmi Berakhot 6:1 (39b): R&#x27; Ḥinena bar Yitzḥak and R&#x27; Shmuel bar Immi, one said: &quot;&#x27;Bread&#x27; (le-fet) [means] it was not bread, etc.&quot; And in Yerushalmi Ta&#x27;anit 2:4: R&#x27; Ḥuna in the name of R&#x27; Ḥinena bar Yitzḥak: &quot;All that day Abraham saw the ram, etc.&quot; And likewise in Vayikra Rabbah 10:5 and Midrash Tehillim 100:20, R&#x27; Huna [says] in his name. And the statement in Bereshit Rabbah 22:13 [has] R&#x27; Ḥama in his name, and one must read R&#x27; Huna. And likewise he is mentioned in Bereshit Rabbah 41:6: R&#x27; Ḥanina b&#x27;R&#x27; Yitzḥak said: &quot;&#x27;And I will go to the left&#x27; (ve-asme&#x27;ilah) is not written here, rather &#x27;and I will cause to go to the left&#x27; (ve-asma&#x27;ilah) — in every place I will cause [you] to be on the left&quot; (and this is the plain meaning of the verse&#x27;s intent). And there 56:9 he said: &quot;All the days of the year, etc.&quot; And there 8:11, 14:3, and 37:2, R&#x27; Yehoshua bar Neḥemiah [says] in his name. And in Kohelet Rabbah 1:9: R&#x27; Ḥanina bar Yitzḥak said: &quot;&#x27;Horned&#x27; (makrin) is written [defective],&quot; and one must read R&#x27; Naḥman bar Yitzḥak. And in Esther Rabbah start of chapter 3: R&#x27; Ḥanina bar Yitzḥak said: &quot;Honor yourself, etc.&quot; And in Tanḥuma Vayishlaḥ 2 he said: &quot;Fortunate is the one born of woman who heard thus from his Creator.&quot; And in Midrash Tehillim 90:15 he said: &quot;Even his (David&#x27;s) royal house is toil and sorrow.&quot; And there 90:16 he said: &quot;Anyone whom sufferings precede in this world has a portion in the World to Come.&quot; And in Tanḥuma Toledot 23 he is mentioned by the name R&#x27; Ḥananiah bar Yitzḥak. And likewise he is mentioned in Kohelet Rabbah 1:12.</ab>
+</div>
+</body></text>
+</TEI>

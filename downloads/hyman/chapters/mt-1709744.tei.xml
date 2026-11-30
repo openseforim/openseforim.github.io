@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rava the son of Rav Avya Sava</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1709744.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1709744.html"><head>Rava the son of Rav Avya Sava</head>
+<ab xml:id="s1" xml:lang="he">אמר לרב אשי מנחות, כן מובא ביוחסין, וביוחסין השלם איתא רבה בריה דרב אויא סבא, אבל שניהם לא נמצאו בש&quot;ס, ואך באור זרוע הגדול ה&#x27; טריפות סתי&quot;א מביא מחולין מ&quot;ז א&quot;ל רבא בריה דרב אויא לרב אשי כל הני חיוי ברייתא הכי אית להו, ובזה נפל כל הפלפול דסה&quot;ד בבירא, ואך טעות קטן נפל ביוחסין וצ&quot;ל בחולין תחת במנחות, ועיין ערך רב אויא סבא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He said [something] to Rav Ashi [in] Menaḥot; so it is cited in Yuḥasin, and in Yuḥasin ha-Shalem it appears [as] Rabbah the son of Rav Avya Sava. However, neither of them is found in the Talmud. Only in Or Zarua ha-Gadol, Laws of Terefot, section 411, he cites from Ḥullin 47[a]: &quot;Rava the son of Rav Avya said to Rav Ashi: All these healthy animals have it thus.&quot; With this, all the casuistry of Seder ha-Dorot falls into the pit, and only a small error occurred in Yuḥasin, and one must read &quot;in Ḥullin&quot; instead of &quot;in Menaḥot&quot;; and see the entry &quot;Rav Avya Sava&quot;.</ab>
+</div>
+</body></text>
+</TEI>

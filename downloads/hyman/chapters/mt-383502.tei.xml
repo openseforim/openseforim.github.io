@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Rav Dimi the brother of Rav Safra</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/383502.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/383502.html"><head>Rav Dimi the brother of Rav Safra</head>
+<ab xml:id="s1" xml:lang="he">נזכר נדרים עז: תני ר&quot;ד אחוה דרב ספרא כל הנודר אע&quot;פ שהוא מקיים נקרא חוטא, ובערכין טז. כשחלש על רב ספרא אחיו לשיילי ביה א&quot;ל תיתי לי דקיימי כל דאמור רבנן א&quot;ל הא מי קיימת לעולם אל יספר אדם בטובת של חבירו שמתוך טובתו בא לידי גנותוו א&quot;ל לא שמיע לי ואי הוה שמיע לי קיימתה, ובכתובות פה: נזכר פטירתו שאמרו שם ההוא דאפקיד מטכסא (לבוש משי) בי ר&quot;ד אחוה דרב ספרא שכיב ולא פקיד אתא לקמיה דר&#x27; אבא א&quot;ל ידענא ביה ברב דימי דלא אמיד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He is mentioned in Nedarim 77b: Rav Dimi the brother of Rav Safra taught, &quot;Anyone who makes a vow, even though he fulfills [it], is called a sinner.&quot; And in Arakhin 16a: When he fell ill, his brother Rav Safra went in to visit him. He said to him, &quot;May [reward] come to me for having fulfilled everything that the Rabbis said.&quot; He said to him, &quot;Did you fulfill this: &#x27;A person should never speak in praise of his fellow, for through his praise he comes to his disparagement&#x27;?&quot; He said to him, &quot;I did not hear [this], and had I heard [it], I would have fulfilled it.&quot; And in Ketubot 85b his passing is mentioned, for they said there: &quot;A certain man deposited metakhsa (a silk garment) with Rav Dimi the brother of Rav Safra. [Rav Dimi] died and did not leave instructions [regarding it]. He came before R&#x27; Abba, [who] said to him: &#x27;I know of Rav Dimi that he was not wealthy.&#x27;&quot;</ab>
+</div>
+</body></text>
+</TEI>

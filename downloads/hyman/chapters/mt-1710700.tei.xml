@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Aaron Hyman, Toldot Tannaim ve-Amoraim: Zeiri 2)</title>
+<author>Aaron Hyman</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/hyman/mt/1710700.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (texts and translations); code: MIT</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>London 1910, text from Hebrew Wikisource <ref target="https://he.wikisource.org/wiki/%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%95%D7%90%D7%9E%D7%95%D7%A8%D7%90%D7%99%D7%9D">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Machine translation paragraph by paragraph (Gemini via OpenRouter), shown next to the Hebrew; two sample entries translated with Claude and checked. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/hyman/mt/1710700.html"><head>Zeiri 2)</head>
+<ab xml:id="s1" xml:lang="he">היה ג&quot;כ בבלי תלמידו דרב כדמוכח יבמות כא. אמר רב ד&#x27; נשים – וזעירי מוסיף אף אשת אבי אמו. וכן הוא ביוחסין שזעירי למד מרב, וכן מובא בהרא&quot;ש ב&quot;ק פ&quot;ג ס&quot;ז שרב רביה דזעירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">He was also a Babylonian, a disciple of Rav, as is proven in Yevamot 21a: &quot;Rav said: Four women... and Zeiri adds: Even the wife of his mother&#x27;s father.&quot; And so it is in Yuḥasin, that Zeiri learned from Rav, and so it is brought in the Rosh, Bava Kamma chapter 3, section 7, that Rav was the teacher of Zeiri.</ab>
+<ab xml:id="s2" xml:lang="he">וכן מצינו זעירי אמר רב כהנא ב&quot;מ ס:, שבת פ&quot;ז ה&quot;ב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">And similarly we find &quot;Zeiri said [in the name of] Rav Kahana&quot; in Bava Metzia 60b, and Yerushalmi Shabbat 7:2.</ab>
+<ab xml:id="s3" xml:lang="he">ועלה לא&quot;י עוד בחיי ר&#x27; חנינא כדמצינו אמר זעירי א&quot;ר חנינא כשבת יז. נ., כתובות טו., סנהדרין צח., מנחות כא. ל:, נדה יט:. וכן מצינו בירושלמי ר&#x27; זעירא בשם ר&#x27; חנינא כברכות פ&quot;ה ה&quot;ב, יומא פ&quot;ב ה&quot;ב, תענית פ&quot;ג ה&quot;ד, ובל&quot;ס הוא זעירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">And he went up to Eretz Yisrael while R&#x27; Ḥanina was still alive, as we find &quot;Zeiri said [that] R&#x27; Ḥanina said,&quot; as in Shabbat 17a, 50a, Ketubot 15a, Sanhedrin 98a, Menaḥot 21a, 30b, Niddah 19b. And similarly we find in the Yerushalmi &quot;R&#x27; Zeira in the name of R&#x27; Ḥanina,&quot; as in Yerushalmi Berakhot 5:2, Yerushalmi Yoma 2:2, Yerushalmi Ta&#x27;anit 3:4, and without doubt he is Zeiri.</ab>
+<ab xml:id="s4" xml:lang="he">והיה תלמיד מובהק לר&#x27; יוחנן כקידושין עא: זעירי הוה קא משתמיט מר&quot;י דהוה אמר ליה ר&#x27; יוחנן נסיב ברתי, יומא חד קאזלי באורחא מטו לעורקמא דמיה ארכביה לר&quot;י אכתפיה ועבריה א&quot;ל אורייתן כשרה ובנתן לא כשרן? ובע&quot;ז נג. זעירי אר&quot;י.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And he was a distinguished disciple of R&#x27; Yoḥanan, as in Kiddushin 71b: &quot;Zeiri was evading R&#x27; Yoḥanan, who was saying to him: &#x27;Marry my daughter.&#x27; One day they were going on the road and they reached a pool of water. He placed R&#x27; Yoḥanan on his shoulder and carried him across. He said to him: &#x27;Our Torah is fit, yet our daughters are not fit?&#x27;&quot; And in Avodah Zarah 53a: &quot;Zeiri said [that] R&#x27; Yoḥanan said.&quot;</ab>
+<ab xml:id="s5" xml:lang="he">וביומא ט: ע&quot;פ דעת ר&quot;פ, שר&quot;ל סחי בירדן אתא זעירי יהיב ליה ידא א&quot;ל אלהא סנינא לכו וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">And in Yoma 9b, according to the opinion of Rav Papa, that Resh Lakish was bathing in the Jordan, Zeiri came and gave him a hand, [and] he said to him: &quot;By God, I hate you,&quot; etc.</ab>
+<ab xml:id="s6" xml:lang="he">ואח&quot;כ ירד לבבל, וזה שמצינו חולין נו. כי סליק זעירי (מבבל) לנהרדעא (וזה יען כי נסיעתם היה לילך לא&quot;י או מא&quot;י דרך סורא שהיא סתם בבל וסורא עומדת למטה מנהרדעא כתענית י: וזעירי כשבא לבבל בא לסורא ואח&quot;כ עלה לנהרדעא) אמר ברם כך אמרו משמיה דר&quot;ל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">And afterward he went down to Babylonia, and this is what we find in Ḥullin 56a: &quot;When Zeiri went up (from Babylonia) to Nehardea&quot; (and this is because their journey to go to Eretz Yisrael or from Eretz Yisrael was by way of Sura, which is &#x27;Babylonia&#x27; unspecified, and Sura stands lower than Nehardea, as in Ta&#x27;anit 10b; and when Zeiri came to Babylonia he came to Sura and afterward went up to Nehardea), &quot;he said: &#x27;However, thus they said in the name of Resh Lakish.&#x27;&quot;</ab>
+<ab xml:id="s7" xml:lang="he">ושם היה חבר לרב נחמן כב&quot;ב קנז. שקראו ר&quot;נ זעירי חברין, אבל זעירי היה קשיש הרבה מר&quot;נ ולכן מצינו ע&quot;ז סא: ר&quot;נ אמר זעירי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">And there he was a colleague of Rav Naḥman, as in Bava Batra 157a, where Rav Naḥman called him &quot;Zeiri our colleague&quot;; however, Zeiri was much older than Rav Naḥman, and therefore we find in Avodah Zarah 61b: &quot;Rav Naḥman said [in the name of] Zeiri.&quot;</ab>
+<ab xml:id="s8" xml:lang="he">וגדולי תלמידי דר&quot;ה אמרו משמו כרבה ורב יוסף נדרים מו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">And the greatest disciples of Rav Huna reported in his name, such as Rabbah and Rav Yosef in Nedarim 46a.</ab>
+<ab xml:id="s9" xml:lang="he">וכן מצינו אבא בר חנן בשמו ע&quot;ז ס:, אבא בר רב חסדא שם מט:, אבא בר חמא שם לא., סורחב בר פפא בשמו כתובות יז:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">And similarly we find Abba bar Ḥanan in his name in Avodah Zarah 60b; Abba bar Rav Ḥisda ibid. 49b; Abba bar Ḥama ibid. 31a; Surḥav bar Papa in his name in Ketubot 17b.</ab>
+<ab xml:id="s10" xml:lang="he">רבא אמר זעירי סוטה ה., ורבא אמר עליו זבחים מג: כל מתניתא דלא מפרשה לה זעירי לה מיפרשא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">&quot;Rava said [in the name of] Zeiri&quot; in Sotah 5a; and Rava said about him in Zevaḥim 43b: &quot;Any baraita that Zeiri does not explain is not explained.&quot;</ab>
+<ab xml:id="s11" xml:lang="he">ונזכר גיטין פז: תני זעירי, וביומא כז: תרגמא זעירי, ואולי הוא ר&#x27; זעירא תנאי הנזכר ברכות פ&quot;א ה&quot;א ו:.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">And it is mentioned in Gittin 87b: &quot;Zeiri taught [a baraita],&quot; and in Yoma 27b: &quot;Zeiri interpreted it&quot;; and perhaps he is &quot;R&#x27; Zeira the Tanna&quot; mentioned in Yerushalmi Berakhot 1:1, 6b.</ab>
+</div>
+</body></text>
+</TEI>

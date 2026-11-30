@@ -250,6 +250,9 @@ html.os-scan-on:not(#os-none) body{margin-right:var(--os-scan-w)}
   details.about{display:none}
   .row{display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:16px!important;
     break-inside:avoid;page-break-inside:avoid;background:none!important;border-color:#ccc!important}
+  .row>p.en,.os-sent .row.segd .os-pair>p.en{grid-column:1!important;grid-row:auto!important}
+  .row>p.he,.os-sent .row.segd .os-pair>p.he{grid-column:2!important;grid-row:auto!important}
+  .os-sent .row.segd .os-pair{display:contents!important}
   h1,h2,.row.head{break-after:avoid;page-break-after:avoid}
   .os-foot{border-top:1px solid #999;margin-top:18px;background:none!important}
 }

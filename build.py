@@ -106,8 +106,9 @@ STATES = [("researched", "Researched", "Scans and existing work checked; ready f
 
 
 def md_inline(s):
-    """*italics*, **bold** and [links](url) in candidate files, after escaping."""
+    """*italics*, **bold**, `code` and [links](url) in candidate files, after escaping."""
     s = e(s, quote=False)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: f'<a href="{m.group(2)}" rel="noopener">{m.group(1)}</a>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     return re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", s)
@@ -134,7 +135,7 @@ def cand_card(c):
         if c.get(key):
             rows.append(f'<p><b>{label}:</b> {md_inline(c[key])}</p>')
     if c.get("notes"):
-        rows.append(f'<p>{md_inline(c["notes"])}</p>')
+        rows.extend(f'<p>{md_inline(para.strip())}</p>' for para in re.split(r"\n\s*\n", c["notes"]) if para.strip())
     rows.append(f'<p class="cmeta">Checked: {e(c.get("checked", "not checked"))} · added {e(c.get("added", ""))} · '
                 f'<a href="{CAND_REPO}/blob/main/candidates/{c["slug"]}.md">Source file</a></p>')
     details = f'\n      <details><summary>Details</summary>{"".join(rows)}</details>'

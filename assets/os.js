@@ -145,6 +145,62 @@
     });
     row('Hebrew font').appendChild(fg);
   }
+  // Sentence pairs (issue #18): a row with class "segd" has <span class="s" data-s="N"> around each sentence group
+  // in both columns. Pointing at a sentence lights up its pair; "Rows: Sentences" shows each pair as its own line.
+  var segRows = document.querySelectorAll('.row.segd');
+  if (segRows.length) {
+    var saved = [];
+    function sentences(on) {
+      root.classList.toggle('os-sent', on);
+      Array.prototype.forEach.call(segRows, function (r, k) {
+        if (on && saved[k] === undefined) {
+          saved[k] = r.innerHTML;
+          var en = r.querySelector('p.en'), he = r.querySelector('p.he');
+          var es = en.querySelectorAll('span.s'), hs = he.querySelectorAll('span.s');
+          var frag = document.createDocumentFragment();
+          for (var n = 0; n < es.length; n++) {
+            var pair = el('div', { 'class': 'os-pair' });
+            var pe = en.cloneNode(false), ph = he.cloneNode(false);
+            pe.appendChild(es[n]);
+            if (hs[n]) ph.appendChild(hs[n]);
+            pair.appendChild(pe); pair.appendChild(ph);
+            frag.appendChild(pair);
+          }
+          r.removeChild(en); r.removeChild(he);
+          r.appendChild(frag);
+        } else if (!on && saved[k] !== undefined) {
+          r.innerHTML = saved[k];
+          saved[k] = undefined;
+        }
+      });
+    }
+    var curRows = get('os-rows') === 'sent' ? 'sent' : 'para';
+    var rg = el('div', { 'class': 'os-seg os-seg-text', role: 'group', 'aria-label': 'Rows' });
+    [['para', 'Paragraphs'], ['sent', 'Sentences']].forEach(function (z) {
+      var b = el('button', { type: 'button', 'aria-pressed': String(z[0] === curRows),
+        title: z[0] === 'sent' ? 'Each sentence on its own line, beside its translation' : 'One paragraph per row, as printed' }, z[1]);
+      b.addEventListener('click', function () {
+        set('os-rows', z[0]);
+        var hash = location.hash;
+        sentences(z[0] === 'sent');
+        Array.prototype.forEach.call(rg.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        if (hash) { var t = document.getElementById(hash.slice(1)); if (t) t.scrollIntoView(); }
+      });
+      rg.appendChild(b);
+    });
+    row('Rows').appendChild(rg);
+    if (curRows === 'sent') sentences(true);
+    function light(ev, on) {
+      var s = ev.target.closest && ev.target.closest('.row.segd span.s');
+      if (!s) return;
+      var r = s.closest('.row');
+      Array.prototype.forEach.call(r.querySelectorAll('span.s[data-s="' + s.getAttribute('data-s') + '"]'), function (x) {
+        x.classList.toggle('os-s-on', on);
+      });
+    }
+    document.addEventListener('mouseover', function (ev) { light(ev, true); });
+    document.addEventListener('mouseout', function (ev) { light(ev, false); });
+  }
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)
     var r = disp.getBoundingClientRect();
     panel.style.top = Math.round(r.bottom + 6) + 'px';

@@ -161,13 +161,26 @@ def check_txt(f):
     return f"{t.count(chr(10)):,} lines"
 
 
-for f in sorted((HERE / "downloads").glob("*/*")):
+def check(f):
     kind = "epub" if f.suffix == ".epub" else "tei" if f.name.endswith(".tei.xml") else "txt"
     try:
-        info = {"epub": check_epub, "tei": check_tei, "txt": check_txt}[kind](f)
+        return {"epub": check_epub, "tei": check_tei, "txt": check_txt}[kind](f)
     except Exception as e:  # noqa: BLE001
-        bad(f, f"checker error {type(e).__name__}: {e}"); info = "error"
-    print(f"{f.parent.name}/{f.name}: {info}", flush=True)
+        bad(f, f"checker error {type(e).__name__}: {e}")
+        return "error"
+
+
+for d in sorted(p for p in (HERE / "downloads").iterdir() if p.is_dir()):
+    for f in sorted(p for p in d.iterdir() if p.is_file()):
+        print(f"{d.name}/{f.name}: {check(f)}", flush=True)
+    # downloads/<slug>/chapters/: one plain text and one TEI file per chapter (tools/export.py); one line per work
+    ch = d / "chapters"
+    if ch.is_dir():
+        files = sorted(p for p in ch.iterdir() if p.is_file())
+        before = len(problems)
+        for f in files:
+            check(f)
+        print(f"{d.name}/chapters: {len(files)} files, {len(problems) - before} problems", flush=True)
 
 print(f"\n{len(problems)} problems")
 for p in problems[:80]:

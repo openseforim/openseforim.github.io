@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://openseforim.org/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://openseforim.org/about/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://openseforim.org/about/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://openseforim.org/next/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://openseforim.org/emden/background.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://openseforim.org/emden/ch1.html</loc><lastmod>2026-11-23</lastmod></url>
@@ -23,7 +23,7 @@
   <url><loc>https://openseforim.org/tahkemoni/gate-00.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-01.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-02.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://openseforim.org/tahkemoni/gate-03.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://openseforim.org/tahkemoni/gate-03.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-04.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-05.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-06.html</loc><lastmod>2026-11-25</lastmod></url>
@@ -71,7 +71,7 @@
   <url><loc>https://openseforim.org/tahkemoni/gate-48.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-49.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://openseforim.org/tahkemoni/gate-50.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://openseforim.org/tahkemoni/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://openseforim.org/tahkemoni/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://openseforim.org/maagal-tov/background.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://openseforim.org/maagal-tov/citations.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://openseforim.org/maagal-tov/full-01.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -2125,106 +2125,128 @@
   <url><loc>https://openseforim.org/hyman/mt/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://openseforim.org/hyman/r-abba-stam.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://openseforim.org/hyman/r-yohanan.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/abbreviations.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/achbar.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/achsub.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/agur.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/ajah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/anapha.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/anaqah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/apes-leo.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/apes-patres.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aquila-mystica.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aquila-pulli.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aquila-volatus.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aquila.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aspis-surda.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/atalleph.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/aves-immundae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/barburim.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/basilisci-loca.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/bath-jaana.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chasida-interpretationes.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chasida.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chelonai.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chephir-sachal.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chiryonim.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/choled.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chomet.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/chos.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/columba-mores.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/columba-noachi.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/columba-pennae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/columba-sacrificia.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/columbaria.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/corvus-eliae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/corvus-noachi.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/corvus-providentia.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/corvus.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/daah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/dajah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/deror.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/dracones.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/dukiphath.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/ephe.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/galli-cantus.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/gallina-pulli.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/gallinaceum.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/hebrew.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/jansuph.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/jonah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/kaath.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/kippod.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/kippoz.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/koach.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/kore.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/letaah.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-aegyptiae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-amos.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-ioannis.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-ioel1.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-ioel2.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-loca.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-mysticae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/locustae-nomina.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/mel-cera.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/musca.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/names.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/nets.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/oznija.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/passages.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/passer-prophetae.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/passer-providentia.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/perdix-cavea.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/peres.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/pethen.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/racham-interpretationes.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/racham-objectiones.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/racham.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/sachaph.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/salach.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/saraph.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/search.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/selav-quaestiones.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/selav.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/semamit.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/sephiphon.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/shafan.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/sis.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/struthio-iob-reliqua.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/struthio-iob.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/thachmas.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/thinsemeth.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tinshemet.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tsab.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tseboa-serpens.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tsepha.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tsimmaon.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tsippor.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/tukkiyim.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/turtur.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://openseforim.org/bochart/vipera-pauli.html</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/abbreviations.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/achbar.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/achsub.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/agur.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/ajah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/anapha.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/anaqah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/apes-leo.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/apes-patres.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aquila-mystica.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aquila-pulli.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aquila-volatus.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aquila.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aspis-surda.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/atalleph.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/aves-immundae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/barburim.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/basilisci-loca.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/bath-jaana.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chasida-interpretationes.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chasida.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chelonai.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chephir-sachal.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chiryonim.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/choled.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chomet.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/chos.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/columba-mores.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/columba-noachi.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/columba-pennae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/columba-sacrificia.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/columbaria.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/corvus-eliae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/corvus-noachi.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/corvus-providentia.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/corvus.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/daah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/dajah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/deror.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/dracones.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/dukiphath.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/ephe.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/galli-cantus.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/gallina-pulli.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/gallinaceum.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-alef.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-ayin.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-bet.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-dalet.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-gimel.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-he.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-het.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-kaf.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-lamed.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-mem.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-nun.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-pe.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-qof.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-resh.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-samekh.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-shin.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-tav.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-tet.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-tsadi.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-vav.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-yod.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew-zayin.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/hebrew.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/jansuph.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/jonah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/kaath.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/kippod.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/kippoz.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/koach.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/kore.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/letaah.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-aegyptiae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-amos.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-ioannis.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-ioel1.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-ioel2.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-loca.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-mysticae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/locustae-nomina.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/mel-cera.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/musca.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/names.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/nets.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/oznija.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/passages.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/passer-prophetae.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/passer-providentia.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/perdix-cavea.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/peres.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/pethen.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/racham-interpretationes.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/racham-objectiones.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/racham.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/sachaph.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/salach.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/saraph.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/search.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/selav-quaestiones.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/selav.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/semamit.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/sephiphon.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/shafan.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/sis.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/struthio-iob-reliqua.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/struthio-iob.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/thachmas.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/thinsemeth.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tinshemet.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tsab.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tseboa-serpens.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tsepha.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tsimmaon.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tsippor.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/tukkiyim.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/turtur.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://openseforim.org/bochart/vipera-pauli.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://openseforim.org/lewysohn/abbreviations.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://openseforim.org/lewysohn/addenda.html</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://openseforim.org/lewysohn/amphibians.html</loc><lastmod>2026-11-23</lastmod></url>

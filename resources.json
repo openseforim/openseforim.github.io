@@ -76,7 +76,13 @@
           "access": "Open",
           "what": "Scans uploaded for Wikisource and Wikipedia, some of Hebrew books not found elsewhere online.",
           "tip": "Hebrew Wikisource pages often link the scan of the edition they were typed from."
-        },
+        }
+      ]
+    },
+    {
+      "title": "Indexes",
+      "note": "Indexes that gather the scans of many libraries in one place.",
+      "items": [
         {
           "name": "Defus",
           "he": "דפוס",
@@ -84,6 +90,14 @@
           "access": "Open",
           "what": "Our portal of open scans of printed Hebrew books and Judaica, 1469–1920: 31,656 works in 41,506 editions, with 67,632 scanned copies from the Internet Archive, HathiTrust, MDZ, UB Frankfurt and the NLI.",
           "tip": "Groups the copies of one edition and marks the best one (open images, open rights, highest resolution). A prototype: some groups are wrong or incomplete."
+        },
+        {
+          "name": "Halacha Brura: Virtual Library",
+          "he": "הלכה ברורה: ספרייה וירטואלית",
+          "url": "http://www.halachabrura.org/alephlink.htm",
+          "access": "Open",
+          "what": "The Halacha Brura Institute's index of links to Jewish books online, as text or as scans, on many different sites, arranged by subject, with marks for the site and the file type.",
+          "tip": "A remarkable piece of work, often the quickest way to find a scan of a rabbinic book. The pages are hard to navigate (some subjects share a page, and there is no site map); a [meta-index of its pages](https://www.academia.edu/93648655/Meta_index_of_Halacha_Bruras_index_of_scanned_Jewish_books) helps. Some links are old."
         }
       ]
     },

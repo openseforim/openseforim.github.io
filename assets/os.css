@@ -274,3 +274,7 @@ html.os-scan-on:not(#os-none) body{margin-right:var(--os-scan-w)}
   .os-sent .row.segd .os-pair + .os-pair{border-top:1px dotted var(--rule,rgba(128,128,128,.35));padding-top:.4em;margin-top:.4em}
   .os-sent .row.segd .os-pair + .os-pair > p{border-top:0;padding-top:0;margin-top:0}
 }
+
+/* reading progress on a work's home page (os.js): "Continue" beside "Start reading", ✓ on pages seen */
+html:not(#os) a.os-continue{display:inline-block;margin:14px 0 6px 14px;font:600 15px/1.3 var(--os-sans);vertical-align:middle}
+html:not(#os) .os-toc a.os-seen::after{content:"✓";margin-left:auto;padding-left:10px;color:var(--os-muted);font-size:.85em}

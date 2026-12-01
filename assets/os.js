@@ -285,6 +285,34 @@
     else document.body.insertBefore(b, document.body.firstChild);
   }
 
+  // ---- reading progress, kept in this browser only: the last page read and the pages seen, per work ----
+  // A chapter page records itself; the home page shows "Continue: …" beside "Start reading" and, in a contents
+  // list marked .os-toc, a ✓ on the pages seen (the volume or section of the last page is opened).
+  var here = location.pathname.slice(base.length) || 'index.html';
+  var KLAST = 'os-last:' + slug, KSEEN = 'os-seen:' + slug;
+  function seenList() { try { return JSON.parse(get(KSEEN) || '[]'); } catch (e) { return []; } }
+  if (!isHome && /\.html$/.test(here) && !/^(introduction|background|about|abbreviations|404)\b/.test(here)) {
+    var h = document.querySelector('h1');
+    set(KLAST, JSON.stringify({ p: here, t: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 140) : here }));
+    var s = seenList();
+    if (s.indexOf(here) < 0) { s.push(here); set(KSEEN, JSON.stringify(s.slice(-3000))); }
+  }
+  function progress(w) {
+    var last = null;
+    try { last = JSON.parse(get(KLAST) || 'null'); } catch (e) { last = null; }
+    var seen = seenList();
+    Array.prototype.forEach.call(document.querySelectorAll('.os-toc a[href]'), function (a) {
+      var href = a.getAttribute('href');
+      if (seen.indexOf(href) >= 0) a.classList.add('os-seen');
+      if (last && href === last.p) { var d = a.closest('details'); if (d) d.open = true; }
+    });
+    if (!last || last.p === w.start) return;
+    var start = document.querySelector('a.os-start');
+    var c = el('a', { href: last.p, 'class': 'os-continue' });
+    c.textContent = 'Continue: ' + last.t + ' →';
+    if (start) start.parentNode.insertBefore(c, start.nextSibling);
+  }
+
   function footer(w) {
     if (workLink && w.short_title) workLink.innerHTML = ital(w.short_title);
     var f = document.querySelector('footer.os-foot');
@@ -316,7 +344,7 @@
     function go(w) {
       if (!w) return;
       work = w;
-      if (isHome) startButton(w);
+      if (isHome) { startButton(w); progress(w); }
       footer(w);
       showPassage(true);  // page opened at an address: a passage only, not a note or note mark
     }

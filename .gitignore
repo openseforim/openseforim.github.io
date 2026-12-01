@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 logs/
+# local: preview config and internal review notes
+.claude/
+REVIEW-*.md

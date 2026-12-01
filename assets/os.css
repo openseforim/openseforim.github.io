@@ -185,6 +185,9 @@ html:not(.os-own-palette):not(#os-none) :is(h1,h2,h3,h4):is(.he,.sub-he,[lang="h
 .next-link{margin:4px 0 28px;font:15px/1.4 var(--os-sans)}
 .sect .count{font:600 12px/1.6 var(--os-sans);background:var(--os-badge);color:var(--os-fg);border-radius:10px;padding:1px 8px;vertical-align:middle;margin-left:6px}
 .sect-note{margin:4px 0 0;color:var(--os-muted);font-size:.92rem}
+.card .tip{font-size:.86rem;border-left:2px solid var(--os-line);padding-left:8px}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--os-accent);text-decoration:underline}
+.res-toc{font:14px/1.6 var(--os-sans)}
 .card details{font-size:.9rem;color:var(--os-muted)}
 .card details summary{cursor:pointer;font:13px/1.6 var(--os-sans);color:var(--os-accent)}
 .card details p{margin:6px 0 0;overflow-wrap:anywhere}

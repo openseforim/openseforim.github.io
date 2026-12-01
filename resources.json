@@ -1,0 +1,270 @@
+{
+  "checked": "1-Dec-2026",
+  "sections": [
+    {
+      "title": "Scans of printed books",
+      "note": "Where the page images are. Every Open Seforim reader starts from one of these.",
+      "items": [
+        {
+          "name": "Internet Archive",
+          "url": "https://archive.org/",
+          "access": "Open",
+          "what": "Scans from many libraries (Toronto, Illinois, North Carolina, Columbia and others), each with a PDF, the original page images (JP2) and an OCR text layer, all free to download, and IIIF images.",
+          "tip": "Usually the best copy to work from: the original images are full resolution, which OCR needs. In our inventory, about 9,400 Hebrew-script books printed before 1920."
+        },
+        {
+          "name": "HathiTrust",
+          "url": "https://babel.hathitrust.org/",
+          "access": "Open (public-domain volumes)",
+          "what": "The largest set of scanned books from research libraries, many digitized by Google. Full view for public-domain volumes, and full-text search across the collection.",
+          "tip": "A whole-volume PDF of a Google-digitized volume needs a sign-in from a partner library; single pages can be saved without one. The Hebrew OCR layer is weak. About 20,000 Hebrew-script books before 1920 in our inventory."
+        },
+        {
+          "name": "National Library of Israel",
+          "he": "הספרייה הלאומית",
+          "url": "https://www.nli.org.il/en",
+          "access": "Open",
+          "what": "Scanned Hebrew books, newspapers and archives, with IIIF images, and the main catalogue of Hebrew printing.",
+          "tip": "The site blocks automated tools, and its API needs a key. Old outside links to the site often no longer work."
+        },
+        {
+          "name": "HebrewBooks",
+          "url": "https://hebrewbooks.org/",
+          "access": "Open",
+          "what": "A large free library of scanned rabbinic books and journals as PDFs, with a search of the OCR text.",
+          "tip": "The site blocks automated tools, so download by hand. Scan quality and the edition named vary; some books are in copyright and are there with the holder's permission."
+        },
+        {
+          "name": "Bavarian State Library (MDZ)",
+          "url": "https://www.digitale-sammlungen.de/",
+          "access": "Open",
+          "what": "Munich's digital collections: early Hebrew printing and much Judaica in other languages, in high resolution.",
+          "tip": "Open IIIF images and open rights for public-domain books, so the scans can be shown next to a text. About 2,800 Hebrew-script books in our inventory."
+        },
+        {
+          "name": "UB Frankfurt: Freimann collection",
+          "url": "https://sammlungen.ub.uni-frankfurt.de/freimann",
+          "access": "Open",
+          "what": "Frankfurt University Library's Hebraica and Judaica, one of the largest such collections in Germany, scanned.",
+          "tip": "Good images, but the Hebrew scans have no OCR text layer (checked for Löw's Flora, Oct-2026)."
+        },
+        {
+          "name": "Compact Memory",
+          "url": "https://sammlungen.ub.uni-frankfurt.de/cm",
+          "access": "Open",
+          "what": "German-Jewish newspapers and periodicals from the 19th and 20th centuries, scanned by UB Frankfurt.",
+          "tip": "The place to find the journals in which much of the Wissenschaft des Judentums first appeared."
+        },
+        {
+          "name": "Daat: virtual library",
+          "he": "דעת",
+          "url": "https://www.daat.ac.il/daat/vl/",
+          "access": "Open",
+          "what": "Books on Jewish thought and history, as PDFs or as text, from the Herzog College site.",
+          "tip": "Some older reference works are only here as PDFs, for example the 1958 reprint of Krengel's Shem ha-Gedolim ha-Shalem."
+        },
+        {
+          "name": "Google Books",
+          "url": "https://books.google.com/",
+          "access": "Open (public-domain volumes)",
+          "what": "Full view of many public-domain books, and a search inside books that are not shown.",
+          "tip": "Mainly a way to find a book or a passage; the same scans are usually on HathiTrust in better form."
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/",
+          "access": "Open",
+          "what": "Scans uploaded for Wikisource and Wikipedia, some of Hebrew books not found elsewhere online.",
+          "tip": "Hebrew Wikisource pages often link the scan of the edition they were typed from."
+        },
+        {
+          "name": "Otzar HaChochma",
+          "he": "אוצר החכמה",
+          "url": "https://www.otzar.org/",
+          "access": "Subscription",
+          "what": "A very large database of scanned rabbinic and academic Hebrew books, with OCR search of the text.",
+          "tip": "Many modern books are there by agreement with the publishers. Its forum is a good place for questions about editions."
+        },
+        {
+          "name": "Defus",
+          "he": "דפוס",
+          "url": "https://openseforim.org/defus/",
+          "access": "Open",
+          "what": "Our portal of open scans of printed Hebrew books and Judaica, 1469–1920: 31,656 works in 41,506 editions, with 67,632 scanned copies from the Internet Archive, HathiTrust, MDZ, UB Frankfurt and the NLI.",
+          "tip": "Groups the copies of one edition and marks the best one (open images, open rights, highest resolution). A prototype: some groups are wrong or incomplete."
+        }
+      ]
+    },
+    {
+      "title": "Transcribed texts",
+      "note": "Typed or proofread digital text. Before starting a work, check here whether it is already done.",
+      "items": [
+        {
+          "name": "Sefaria",
+          "he": "ספריא",
+          "url": "https://www.sefaria.org/texts",
+          "access": "Open",
+          "what": "A large free library of Jewish texts with linked commentaries and many English translations.",
+          "tip": "The whole library is available as a data export (Sefaria-Export on GitHub). The licence differs per version; the page of each version states it."
+        },
+        {
+          "name": "Sefaria-Export",
+          "url": "https://github.com/Sefaria/Sefaria-Export",
+          "access": "Open",
+          "what": "Sefaria's texts and metadata as JSON files, for researchers and developers.",
+          "tip": "We check references in our readers against this export instead of from memory."
+        },
+        {
+          "name": "Hebrew Wikisource",
+          "he": "ויקיטקסט",
+          "url": "https://he.wikisource.org/",
+          "access": "Open",
+          "what": "A volunteer library of Hebrew texts, about 3,500 works in our count (Nov-2026), from the Bible to modern literature.",
+          "tip": "Uneven: many works are incomplete or not checked against a print, and the edition is not always named. A good source when the page header names the edition and links the scan."
+        },
+        {
+          "name": "Project Ben-Yehuda",
+          "he": "פרויקט בן־יהודה",
+          "url": "https://benyehuda.org/",
+          "access": "Open",
+          "what": "A free library of Hebrew literature, from medieval poetry to the 20th century, typed and proofread by volunteers.",
+          "tip": "Its public-domain texts (about 26,000) are a free data set on GitHub: projectbenyehuda/public_domain_dump."
+        },
+        {
+          "name": "Al-Hatorah",
+          "url": "https://alhatorah.org/",
+          "access": "Open",
+          "what": "Medieval commentaries on the Bible and the Talmud, many in new digital editions, with tools to compare them.",
+          "tip": "Often the best open text of a medieval Bible commentary."
+        },
+        {
+          "name": "Mechon Mamre",
+          "he": "מכון ממרא",
+          "url": "https://mechon-mamre.org/",
+          "access": "Open",
+          "what": "Careful texts of the Bible, Mishnah, Tosefta, both Talmuds, the Mishneh Torah and the Targumim.",
+          "tip": ""
+        },
+        {
+          "name": "Ma'agarim",
+          "he": "מאגרים",
+          "url": "https://maagarim.hebrew-academy.org.il/",
+          "access": "Open",
+          "what": "The Academy of the Hebrew Language's database of carefully edited Hebrew texts, from antiquity on, made for its historical dictionary.",
+          "tip": "The texts follow named manuscripts and editions, so they are good for checking a reading."
+        },
+        {
+          "name": "Bar-Ilan Responsa Project",
+          "url": "https://www.responsa.co.il/",
+          "access": "Subscription",
+          "what": "A very large, highly accurate collection of rabbinic texts, especially responsa, with good search.",
+          "tip": ""
+        },
+        {
+          "name": "Dicta",
+          "url": "https://dicta.org.il/",
+          "access": "Open",
+          "what": "Free tools for Hebrew texts: automatic vowel points, a finder of biblical and rabbinic quotations, and more.",
+          "tip": "The quotation finder is a quick first check for allusions in a text."
+        },
+        {
+          "name": "German Wikisource and zeno.org",
+          "url": "https://de.wikisource.org/",
+          "access": "Open",
+          "what": "Typed German texts, including some 19th-century Jewish scholarship. zeno.org has, for example, Graetz's whole Geschichte der Juden.",
+          "tip": "[zeno.org](https://www.zeno.org/) stores Hebrew in the wrong direction; check it against the print."
+        },
+        {
+          "name": "Open Siddur Project",
+          "url": "https://opensiddur.org/",
+          "access": "Open",
+          "what": "Jewish liturgy and related texts under open licences, with facsimiles and translations.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "title": "Manuscripts",
+      "note": "Images of Hebrew manuscripts and of the Cairo Genizah.",
+      "items": [
+        {
+          "name": "Ktiv: The International Collection of Digitized Hebrew Manuscripts",
+          "he": "כתיב",
+          "url": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts",
+          "access": "Open",
+          "what": "The National Library of Israel's project that puts online high-resolution images of Hebrew manuscripts from libraries around the world.",
+          "tip": ""
+        },
+        {
+          "name": "Friedberg Jewish Manuscript Society",
+          "url": "https://fjms.genizah.org/",
+          "access": "Free registration",
+          "what": "Images of Cairo Genizah fragments and other manuscripts, with catalogue data and research tools.",
+          "tip": ""
+        },
+        {
+          "name": "Dicta Genizah Search",
+          "url": "https://genizahsearch.com/",
+          "access": "Open",
+          "what": "Full-text search of automatic transcriptions of about 255,000 Cairo Genizah manuscripts, with the images.",
+          "tip": ""
+        },
+        {
+          "name": "Bodleian and Vatican: digitized Hebrew manuscripts",
+          "url": "http://bav.bodleian.ox.ac.uk/digitized-items-hebrew-manuscripts",
+          "access": "Open",
+          "what": "Selected Hebrew manuscripts of the Bodleian Library and the Vatican Library, digitized in a joint project.",
+          "tip": ""
+        },
+        {
+          "name": "Columbia Hebrew manuscripts (Internet Archive)",
+          "url": "https://archive.org/details/culhebrewmss",
+          "access": "Open",
+          "what": "Hebrew and Judaica manuscripts of Columbia University's Rare Book & Manuscript Library.",
+          "tip": ""
+        }
+      ]
+    },
+    {
+      "title": "Finding books and guides",
+      "note": "Catalogues and guides that point to the resources above.",
+      "items": [
+        {
+          "name": "Guide to Online Resources for Scholarly Jewish Study and Research",
+          "url": "https://ezrabrand.github.io/jewish-online-resources/",
+          "access": "Open",
+          "what": "Ezra Brand's annotated guide (2023, updated 2026): hundreds of sites for texts, manuscripts, scholarship and tools, as a filterable table with a link check.",
+          "tip": "The full survey. This page lists only the resources we use most."
+        },
+        {
+          "name": "The Online Books Page",
+          "url": "https://onlinebooks.library.upenn.edu/",
+          "access": "Open",
+          "what": "A University of Pennsylvania index of free online books, with links to every scanned copy it knows, by author.",
+          "tip": "A quick way to see all the HathiTrust and Internet Archive copies of one author's books."
+        },
+        {
+          "name": "Open Library",
+          "url": "https://openlibrary.org/",
+          "access": "Open",
+          "what": "The Internet Archive's catalogue of editions, with links to scans, searchable by subject.",
+          "tip": ""
+        },
+        {
+          "name": "Wikidata",
+          "url": "https://www.wikidata.org/",
+          "access": "Open",
+          "what": "Structured data on authors, works and places, linked to the library catalogues and to Wikipedia.",
+          "tip": "We use it to link names in our indexes. It limits automated requests, so ask slowly or use a dump."
+        },
+        {
+          "name": "Planned works on Open Seforim",
+          "url": "https://openseforim.org/next/",
+          "access": "Open",
+          "what": "Works that could become new readers, each with the scans and existing transcriptions and translations that we found.",
+          "tip": "Information about a better scan or an existing translation is welcome as an issue on GitHub."
+        }
+      ]
+    }
+  ]
+}

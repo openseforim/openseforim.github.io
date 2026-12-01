@@ -84,7 +84,7 @@ def landing(works):
     <p>Open readers for Hebrew and Judaica texts. Each work gives the source text, links to the page scans, and an English translation, with its sources and method stated. <a href="/about/">How the editions are made →</a></p>
   </section>
 {sections}
-  <p class="next-link"><a href="/next/">Planned and proposed works →</a></p>
+  <p class="next-link"><a href="/next/">Planned and proposed works →</a> · <a href="/resources/">Open scans and texts elsewhere →</a></p>
 </main>
 {FOOT}
 </body></html>
@@ -93,6 +93,7 @@ def landing(works):
 
 FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><p>Open Seforim — open readers for Hebrew '
         'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/next/">Planned works</a> · '
+        '<a href="/resources/">Resources</a> · '
         '<a href="https://www.ezrabrand.com/">ezrabrand.com</a> · <a href="https://github.com/openseforim">GitHub</a></p></div></div></footer>')
 
 # ---- /next/: planned and proposed works, from the openseforim/candidates repo (local clone ..\openseforim-candidates)
@@ -176,6 +177,52 @@ def next_page(cands):
 '''
 
 
+# ---- /resources/: open scans, texts and catalogues (data in resources.json)
+def res_card(r):
+    he = f'\n      <div class="he" lang="he" dir="rtl">{e(r["he"])}</div>' if r.get("he") else ""
+    tip = f'\n      <p class="tip">{md_inline(r["tip"])}</p>' if r.get("tip") else ""
+    return f'''    <article class="card">
+      <h3><a href="{e(r["url"])}" rel="noopener">{e(r["name"])}</a></h3>{he}
+      <div class="meta">{e(r["access"])}</div>
+      <p>{md_inline(r["what"])}</p>{tip}
+    </article>'''
+
+
+def resources_page(data):
+    parts = [f'  <h2 class="sect" id="{re.sub(r"[^a-z]+", "-", s["title"].lower()).strip("-")}">{e(s["title"])} '
+             f'<span class="count">{len(s["items"])}</span></h2>\n  <p class="sect-note">{e(s["note"])}</p>\n'
+             f'  <section class="grid">\n' + "\n".join(res_card(r) for r in s["items"]) + "\n  </section>"
+             for s in data["sections"]]
+    toc = " · ".join(f'<a href="#{re.sub(r"[^a-z]+", "-", s["title"].lower()).strip("-")}">{e(s["title"])}</a>'
+                     for s in data["sections"])
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open resources: scans, texts and catalogues · Open Seforim</title>
+<meta name="description" content="Where to find open scans and digital texts of Hebrew and Judaica books: Internet Archive, HathiTrust, the National Library of Israel, HebrewBooks, Sefaria, Wikisource, Project Ben-Yehuda and more, with notes from our work.">
+<link rel="canonical" href="https://openseforim.org/resources/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/os.css">
+<script src="/assets/os.js" defer></script>
+</head><body class="os-landing">
+<main class="wrap">
+  <section class="hero">
+    <h1>Open resources</h1>
+    <p>Where to find scans and digital texts of Hebrew and Judaica books. These are the libraries and projects that
+    Open Seforim works from, with a short note on each from our own use: what it is good for, and what to watch for.
+    For a much fuller survey, see the <a href="https://ezrabrand.github.io/jewish-online-resources/">Guide to Online
+    Resources for Scholarly Jewish Study and Research</a>.</p>
+    <p class="res-toc">{toc}</p>
+  </section>
+{chr(10).join(parts)}
+  <p class="sect-note">Notes checked {e(data["checked"])}. A missing resource or a broken link?
+  <a href="https://github.com/openseforim/openseforim.github.io/issues/new">Tell us on GitHub</a>.</p>
+</main>
+{FOOT}
+</body></html>
+'''
+
+
 HEAD_ONLY = "[head-only]"  # in a commit subject: the commit changed only tags in <head>, not the text (no new lastmod)
 
 
@@ -204,7 +251,7 @@ def lastmod(page, dates):
 def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
-            for rel in ("", "about/", "next/")]
+            for rel in ("", "about/", "next/", "resources/")]
     for w in works:
         base = w["_base"]
         dates = commit_dates(ROOT / WORKS[w["slug"]][0])
@@ -234,6 +281,10 @@ if __name__ == "__main__":
     (HERE / "next").mkdir(exist_ok=True)
     (HERE / "next" / "index.html").write_text(next_page(cands), encoding="utf-8")
     print(f"next/index.html: {len(cands)} candidates", flush=True)
+    res = json.loads((HERE / "resources.json").read_text(encoding="utf-8"))
+    (HERE / "resources").mkdir(exist_ok=True)
+    (HERE / "resources" / "index.html").write_text(resources_page(res), encoding="utf-8")
+    print(f"resources/index.html: {sum(len(s['items']) for s in res['sections'])} resources", flush=True)
     import subprocess
     # downloads: plain text, TEI and EPUB of every text work (tools/export.py), in downloads/<slug>/
     # The pages' footers (written by tools/postbuild.py) list the download files, and their prev/next links follow

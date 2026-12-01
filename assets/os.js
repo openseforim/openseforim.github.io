@@ -77,6 +77,7 @@
   var nav = el('div', { 'class': 'os-nav' });
   nav.appendChild(el('a', { href: '/#works' }, 'All works'));
   nav.appendChild(el('a', { href: '/next/', 'class': 'os-about' }, 'Planned'));
+  nav.appendChild(el('a', { href: '/resources/', 'class': 'os-about' }, 'Resources'));
   nav.appendChild(el('a', { href: '/about/', 'class': 'os-about' }, 'About'));
   inner.appendChild(nav);
   // ---- display panel: theme, text size, Hebrew font (one choice for all works) ----

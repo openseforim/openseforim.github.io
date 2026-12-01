@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>I. H. Weiss, Dor Dor ve-Dorshav: Vol. 3: title page and contents</title>
+<author>Isaac Hirsch Weiss</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/weiss/part-58.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Daat scan of a printing after 1891 (first edition Vienna 1871–91) <ref target="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/weiss/part-58.html"><head>Vol. 3: title page and contents</head>
+<ab xml:id="s1" xml:lang="he">דור דור ודורשיו</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Dor Dor ve-Dorshav</ab>
+<ab xml:id="s2" xml:lang="he">דור דור ודורשיו</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Dor Dor ve-Dorshav</ab>
+<ab xml:id="s3" xml:lang="he">הוא ספר</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Which is the book of</ab>
+<ab xml:id="s4" xml:lang="he">דברי הימים לתורה שבעל פה</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">The History of the Oral Law</ab>
+<ab xml:id="s5" xml:lang="he">עם קורות סופריה וספריה</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">With the accounts of its scribes and its books</ab>
+<ab xml:id="s6" xml:lang="he">מאת</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">By</ab>
+<ab xml:id="s7" xml:lang="he">אייזק הירש ווייס</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Isaac Hirsch Weiss</ab>
+<ab xml:id="s8" xml:lang="he">רב בבית המדרש הגדול בעיר וויען.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Lecturer at the Great Beit ha-Midrash in the city of Vienna.</ab>
+<ab xml:id="s9" xml:lang="he">חלק שלישי</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Part Three</ab>
+<ab xml:id="s10" xml:lang="he">מחתימת המשנה עד שנסתיים התלמוד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">From the sealing of the Mishnah until the completion of the Talmud.</ab>
+<ab xml:id="s11" xml:lang="he">רשימת תוכן החבור.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Table of Contents of the Work.</ab>
+<ab xml:id="s12" xml:lang="he">ספר אחד עשר</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Book Eleven</ab>
+<ab xml:id="s13" xml:lang="he">פרק ראשון: תכונת התלמוד בכלל 1</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">Chapter One: The character of the Talmud in general, p. 1</ab>
+<ab xml:id="s14" xml:lang="he">פרק שני: כלי עבודתם בבנין התלמוד 9</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Chapter Two: Their working tools in the building of the Talmud, p. 9</ab>
+<ab xml:id="s15" xml:lang="he">פרק שלישי: אומנות יד הבונים בנין התלמוד 15</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Chapter Three: The craftsmanship of the builders in building the Talmud, p. 15</ab>
+<ab xml:id="s16" xml:lang="he">פרק רביעי: ארץ ישראל וארץ בבל מקומות יסודתו 26</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Chapter Four: The Land of Israel and the Land of Babylonia, the places of its foundation, p. 26</ab>
+<ab xml:id="s17" xml:lang="he">פרק חמישי: הישיבה בצפורי רבן גמליאל ברבי ר&#x27; חנינא בר חמא וחבריו 38</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Chapter Five: The academy in Sepphoris, Rabban Gamaliel bar Rabbi, R. Ḥanina bar Ḥama and his colleagues, p. 38</ab>
+<ab xml:id="s18" xml:lang="he">פרק ששי: הישיבות בדרום ר&#x27; הושעיה רבה ריב&quot;ל וחבריהם 48</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">Chapter Six: The academies in the South, R. Hoshaiah Rabbah, R. Joshua ben Levi and their colleagues, p. 48</ab>
+<ab xml:id="s19" xml:lang="he">ספר שנים עשר</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Book Twelve</ab>
+<ab xml:id="s20" xml:lang="he">פרק שביעי: ר&#x27; יהודה נשיאה .II הישיבה בטבריה ר&#x27; יוחנן 58</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Chapter Seven: R. Judah Nesiah II, the academy in Tiberias, R. Yoḥanan, p. 58</ab>
+<ab xml:id="s21" xml:lang="he">פרק שמיני: ר&#x27; שמעון בן לקיש ר&#x27; אלעזר בן פדת וחבריהם 71</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat and their colleagues, p. 71</ab>
+<ab xml:id="s22" xml:lang="he">פרק תשיעי: תלמידי ר&#x27; יוחנן ושל חבריו 82</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Chapter Nine: The disciples of R. Yoḥanan and of his colleagues, p. 82</ab>
+<ab xml:id="s23" xml:lang="he">פרק עשירי: ר&quot;ג .IV ר&quot;י נשיאה .III ר&#x27; חגי ר&#x27; ירמיה ר&#x27; יונה ר&#x27; יוסי ר&#x27; מנא ר&#x27; יוסי בר בון. 93</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Chapter Ten: Rabban Gamaliel IV, R. Judah Nesiah III, R. Ḥaggai, R. Jeremiah, R. Jonah, R. Yose, R. Mana, R. Yose bar Bun, p. 93</ab>
+<ab xml:id="s24" xml:lang="he">פרק אחד עשר: דרישת האגדה ורבנן דאגדתא 105</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Chapter Eleven: The exposition of aggadah and the rabbis of aggadah, p. 105</ab>
+<ab xml:id="s25" xml:lang="he">ספר שלשה עשר</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Book Thirteen</ab>
+<ab xml:id="s26" xml:lang="he">פרק שנים עשר: הישיבות בבבל רב שילא רב 129</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Chapter Twelve: The academies in Babylonia, Rav Shila, Rav, p. 129</ab>
+<ab xml:id="s27" xml:lang="he">פרק שלשה עשר: מר עוקבא, קרנא, שמואל ירחינאי 143</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Chapter Thirteen: Mar Ukva, Karna, Samuel Yarḥinai, p. 143</ab>
+<ab xml:id="s28" xml:lang="he">פרק ארבעה עשר: רבה בר אבוהו, ר&quot;ג, רב נחמן, רב הונא, רב יהודה 156</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Chapter Fourteen: Rabbah bar Avuhu, Rabban Gamaliel, Rav Naḥman, Rav Huna, Rav Judah, p. 156</ab>
+<ab xml:id="s29" xml:lang="he">פרק חמשה עשר: רבה, רב יוסף, רבה בר רב הונא 167</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Chapter Fifteen: Rabbah, Rav Joseph, Rabbah bar Rav Huna, p. 167</ab>
+<ab xml:id="s30" xml:lang="he">פרק ששה עשר: אביי ורבא וחבריהם, רב נחמן בר יצחק, רב פפא, ורב הונא בריה דרב יהושע, רב חמא מנהרדעא, רב זביד, רב דימי, רפרם, רב כהנא, רב אחא בריה דרבא. 173</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">Chapter Sixteen: Abaye and Rava and their colleagues, Rav Naḥman bar Isaac, Rav Papa, and Rav Huna son of Rav Joshua, Rav Ḥama of Nehardea, Rav Zevid, Rav Dimi, Rafram, Rav Kahana, Rav Aḥa son of Rava, p. 173</ab>
+<ab xml:id="s31" xml:lang="he">פרק שבעה עשר: רב אשי חבור התלמוד וחתימתו 183</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Chapter Seventeen: Rav Ashi, the composition of the Talmud and its sealing, p. 183</ab>
+<ab xml:id="s32" xml:lang="he">פרק שמנה עשר: אם הוסיפו או גרעו המאוחרים 190</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Chapter Eighteen: Whether later scholars added or subtracted, p. 190</ab>
+<ab xml:id="s33" xml:lang="he">ספר ארבעה עשר</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Book Fourteen</ab>
+<ab xml:id="s34" xml:lang="he">פרק תשעה עשר: שני התלמודים 203</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Chapter Nineteen: The two Talmuds, p. 203</ab>
+<ab xml:id="s35" xml:lang="he">פרק עשרים: מקורות התלמוד, כתיבת תורה שבעל פה 211</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Chapter Twenty: The sources of the Talmud, the writing down of the Oral Law, p. 211</ab>
+<ab xml:id="s36" xml:lang="he">פרק עשרים ואחד: אגדת התלמוד הבבלי והירושלמי 220</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Chapter Twenty-One: The aggadah of the Babylonian and Jerusalem Talmuds, p. 220</ab>
+<ab xml:id="s37" xml:lang="he">פרק עשרים ושנים: ספרי מדרשי אגדה 223</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Chapter Twenty-Two: The books of aggadic midrashim, p. 223</ab>
+<ab xml:id="s38" xml:lang="he">פרק עשרים ושלשה: ספרי מדרשי אגדה, המשך 241</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">Chapter Twenty-Three: The books of aggadic midrashim, continued, p. 241</ab>
+<ab xml:id="s39" xml:lang="he">פרק ארבעה ועשרים: אמונות ודעות היהודים לפי התלמוד 263</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Chapter Twenty-Four: The beliefs and opinions of the Jews according to the Talmud, p. 263</ab>
+<ab xml:id="s40" xml:lang="he">פרק חמש ועשרים: האשות והמשפחה והחברה עם כל אדם, המשך 275</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Chapter Twenty-Five: Matrimony, the family, and society with all men, continued, p. 275</ab>
+<ab xml:id="s41" xml:lang="he">נוספות 285</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Additions, p. 285</ab>
+</div>
+</body></text>
+</TEI>

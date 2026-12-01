@@ -295,7 +295,7 @@ def foot_html(w, slug, rel, url, body, chapter):
     c3.append("</div>")
 
     brand = ('<div class="os-brand"><p><a href="/">Open Seforim</a> — open readers for Hebrew and Judaica texts, by Ezra Brand · '
-             '<a href="/about/">About</a> · <a href="/#works">All works</a> · '
+             '<a href="/about/">About</a> · <a href="/#works">All works</a> · <a href="/resources/">Resources</a> · '
              '<a href="https://www.ezrabrand.com/" rel="noopener">ezrabrand.com</a></p></div>')
     data = {k: w[k] for k in ("title", "short_title", "cite", "repo", "start", "start_label", "doi") if w.get(k)}
     js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")

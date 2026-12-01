@@ -70,9 +70,10 @@ html body{padding-top:var(--os-strip-h)}
 :root{color-scheme:light dark}
 :root[data-theme="light"],:root[data-theme="paper"]{color-scheme:light}
 :root[data-theme="dark"]{color-scheme:dark}
-/* keep the old page on screen until the new one is ready (no blank flash between pages) */
+/* keep the old page on screen until the new one is ready (no blank flash between pages), then swap at once:
+   a crossfade between two different layouts (home page cards, a reader) showed both pages blended, a visible flash */
 @view-transition{navigation:auto}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.12s}
+::view-transition-old(root),::view-transition-new(root){animation:none}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 
 /* ---- display panel (os.js) ---- */

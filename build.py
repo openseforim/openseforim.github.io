@@ -210,6 +210,7 @@ def resources_page(data):
     <h1>Open resources</h1>
     <p>Where to find scans and digital texts of Hebrew and Judaica books. These are the libraries and projects that
     Open Seforim works from, with a short note on each from our own use: what it is good for, and what to watch for.
+    Click a name (↗) to open the site.
     For a much fuller survey, see the <a href="https://ezrabrand.github.io/jewish-online-resources/">Guide to Online
     Resources for Scholarly Jewish Study and Research</a>.</p>
     <p class="res-toc">{toc}</p>

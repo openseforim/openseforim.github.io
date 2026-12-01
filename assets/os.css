@@ -306,3 +306,22 @@ html:not(#os) .os-toc .toc-extra summary{cursor:pointer}
 html:not(#os) .os-toc .toc-extra ul{margin:6px 0 0;padding-left:18px}
 html:not(#os) details.os-edition{margin:26px 0 32px}
 html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);font:14px/1.6 var(--os-sans)}
+
+/* the site's home page (build.py landing): works grouped by subject, each work one link block */
+.os-hm .hero{padding:30px 0 4px}
+.os-hm .hero p{font-size:1.05rem}
+.os-hm p.os-cont{margin:14px 0 0;color:var(--os-fg);font:15px/1.5 var(--os-sans)}
+.os-hm p.os-cont[hidden]{display:none}
+.os-grp h2{font:600 13px/1.4 var(--os-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--os-muted);
+  margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--os-line)}
+.os-wks{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:4px 28px}
+html:not(#os) a.os-wk{display:flex;flex-direction:column;gap:3px;padding:12px 10px;margin:0 -10px;border-radius:8px;
+  text-decoration:none;color:var(--os-fg)}
+html:not(#os) a.os-wk:hover,html:not(#os) a.os-wk:focus-visible{background:var(--os-card)}
+a.os-wk .tt{font-size:1.08rem;font-weight:600;color:var(--os-accent);text-decoration:underline;text-decoration-thickness:1px;
+  text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--os-accent) 45%,transparent)}
+a.os-wk:hover .tt{text-decoration-color:var(--os-accent)}
+a.os-wk .he{font-family:var(--os-he,"Noto Serif Hebrew",serif);color:var(--os-muted);font-size:.95rem}
+a.os-wk .sm{font-size:.93rem;opacity:.85}
+a.os-wk .st{font:12px/1.4 var(--os-sans);color:var(--os-muted)}
+.os-hm-more{font:14px/1.8 var(--os-sans);margin:40px 0 28px;color:var(--os-muted)}

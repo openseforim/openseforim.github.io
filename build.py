@@ -27,7 +27,15 @@ WORKS = {
     "barhebraeus": ("barhebraeus-chronography", "docs"),
     "defus": ("defus", "."),
 }
-SECTIONS = [("translation", "Translations"), ("source", "Source texts"), ("catalogue", "Catalogue")]
+# the home page groups works by subject; a work not listed here goes to "Other"
+GROUPS = [
+    ("Rabbinic history and the Talmud", ["weiss", "hyman", "meor-einayim", "frankel-mevo", "frankel-darkhe"]),
+    ("Memoirs and travel", ["emden", "maagal-tov"]),
+    ("Hebrew literature", ["tahkemoni", "immanuel"]),
+    ("Animals and plants of the Bible and the Talmud", ["bochart", "lewysohn", "loew"]),
+    ("Syriac", ["barhebraeus"]),
+    ("Tools", ["defus"]),
+]
 SKIP_PARTS = {"pipeline", "node_modules", ".git", "scans"}
 e = html.escape
 
@@ -49,28 +57,26 @@ def ital(s):
 
 
 def card(w):
-    """One card: plain-text title (selectable, copyable), Hebrew title, summary, and a separate link at the foot."""
-    he = f'\n      <div class="he" lang="he" dir="rtl">{e(w["title_he"])}</div>' if w.get("title_he") else ""
-    badge = f'\n      <span class="badge">{e(w["status_label"])}</span>' if w.get("status_label") else ""
-    return f'''    <article class="card">{badge}
-      <h3>{ital(w["title"])}</h3>{he}
-      <p>{ital(w.get("summary", ""))}</p>
-      <a class="open" href="/{w["slug"]}/">Open<span class="vh"> {e(re.sub(r"[*]", "", w["title"]))}</span> →</a>
-    </article>'''
+    """One work: the whole block is the link; title (in the link colour), Hebrew title, summary, status as a grey line."""
+    he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
+    st = w.get("status_label", "")
+    st = ("In progress: " + st[len("In progress · "):]) if st.startswith("In progress · ") else st.replace("Complete · ", "Complete: ")
+    st = f'<span class="st">{ital(st)}</span>' if st else ""
+    return (f'    <a class="os-wk" href="/{w["slug"]}/"><span class="tt">{ital(w["title"])}</span>{he}'
+            f'<span class="sm">{ital(w.get("summary", ""))}</span>{st}</a>')
 
 
 def landing(works):
-    parts = []
-    for kind, label in SECTIONS:
-        ws = [w for w in works if w.get("kind") == kind]
-        if ws:
-            parts.append(f'  <h2 class="sect">{label}</h2>\n  <section class="grid">\n'
-                         + "\n".join(card(w) for w in ws) + "\n  </section>")
-    sections = "\n".join(parts)
+    by = {w["slug"]: w for w in works}
+    listed = {s for _, slugs in GROUPS for s in slugs}
+    groups = [(t, [by[s] for s in slugs if s in by]) for t, slugs in GROUPS]
+    groups.append(("Other", [w for w in works if w["slug"] not in listed]))
+    sections = "\n".join(f'  <section class="os-grp"><h2>{e(t)}</h2>\n  <div class="os-wks">\n' + "\n".join(card(w) for w in ws)
+                         + "\n  </div></section>" for t, ws in groups if ws)
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Seforim</title>
-<meta name="description" content="Open readers for Hebrew and Judaica texts: source text, page scans and English translation side by side.">
+<meta name="description" content="Hebrew and Judaica books in English, beside the original text and the page scans.">
 <meta property="og:title" content="Open Seforim"><meta property="og:type" content="website">
 <link rel="canonical" href="https://openseforim.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,13 +84,14 @@ def landing(works):
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
 </head><body class="os-landing">
-<main class="wrap" id="works">
+<main class="wrap os-hm" id="works">
   <section class="hero">
     <h1><img class="logo" src="/apple-touch-icon.png" alt="" width="40" height="40">Open Seforim</h1>
-    <p>Open readers for Hebrew and Judaica texts. Each work gives the source text, links to the page scans, and an English translation, with its sources and method stated. <a href="/about/">How the editions are made →</a></p>
+    <p>Hebrew and Judaica books in English, beside the original text and the page scans.</p>
+    <p class="os-cont" id="os-cont" hidden></p>
   </section>
 {sections}
-  <p class="next-link"><a href="/next/">Planned and proposed works →</a> · <a href="/resources/">Open scans and texts elsewhere →</a></p>
+  <p class="os-hm-more"><a href="/about/">How the editions are made</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>

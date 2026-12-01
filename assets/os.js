@@ -266,6 +266,27 @@
   // tools/postbuild.py writes the footer (edition, citation, downloads, corrections) into every page, with the
   // work's data in <script id="os-work">; here only what needs a browser: the "accessed" date, the copy and PDF
   // buttons, and the "Start reading" button. A page without that block falls back to work.json (no footer).
+  // the site's home page: one "Continue reading" line, for the work read most recently (from the reading progress below)
+  var cont = document.getElementById('os-cont');
+  if (cont && !slug) {
+    var best = null;
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k.indexOf('os-last:') !== 0) continue;
+        var s2 = k.slice(8), v = JSON.parse(localStorage.getItem(k) || 'null');
+        if (v && v.p && TITLES[s2] && (!best || (v.d || 0) > (best[1].d || 0))) best = [s2, v];
+      }
+    } catch (e) { best = null; }
+    if (best) {
+      var a = el('a', { href: '/' + best[0] + '/' + best[1].p });
+      a.innerHTML = ital(TITLES[best[0]]) + ': ';
+      a.appendChild(document.createTextNode(best[1].t.replace(/^(Chapter|Gate|Part) [A-Za-z0-9-]+[:.] /, '') + ' →'));
+      cont.appendChild(document.createTextNode('Continue reading: '));
+      cont.appendChild(a);
+      cont.hidden = false;
+    }
+  }
   if (!slug) return;
   // the work's home page (its contents page) gets a prominent "Start reading" button, from work.json "start"
   var isHome = location.pathname === base || location.pathname === base + 'index.html';
@@ -293,7 +314,7 @@
   function seenList() { try { return JSON.parse(get(KSEEN) || '[]'); } catch (e) { return []; } }
   if (!isHome && /\.html$/.test(here) && !/^(introduction|background|about|abbreviations|404)\b/.test(here)) {
     var h = document.querySelector('h1');
-    set(KLAST, JSON.stringify({ p: here, t: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 140) : here }));
+    set(KLAST, JSON.stringify({ p: here, t: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 140) : here, d: Date.now() }));
     var s = seenList();
     if (s.indexOf(here) < 0) { s.push(here); set(KSEEN, JSON.stringify(s.slice(-3000))); }
   }

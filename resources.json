@@ -76,6 +76,13 @@
           "access": "Open",
           "what": "Scans uploaded for Wikisource and Wikipedia, some of Hebrew books not found elsewhere online.",
           "tip": "Hebrew Wikisource pages often link the scan of the edition they were typed from."
+        },
+        {
+          "name": "Project Zikaron",
+          "url": "https://www.zikaron.tourolib.org/",
+          "access": "Open",
+          "what": "Touro University Libraries' collection of scanned books, articles, manuscripts and documents on the local history of Jewish communities worldwide, especially those destroyed in the Holocaust, arranged by town (over 16,000 places).",
+          "tip": "Search by a town's current, former or Yiddish name. A full-text search covers more than 1.2 million pages in over 30 languages."
         }
       ]
     },
@@ -183,13 +190,6 @@
           "access": "Open",
           "what": "An annotated guide (2023, updated 2026): hundreds of sites for texts, manuscripts, scholarship and tools, as a filterable table with a link check.",
           "tip": "The full survey. This page lists only the resources we use most."
-        },
-        {
-          "name": "Project Zikaron",
-          "url": "https://www.zikaron.tourolib.org/",
-          "access": "Open",
-          "what": "Touro University Libraries' portal for the local history of Jewish communities worldwide, especially those destroyed in the Holocaust: books, articles, manuscripts and documents arranged by town, over 16,000 places.",
-          "tip": "Search by a town's current, former or Yiddish name. A full-text search covers more than 1.2 million pages in over 30 languages."
         }
       ]
     }

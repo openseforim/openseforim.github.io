@@ -78,14 +78,6 @@
           "tip": "Hebrew Wikisource pages often link the scan of the edition they were typed from."
         },
         {
-          "name": "Otzar HaChochma",
-          "he": "אוצר החכמה",
-          "url": "https://www.otzar.org/",
-          "access": "Subscription",
-          "what": "A very large database of scanned rabbinic and academic Hebrew books, with OCR search of the text.",
-          "tip": "Many modern books are there by agreement with the publishers. Its forum is a good place for questions about editions."
-        },
-        {
           "name": "Defus",
           "he": "דפוס",
           "url": "https://openseforim.org/defus/",
@@ -131,55 +123,11 @@
           "tip": "Its public-domain texts (about 26,000) are a free data set on GitHub: projectbenyehuda/public_domain_dump."
         },
         {
-          "name": "Al-Hatorah",
-          "url": "https://alhatorah.org/",
-          "access": "Open",
-          "what": "Medieval commentaries on the Bible and the Talmud, many in new digital editions, with tools to compare them.",
-          "tip": "Often the best open text of a medieval Bible commentary."
-        },
-        {
-          "name": "Mechon Mamre",
-          "he": "מכון ממרא",
-          "url": "https://mechon-mamre.org/",
-          "access": "Open",
-          "what": "Careful texts of the Bible, Mishnah, Tosefta, both Talmuds, the Mishneh Torah and the Targumim.",
-          "tip": ""
-        },
-        {
-          "name": "Ma'agarim",
-          "he": "מאגרים",
-          "url": "https://maagarim.hebrew-academy.org.il/",
-          "access": "Open",
-          "what": "The Academy of the Hebrew Language's database of carefully edited Hebrew texts, from antiquity on, made for its historical dictionary.",
-          "tip": "The texts follow named manuscripts and editions, so they are good for checking a reading."
-        },
-        {
-          "name": "Bar-Ilan Responsa Project",
-          "url": "https://www.responsa.co.il/",
-          "access": "Subscription",
-          "what": "A very large, highly accurate collection of rabbinic texts, especially responsa, with good search.",
-          "tip": ""
-        },
-        {
-          "name": "Dicta",
-          "url": "https://dicta.org.il/",
-          "access": "Open",
-          "what": "Free tools for Hebrew texts: automatic vowel points, a finder of biblical and rabbinic quotations, and more.",
-          "tip": "The quotation finder is a quick first check for allusions in a text."
-        },
-        {
           "name": "German Wikisource and zeno.org",
           "url": "https://de.wikisource.org/",
           "access": "Open",
           "what": "Typed German texts, including some 19th-century Jewish scholarship. zeno.org has, for example, Graetz's whole Geschichte der Juden.",
           "tip": "[zeno.org](https://www.zeno.org/) stores Hebrew in the wrong direction; check it against the print."
-        },
-        {
-          "name": "Open Siddur Project",
-          "url": "https://opensiddur.org/",
-          "access": "Open",
-          "what": "Jewish liturgy and related texts under open licences, with facsimiles and translations.",
-          "tip": ""
         }
       ]
     },
@@ -203,25 +151,11 @@
           "tip": ""
         },
         {
-          "name": "Dicta Genizah Search",
-          "url": "https://genizahsearch.com/",
+          "name": "Digital Bodleian: Hebrew manuscripts and printed books",
+          "url": "https://digital.bodleian.ox.ac.uk/collections/hebrew/",
           "access": "Open",
-          "what": "Full-text search of automatic transcriptions of about 255,000 Cairo Genizah manuscripts, with the images.",
-          "tip": ""
-        },
-        {
-          "name": "Bodleian and Vatican: digitized Hebrew manuscripts",
-          "url": "http://bav.bodleian.ox.ac.uk/digitized-items-hebrew-manuscripts",
-          "access": "Open",
-          "what": "Selected Hebrew manuscripts of the Bodleian Library and the Vatican Library, digitized in a joint project.",
-          "tip": ""
-        },
-        {
-          "name": "Columbia Hebrew manuscripts (Internet Archive)",
-          "url": "https://archive.org/details/culhebrewmss",
-          "access": "Open",
-          "what": "Hebrew and Judaica manuscripts of Columbia University's Rare Book & Manuscript Library.",
-          "tip": ""
+          "what": "The Bodleian Library's Hebrew collection in Oxford, one of the richest in the world: nearly 800 manuscripts and early printed books, fully digitized, with IIIF images.",
+          "tip": "Many were digitized with the Vatican Library's in a joint project, whose own site has since been withdrawn; the Vatican's manuscripts are on its [DigiVatLib](https://digi.vatlib.it/)."
         }
       ]
     },
@@ -242,27 +176,6 @@
           "access": "Open",
           "what": "A University of Pennsylvania index of free online books, with links to every scanned copy it knows, by author.",
           "tip": "A quick way to see all the HathiTrust and Internet Archive copies of one author's books."
-        },
-        {
-          "name": "Open Library",
-          "url": "https://openlibrary.org/",
-          "access": "Open",
-          "what": "The Internet Archive's catalogue of editions, with links to scans, searchable by subject.",
-          "tip": ""
-        },
-        {
-          "name": "Wikidata",
-          "url": "https://www.wikidata.org/",
-          "access": "Open",
-          "what": "Structured data on authors, works and places, linked to the library catalogues and to Wikipedia.",
-          "tip": "We use it to link names in our indexes. It limits automated requests, so ask slowly or use a dump."
-        },
-        {
-          "name": "Planned works on Open Seforim",
-          "url": "https://openseforim.org/next/",
-          "access": "Open",
-          "what": "Works that could become new readers, each with the scans and existing transcriptions and translations that we found.",
-          "tip": "Information about a better scan or an existing translation is welcome as an issue on GitHub."
         }
       ]
     }

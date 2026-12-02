@@ -1,5 +1,36 @@
 # SEO audit of https://openseforim.org/, 02-Dec-2026
 
+## Applied 02-Dec-2026 (owner's OK: "apply the title, description and JSON-LD fixes, and whatever else makes sense")
+
+- **Item 3:** landing title `Open Seforim: Hebrew and Judaica classics in English translation`, longer description
+  (`build.py`).
+- **Item 4:** `tools/postbuild.py` writes the title of each work's home page from `work.json`: book name, Hebrew
+  title, author, "English translation" (or "Latin/German text and English translation"; "Syriac text" for
+  Barhebraeus). New `work.json` keys: `source_lang` (default `he`; set to `la`, `de`, `de`, `syr` for Bochart,
+  Lewysohn, Löw, Barhebraeus) and an optional `page_title` that overrides the made title.
+- **Item 5:** Hyman MT pages: the description is the entry's own first English paragraph
+  (`hyman-mt-test/build_site.py`, local repo, no remote), and the title is cut at about 60 characters.
+- **Item 6:** empty description tags are removed (Lewysohn and Löw abbreviations had an empty tag before the
+  generated one); a description the build gave to 3 or more pages is replaced by the page's own, with the h1 in
+  front (Bochart concordance pages); inline tags (`<i>`, `<a>`...) and line breaks in the HTML source no longer cut
+  a sentence in the description extractor (Taḥkemoni background).
+- **Item 8:** `Book` JSON-LD has `alternateName` (Hebrew title), `inLanguage`, `translationOfWork` and `translator`;
+  every inner page of a work has a `BreadcrumbList`.
+- **Also:** the early theme script now comes after `<meta charset>`, so the charset is in the first 1,024 bytes
+  (before, it came after about 1.1 KB of script).
+- **Item 2 (partly):** "Read it online" link under the heading of the READMEs of Emden, Iggerot Kena'ot (its
+  "in preparation" line fixed), Bochart, Lewysohn, Löw, Barhebraeus, Defus; the last four had the repo slug as
+  heading, now the book title. Hyman's README not changed (another session's uncommitted edit).
+- **Not done:** item 1 (Search Console, Bing Webmaster Tools: needs the owner's sign-in; IndexNow needs an HTTP call
+  from the build, which the laptop's policy blocks: a GitHub Action could do it), item 7 (long titles, and the
+  duplicate Weiss "Index of the Contents" title: the Weiss builder is in use by another session), item 9, item 10.
+- Commits (all `[head-only]`, so the sitemap dates do not move): site c4c5b16; weiss 382b8d0, emden 6f85027,
+  iggerot-kenaot 769aaf3, meor-einayim 9dfb1c1, tahkemoni fbf997c, immanuel 3ccf1e6, frankel-mevo 16b6d46,
+  frankel-darkhe b88a906, bochart f156b34, lewysohn 417604e, loew 3365649, barhebraeus 7b68433, defus 3e67854,
+  maagal-tov 7ea3669, hyman f82f469c, hyman-mt-test eb39689 (local).
+
+## The audit
+
 Read-only audit. Nothing was changed or pushed.
 
 Method: a same-origin crawl of all 2,972 URLs in `sitemap.xml` from the built-in browser (status, title, meta

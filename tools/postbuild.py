@@ -32,7 +32,7 @@ LEGACY_THEME = re.compile(r"<script>var osT=localStorage\.getItem\('os-theme'\);
 OG_IMAGE = SITE + "/assets/og.png"
 SKIP_DIRS = {"pipeline", "node_modules", ".git", "scans", "data", ".venv"}
 BLOCK = re.compile(r"\n?<!--os:seo-->.*?<!--/os:seo-->\n?", re.S)
-EARLY_BLOCK = re.compile(r"<!--os:early-->.*?<!--/os:early-->\n?", re.S)
+EARLY_BLOCK = re.compile(r"<!--os:early-->.*?<!--/os:early-->", re.S)
 # First thing in <head>, before any stylesheet: applies the saved theme (with a matching color-scheme meta, so the
 # blank page before the first paint is not in the device's colours), text size and Hebrew font.
 # Keys and fonts match assets/os.js. Bochart's old 'bh-size' choice is taken over once.
@@ -389,7 +389,12 @@ def process(page, root, slug, work, order=None, titles=None, shared=None):
     hm = re.search(r"(?i)<head\b[^>]*>", t)
     cm = re.search(r'(?i)<meta\s+charset="?[\w-]+"?\s*/?>', t[:hm.end() + 600]) if hm else None
     if cm and cm.start() > hm.start():
-        t = t[:cm.end()] + EARLY + t[cm.end():]
+        # one layout whether the page is fresh from its build or already processed (no git noise between the two):
+        # <head>\n<meta charset>EARLY\n<next tag>
+        nl = "" if t[cm.end():cm.end() + 1] == "\n" else "\n"
+        t = t[:cm.end()] + EARLY + nl + t[cm.end():]
+        if t[hm.end():hm.end() + 1] != "\n":
+            t = t[:hm.end()] + "\n" + t[hm.end():]
     else:
         t = re.sub(r"(?i)(<head\b[^>]*>)", lambda m: m.group(1) + EARLY, t, count=1)
     rel = page.relative_to(root).as_posix()

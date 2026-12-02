@@ -21,6 +21,12 @@
     "Lam": "Lamentations", "Eccl": "Ecclesiastes", "Esth": "Esther", "Dan": "Daniel", "Ezra": "Ezra",
     "Neh": "Nehemiah", "1 Chr": "I Chronicles", "2 Chr": "II Chronicles"
   };
+  // full English names too ("Isaiah 51:1", "II Samuel 3:21", "Song of Songs 4:16": Iggerot Kena'ot)
+  Object.keys(BOOKS).forEach(function (k) { if (!BOOKS[BOOKS[k]]) BOOKS[BOOKS[k]] = BOOKS[k]; });
+  ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Isaiah", "Jeremiah", "Ezekiel",
+   "Hosea", "Obadiah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi", "Psalms",
+   "Proverbs", "Lamentations", "Ecclesiastes", "Esther", "Daniel", "Nehemiah", "I Samuel", "II Samuel", "I Kings",
+   "II Kings"].forEach(function (b) { BOOKS[b] = BOOKS[b] || b; });
   // tractate spellings used in the readers -> Sefaria titles
   var TRACT = {
     "B. Bat.": "Bava Batra", "B. Metz.": "Bava Metzia", "B. Qam.": "Bava Kamma", "Mo'ed Qat.": "Moed Katan",

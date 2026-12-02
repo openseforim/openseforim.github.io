@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Iggerot Kena&#x27;ot, Letters of Zeal: Poem of Sheshet ben Isaac ha-Nesi&#x27;i</title>
+<author>Letters of the Maimonidean controversy</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/iggerot-kenaot/letter-14.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Kovetz Teshuvot ha-Rambam ve-Iggerotav, part 3 (Leipzig 1859), via Sefaria <ref target="https://archive.org/details/ovetsteshuvothar008800">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Row-aligned Hebrew and English; biblical references checked against the Hebrew Bible. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/iggerot-kenaot/letter-14.html"><head>Poem of Sheshet ben Isaac ha-Nesi&#x27;i</head>
+<ab xml:id="s1" xml:lang="he">שיר מרב ששת בן יצחק הנשיאי</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A poem by Rav Sheshet ben Isaac ha-Nesi&#x27;i</ab>
+<ab xml:id="s2" xml:lang="he">נגד רבינו מאיר הלוי</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Against our Rabbi Meir ha-Levi [Abulafia]:</ab>
+<ab xml:id="s3" xml:lang="he">שאלוני ידידי איך יכונה</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">My friends asked me: How can he be called</ab>
+<ab xml:id="s4" xml:lang="he">בשם מאיר והוא הולך חשכים</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">by the name Meir, when he walks in darkness [cf. Isaiah 50:10]?</ab>
+<ab xml:id="s5" xml:lang="he">השיבותים כבר קראו חכמים</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">I answered them: The Sages have already called</ab>
+<ab xml:id="s6" xml:lang="he">ללילה אור והוא מן ההפכים</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">the night &#x27;light&#x27; [cf. b. Pesahim 2a]—and that is by way of euphemism!</ab>
+</div>
+</body></text>
+</TEI>

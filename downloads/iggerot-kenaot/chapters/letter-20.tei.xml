@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Iggerot Kena&#x27;ot, Letters of Zeal: Poem by a descendant of Maimonides</title>
+<author>Letters of the Maimonidean controversy</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/iggerot-kenaot/letter-20.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Kovetz Teshuvot ha-Rambam ve-Iggerotav, part 3 (Leipzig 1859), via Sefaria <ref target="https://archive.org/details/ovetsteshuvothar008800">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Row-aligned Hebrew and English; biblical references checked against the Hebrew Bible. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/iggerot-kenaot/letter-20.html"><head>Poem by a descendant of Maimonides</head>
+<ab xml:id="s1" xml:lang="he">שיר נמצא בכת&quot;י ישן</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">A poem found in an old manuscript,</ab>
+<ab xml:id="s2" xml:lang="he">והוא לאחד מנכדי הרמב&quot;ם ז&quot;ל</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">and it is by one of the descendants of Maimonides, of blessed memory:</ab>
+<ab xml:id="s3" xml:lang="he">אתיתי מרבבות קדש \ לתת באש דת מימיני</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">I came from the holy myriads \ to give in a fiery law from my right hand [cf. Deuteronomy 33:2]</ab>
+<ab xml:id="s4" xml:lang="he">יושר אמרי פי בן עמרם \ קבל אוצר ממטמוני</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">the uprightness of the words of the mouth of the son of Amram; \ receive a treasure from my hidden stores.</ab>
+<ab xml:id="s5" xml:lang="he">יושב הכרובים לו בחר \ משנהו משה מימוני</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">He who is enthroned upon the cherubim [cf. I Samuel 4:4] chose for Himself \ His second, Moses Maimuni.</ab>
+<ab xml:id="s6" xml:lang="he">חזק יאדיר יד החורט \ ירחיק מעליו הצפוני</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">May the Strong One make glorious [cf. Isaiah 42:21] the hand of the scribe; \ may He remove far from him the Northern One [cf. Joel 2:20].</ab>
+<ab xml:id="s7" xml:lang="he">ברך (לרב) יועץ ותשועה \ יאיר על ניניו קוני</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Bless (abundantly) the counselor; and salvation \ may my Creator cause to shine upon his offspring.</ab>
+</div>
+</body></text>
+</TEI>

@@ -193,6 +193,32 @@
   },
   {
     "schema": 1,
+    "slug": "iggerot-kenaot",
+    "order": 37,
+    "kind": "translation",
+    "title": "*Iggerot Kena'ot*, Letters of Zeal",
+    "short_title": "*Iggerot Kena'ot*",
+    "title_he": "אגרות קנאות",
+    "author": "Letters of the Maimonidean controversy (1232 – c. 1290)",
+    "status_label": "Complete · 21 letters and documents",
+    "start": "letter-01.html",
+    "start_label": "the first letter",
+    "summary": "The letters, bans and poems of the controversy over Maimonides' *Guide of the Perplexed*, with an English translation sentence by sentence.",
+    "base_edition": {
+      "label": "Kovetz Teshuvot ha-Rambam ve-Iggerotav, part 3 (Leipzig 1859), via Sefaria",
+      "scan_url": "https://archive.org/details/ovetsteshuvothar008800"
+    },
+    "method": "Row-aligned Hebrew and English; biblical references checked against the Hebrew Bible.",
+    "cite": "*Iggerot Kena'ot*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/iggerot-kenaot/",
+    "repo": "https://github.com/openseforim/iggerot-kenaot",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "frankel-darkhe",
     "order": 37,
     "kind": "translation",

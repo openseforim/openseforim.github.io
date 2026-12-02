@@ -77,8 +77,8 @@ def landing(works):
                          + "\n  </div></section>" for t, ws in groups if ws)
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open Seforim</title>
-<meta name="description" content="Hebrew and Judaica books in English, beside the original text and the page scans.">
+<title>Open Seforim: Hebrew and Judaica classics in English translation</title>
+<meta name="description" content="Free English translations of classic Hebrew and Judaica books (Weiss, Hyman, Frankel, Emden, the Ḥida, al-Ḥarizi and more), beside the original text and the page scans.">
 <meta property="og:title" content="Open Seforim"><meta property="og:type" content="website">
 <link rel="canonical" href="https://openseforim.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

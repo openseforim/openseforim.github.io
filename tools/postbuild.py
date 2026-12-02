@@ -58,8 +58,14 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+INLINE_TAG = re.compile(r"(?is)</?(?:a|i|em|b|strong|span|small|abbr|cite|bdi|q|code|u|s|mark|time|var)\b[^>]*>")
+
+
 def text_of(fragment):
     fragment = re.sub(r"(?is)<(script|style|nav|header|footer|select|form|button|sup)\b.*?</\1>", " ", fragment)
+    fragment = re.sub(r"\s+", " ", fragment)  # a line break in the HTML source is not a break in the text
+    fragment = re.sub(r"(?i)<br\s*/?>", "\n", fragment)
+    fragment = INLINE_TAG.sub("", fragment)  # inline markup stays in its sentence (a name in <i> is not a break)
     fragment = re.sub(r"(?s)<[^>]+>", "\n", fragment)
     return html.unescape(fragment)
 
@@ -110,13 +116,63 @@ def add_lang(m):
     return f"<{tag}{attrs} lang=\"{lang}\">{after}"
 
 
+LANG_NAMES = {"he": "Hebrew", "la": "Latin", "de": "German", "syr": "Syriac", "ar": "Arabic"}
+
+
+def plain(s):
+    return s.replace("*", "")
+
+
+def author_name(work):
+    """'Isaac Hirsch Weiss (1815–1905)' -> 'Isaac Hirsch Weiss'; None when the author line is not a person."""
+    a = re.sub(r"\s*\(.*\)$", "", work.get("author") or "").strip()
+    return a if a and not a.lower().startswith(("letters", "various", "anonymous")) else None
+
+
+def home_title(work):
+    """<title> of a work's home page, for search: the book's name first (and the Hebrew title), the author, and what
+    the page gives ('English translation'). work.json "page_title" overrides it."""
+    if work.get("page_title"):
+        return work["page_title"]
+    kind = work.get("kind")
+    if kind not in ("translation", "source"):
+        return None
+    short = plain(work.get("short_title") or work["title"])
+    m = re.match(r"(.+?), \*", work["title"])  # 'I. H. Weiss, *Dor Dor ve-Dorshav*' -> 'I. H. Weiss'
+    by = m.group(1) if m else None
+    rest = re.match(r"\*[^*]+\*,\s*(.+)$", work["title"])  # '*Iggerot Kena'ot*, Letters of Zeal'
+    name = short + (f" ({work['title_he']})" if work.get("title_he") else "") + (f", {rest.group(1)}" if rest else "")
+    if by:
+        name += f" by {by}"
+    lang = LANG_NAMES.get(work.get("source_lang", "he"), "")
+    if kind == "source":
+        return f"{name}: {lang} text".strip()
+    if work.get("source_lang", "he") == "he":
+        return f"{name}: English translation"
+    return f"{name}: {lang} text and English translation"
+
+
 def jsonld(work, url):
     d = {"@context": "https://schema.org", "@type": "Book", "name": work["title"].replace("*", ""), "url": url,
          "publisher": {"@type": "Organization", "name": "Open Seforim", "url": SITE + "/"},
          "editor": {"@type": "Person", "name": "Ezra Brand"},
          "isAccessibleForFree": True}
-    if work.get("author"):
-        d["author"] = {"@type": "Person", "name": re.sub(r"\s*\(.*\)$", "", work["author"])}
+    src = work.get("source_lang", "he")
+    if work.get("title_he"):
+        d["alternateName"] = work["title_he"]
+    if author_name(work):
+        d["author"] = {"@type": "Person", "name": author_name(work)}
+    if work.get("kind") == "translation":
+        d["inLanguage"] = [src, "en"]
+        orig = {"@type": "Book", "name": plain(work.get("short_title") or work["title"]), "inLanguage": src}
+        if work.get("title_he"):
+            orig["alternateName"] = work["title_he"]
+        if d.get("author"):
+            orig["author"] = d["author"]
+        d["translationOfWork"] = orig
+        d["translator"] = {"@type": "Person", "name": "Ezra Brand"}
+    elif work.get("kind") == "source":
+        d["inLanguage"] = src
     if work.get("summary"):
         d["description"] = work["summary"].replace("*", "")
     if work.get("licence", {}).get("url"):
@@ -129,6 +185,17 @@ def jsonld(work, url):
     if work.get("kind") == "catalogue":
         d["@type"] = "Dataset"
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
+
+
+def breadcrumb_jsonld(work, slug, url, name):
+    """Open Seforim › the work › this page, so search results show the path instead of the bare URL."""
+    items = [("Open Seforim", SITE + "/"), (plain(work.get("short_title") or work["title"]), f"{SITE}/{slug}/")]
+    if name and url != f"{SITE}/{slug}/":
+        items.append((name, url))
+    d = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u}
+                             for i, (n, u) in enumerate(items)]}
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
 def site_jsonld():
@@ -303,7 +370,14 @@ def foot_html(w, slug, rel, url, body, chapter):
             '</div></footer>\n<script type="application/json" id="os-work">' + js + "</script>")
 
 
-def process(page, root, slug, work, order=None, titles=None):
+def builder_descriptions(t):
+    """The meta descriptions a page's own build wrote (outside the os:seo block), normalised."""
+    head = BLOCK.sub("\n", t.split("</head>", 1)[0])
+    return [" ".join(html.unescape(v).split())
+            for v in re.findall(r'(?is)<meta\s+name="description"\s+content="([^"]*)"', head)]
+
+
+def process(page, root, slug, work, order=None, titles=None, shared=None):
     t = page.read_text(encoding="utf-8")
     if "</head>" not in t:
         return False
@@ -311,25 +385,58 @@ def process(page, root, slug, work, order=None, titles=None):
     t = BLOCK.sub("\n", t, count=1)
     t = EARLY_BLOCK.sub("", t, count=1)
     t = LEGACY_THEME.sub("", t)
-    t = re.sub(r"(?i)(<head\b[^>]*>)", lambda m: m.group(1) + EARLY, t, count=1)
+    # after <meta charset> when the page has one near the top: the charset must be in the first 1,024 bytes
+    hm = re.search(r"(?i)<head\b[^>]*>", t)
+    cm = re.search(r'(?i)<meta\s+charset="?[\w-]+"?\s*/?>', t[:hm.end() + 600]) if hm else None
+    if cm and cm.start() > hm.start():
+        t = t[:cm.end()] + EARLY + t[cm.end():]
+    else:
+        t = re.sub(r"(?i)(<head\b[^>]*>)", lambda m: m.group(1) + EARLY, t, count=1)
     rel = page.relative_to(root).as_posix()
     path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
     url = f"{SITE}/{slug + '/' if slug else ''}{path}"
     head, body = t.split("</head>", 1)
     body = FOOT_BLOCK.sub("\n", body, count=1)
 
+    is_home = rel == "index.html"
+    # the work's home page: a title made for search (book name, Hebrew title, author, "English translation")
+    if is_home and work:
+        ht = home_title(work)
+        if ht:
+            head = re.sub(r"(?is)<title>.*?</title>", lambda m: f"<title>{esc(ht)}</title>", head, count=1)
     title_m = re.search(r"(?is)<title>(.*?)</title>", head)
     title = html.unescape(" ".join(title_m.group(1).split())) if title_m else "Open Seforim"
+    # an empty description, or (on an inner page) the work's summary repeated, is no description: drop it
+    summary = plain((work or {}).get("summary", ""))
+    sibling = False  # the build gave this page the same description as its siblings: they likely share an intro too
+    for m in list(re.finditer(r'(?is)\n?<meta\s+name="description"\s+content="([^"]*)"\s*/?>', head)):
+        v = " ".join(html.unescape(m.group(1)).split())
+        if not v or (not is_home and (v == summary or v in (shared or ()))):
+            head = head.replace(m.group(0), "", 1)
+            sibling = sibling or bool(v)
+    if "<!--os:shared-desc-->" in orig:
+        sibling = True
     desc_m = re.search(r'(?is)<meta\s+name="description"\s+content="([^"]*)"', head)
     desc = html.unescape(desc_m.group(1)) if desc_m else ""
     tags = []
     if not desc:
-        desc = first_english(body) or (work or {}).get("summary", "").replace("*", "")
+        desc = summary if is_home and summary else first_english(body)
+        h = h1_text(body)
+        if sibling and desc and h and h not in desc:
+            desc = f"{h}. {desc}"
+            if len(desc) > 158:
+                desc = desc[:155].rsplit(" ", 1)[0].rstrip(",;:—-·– ") + "…"
+        if sibling:
+            tags.append("<!--os:shared-desc-->")  # remembered in the block, so a later run without a build does the same
+        if not desc and summary:
+            h = h1_text(body)
+            desc = (f"{h}. {summary}" if h and not is_home else summary)
+            if len(desc) > 158:
+                desc = desc[:155].rsplit(" ", 1)[0].rstrip(",;:—-·– ") + "…"
         if desc:
             tags.append(meta("name", "description", desc))
     if not re.search(r'rel="canonical"', head):
         tags.append(f'<link rel="canonical" href="{esc(url)}">')
-    is_home = rel == "index.html"
     have = set(re.findall(r'<meta\s+(?:property|name)="((?:og|twitter):[a-z:_]+)"', head))
     og = {"og:title": title, "og:description": desc, "og:url": url, "og:type": "website" if is_home else "article",
           "og:site_name": "Open Seforim", "og:image": OG_IMAGE, "og:image:width": "1200", "og:image:height": "630"}
@@ -360,6 +467,8 @@ def process(page, root, slug, work, order=None, titles=None):
             tags.append(meta("name", "citation_doi", work["doi"]))
     if is_home and 'application/ld+json' not in head:
         tags.append(jsonld(work, url) if work else site_jsonld() if not slug else "")
+    elif work and slug and "BreadcrumbList" not in head:
+        tags.append(breadcrumb_jsonld(work, slug, url, h1_text(body) or title.split(" — ")[0].split(" · ")[0]))
     # shared reading type (assets/os.css): the body face for pages that do not load it, and the reader's
     # text size and Hebrew font choice applied before the page paints (os.js changes them later)
     if "os-own-palette" not in t[:t.find("<head")]:
@@ -419,7 +528,11 @@ def main():
         if f not in cache:
             cache[f] = h1_text(f.read_text(encoding="utf-8")) or f.stem
         return cache[f]
-    changed = sum(process(p, root, slug, work, order, titles) for p in sorted(pages))
+    # a description that the build gave to 3 or more pages says nothing about each page: those pages get their own
+    from collections import Counter
+    counts = Counter(d for p in pages for d in set(builder_descriptions(p.read_text(encoding="utf-8"))) if d)
+    shared = {d for d, n in counts.items() if n >= 3}
+    changed = sum(process(p, root, slug, work, order, titles, shared) for p in sorted(pages))
     print(f"postbuild {slug or '(root)'}: {changed}/{len(pages)} pages updated", flush=True)
 
 

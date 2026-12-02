@@ -16,7 +16,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 SITE = "https://openseforim.org"
 SRC_LANGS = {"he", "la", "de", "syr", "ar"}
 SRC_CLASSES = {"he", "heb", "syr", "de"}
-JUNK = ".ptool, .anchor, a.self, .scanlink, .fix, .scanimg, .ln, .sn, .warn, button, script, style, .n, .fnback"
+JUNK = ".ptool, .anchor, a.self, .scanlink, a.sefaria, .fix, .scanimg, .ln, .sn, .warn, button, script, style, .n, .fnback"
 
 
 def plain(s):

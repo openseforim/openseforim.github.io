@@ -20,10 +20,13 @@
   (before, it came after about 1.1 KB of script).
 - **Item 2 (partly):** "Read it online" link under the heading of the READMEs of Emden, Iggerot Kena'ot (its
   "in preparation" line fixed), Bochart, Lewysohn, Löw, Barhebraeus, Defus; the last four had the repo slug as
-  heading, now the book title. Hyman's README not changed (another session's uncommitted edit).
+  heading, now the book title. Hyman's README not changed (it holds the build's status block).
+- **Later the same day:** the duplicate Weiss title is fixed (the volume is added when two parts share a title).
+  `postbuild.py` now gives one `<head>` layout for a fresh build and a re-run, so builds no longer change every page
+  in git. Left-over uncommitted files in the repos were committed or ignored (Weiss review backups and crops).
 - **Not done:** item 1 (Search Console, Bing Webmaster Tools: needs the owner's sign-in; IndexNow needs an HTTP call
-  from the build, which the laptop's policy blocks: a GitHub Action could do it), item 7 (long titles, and the
-  duplicate Weiss "Index of the Contents" title: the Weiss builder is in use by another session), item 9, item 10.
+  from the build, which the laptop's policy blocks: a GitHub Action could do it), item 7 (long titles), item 9,
+  item 10.
 - Commits (all `[head-only]`, so the sitemap dates do not move): site c4c5b16; weiss 382b8d0, emden 6f85027,
   iggerot-kenaot 769aaf3, meor-einayim 9dfb1c1, tahkemoni fbf997c, immanuel 3ccf1e6, frankel-mevo 16b6d46,
   frankel-darkhe b88a906, bochart f156b34, lewysohn 417604e, loew 3365649, barhebraeus 7b68433, defus 3e67854,

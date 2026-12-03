@@ -1,9 +1,10 @@
 """Build the openseforim.org landing page, sitemap.xml and robots.txt from the readers' work.json files.
 
 py -3.13 build.py   (run from this folder; the reader clones are siblings in ..\\)
+py -3.13 build.py --only weiss   (export the downloads of one work only; the home page and the sitemap are still built)
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
-import html, json, re, subprocess, sys
+import html, json, os, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
@@ -242,6 +243,8 @@ def commit_dates(repo):
     out = subprocess.run(["git", "-C", str(repo), "log", "--format=%x00%cs %s", "--name-only"],
                          capture_output=True, text=True, encoding="utf-8").stdout
     dates = {}
+    # one resolve() for the repo, then plain joins: resolve() on every name of the history (74,000 calls) took ~18 s
+    root = str(repo.resolve())
     for entry in out.split("\0")[1:]:
         lines = entry.strip("\n").split("\n")
         day, _, subject = lines[0].partition(" ")
@@ -249,13 +252,13 @@ def commit_dates(repo):
             continue
         for name in lines[1:]:
             if name:
-                dates.setdefault(str((repo / name).resolve()), day)
+                dates.setdefault(os.path.normcase(os.path.normpath(os.path.join(root, name))), day)
     return dates
 
 
 def lastmod(page, dates):
     """The page's last content commit; for a page not committed yet, its file date."""
-    return dates.get(str(page.resolve())) or date.fromtimestamp(page.stat().st_mtime).isoformat()
+    return dates.get(os.path.normcase(str(page.resolve()))) or date.fromtimestamp(page.stat().st_mtime).isoformat()
 
 
 def sitemap(works):
@@ -299,9 +302,11 @@ if __name__ == "__main__":
     # downloads: plain text, TEI and EPUB of every text work (tools/export.py), in downloads/<slug>/
     # The pages' footers (written by tools/postbuild.py) list the download files, and their prev/next links follow
     # the exported chapters: when a work's set of download files changes, its pages get the post-build pass again.
+    # --only SLUG: export only that work (the other works' downloads are left as they are); ~4 min -> seconds
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     if "--no-export" not in sys.argv:
         for w in ws:
-            if w.get("kind") != "catalogue":
+            if w.get("kind") != "catalogue" and (only is None or w["slug"] == only):
                 out = HERE / "downloads" / w["slug"]
                 before = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()) if out.is_dir() else []
                 subprocess.run([sys.executable, str(HERE / "tools" / "export.py"), w["slug"], str(w["_base"]), str(out)],

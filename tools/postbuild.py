@@ -54,6 +54,20 @@ AR = re.compile(r"[؀-ۿ]")
 LATIN = re.compile(r"[A-Za-z]")
 
 
+_ONES = "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+
+
+def _num(words):
+    """'Twenty-Six' -> 26, 'Eleven' -> 11; None if it is not a number in words."""
+    w = words.lower().split("-")
+    if len(w) == 1:
+        return _ONES.index(w[0]) + 1 if w[0] in _ONES else _TENS.get(w[0])
+    if len(w) == 2 and w[0] in _TENS and w[1] in _ONES[:9]:
+        return _TENS[w[0]] + _ONES.index(w[1]) + 1
+    return None
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -382,6 +396,8 @@ def process(page, root, slug, work, order=None, titles=None, shared=None):
     if "</head>" not in t:
         return False
     orig = t
+    # the full title of an earlier pass, before its block (with og:title) is removed (used below for long titles)
+    prev_og = re.search(r'<meta property="og:title" content="([^"]*)"', t)
     t = BLOCK.sub("\n", t, count=1)
     t = EARLY_BLOCK.sub("", t, count=1)
     t = LEGACY_THEME.sub("", t)
@@ -411,6 +427,29 @@ def process(page, root, slug, work, order=None, titles=None, shared=None):
             head = re.sub(r"(?is)<title>.*?</title>", lambda m: f"<title>{esc(ht)}</title>", head, count=1)
     title_m = re.search(r"(?is)<title>(.*?)</title>", head)
     title = html.unescape(" ".join(title_m.group(1).split())) if title_m else "Open Seforim"
+    # a re-run on pages whose <title> this pass already shortened: the full title is still in og:title
+    # (a fresh build has no earlier block, so this only acts on a re-run over pages this pass already processed)
+    if prev_og and len(html.unescape(prev_og.group(1))) > len(title):
+        title = html.unescape(prev_og.group(1))
+    # a long <title> (Weiss chapter titles that list a dozen sages, up to 235 characters) is cut by search engines:
+    # shorten the page part at a word boundary and keep the work's name after " — "; og:title keeps the full title
+    sep = " — " if " — " in title else (" · " if " · " in title else None)
+    if title_m and not is_home and len(title) > 70 and sep:
+        front, suffix = title.rsplit(sep, 1)
+        front = re.sub(r"^Chapter ([A-Z][a-z]+(?:-[A-Za-z]+)?)(?=:)",
+                       lambda m: f"Ch. {_num(m.group(1))}" if _num(m.group(1)) else m.group(0), front)
+        room = 70 - len(suffix) - 4
+        short = None
+        if room >= 25 and len(front) > room + 3:
+            cut = front[:room].rsplit(" ", 1)[0]
+            if cut.count("[") > cut.count("]"):  # do not end inside a bracket ("[c…")
+                cut = cut[:cut.rfind("[")]
+            cut = cut.rstrip(" ,;:.([")
+            short = f"{cut}…{sep}{suffix}"
+        elif front != title.rsplit(sep, 1)[0]:  # "Ch. 23" alone makes it fit
+            short = f"{front}{sep}{suffix}"
+        if short:
+            head = head[:title_m.start()] + f"<title>{esc(short)}</title>" + head[title_m.end():]
     # an empty description, or (on an inner page) the work's summary repeated, is no description: drop it
     summary = plain((work or {}).get("summary", ""))
     sibling = False  # the build gave this page the same description as its siblings: they likely share an intro too

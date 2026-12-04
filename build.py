@@ -18,6 +18,7 @@ WORKS = {
     "immanuel": ("immanuel-mahberot", "docs"),
     "tahkemoni": ("tahkemoni", "docs"),
     "iggerot-kenaot": ("iggerot-kenaot", "docs"),
+    "mishnat-eretz-yisrael": ("mishnat-eretz-yisrael", "docs"),
     "maagal-tov": ("maagal-tov", "docs"),
     "weiss": ("weiss-dor-dor", "docs"),
     "frankel-mevo": ("frankel-mevo", "docs"),
@@ -32,7 +33,7 @@ WORKS = {
 # the home page groups works by subject; a work not listed here goes to "Other"
 GROUPS = [
     ("Rabbinic history and the Talmud", ["weiss", "hyman", "meor-einayim", "frankel-mevo", "frankel-darkhe",
-                                         "iggerot-kenaot"]),
+                                         "iggerot-kenaot", "mishnat-eretz-yisrael"]),
     ("Memoirs and travel", ["emden", "maagal-tov"]),
     ("Hebrew literature", ["tahkemoni", "immanuel"]),
     ("Animals and plants of the Bible and the Talmud", ["bochart", "lewysohn", "loew"]),

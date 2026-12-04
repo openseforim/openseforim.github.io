@@ -20,6 +20,7 @@ WORKS = {
     "iggerot-kenaot": ("iggerot-kenaot", "docs"),
     "mishnat-eretz-yisrael": ("mishnat-eretz-yisrael", "docs"),
     "maagal-tov": ("maagal-tov", "docs"),
+    "glikl": ("glikl", "docs"),
     "weiss": ("weiss-dor-dor", "docs"),
     "frankel-mevo": ("frankel-mevo", "docs"),
     "frankel-darkhe": ("frankel-darkhe", "docs"),
@@ -34,7 +35,7 @@ WORKS = {
 GROUPS = [
     ("Rabbinic history and the Talmud", ["weiss", "hyman", "meor-einayim", "frankel-mevo", "frankel-darkhe",
                                          "iggerot-kenaot", "mishnat-eretz-yisrael"]),
-    ("Memoirs and travel", ["emden", "maagal-tov"]),
+    ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Hebrew literature", ["tahkemoni", "immanuel"]),
     ("Animals and plants of the Bible and the Talmud", ["bochart", "lewysohn", "loew"]),
     ("Syriac", ["barhebraeus"]),

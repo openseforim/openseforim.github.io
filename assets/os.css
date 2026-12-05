@@ -401,7 +401,7 @@ html:not(#os) .os-ch-menu .os-toc a{text-decoration:none}
   background:var(--os-bg);border:1px solid var(--os-line);border-radius:6px}
 .os-search-in:focus{outline:2px solid var(--os-accent);outline-offset:1px}
 .os-search-msg{margin:8px 0 4px;font:500 .78rem/1.4 system-ui,sans-serif;color:var(--os-muted);min-height:1.1em}
-.os-search-out{overflow:auto;overscroll-behavior:contain;min-height:0}
+.os-search-out{overflow:hidden auto;overflow-wrap:anywhere;padding:0 8px;margin:0 -8px;overscroll-behavior:contain;min-height:0}
 .os-search-ch{margin:12px 0 2px;font:600 .74rem/1.3 system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--os-muted)}
 html:not(#os) .os-search a.os-search-hit{display:block;padding:6px 8px;margin:0 -8px;border-radius:5px;color:var(--os-fg);text-decoration:none}
 html:not(#os) .os-search a.os-search-hit:hover,html:not(#os) .os-search a.os-search-hit:focus{background:color-mix(in srgb,var(--os-accent) 12%,transparent)}

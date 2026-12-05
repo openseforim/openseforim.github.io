@@ -317,6 +317,9 @@ if __name__ == "__main__":
                 if after != before:
                     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), w["slug"], str(w["_base"])],
                                    check=True)
+    # the search index of each work (search/<slug>.json), for the search box in the strip
+    if "--no-export" not in sys.argv:
+        subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py")] + ([only] if only else []), check=True)
     # short titles for the strip, for os.js (shown at once, with no flash of the slug)
     js = HERE / "assets" / "os.js"
     titles = json.dumps({w["slug"]: w.get("short_title", w["title"]) for w in ws}, ensure_ascii=False)  # *...* = italics, rendered by os.js

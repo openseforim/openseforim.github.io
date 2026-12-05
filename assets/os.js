@@ -154,6 +154,114 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !chMenu.hidden) { chOpen(false); chBtn.focus(); } });
     window.addEventListener('scroll', function () { if (!chMenu.hidden && chAnchor === crumbA) chOpen(false); }, { passive: true });
   }
+  // ---- search in this work (Hebrew or English) ----
+  // tools/search_index.py writes /search/<slug>.json: one record for each aligned unit (a line, a paragraph), the same
+  // units as the downloads. The file is fetched at the first search. A query with Hebrew letters is looked for in the
+  // source text, any other query in the English and in the source (Latin, German). Vowel points, accents and
+  // diacritics (ḥ, ṭ) are ignored on both sides. A result links to the unit's anchor, with a text fragment, so
+  // browsers that know it mark the words.
+  if (slug) {
+    var sBtn = el('button', { type: 'button', 'class': 'os-search-btn', 'aria-expanded': 'false', 'aria-controls': 'os-search',
+      title: 'Search in this work, in Hebrew or in English ( / )' });
+    sBtn.innerHTML = '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><circle cx="6.8" cy="6.8" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.4 10.4 14.4 14.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="os-search-word">Search</span>';
+    nav.appendChild(sBtn);
+    var sBox = el('div', { 'class': 'os-search', id: 'os-search', role: 'dialog', 'aria-label': 'Search in this work' });
+    sBox.hidden = true;
+    var sIn = el('input', { type: 'search', 'class': 'os-search-in', placeholder: 'Search this work: English or עברית',
+      'aria-label': 'Search this work', autocomplete: 'off', spellcheck: 'false', dir: 'auto' });
+    var sMsg = el('p', { 'class': 'os-search-msg', 'aria-live': 'polite' });
+    var sOut = el('div', { 'class': 'os-search-out' });
+    sBox.appendChild(sIn); sBox.appendChild(sMsg); sBox.appendChild(sOut);
+    document.body.appendChild(sBox);
+    var sData = null, sLoad = null, sTimer = null, S_MAX = 150;
+    var sEsc = function (t) { return t.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    // [text for comparing, place of each of its characters in the original]; made only for the units that are shown
+    var sNorm = function (t) { return t.normalize('NFD').replace(/־/g, ' ').replace(/[̀-֑ͯ-ֽֿ-ׇ]/g, '').toLowerCase(); };
+    var sMap = function (t) {
+      var out = '', map = [];
+      for (var i = 0; i < t.length; i++) {
+        var n = sNorm(t[i]);
+        for (var k = 0; k < n.length; k++) { out += n[k]; map.push(i); }
+      }
+      return [out, map];
+    };
+    function sFetch() {
+      if (!sLoad) {
+        sMsg.textContent = 'Loading the text of the work…';
+        sLoad = fetch('/search/' + slug + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (d) {
+            d.u.forEach(function (u) { u[5] = sNorm(u[2]); u[6] = sNorm(u[3]); });
+            sData = d; sMsg.textContent = '';
+          });
+        sLoad.catch(function () { sLoad = null; sMsg.textContent = 'Search is not available for this work.'; });
+      }
+      return sLoad;
+    }
+    function sSnip(orig, q) {  // the words around the first match, the match marked; all matches in the part marked
+      var m = sMap(orig), at = m[0].indexOf(q);
+      if (at < 0) return null;
+      var a = m[1][at], b = m[1][at + q.length - 1] + 1;
+      while (b < orig.length && sNorm(orig[b]) === '') b++;       // the points of the last letter
+      var from = Math.max(0, a - 70), to = Math.min(orig.length, b + 110);
+      if (from > 0) { var sp = orig.indexOf(' ', from); if (sp >= 0 && sp < a) from = sp + 1; }
+      if (to < orig.length) { var sq = orig.lastIndexOf(' ', to); if (sq > b) to = sq; }
+      return { html: (from > 0 ? '… ' : '') + sEsc(orig.slice(from, a)) + '<mark>' + sEsc(orig.slice(a, b)) + '</mark>' +
+        sEsc(orig.slice(b, to)) + (to < orig.length ? ' …' : ''), hit: orig.slice(a, b) };
+    }
+    function sRun() {
+      var raw = sIn.value.trim(), q = sNorm(raw).replace(/\s+/g, ' ');
+      sOut.innerHTML = '';
+      if (q.length < 2) { sMsg.textContent = raw ? 'Type two letters or more.' : ''; return; }
+      sFetch().then(function () {
+        if (sNorm(sIn.value.trim()).replace(/\s+/g, ' ') !== q) return;   // the reader typed more
+        var he = /[א-ת]/.test(q), hits = [], total = 0, pages = {};
+        sData.u.forEach(function (u) {
+          var inEn = !he && u[5].indexOf(q) >= 0, inSrc = u[6].indexOf(q) >= 0;
+          if (!inEn && !inSrc) return;
+          total++; pages[u[0]] = 1;
+          if (hits.length < S_MAX) hits.push([u, inEn]);
+        });
+        sMsg.textContent = total ? total + (total === 1 ? ' place' : ' places') + ' in ' + Object.keys(pages).length +
+          (Object.keys(pages).length === 1 ? ' part' : ' parts') + (total > S_MAX ? '; the first ' + S_MAX + ' are shown' : '')
+          : 'Not found. Hebrew is compared without points; try one word, or part of a word.';
+        var last = -1, frag = document.createDocumentFragment();
+        hits.forEach(function (h) {
+          var u = h[0], ch = sData.ch[u[0]], sn = sSnip(h[1] ? u[2] : u[3], q);
+          if (!sn) return;
+          if (u[0] !== last) { last = u[0]; frag.appendChild(el('h3', { 'class': 'os-search-ch' }, ch[1])); }
+          var tf = ':~:text=' + encodeURIComponent(sn.hit).replace(/-/g, '%2D');
+          var aEl = el('a', { 'class': 'os-search-hit', href: base + ch[0] + '#' + (u[1] || '') + tf });
+          var isHe = !h[1] && /[א-תܐ-݊]/.test(sn.hit);
+          aEl.innerHTML = '<span class="os-search-sn"' + (isHe ? ' lang="he" dir="rtl"' : '') + '>' + sn.html + '</span>';
+          frag.appendChild(aEl);
+        });
+        sOut.appendChild(frag);
+        sOut.scrollTop = 0;
+      });
+    }
+    function sOpen(open) {
+      if (open) {
+        var r = sBtn.getBoundingClientRect();
+        sBox.style.top = Math.round(Math.max(r.bottom, 40) + 6) + 'px';
+        sBox.style.right = Math.max(8, Math.round(document.documentElement.clientWidth - r.right)) + 'px';
+      }
+      sBox.hidden = !open;
+      sBtn.setAttribute('aria-expanded', String(open));
+      if (open) { sIn.focus(); sIn.select(); sFetch(); }
+    }
+    sBtn.addEventListener('click', function () { sOpen(sBox.hidden); });
+    sIn.addEventListener('input', function () { clearTimeout(sTimer); sTimer = setTimeout(sRun, 220); });
+    sIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { clearTimeout(sTimer); sRun(); } });
+    sOut.addEventListener('click', function (e) { if (e.target.closest('a')) sOpen(false); });
+    document.addEventListener('click', function (e) {
+      if (!sBox.hidden && !sBox.contains(e.target) && !sBtn.contains(e.target)) sOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !sBox.hidden) { sOpen(false); sBtn.focus(); return; }
+      var t = e.target, typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+      if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); sOpen(true); }
+    });
+  }
   // ---- display panel: theme, text size, Hebrew font (one choice for all works) ----
   // The choice is applied before the page paints by the early script that tools/postbuild.py writes in <head>.
   var SIZES = [['s', 'A−', 'Smaller'], ['', 'A', 'Normal'], ['l', 'A+', 'Larger'], ['xl', 'A++', 'Largest']];

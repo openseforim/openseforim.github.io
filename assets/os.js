@@ -267,7 +267,8 @@
       if (open) {
         var r = sBtn.getBoundingClientRect();
         sBox.style.top = Math.round(Math.max(r.bottom, 40) + 6) + 'px';
-        sBox.style.right = Math.max(8, Math.round(document.documentElement.clientWidth - r.right)) + 'px';
+        var cw = document.documentElement.clientWidth, bw = Math.min(544, cw - 16);
+        sBox.style.right = Math.max(8, Math.min(Math.round(cw - r.right), cw - 8 - bw)) + 'px';
       }
       sBox.hidden = !open;
       sBtn.setAttribute('aria-expanded', String(open));
@@ -461,12 +462,25 @@
       });
       row(label).appendChild(g);
     }
-    var marginChanged = function () { document.dispatchEvent(new CustomEvent('os-margin')); };
+    var marginNote = el('p', { 'class': 'os-disp-note' });
+    var marginFits = function () {   // as the media queries of assets/os.css
+      var tight = root.hasAttribute('data-os-width') || root.hasAttribute('data-os-cols');
+      return window.matchMedia('(min-width:' + (tight ? 1240 : 1500) + 'px)').matches;
+    };
+    var marginSay = function () {
+      var on = root.hasAttribute('data-os-mv') || root.hasAttribute('data-os-mn');
+      marginNote.hidden = !on || marginFits();
+      marginNote.textContent = window.matchMedia('(min-width:1240px)').matches
+        ? 'The margin does not fit beside wide columns in this window. Choose Columns: Narrow, or make the window wider.'
+        : 'The margin needs a wider window (1240 px or more). In this window a click on a reference shows the verse.';
+    };
+    var marginChanged = function () { document.dispatchEvent(new CustomEvent('os-margin')); marginSay(); };
+    window.addEventListener('resize', marginSay);
     seg('Text', 'os-cols', 'data-os-cols',
       [['', 'Both', 'The Hebrew and the English side by side'], ['he', 'Hebrew', 'The Hebrew text only'],
-       ['en', 'English', 'The English translation only']]);
+       ['en', 'English', 'The English translation only']], function () { marginSay(); });
     seg('Columns', 'os-width', 'data-os-width',
-      [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together']]);
+      [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together']], function () { marginSay(); });
     if (document.querySelector('.blk .row span.ref')) {
       seg('References', 'os-refs', 'data-os-refs',
         [['', 'Shown', 'The references in gray brackets are shown'], ['off', 'Hidden', 'A clean reading text, without the references']]);
@@ -479,6 +493,8 @@
         [['', 'At the end', 'A click on a note mark goes to the note at the end of the page'],
          ['1', 'In the margin', 'Each note beside its line (wide screens)']], marginChanged);
     }
+    panel.appendChild(marginNote);
+    marginSay();
   }
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)
     var r = disp.getBoundingClientRect();

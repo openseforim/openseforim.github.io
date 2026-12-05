@@ -453,3 +453,5 @@ html[data-os-refs="off"] .blk .row span.ref{display:none}
 @media print{.os-chbar{display:none!important}}
 html:not(#os) .os-ch-menu .os-toc ol.ch a .t{text-decoration:none}
 html:not(#os) .os-ch-menu .os-toc ol.ch a:hover .t{text-decoration:underline}
+.os-disp-note{margin:8px 0 0;padding:6px 8px;border:1px dashed var(--os-line);border-radius:5px;font:500 .74rem/1.4 system-ui,sans-serif;color:var(--os-fg)}
+.os-disp-note[hidden]{display:none}

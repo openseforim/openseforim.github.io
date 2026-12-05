@@ -24,6 +24,8 @@ BUILDS = {
     "emden": "scripts/build_site.py", "immanuel": "scripts/build_page.py", "tahkemoni": "scripts/build_page.py",
     "maagal-tov": "scripts/build_site.py", "meor-einayim": "scripts/build_page.py", "weiss": "scripts/build_site.py",
     "frankel-mevo": "scripts/build_site.py", "frankel-darkhe": "scripts/build_site.py",
+    "glikl": "scripts/build_site.py", "iggerot-kenaot": "scripts/build_site.py",
+    "mishnat-eretz-yisrael": "scripts/build_site.py",
     "hyman": "pipeline/build_site.py",  # the machine-translation pages (mt/) come from ..\hyman-mt-test\build_site.py
     "bochart": "build_site.py", "lewysohn": "build_site.py", "loew": "build_site.py", "barhebraeus": "build_site.py",
     "defus": "../hebrew-print-inventory/portal/build_site.py",

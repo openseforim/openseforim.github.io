@@ -45,6 +45,7 @@ EARLY = ("<!--os:early--><script>(function(){try{var d=document.documentElement,
          "if(s)d.setAttribute('data-os-size',s);"
          "var w=L.getItem('os-width'),v=L.getItem('os-mv');if(w)d.setAttribute('data-os-width',w);"
          "if(v)d.setAttribute('data-os-mv',v);"
+         "['cols','mn','refs'].forEach(function(k){var x=L.getItem('os-'+k);if(x)d.setAttribute('data-os-'+k,x)});"
          "var F={frank:'Frank+Ruhl+Libre:wght@400;600',david:'David+Libre:wght@400;500'};"
          "if(h){d.setAttribute('data-os-he',h);if(F[h]){var l=document.createElement('link');l.rel='stylesheet';"
          "l.setAttribute('data-os-font',F[h]);l.href='https://fonts.googleapis.com/css2?family='+F[h]+'&display=swap';"

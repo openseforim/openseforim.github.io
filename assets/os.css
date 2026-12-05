@@ -331,20 +331,21 @@ a.os-wk .st{font:12px/1.4 var(--os-sans);color:var(--os-muted)}
   html[data-os-width="narrow"] header.chapter,html[data-os-width="narrow"] main:has(.blk .row){max-width:900px}
 }
 .os-mv{display:none}
-/* the margin needs 21rem beside the text: from 1500px with wide columns, from 1240px with narrow columns */
+/* the margin (Bible verses, notes) needs 21rem beside the text: from 1500px with wide columns, from 1240px with
+   narrow columns or with one text only */
 @media (min-width:1500px){
-  html[data-os-mv] header.chapter,html[data-os-mv] main:has(.blk .row){translate:-10.5rem 0}
-  html[data-os-mv] .blk .row{position:relative}
-  html[data-os-mv] .os-mv{display:block}
-  html[data-os-mv] header.chapter{position:relative}
-  html[data-os-mv] header.chapter:has(~ main .blk .row)::after{display:block}
+  html:is([data-os-mv],[data-os-mn]) header.chapter,html:is([data-os-mv],[data-os-mn]) main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn]) .blk .row{position:relative}
+  html:is([data-os-mv],[data-os-mn]) .os-mv{display:block}
+  html:is([data-os-mv],[data-os-mn]) header.chapter{position:relative}
+  html:is([data-os-mv],[data-os-mn]) header.chapter:has(~ main .blk .row)::after{display:block}
 }
 @media (min-width:1240px){
-  html[data-os-mv][data-os-width="narrow"] header.chapter,html[data-os-mv][data-os-width="narrow"] main:has(.blk .row){translate:-10.5rem 0}
-  html[data-os-mv][data-os-width="narrow"] .blk .row{position:relative}
-  html[data-os-mv][data-os-width="narrow"] .os-mv{display:block}
-  html[data-os-mv][data-os-width="narrow"] header.chapter{position:relative}
-  html[data-os-mv][data-os-width="narrow"] header.chapter:has(~ main .blk .row)::after{display:block}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter,html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .blk .row{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .os-mv{display:block}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter:has(~ main .blk .row)::after{display:block}
 }
 .os-mv{position:absolute;left:100%;top:0;width:20rem;margin-left:1rem;padding:2px .6rem 2px 6px;z-index:1;
   border-right:2px solid var(--os-line);
@@ -418,3 +419,37 @@ mark.os-found{background:color-mix(in srgb,var(--os-accent) 38%,transparent);col
 .os-search-foot{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--os-line);font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
 html:not(#os) .os-search-foot a{color:var(--os-accent)}
 @media (max-width:1180px){.os-strip .os-search-scope{display:none}}
+
+/* ---- Display > Notes > In the margin: a note beside its line (os-verses.js) ---- */
+.os-mv p.os-mn{font:400 .8rem/1.5 var(--os-serif);text-align:left;color:var(--os-muted)}
+.os-mv:hover p.os-mn,.os-mv:focus-within p.os-mn{color:var(--os-fg)}
+html:not(#os) .os-mv a.os-mn-ref{font:600 .7rem/1 system-ui,sans-serif;color:var(--os-accent);text-decoration:none}
+.os-mv p.os-mn .he-inline{font-family:"Noto Serif Hebrew","SBL Hebrew","Times New Roman",serif;font-size:1.08em}
+html[data-os-mn]:not([data-os-mv]) header.chapter::after{content:"Notes: point at a note to see all of it."}
+html[data-os-mn][data-os-mv] header.chapter::after{content:"Bible verses and notes: point at one to see all of it. Click a reference for the English."}
+/* ---- Display > Text > Hebrew / English: one text only; Display > References > Hidden ---- */
+html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he{display:none}
+html[data-os-refs="off"] .blk .row span.ref{display:none}
+@media (min-width:721px){
+  html[data-os-cols] .blk .row{grid-template-columns:2.4rem 1fr}
+  html[data-os-cols] header.chapter,html[data-os-cols] main:has(.blk .row){max-width:680px}
+}
+@media (min-width:1240px){
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter,html:is([data-os-mv],[data-os-mn])[data-os-cols] main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] .blk .row{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] .os-mv{display:block}
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter:has(~ main .blk .row)::after{display:block}
+}
+/* ---- a phone: the work and the chapter in a thin bar under the strip, after the heading has left the screen ---- */
+.os-chbar{display:none}
+@media (max-width:640px){
+  html.os-float.os-chbar-on .os-chbar{display:flex;align-items:center;justify-content:center;gap:6px;position:fixed;z-index:19;
+    top:var(--os-strip-h);left:0;right:0;height:30px;padding:0 12px;border:0;border-bottom:1px solid var(--os-line);
+    background:var(--os-card);color:var(--os-fg);font:13px/1 var(--os-serif);cursor:pointer}
+  .os-chbar-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .os-chbar .os-ch-caret{font-size:.7em;opacity:.6}
+}
+@media print{.os-chbar{display:none!important}}
+html:not(#os) .os-ch-menu .os-toc ol.ch a .t{text-decoration:none}
+html:not(#os) .os-ch-menu .os-toc ol.ch a:hover .t{text-decoration:underline}

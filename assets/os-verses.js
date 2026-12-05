@@ -291,13 +291,33 @@
     var a = Math.max(0, first - 3), b = Math.min(w.length, last + 4);
     return (a > 0 ? "… " : "") + w.slice(a, b).join(" ") + (b < w.length ? " …" : "");
   }
+  // a line with more margin entries than its own height gets the height of its margin cell, so the cells of two
+  // lines do not lie one on the other (the cell is not in the flow)
+  function sizeRow(row, cell) {
+    row.style.minHeight = "";
+    if (cell.offsetParent !== null && cell.scrollHeight > row.offsetHeight) row.style.minHeight = cell.scrollHeight + "px";
+  }
   function fillRow(row) {
     if (row.querySelector(".os-mv")) return;
+    var rootEl = document.documentElement, wantV = rootEl.hasAttribute("data-os-mv"), wantN = rootEl.hasAttribute("data-os-mn");
     var cell = document.createElement("div"), line = (row.querySelector(".he") || {}).textContent || "";
     cell.className = "os-mv";
     cell.setAttribute("lang", "he"); cell.setAttribute("dir", "rtl");
     row.appendChild(cell);
-    Array.prototype.forEach.call(row.querySelectorAll('span.ref .os-vref[data-bible="1"]'), function (btn) {
+    // the notes of the line (Display > Notes > In the margin): the text of the note at the end of the page
+    if (wantN) Array.prototype.forEach.call(row.querySelectorAll('a.warn[href^="#n"]'), function (a) {
+      var li = document.getElementById(a.getAttribute("href").slice(1));
+      if (!li) return;
+      var c = li.cloneNode(true), back = c.querySelector("a");
+      if (back) back.remove();
+      var p = document.createElement("p");
+      p.className = "os-mn"; p.setAttribute("lang", "en"); p.setAttribute("dir", "ltr");
+      p.innerHTML = '<a class="os-mn-ref" href="' + esc(a.getAttribute("href")) + '">' + esc(a.textContent) + "</a> " +
+        "<span>" + c.innerHTML.replace(/^\s+/, "") + "</span>";
+      cell.appendChild(p);
+    });
+    sizeRow(row, cell);
+    if (wantV) Array.prototype.forEach.call(row.querySelectorAll('span.ref .os-vref[data-bible="1"]'), function (btn) {
       var m = /^(.+) (\d+):(\d+)(?:[-–](\d+))?$/.exec(btn.dataset.ref);
       if (!m) return;
       var p = document.createElement("p");
@@ -309,22 +329,34 @@
         p.innerHTML = '<button type="button" class="os-vref os-mv-ref" dir="ltr" data-ref="' + esc(btn.dataset.ref) +
           '" data-bible="1" aria-haspopup="dialog" aria-expanded="false">' + esc(btn.textContent) + "</button> " +
           '<span class="os-mv-short">' + excerpt(full) + '</span><span class="os-mv-full">' + full + "</span>";
-      }).catch(function () { p.remove(); });
+        sizeRow(row, cell);
+      }).catch(function () { p.remove(); sizeRow(row, cell); });
     });
   }
-  function margin(on) {
+  function margin() {
+    var rootEl = document.documentElement, wantV = rootEl.hasAttribute("data-os-mv"), wantN = rootEl.hasAttribute("data-os-mn"),
+      on = wantV || wantN;
     if (mvObs) { mvObs.disconnect(); mvObs = null; }
-    Array.prototype.forEach.call(document.querySelectorAll(".os-mv"), function (x) { x.remove(); });
+    Array.prototype.forEach.call(document.querySelectorAll(".os-mv"), function (x) { x.parentNode.style.minHeight = ""; x.remove(); });
     if (!on || !("IntersectionObserver" in window)) return;
     mvObs = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { mvObs.unobserve(e.target); fillRow(e.target); } });
     }, { rootMargin: "600px 0px" });
     Array.prototype.forEach.call(document.querySelectorAll(".blk .row"), function (r) {
-      if (r.querySelector('span.ref .os-vref[data-bible="1"]')) mvObs.observe(r);
+      if ((wantV && r.querySelector('span.ref .os-vref[data-bible="1"]')) || (wantN && r.querySelector('a.warn[href^="#n"]'))) mvObs.observe(r);
     });
   }
-  document.addEventListener("os-mv", function (ev) { margin(!!ev.detail); });
-  if (document.documentElement.getAttribute("data-os-mv")) margin(true);
+  document.addEventListener("os-margin", margin);
+  margin();
+  // Display > References > Hidden: the space before a reference goes inside its span, so that no space is left
+  // before the comma when the reference is hidden ("smoke [Isa 9:17]," -> "smoke,")
+  Array.prototype.forEach.call(document.querySelectorAll(".blk .row span.ref"), function (sp) {
+    var prev = sp.previousSibling;
+    if (prev && prev.nodeType === 3 && /\s$/.test(prev.data) && !/^\s/.test(sp.textContent)) {
+      prev.data = prev.data.replace(/\s+$/, "");
+      sp.insertBefore(document.createTextNode(" "), sp.firstChild);
+    }
+  });
   addEventListener("resize", function () { if (pop && openBtn) place(openBtn); });
 
   var css = document.createElement("style");

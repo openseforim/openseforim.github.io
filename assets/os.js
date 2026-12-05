@@ -140,6 +140,21 @@
       chBtn.setAttribute('aria-expanded', String(open));
       if (open && was) chMark();
     }
+    // a phone has no room for the chapter in the strip: a thin bar under the strip shows the work and the chapter
+    // when the chapter's heading has left the screen; a tap opens the same menu
+    var chBar = el('button', { type: 'button', 'class': 'os-chbar', 'aria-controls': 'os-ch-menu',
+      'aria-label': hereTxt + ': the contents list' });
+    chBar.appendChild(el('span', { 'class': 'os-chbar-t' }, (TITLES[slug] || slug).replace(/\*/g, '') + ' · ' + hereTxt));
+    chBar.appendChild(el('span', { 'class': 'os-ch-caret', 'aria-hidden': 'true' }, '▾'));
+    document.body.appendChild(chBar);
+    chBar.addEventListener('click', function () { chOpen(chMenu.hidden || chAnchor !== chBar, chBar); });
+    var chHead = document.querySelector('header.chapter') || crumb.parentNode;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        root.classList.toggle('os-chbar-on', !es[es.length - 1].isIntersecting);
+        if (!chMenu.hidden && chAnchor === chBar && es[es.length - 1].isIntersecting) chOpen(false);
+      }).observe(chHead);
+    }
     function chLater(open, anchor) { clearTimeout(chTimer); chTimer = setTimeout(function () { chOpen(open, anchor); }, open ? 180 : 320); }
     chBtn.addEventListener('click', function () { chOpen(chMenu.hidden || chAnchor !== chBtn, chBtn); });
     if (window.matchMedia && window.matchMedia('(hover:hover)').matches) {
@@ -149,7 +164,7 @@
       chMenu.addEventListener('mouseenter', function () { clearTimeout(chTimer); });
     }
     document.addEventListener('click', function (e) {
-      if (!chMenu.hidden && !chMenu.contains(e.target) && !chBtn.contains(e.target)) chOpen(false);
+      if (!chMenu.hidden && !chMenu.contains(e.target) && !chBtn.contains(e.target) && !chBar.contains(e.target)) chOpen(false);
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !chMenu.hidden) { chOpen(false); chBtn.focus(); } });
     window.addEventListener('scroll', function () { if (!chMenu.hidden && chAnchor === crumbA) chOpen(false); }, { passive: true });
@@ -446,13 +461,23 @@
       });
       row(label).appendChild(g);
     }
+    var marginChanged = function () { document.dispatchEvent(new CustomEvent('os-margin')); };
+    seg('Text', 'os-cols', 'data-os-cols',
+      [['', 'Both', 'The Hebrew and the English side by side'], ['he', 'Hebrew', 'The Hebrew text only'],
+       ['en', 'English', 'The English translation only']]);
     seg('Columns', 'os-width', 'data-os-width',
       [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together']]);
     if (document.querySelector('.blk .row span.ref')) {
+      seg('References', 'os-refs', 'data-os-refs',
+        [['', 'Shown', 'The references in gray brackets are shown'], ['off', 'Hidden', 'A clean reading text, without the references']]);
       seg('Bible verses', 'os-mv', 'data-os-mv',
         [['', 'On click', 'A click on a reference shows its text'],
-         ['1', 'In the margin', 'The Hebrew of each verse beside its line (wide screens)']],
-        function (v) { document.dispatchEvent(new CustomEvent('os-mv', { detail: v })); });
+         ['1', 'In the margin', 'The Hebrew of each verse beside its line (wide screens)']], marginChanged);
+    }
+    if (document.querySelector('.blk .row a.warn[href^="#n"]')) {
+      seg('Notes', 'os-mn', 'data-os-mn',
+        [['', 'At the end', 'A click on a note mark goes to the note at the end of the page'],
+         ['1', 'In the margin', 'Each note beside its line (wide screens)']], marginChanged);
     }
   }
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)

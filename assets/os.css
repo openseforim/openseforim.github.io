@@ -413,3 +413,8 @@ html:not(#os) .os-search a.os-search-hit:hover,html:not(#os) .os-search a.os-sea
 mark.os-found{background:color-mix(in srgb,var(--os-accent) 38%,transparent);color:inherit;border-radius:2px;padding:0 1px;
   outline:2px solid color-mix(in srgb,var(--os-accent) 55%,transparent)}
 .os-found-in{box-shadow:-3px 0 0 var(--os-accent)}
+.os-search-head{margin:0 0 8px;font:500 .9rem/1.4 system-ui,sans-serif;color:var(--os-fg)}
+.os-search-head span{margin-left:.5em;padding:1px 7px;border:1px solid var(--os-line);border-radius:10px;font-size:.72rem;color:var(--os-muted);white-space:nowrap}
+.os-search-foot{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--os-line);font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
+html:not(#os) .os-search-foot a{color:var(--os-accent)}
+@media (max-width:1180px){.os-strip .os-search-scope{display:none}}

@@ -162,16 +162,22 @@
   // browsers that know it mark the words.
   if (slug) {
     var sBtn = el('button', { type: 'button', 'class': 'os-search-btn', 'aria-expanded': 'false', 'aria-controls': 'os-search',
-      title: 'Search in this work, in Hebrew or in English ( / )' });
-    sBtn.innerHTML = '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><circle cx="6.8" cy="6.8" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.4 10.4 14.4 14.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="os-search-word">Search</span>';
+      title: 'Search in this work only, in Hebrew or in English ( / )' });
+    var sName = (TITLES[slug] || slug).replace(/\*/g, '');   // the short title of the work, without the italics marks
+    sBtn.innerHTML = '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><circle cx="6.8" cy="6.8" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.4 10.4 14.4 14.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="os-search-word">Search<span class="os-search-scope"> this work</span></span>';
     nav.appendChild(sBtn);
     var sBox = el('div', { 'class': 'os-search', id: 'os-search', role: 'dialog', 'aria-label': 'Search in this work' });
     sBox.hidden = true;
-    var sIn = el('input', { type: 'search', 'class': 'os-search-in', placeholder: 'Search this work: English or עברית',
+    var sIn = el('input', { type: 'search', 'class': 'os-search-in', placeholder: 'English or עברית',
       'aria-label': 'Search this work', autocomplete: 'off', spellcheck: 'false', dir: 'auto' });
     var sMsg = el('p', { 'class': 'os-search-msg', 'aria-live': 'polite' });
     var sOut = el('div', { 'class': 'os-search-out' });
-    sBox.appendChild(sIn); sBox.appendChild(sMsg); sBox.appendChild(sOut);
+    var sHead = el('p', { 'class': 'os-search-head' });
+    sHead.innerHTML = 'Search in <b>' + ital(TITLES[slug] || slug) + '</b> <span>this work only</span>';
+    var sFoot = el('p', { 'class': 'os-search-foot' });
+    sFoot.innerHTML = 'The other works are not searched. Open another work from <a href="/#works">All works</a> to search in it.';
+    sIn.setAttribute('aria-label', 'Search in ' + sName + ' (this work only)');
+    sBox.appendChild(sHead); sBox.appendChild(sIn); sBox.appendChild(sMsg); sBox.appendChild(sOut); sBox.appendChild(sFoot);
     document.body.appendChild(sBox);
     var sData = null, sLoad = null, sTimer = null, S_MAX = 150;
     var sEsc = function (t) { return t.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -222,8 +228,8 @@
           if (hits.length < S_MAX) hits.push([u, inEn]);
         });
         sMsg.textContent = total ? total + (total === 1 ? ' place' : ' places') + ' in ' + Object.keys(pages).length +
-          (Object.keys(pages).length === 1 ? ' part' : ' parts') + (total > S_MAX ? '; the first ' + S_MAX + ' are shown' : '')
-          : 'Not found. Hebrew is compared without points; try one word, or part of a word.';
+          (Object.keys(pages).length === 1 ? ' part' : ' parts') + ' of ' + sName + (total > S_MAX ? '; the first ' + S_MAX + ' are shown' : '')
+          : 'Not found in ' + sName + '. Hebrew is compared without points; try one word, or part of a word.';
         var last = -1, frag = document.createDocumentFragment();
         hits.forEach(function (h) {
           var u = h[0], ch = sData.ch[u[0]], sn = sSnip(h[1] ? u[2] : u[3], q);

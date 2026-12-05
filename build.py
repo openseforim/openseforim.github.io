@@ -93,6 +93,7 @@ def landing(works):
   <section class="hero">
     <h1><img class="logo" src="/apple-touch-icon.png" alt="" width="40" height="40">Open Seforim</h1>
     <p>Hebrew and Judaica books in English, beside the original text and the page scans.</p>
+    <p class="os-hero-method">The English is made with AI models from named printed editions, and it is open to correction. <a href="/about/">How the editions are made</a></p>
     <p class="os-cont" id="os-cont" hidden></p>
   </section>
 {sections}

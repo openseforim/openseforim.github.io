@@ -209,7 +209,14 @@
     var r = btn.getBoundingClientRect(), w = Math.min(460, innerWidth - 24);
     pop.style.width = w + "px";
     pop.style.left = Math.max(12, Math.min(r.left + scrollX, scrollX + innerWidth - w - 12)) + "px";
+    var bodyEl = pop.querySelector(".os-vpop-body");
+    if (bodyEl) bodyEl.style.maxHeight = "";
     var h = pop.offsetHeight, below = innerHeight - r.bottom - 70; // keep clear of the bottom "This passage" bar
+    var above = r.top - 66, room = Math.max(below, above);
+    if (bodyEl && h > room) {   // it fits on neither side: the text part gets the height of the larger side
+      bodyEl.style.maxHeight = Math.max(120, bodyEl.offsetHeight - (h - room)) + "px";
+      h = pop.offsetHeight;
+    }
     pop.style.top = (h > below && r.top > h + 60 ? r.top + scrollY - h - 6 : r.bottom + scrollY + 6) + "px";
   }
 

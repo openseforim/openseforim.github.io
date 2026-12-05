@@ -109,12 +109,12 @@
     requestAnimationFrame(function () { ticking = false; show(current()); });
   }
   var toggles = document.querySelectorAll('input.os-scan-toggle');
-  function apply(on) {
+  function apply(on, keep) {   // keep: the page load at a narrow width does not change the saved choice
     document.documentElement.classList.toggle('os-scan-on', on);
     panel.hidden = !on;
     btn.setAttribute('aria-pressed', String(on));
     Array.prototype.forEach.call(toggles, function (t) { t.checked = on; });
-    set('os-scan', on ? '1' : '0');
+    if (!keep) set('os-scan', on ? '1' : '0');
     if (on) { show(current()); window.addEventListener('scroll', onScroll, { passive: true }); }
     else window.removeEventListener('scroll', onScroll);
   }
@@ -128,5 +128,5 @@
     ev.preventDefault(); shown = null; show(a);
   });
   window.addEventListener('resize', function () { if (!panel.hidden) show(current()); });
-  apply(get('os-scan') === '1' && window.matchMedia('(min-width: 1000px)').matches);
+  apply(get('os-scan') === '1' && window.matchMedia('(min-width: 1000px)').matches, true);
 })();

@@ -79,6 +79,9 @@
   nav.appendChild(el('a', { href: '/next/', 'class': 'os-about' }, 'Planned'));
   nav.appendChild(el('a', { href: '/resources/', 'class': 'os-about' }, 'Resources'));
   nav.appendChild(el('a', { href: '/about/', 'class': 'os-about' }, 'About'));
+  Array.prototype.forEach.call(nav.querySelectorAll('a'), function (a) {
+    if (a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page');
+  });
   inner.appendChild(nav);
   // ---- the current chapter in the strip, with a menu of all chapters ----
   // A chapter page has <nav class="crumb"><span><a href="index.html">All parts</a> · Part 4</span>…</nav>. The strip
@@ -88,6 +91,7 @@
   var crumbA = crumb && crumb.querySelector('a[href]');
   var hereTxt = crumbA ? crumb.textContent.replace(crumbA.textContent, '').replace(/^[\s·]+/, '').trim() : '';
   if (workLink && hereTxt) {
+    root.classList.add('os-has-ch');
     brandBox.appendChild(el('span', { 'class': 'os-sep os-ch-sep', 'aria-hidden': 'true' }, '/'));
     var chBtn = el('button', { type: 'button', 'class': 'os-ch-btn', 'aria-expanded': 'false', 'aria-controls': 'os-ch-menu',
       title: crumbA.textContent + ': the contents list' });
@@ -97,7 +101,7 @@
     var chMenu = el('div', { 'class': 'os-ch-menu', id: 'os-ch-menu', role: 'navigation', 'aria-label': crumbA.textContent });
     chMenu.hidden = true;
     document.body.appendChild(chMenu);
-    var chLoaded = false, chTimer = null, chAnchor = null;
+    var chLoaded = false, chTimer = null, chAnchor = null, chFocus = false;
     function chMark() {  // the chapter that is open: marked, its group open, brought into view
       var cur = null;
       Array.prototype.forEach.call(chMenu.querySelectorAll('a[href]'), function (x) {
@@ -107,6 +111,7 @@
       cur.setAttribute('aria-current', 'page');
       var d = cur.closest('details'); if (d) d.open = true;
       chMenu.scrollTop = Math.max(0, cur.offsetTop - chMenu.clientHeight / 2);
+      if (chFocus) { chFocus = false; cur.focus({ preventScroll: true }); }
     }
     function chLoad() {
       if (chLoaded) return;
@@ -156,7 +161,14 @@
       }).observe(chHead);
     }
     function chLater(open, anchor) { clearTimeout(chTimer); chTimer = setTimeout(function () { chOpen(open, anchor); }, open ? 180 : 320); }
-    chBtn.addEventListener('click', function () { chOpen(chMenu.hidden || chAnchor !== chBtn, chBtn); });
+    chBtn.addEventListener('click', function () { chFocus = true; chOpen(chMenu.hidden || chAnchor !== chBtn, chBtn); });
+    chMenu.addEventListener('keydown', function (e) {   // Tab leaves the menu: it closes, the focus goes back to the button
+      if (e.key !== 'Tab') return;
+      var links = chMenu.querySelectorAll('a[href], summary'), first = links[0], last = links[links.length - 1];
+      if ((e.shiftKey && document.activeElement === first) || (!e.shiftKey && document.activeElement === last)) {
+        e.preventDefault(); chOpen(false); chBtn.focus();
+      }
+    });
     if (window.matchMedia && window.matchMedia('(hover:hover)').matches) {
       chBtn.addEventListener('mouseenter', function () { chLater(true, chBtn); });
       crumbA.addEventListener('mouseenter', function () { chLater(true, crumbA); });
@@ -460,7 +472,9 @@
         });
         g.appendChild(b);
       });
-      row(label).appendChild(g);
+      var rw = row(label);
+      rw.classList.add('os-row-' + key.replace(/^os-/, ''));
+      rw.appendChild(g);
     }
     var marginNote = el('p', { 'class': 'os-disp-note' });
     var marginFits = function () {   // as the media queries of assets/os.css
@@ -496,6 +510,16 @@
     panel.appendChild(marginNote);
     marginSay();
   }
+  var moreLinks = el('p', { 'class': 'os-disp-links' });
+  [['/about/', 'About'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
+    moreLinks.appendChild(el('a', { href: x[0] }, x[1]));
+  });
+  panel.appendChild(moreLinks);
+  // UX 8: a line number is the door to the link and the citation of the line: it says so
+  Array.prototype.forEach.call(document.querySelectorAll('a.ln[href^="#"]'), function (a) {
+    var t = 'Line ' + a.textContent.trim() + ': link and citation';
+    a.title = t; a.setAttribute('aria-label', t);
+  });
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)
     var r = disp.getBoundingClientRect();
     panel.style.top = Math.round(r.bottom + 6) + 'px';
@@ -618,9 +642,13 @@
     var seen = seenList();
     Array.prototype.forEach.call(document.querySelectorAll('.os-toc a[href]'), function (a) {
       var href = a.getAttribute('href');
-      if (seen.indexOf(href) >= 0) a.classList.add('os-seen');
+      if (seen.indexOf(href) >= 0) { a.classList.add('os-seen'); a.title = 'You opened this part on this device'; }
       if (last && href === last.p) { var d = a.closest('details'); if (d) d.open = true; }
     });
+    var tocEl = document.querySelector('.os-toc');
+    if (tocEl && tocEl.querySelector('a.os-seen') && !document.querySelector('.os-toc-legend')) {
+      tocEl.parentNode.insertBefore(el('p', { 'class': 'os-toc-legend' }, '✓ a part that you opened on this device'), tocEl.nextSibling);
+    }
     if (!last || last.p === w.start) return;
     var start = document.querySelector('a.os-start');
     var c = el('a', { href: last.p, 'class': 'os-continue' });
@@ -714,7 +742,8 @@
     if (onLoad === true && !isPassage(t)) return;
     var label = passageLabel(t, id), ch = chapterTitle();
     var url = location.origin + location.pathname + '#' + encodeURIComponent(id);
-    var c = plain(work.cite || work.title) + '. ' + (ch ? ch + ', ' : '') + label + '. ' + url + ' (accessed ' + today() + ').';
+    var c = plain(work.cite || work.title) + '. ' + (ch ? ch + ', ' : '') + label + '. ' + url + ' (accessed ' + today() + ').' +
+      (work.doi ? ' https://doi.org/' + work.doi : '');
     bar = el('div', { 'class': 'os-passage', role: 'region', 'aria-label': 'Cite this passage' });
     bar.appendChild(el('span', { 'class': 'os-passage-label' }, 'This passage: ' + (ch ? ch + ', ' : '') + label));
     bar.appendChild(copyBtn('Copy citation', c));

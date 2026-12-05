@@ -14,7 +14,7 @@
   --os-accent:#7a4b12; --os-card:#ffffff; --os-badge:#efe9dc; --os-mark:#efe3cf;
 }
 :root[data-theme="paper"]{
-  --os-bg:#f3ead6; --os-fg:#3a2e1f; --os-muted:#7a6a52; --os-line:#dccdab;
+  --os-bg:#f3ead6; --os-fg:#3a2e1f; --os-muted:#5e5038; --os-line:#dccdab;
   --os-accent:#7a4b12; --os-card:#f8f1e1; --os-badge:#e9dcbd; --os-mark:#e3cfa3;
 }
 @media (prefers-color-scheme: dark){
@@ -386,7 +386,11 @@ html:not(#os) .os-ch-menu .os-toc{margin:0;font-size:.92em}
 html:not(#os) .os-ch-menu .os-toc a[aria-current="page"]{font-weight:600;background:color-mix(in srgb,var(--os-accent) 14%,transparent);border-radius:4px}
 html:not(#os) .os-ch-menu .os-toc .os-toc-note,.os-ch-menu .os-toc p{display:none}
 @media (max-width:640px){.os-strip .os-ch-sep,.os-strip .os-ch-btn{display:none}}
-.os-strip .os-work{flex-shrink:.3}
+/* the strip gives its room in this order: the brand word, the work title, and only then the chapter label */
+.os-strip .os-brandbox{flex:0 1 auto}
+.os-strip .os-work{flex:0 3 auto}
+.os-strip .os-ch-btn{flex:0 1 auto;min-width:6.5rem}
+@media (max-width:1150px){html.os-has-ch .os-strip .os-home span{display:none}}
 @media print{.os-ch-menu{display:none!important}}
 html:not(#os) .os-ch-menu .os-toc a{text-decoration:none}
 
@@ -409,7 +413,7 @@ html:not(#os) .os-search a.os-search-hit:hover,html:not(#os) .os-search a.os-sea
 .os-search-sn{display:block}
 .os-search-sn[lang="he"]{font-family:"Noto Serif Hebrew","SBL Hebrew","Times New Roman",serif;font-size:1.08em;text-align:right}
 .os-search mark{background:color-mix(in srgb,var(--os-accent) 30%,transparent);color:inherit;border-radius:2px;padding:0 1px}
-@media (max-width:980px){.os-strip .os-search-word,.os-strip .os-about{display:none}}
+@media (max-width:1100px){.os-strip .os-search-word,.os-strip .os-about{display:none}}
 @media print{.os-search{display:none!important}}
 mark.os-found{background:color-mix(in srgb,var(--os-accent) 38%,transparent);color:inherit;border-radius:2px;padding:0 1px;
   outline:2px solid color-mix(in srgb,var(--os-accent) 55%,transparent)}
@@ -455,3 +459,24 @@ html:not(#os) .os-ch-menu .os-toc ol.ch a .t{text-decoration:none}
 html:not(#os) .os-ch-menu .os-toc ol.ch a:hover .t{text-decoration:underline}
 .os-disp-note{margin:8px 0 0;padding:6px 8px;border:1px dashed var(--os-line);border-radius:5px;font:500 .74rem/1.4 system-ui,sans-serif;color:var(--os-fg)}
 .os-disp-note[hidden]{display:none}
+
+/* ---- from the UX review of 05-Dec-2026 ---- */
+/* touch screens: the small buttons get a target of 40 px */
+@media (pointer:coarse){
+  .os-strip .os-search-btn,.os-strip .os-disp-btn,.os-disp-btn{min-width:40px;min-height:40px;justify-content:center}
+  html .os-vpop-x,.os-passage-x,.os-scan-x{min-width:40px;min-height:40px}
+  .os-strip .os-nav a{padding:10px 4px}
+}
+/* line numbers: readable, and a link by their look when the pointer is on the line */
+html:not(#os) a.ln{opacity:1;color:var(--os-muted)}
+html:not(#os) .row:hover>a.ln,html:not(#os) a.ln:hover,html:not(#os) a.ln:focus-visible{color:var(--os-accent);text-decoration:underline}
+/* the display panel: the rows that do nothing when the two texts are stacked; the site links under 980 px */
+@media (max-width:720px){.os-row-width,.os-row-mv,.os-row-mn,.os-disp-note{display:none!important}}
+.os-disp-links{display:none}
+@media (max-width:1100px){
+  .os-disp-links{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--os-line);font:500 .82rem/1.4 system-ui,sans-serif}
+  html:not(#os) .os-disp-links a{color:var(--os-accent);text-decoration:none;padding:6px 0}
+}
+.os-strip .os-nav a[aria-current="page"]{color:var(--os-fg);font-weight:600}
+.os-toc-legend{margin:-14px 0 24px;font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
+.os-hero-method{font-size:.95em;color:var(--os-muted)}

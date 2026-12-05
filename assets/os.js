@@ -80,6 +80,80 @@
   nav.appendChild(el('a', { href: '/resources/', 'class': 'os-about' }, 'Resources'));
   nav.appendChild(el('a', { href: '/about/', 'class': 'os-about' }, 'About'));
   inner.appendChild(nav);
+  // ---- the current chapter in the strip, with a menu of all chapters ----
+  // A chapter page has <nav class="crumb"><span><a href="index.html">All parts</a> · Part 4</span>…</nav>. The strip
+  // floats, so the reader always sees which chapter this is. The pointer on it (or a click, or the pointer on the
+  // "All parts" link of the page) opens the contents list of the work, read once from its index page (nav.os-toc).
+  var crumb = document.querySelector('nav.crumb:not(.foot) > span:first-child');
+  var crumbA = crumb && crumb.querySelector('a[href]');
+  var hereTxt = crumbA ? crumb.textContent.replace(crumbA.textContent, '').replace(/^[\s·]+/, '').trim() : '';
+  if (workLink && hereTxt) {
+    brandBox.appendChild(el('span', { 'class': 'os-sep os-ch-sep', 'aria-hidden': 'true' }, '/'));
+    var chBtn = el('button', { type: 'button', 'class': 'os-ch-btn', 'aria-expanded': 'false', 'aria-controls': 'os-ch-menu',
+      title: crumbA.textContent + ': the contents list' });
+    chBtn.appendChild(el('span', { 'class': 'os-ch-here' }, hereTxt));
+    chBtn.appendChild(el('span', { 'class': 'os-ch-caret', 'aria-hidden': 'true' }, '▾'));
+    brandBox.appendChild(chBtn);
+    var chMenu = el('div', { 'class': 'os-ch-menu', id: 'os-ch-menu', role: 'navigation', 'aria-label': crumbA.textContent });
+    chMenu.hidden = true;
+    document.body.appendChild(chMenu);
+    var chLoaded = false, chTimer = null, chAnchor = null;
+    function chMark() {  // the chapter that is open: marked, its group open, brought into view
+      var cur = null;
+      Array.prototype.forEach.call(chMenu.querySelectorAll('a[href]'), function (x) {
+        if (x.pathname === location.pathname && !cur) cur = x;
+      });
+      if (!cur) return;
+      cur.setAttribute('aria-current', 'page');
+      var d = cur.closest('details'); if (d) d.open = true;
+      chMenu.scrollTop = Math.max(0, cur.offsetTop - chMenu.clientHeight / 2);
+    }
+    function chLoad() {
+      if (chLoaded) return;
+      chLoaded = true;
+      chMenu.innerHTML = '<p class="os-ch-msg">…</p>';
+      fetch(crumbA.href).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (t) {
+        var toc = new DOMParser().parseFromString(t, 'text/html').querySelector('nav.os-toc');
+        if (!toc) throw new Error('no list');
+        chMenu.innerHTML = '';
+        var all = el('a', { href: crumbA.getAttribute('href'), 'class': 'os-ch-all' }, crumbA.textContent);
+        chMenu.appendChild(all);
+        chMenu.appendChild(document.importNode(toc, true));
+        chMark();
+      }).catch(function () {
+        chMenu.innerHTML = '';
+        chMenu.appendChild(el('a', { href: crumbA.getAttribute('href'), 'class': 'os-ch-all' }, crumbA.textContent));
+      });
+    }
+    function chOpen(open, anchor) {
+      clearTimeout(chTimer);
+      if (open) {
+        chLoad();
+        chAnchor = anchor || chBtn;
+        var r = chAnchor.getBoundingClientRect(), w = document.documentElement.clientWidth;
+        chMenu.style.top = Math.round(r.bottom + 6) + 'px';
+        chMenu.style.left = Math.max(8, Math.min(Math.round(r.left), w - 8 - Math.min(416, w - 16))) + 'px';
+        chMenu.style.maxHeight = Math.max(160, window.innerHeight - Math.round(r.bottom) - 22) + 'px';
+      }
+      var was = chMenu.hidden;
+      chMenu.hidden = !open;
+      chBtn.setAttribute('aria-expanded', String(open));
+      if (open && was) chMark();
+    }
+    function chLater(open, anchor) { clearTimeout(chTimer); chTimer = setTimeout(function () { chOpen(open, anchor); }, open ? 180 : 320); }
+    chBtn.addEventListener('click', function () { chOpen(chMenu.hidden || chAnchor !== chBtn, chBtn); });
+    if (window.matchMedia && window.matchMedia('(hover:hover)').matches) {
+      chBtn.addEventListener('mouseenter', function () { chLater(true, chBtn); });
+      crumbA.addEventListener('mouseenter', function () { chLater(true, crumbA); });
+      [chBtn, crumbA, chMenu].forEach(function (x) { x.addEventListener('mouseleave', function () { chLater(false); }); });
+      chMenu.addEventListener('mouseenter', function () { clearTimeout(chTimer); });
+    }
+    document.addEventListener('click', function (e) {
+      if (!chMenu.hidden && !chMenu.contains(e.target) && !chBtn.contains(e.target)) chOpen(false);
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !chMenu.hidden) { chOpen(false); chBtn.focus(); } });
+    window.addEventListener('scroll', function () { if (!chMenu.hidden && chAnchor === crumbA) chOpen(false); }, { passive: true });
+  }
   // ---- display panel: theme, text size, Hebrew font (one choice for all works) ----
   // The choice is applied before the page paints by the early script that tools/postbuild.py writes in <head>.
   var SIZES = [['s', 'A−', 'Smaller'], ['', 'A', 'Normal'], ['l', 'A+', 'Larger'], ['xl', 'A++', 'Largest']];

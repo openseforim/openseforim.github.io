@@ -229,8 +229,11 @@
           var u = h[0], ch = sData.ch[u[0]], sn = sSnip(h[1] ? u[2] : u[3], q);
           if (!sn) return;
           if (u[0] !== last) { last = u[0]; frag.appendChild(el('h3', { 'class': 'os-search-ch' }, ch[1])); }
-          var tf = ':~:text=' + encodeURIComponent(sn.hit).replace(/-/g, '%2D');
-          var aEl = el('a', { 'class': 'os-search-hit', href: base + ch[0] + '#' + (u[1] || '') + tf });
+          // with an anchor: the link goes to the unit, and sShow() marks the words there (a text fragment would go
+          // to the first place of the words on the page). Without one: a text fragment of the words found.
+          var tf = u[1] ? u[1] : ':~:text=' + encodeURIComponent(sn.hit).replace(/-/g, '%2D');
+          var aEl = el('a', { 'class': 'os-search-hit', href: base + ch[0] + '#' + tf });
+          if (u[1]) aEl.setAttribute('data-find', JSON.stringify({ id: u[1], q: q, page: base + ch[0] }));
           var isHe = !h[1] && /[א-תܐ-݊]/.test(sn.hit);
           aEl.innerHTML = '<span class="os-search-sn"' + (isHe ? ' lang="he" dir="rtl"' : '') + '>' + sn.html + '</span>';
           frag.appendChild(aEl);
@@ -252,7 +255,39 @@
     sBtn.addEventListener('click', function () { sOpen(sBox.hidden); });
     sIn.addEventListener('input', function () { clearTimeout(sTimer); sTimer = setTimeout(sRun, 220); });
     sIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { clearTimeout(sTimer); sRun(); } });
-    sOut.addEventListener('click', function (e) { if (e.target.closest('a')) sOpen(false); });
+    // the place found: the unit comes to the middle of the screen and the words are marked in it
+    function sShow() {
+      var f = null;
+      try { f = JSON.parse(sessionStorage.getItem('os-find') || 'null'); sessionStorage.removeItem('os-find'); } catch (e) {}
+      if (!f || location.pathname.replace(/\/$/, '/index.html') !== f.page.replace(/\/$/, '/index.html')) return;
+      var box = document.getElementById(f.id);
+      if (!box) return;
+      Array.prototype.forEach.call(document.querySelectorAll('mark.os-found'), function (m) {
+        m.replaceWith(document.createTextNode(m.textContent));
+      });
+      var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [], n;
+      while ((n = w.nextNode())) nodes.push(n);
+      nodes.forEach(function (t) {
+        var m = sMap(t.data), at = m[0].indexOf(f.q);
+        if (at < 0 || !t.parentNode || t.parentNode.closest('script,style,button')) return;
+        var a = m[1][at], b = m[1][at + f.q.length - 1] + 1;
+        while (b < t.data.length && sNorm(t.data[b]) === '') b++;
+        var r = document.createRange(), mk = el('mark', { 'class': 'os-found' });
+        r.setStart(t, a); r.setEnd(t, b);
+        try { r.surroundContents(mk); } catch (e) {}
+      });
+      box.classList.add('os-found-in');
+      setTimeout(function () { (box.querySelector('mark.os-found') || box).scrollIntoView({ block: 'center' }); }, 60);
+    }
+    sOut.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      if (!a) return;
+      var f = a.getAttribute('data-find');
+      if (f) { try { sessionStorage.setItem('os-find', f); } catch (x) {} }
+      sOpen(false);
+      if (f && a.pathname === location.pathname) setTimeout(sShow, 30);   // the same page: no load follows
+    });
+    sShow();
     document.addEventListener('click', function (e) {
       if (!sBox.hidden && !sBox.contains(e.target) && !sBtn.contains(e.target)) sOpen(false);
     });

@@ -269,6 +269,62 @@
     if (pop && !pop.contains(ev.target)) close(false);
   });
   document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && pop) close(true); });
+
+  // ---- verses in the margin (line-aligned readers, wide screens; Display > Bible verses > In the margin) ----
+  // The Hebrew Bible is on this site as one file for each book (/assets/tanakh/<Book>.json, Miqra according to the
+  // Masorah, CC BY-SA; tools/tanakh_assets.py). A book is fetched when the first row that cites it comes near the
+  // screen. The margin shows the part of the verse around the words it shares with the line; the pointer shows the
+  // whole verse, and a click on the reference opens the popup with the English.
+  var books = {}, mvObs = null;
+  function book(title) {
+    if (!books[title]) {
+      books[title] = fetch("/assets/tanakh/" + title.replace(/ /g, "_") + ".json")
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { return j.t; });
+      books[title].catch(function () { delete books[title]; });
+    }
+    return books[title];
+  }
+  function excerpt(marked) { // the marked words with three words on each side; the whole verse when nothing is marked
+    var w = marked.split(" "), first = -1, last = -1;
+    w.forEach(function (x, i) { if (x.indexOf("<mark>") >= 0) { if (first < 0) first = i; last = i; } });
+    if (first < 0 || w.length <= 9) return marked;
+    var a = Math.max(0, first - 3), b = Math.min(w.length, last + 4);
+    return (a > 0 ? "… " : "") + w.slice(a, b).join(" ") + (b < w.length ? " …" : "");
+  }
+  function fillRow(row) {
+    if (row.querySelector(".os-mv")) return;
+    var cell = document.createElement("div"), line = (row.querySelector(".he") || {}).textContent || "";
+    cell.className = "os-mv";
+    cell.setAttribute("lang", "he"); cell.setAttribute("dir", "rtl");
+    row.appendChild(cell);
+    Array.prototype.forEach.call(row.querySelectorAll('span.ref .os-vref[data-bible="1"]'), function (btn) {
+      var m = /^(.+) (\d+):(\d+)(?:[-–](\d+))?$/.exec(btn.dataset.ref);
+      if (!m) return;
+      var p = document.createElement("p");
+      cell.appendChild(p);
+      book(m[1]).then(function (t) {
+        var ch = t[+m[2] - 1] || [], vs = ch.slice(+m[3] - 1, +(m[4] || m[3]));
+        if (!vs.length) { p.remove(); return; }
+        var full = markHebrew(vs.join(" "), line);
+        p.innerHTML = '<button type="button" class="os-vref os-mv-ref" dir="ltr" data-ref="' + esc(btn.dataset.ref) +
+          '" data-bible="1" aria-haspopup="dialog" aria-expanded="false">' + esc(btn.textContent) + "</button> " +
+          '<span class="os-mv-short">' + excerpt(full) + '</span><span class="os-mv-full">' + full + "</span>";
+      }).catch(function () { p.remove(); });
+    });
+  }
+  function margin(on) {
+    if (mvObs) { mvObs.disconnect(); mvObs = null; }
+    Array.prototype.forEach.call(document.querySelectorAll(".os-mv"), function (x) { x.remove(); });
+    if (!on || !("IntersectionObserver" in window)) return;
+    mvObs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { mvObs.unobserve(e.target); fillRow(e.target); } });
+    }, { rootMargin: "600px 0px" });
+    Array.prototype.forEach.call(document.querySelectorAll(".blk .row"), function (r) {
+      if (r.querySelector('span.ref .os-vref[data-bible="1"]')) mvObs.observe(r);
+    });
+  }
+  document.addEventListener("os-mv", function (ev) { margin(!!ev.detail); });
+  if (document.documentElement.getAttribute("data-os-mv")) margin(true);
   addEventListener("resize", function () { if (pop && openBtn) place(openBtn); });
 
   var css = document.createElement("style");

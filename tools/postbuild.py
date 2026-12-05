@@ -43,6 +43,8 @@ EARLY = ("<!--os:early--><script>(function(){try{var d=document.documentElement,
          "var s=L.getItem('os-size'),"
          "h=L.getItem('os-he'),b=L.getItem('bh-size');if(s===null&&b){s=b;L.setItem('os-size',b)}"
          "if(s)d.setAttribute('data-os-size',s);"
+         "var w=L.getItem('os-width'),v=L.getItem('os-mv');if(w)d.setAttribute('data-os-width',w);"
+         "if(v)d.setAttribute('data-os-mv',v);"
          "var F={frank:'Frank+Ruhl+Libre:wght@400;600',david:'David+Libre:wght@400;500'};"
          "if(h){d.setAttribute('data-os-he',h);if(F[h]){var l=document.createElement('link');l.rel='stylesheet';"
          "l.setAttribute('data-os-font',F[h]);l.href='https://fonts.googleapis.com/css2?family='+F[h]+'&display=swap';"

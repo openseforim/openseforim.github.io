@@ -202,6 +202,36 @@
     document.addEventListener('mouseover', function (ev) { light(ev, true); });
     document.addEventListener('mouseout', function (ev) { light(ev, false); });
   }
+  // Line-aligned readers (Immanuel, Taḥkemoni: .blk .row, short lines). "Columns: Narrow" brings the two columns
+  // together; "Bible verses: In the margin" shows the Hebrew of the Bible references beside each line on a wide
+  // screen (assets/os-verses.js reads the verses from /assets/tanakh/<Book>.json, a book at a time, when a row comes
+  // into view). Both choices are kept for all such works.
+  if (document.querySelector('.blk .row')) {
+    function seg(label, key, attr, opts, after) {
+      var cur = get(key) || '';
+      if (cur) root.setAttribute(attr, cur);
+      var g = el('div', { 'class': 'os-seg os-seg-text', role: 'group', 'aria-label': label });
+      opts.forEach(function (z) {
+        var b = el('button', { type: 'button', 'aria-pressed': String(z[0] === cur), title: z[2] }, z[1]);
+        b.addEventListener('click', function () {
+          if (z[0]) root.setAttribute(attr, z[0]); else root.removeAttribute(attr);
+          set(key, z[0]);
+          Array.prototype.forEach.call(g.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          if (after) after(z[0]);
+        });
+        g.appendChild(b);
+      });
+      row(label).appendChild(g);
+    }
+    seg('Columns', 'os-width', 'data-os-width',
+      [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together']]);
+    if (document.querySelector('.blk .row span.ref')) {
+      seg('Bible verses', 'os-mv', 'data-os-mv',
+        [['', 'On click', 'A click on a reference shows its text'],
+         ['1', 'In the margin', 'The Hebrew of each verse beside its line (wide screens)']],
+        function (v) { document.dispatchEvent(new CustomEvent('os-mv', { detail: v })); });
+    }
+  }
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)
     var r = disp.getBoundingClientRect();
     panel.style.top = Math.round(r.bottom + 6) + 'px';

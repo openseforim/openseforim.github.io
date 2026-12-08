@@ -4,7 +4,7 @@
    page, else from /<slug>/work.json. */
 (function () {
   // short work titles, written by build.py from the works' work.json (no flash of the slug)
-  var TITLES = /*TITLES*/{"emden": "*Megillat Sefer*", "immanuel": "*Maḥberot*", "tahkemoni": "*Taḥkemoni*", "maagal-tov": "*Ma'agal Tov*", "meor-einayim": "*Me'or Einayim*", "weiss": "*Dor Dor ve-Dorshav*", "frankel-mevo": "*Mevo ha-Yerushalmi*", "iggerot-kenaot": "*Iggerot Kena'ot*", "frankel-darkhe": "*Darkhe ha-Mishnah*", "mishnat-eretz-yisrael": "*Mishnat Eretz Yisrael*", "hyman": "*Toldot Tannaim ve-Amoraim*", "glikl": "*Zikhroynes*", "bochart": "*Hierozoicon*", "lewysohn": "*Zoologie des Talmuds*", "loew": "*Flora der Juden*", "barhebraeus": "*Chronography*", "defus": "Defus"}/*END*/;
+  var TITLES = /*TITLES*/{"meiri-avot-introduction": "Introduction to Avot", "emden": "*Megillat Sefer*", "immanuel": "*Maḥberot*", "tahkemoni": "*Taḥkemoni*", "maagal-tov": "*Ma'agal Tov*", "meor-einayim": "*Me'or Einayim*", "weiss": "*Dor Dor ve-Dorshav*", "frankel-mevo": "*Mevo ha-Yerushalmi*", "iggerot-kenaot": "*Iggerot Kena'ot*", "frankel-darkhe": "*Darkhe ha-Mishnah*", "mishnat-eretz-yisrael": "*Mishnat Eretz Yisrael*", "hyman": "*Toldot Tannaim ve-Amoraim*", "glikl": "*Zikhroynes*", "bochart": "*Hierozoicon*", "lewysohn": "*Zoologie des Talmuds*", "loew": "*Flora der Juden*", "barhebraeus": "*Chronography*", "defus": "Defus"}/*END*/;
   // GoatCounter site code (privacy-friendly page counts, no cookies). Empty = off.
   var GOATCOUNTER = 'openseforim';  // dashboard: https://openseforim.goatcounter.com/ (switched on 23-Nov-2026)
   var KEY = 'os-theme';

@@ -1,6 +1,31 @@
 [
   {
     "schema": 1,
+    "slug": "meiri-avot-introduction",
+    "order": 0,
+    "kind": "translation",
+    "title": "Introduction to Avot",
+    "title_he": "הקדמה למסכת אבות",
+    "author": "Menaḥem ha-Meiri",
+    "status_label": "Pilot · Opening section",
+    "start": "pilot.html",
+    "start_label": "the opening section",
+    "summary": "Meiri’s account of the transmission of rabbinic learning, with a close English translation.",
+    "base_edition": {
+      "label": "Stern, Vienna 1854 (Berkeley copy)",
+      "scan_url": "https://babel.hathitrust.org/cgi/pt?id=uc1.a0000013912&seq=19"
+    },
+    "method": "Wikisource Hebrew collated against the Berkeley scan, with aligned English and source notes.",
+    "cite": "Menaḥem ha-Meiri, Introduction to Avot, Open Seforim pilot, ed. Ezra Brand",
+    "url": "https://openseforim.org/meiri-avot-introduction/",
+    "repo": "https://github.com/openseforim/meiri-avot-introduction",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "emden",
     "order": 10,
     "kind": "translation",

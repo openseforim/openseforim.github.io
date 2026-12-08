@@ -15,6 +15,7 @@ ROOT = HERE.parent
 WORKS = {
     "emden": ("emden-megillat-sefer", "docs"),
     "hyman": ("hyman-toldot", "."),
+    "meiri-avot-introduction": ("meiri-avot-introduction", "docs"),
     "immanuel": ("immanuel-mahberot", "docs"),
     "tahkemoni": ("tahkemoni", "docs"),
     "iggerot-kenaot": ("iggerot-kenaot", "docs"),
@@ -33,7 +34,7 @@ WORKS = {
 }
 # the home page groups works by subject; a work not listed here goes to "Other"
 GROUPS = [
-    ("Rabbinic history and the Talmud", ["weiss", "hyman", "meor-einayim", "frankel-mevo", "frankel-darkhe",
+    ("Rabbinic history and the Talmud", ["weiss", "hyman", "meiri-avot-introduction", "meor-einayim", "frankel-mevo", "frankel-darkhe",
                                          "iggerot-kenaot", "mishnat-eretz-yisrael"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Hebrew literature", ["tahkemoni", "immanuel"]),

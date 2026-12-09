@@ -174,7 +174,7 @@ lewysohn, loew, barhebraeus and defus, which have no chapter header, so the layo
 |---|---|---|
 | Full page images in the work's own repository (`docs\scans\`, attribute `data-scan-img`); the mark links to the library | weiss (1,402 files, 135 MB), frankel-darkhe (347, 70 MB), glikl (356, 49 MB), maagal-tov (72, 13 MB), frankel-mevo (57, 7 MB), meiri-avot-introduction (36, 5 MB), even-bohan (23, 3 MB) | The marks link to Daat PDF, HathiTrust, NLI, Potsdam, RSL and archive.org. `os-scan.js` can build an image address only for MDZ, UB Frankfurt and archive.org, so the other libraries need a local copy (not checked: whether each of them has an image service) |
 | Small thumbnails in the repository; the panel image comes from the library | meor-einayim (416 thumbnails, 4 MB; panel from archive.org) | |
-| Small thumbnails in the repository only | emden (226 files, 8 MB; the mark links to HebrewBooks, which has no image address) | The scan panel can show only the thumbnail: low resolution |
+| Full page images in the repository (1,094 px wide), shown until 09-Dec-2026 in a scan column of the reader's own | emden (226 files, 8 MB; the mark links to HebrewBooks) | Corrected: these are full pages, not thumbnails. Since 09-Dec-2026 the shared Scan panel shows them (see section 8) |
 | Loaded from the library at reading time (IIIF or archive.org), nothing in the repository | bochart (MDZ Munich), lewysohn and loew (UB Frankfurt), iggerot-kenaot and barhebraeus (archive.org) | Depends on the library server; no storage cost |
 | No scans | immanuel, tahkemoni, mishnat-eretz-yisrael, hyman | The Hebrew text is from Ben-Yehuda, Sefaria or Wikisource, not from a scan |
 
@@ -184,7 +184,7 @@ Points to decide:
   link). One rule, "each page mark has `data-scan-img`", makes `os-scan.js` simpler and removes the guess from the link.
 - weiss and frankel-darkhe carry 205 MB of images in Git. GitHub Pages has a soft limit of 1 GB for a site and for a
   repository. A separate `scans` repository (or the D: drive folder published as one) keeps the text repositories small.
-- emden needs full page images if its scan panel is to be useful.
+- emden: done, see section 8 (the first survey was wrong: the full images were there).
 
 ## 7. Proposed order
 
@@ -192,3 +192,12 @@ Points to decide:
 2. One `_os_postbuild`, then `oslib.py` for family B (4.2).
 3. The small script items of 4.4 and the housekeeping of 4.5.
 4. The structure contract in `NEW_READER.md` (4.3); families C and D stay as they are until they are rebuilt.
+
+## 8. Design items (09-Dec-2026, after the build library)
+
+| Item | Finding | Action |
+|---|---|---|
+| Display options that follow the reader into works where the panel does not show them | Test of one reading page in each of the 19 works, at 1,536 px: each option (Text, Columns, margin for verses, margin for notes, References) was set on the page, and the positions of the header, the main block and the first rows were compared with the page without it. An option changes the layout only in immanuel, tahkemoni and meor-einayim, and there the panel shows all five controls. No work has an option with an effect and no control. The header fix of this morning (section 1) had closed the last such case | None needed. The rule is now written in `NEW_READER.md` (section 6, the structure table) |
+| emden: scan | The reader had a scan column of its own (a check box "Scan", a third column 475 px wide at a 1,536 px window, its own storage key). The images are full pages | Moved to the shared Scan panel: the page mark has `data-scan-img` and `data-scan-label`; the own check box, column, script block and style rules are removed. The image is now 603 px wide at the same window and follows the page that is read. On a phone the shared panel is off, as in all works: the link to HebrewBooks stays, the inline image under the text is gone |
+| One page structure | Families C and D have other structures (`header.site` + `main.doc`; emden with no `main`). A rebuild of their pages changes every page of three long works for no visible gain | Not rebuilt. The contract is a table in `NEW_READER.md`: which element a shared function needs. A reader gets the function if it has the element |
+| Scans in Git | weiss: 1,402 PNG files with a palette, 900 px wide, 135 MB (about 96 KB each), pack 203 MB. frankel-darkhe: 347 JPEG, 900 px, 70 MB. glikl: 356 JPEG, 49 MB. The largest repository (weiss) is at about a fifth of the 1 GB soft limit of GitHub Pages | No move. The images are already at reading size. Rule for a new work: 900 px wide; if the library has an image server (IIIF, archive.org), load from it and keep nothing in Git; open the question again when a repository comes near 500 MB |

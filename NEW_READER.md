@@ -70,6 +70,24 @@ Candidate works and their research are in [openseforim/candidates](https://githu
 - [ ] Head of every page: `/assets/reader.css` (prose readers), the page's own CSS if it has one, then
       `/assets/os.css` and `/assets/os.js` (see README).
       The build ends with `tools/postbuild.py <slug> docs`.
+- [ ] Page structure that the shared files read (the contract; a reader of any kind gets a shared function only
+      if its pages have the element):
+
+      | Element in the page | What the shared files do with it |
+      |---|---|
+      | `nav.crumb > span` with a link to `index.html` and the part's name (`All parts · Part 4`) | the floating strip with the current part and the contents menu (`os.js`) |
+      | `nav.os-toc` on `index.html` (made by `tools/toc.py`) | the contents menu of every page of the work |
+      | `header.chapter` | where the floating strip starts to show |
+      | a bar of the reader's own: `.bar` or `nav.where` | it keeps its place under the site bar |
+      | `main` > `.blk` > `.row` with `.he` and `.en` (line-aligned readers) | the Display options Text, Columns, References, and the margin for Bible verses and notes |
+      | `a.pg`, `a.pb`, `a.scanlink` or any element with `data-scan-img` (and `data-scan-label`) | the Scan button and panel (`os-scan.js`) |
+      | `span.ref` (a Bible reference), `a.warn[href^="#n"]` (a note call) inside a row | the verse and the note in the margin (`os-verses.js`) |
+      | `data-label` on a row or note | the passage bar and the prefilled "Report a mistake" issue |
+
+      Rule: the Display options that change the layout work only on pages with `main .blk .row`, and the panel
+      shows them only there (checked for all 19 works on 09-Dec-2026). A style rule in `os.css` that depends on
+      an option must name that structure (`main:has(.blk .row)`, `header.chapter:has(~ main .blk .row)`), not a
+      bare `header.chapter`.
 - [ ] Phone layout: the source text comes before the English when the columns stack.
 - [ ] Scans: mark each printed page start in the text with a link to the scan (`a.pg`, or `a.scanlink` with
       `data-scan-img` for copies kept in the reader). The shared `os-scan.js` then adds the "Scan" button and the

@@ -140,6 +140,36 @@
   },
   {
     "schema": 1,
+    "slug": "ari-nohem",
+    "order": 28,
+    "kind": "translation",
+    "title": "Leone Modena, *Ari Nohem*",
+    "short_title": "*Ari Nohem*",
+    "title_he": "ארי נוהם",
+    "author": "Judah Aryeh (Leone) Modena (1571–1648)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · the preface and Chapter 1 of 31",
+    "start": "part-01.html",
+    "start_label": "The author's preface",
+    "summary": "A Venetian rabbi's case against the Kabbalah and the antiquity of the Zohar, written in 1639, with an English translation.",
+    "base_edition": {
+      "label": "ed. J. Fürst, Leipzig 1840; scan of the National Library of Israel",
+      "scan_url": "https://www.nli.org.il/en/books/NNL_ALEPH990019885000205171/NLI",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Hebrew and English in aligned rows; Hebrew from Kraken OCR checked against the scan.",
+    "cite": "Leone Modena, *Ari Nohem*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/ari-nohem/",
+    "repo": "https://github.com/openseforim/ari-nohem",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "maagal-tov",
     "order": 30,
     "kind": "translation",

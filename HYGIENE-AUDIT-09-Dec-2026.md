@@ -160,8 +160,13 @@ lewysohn, loew, barhebraeus and defus, which have no chapter header, so the layo
   it: no file in `docs\` changed in any of the five. The helper scripts that import `build_site` (`f_assemble.py`,
   `seg_align.py`, `remap_refine.py`) still find the same names.
   Still in each reader, because it differs from work to work: `parse_pages`, `fmt_en`, `part_page`.
-  Not moved yet: maagal-tov, iggerot-kenaot, mishnat-eretz-yisrael, meiri-avot-introduction (their scripts are of
-  another line), families A, C and D.
+- **Build library, second step:** maagal-tov (head, `read_blocks`, the alignment helpers of `build_full.py`,
+  `work.json`, post-build; 45 lines less), iggerot-kenaot and mishnat-eretz-yisrael (head, `work.json`, post-build;
+  19 lines less each), meiri-avot-introduction (`work.json` and post-build only: its page head is its own, with no
+  web fonts). Same check: build before, build after, no file outside `scripts\` changed. The gain is small here:
+  these four scripts are of another line of code, and what is left in them (`fmt_en`, the page functions, the
+  indexes of Ma'agal Tov) is the work's own.
+  Not moved: families A, C and D.
 
 ## 6. Where the scans come from
 

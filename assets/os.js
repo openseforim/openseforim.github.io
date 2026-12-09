@@ -485,7 +485,11 @@
     var marginSay = function () {
       var on = root.hasAttribute('data-os-mv') || root.hasAttribute('data-os-mn');
       marginNote.hidden = !on || marginFits();
-      marginNote.textContent = window.matchMedia('(min-width:1240px)').matches
+      var tight = root.hasAttribute('data-os-width') || root.hasAttribute('data-os-cols');
+      var alone = window.matchMedia('(min-width:' + (tight ? 1240 : 1500) + 'px)').matches;   // fits with no scan panel
+      marginNote.textContent = (alone && root.classList.contains('os-scan-on'))
+        ? 'The margin is hidden while the scan panel is open: this window is not wide enough for both. Close the scan to see the margin.'
+        : window.matchMedia('(min-width:1240px)').matches
         ? 'The margin does not fit beside wide columns in this window. Choose Columns: Narrow, or make the window wider.'
         : 'The margin needs a wider window (1240 px or more). In this window a click on a reference shows the verse.';
     };

@@ -1,5 +1,6 @@
 r"""After a change of a shared asset (assets/os.js, os.css): run the post-build pass over every reader, so each page
 gets the new ?v=<hash> address, then commit and push only the pages that this pass changed.
+Before the push of the asset itself, check the readers with tools/style-check.html (see its first lines).
 
 py -3.13 tools/restamp.py                 every reader
 py -3.13 tools/restamp.py weiss glikl     these readers

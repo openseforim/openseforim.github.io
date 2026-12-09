@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Open Seforim: style check</title>
+<style>
+body{font:14px/1.5 system-ui,sans-serif;margin:20px;max-width:1100px}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+th,td{text-align:left;padding:4px 10px 4px 0;border-bottom:1px solid #ddd;vertical-align:top}
+.ok{color:#176b2c}.bad{color:#b3261e;font-weight:600}
+pre{background:#f5f3ee;padding:8px;white-space:pre-wrap;font-size:12px}
+iframe{position:fixed;left:0;top:0;height:900px;border:0;visibility:hidden}
+</style>
+</head>
+<body>
+<h1>Style check of the readers</h1>
+<p>Run this before a push that changes <code>assets/os.css</code>, <code>assets/reader.css</code>, <code>assets/os.js</code>
+or a reader's own <code>style.css</code>. Start <code>py -3.13 tools/serve_all.py 8767</code> and open
+<code>http://localhost:8767/tools/style-check.html</code>.</p>
+<ul>
+<li><b>Layout rules</b>: on each page, in each display state (margin on, narrow columns, one text, scan panel open),
+the chapter header and the text have the same left and right edge, and nothing is out of the window on the left.</li>
+<li><b>Difference from the live site</b>: the computed styles of every element with the local style sheets, against the
+same page with the style sheets of openseforim.org. A difference is not a fault by itself: read the list and decide
+that each one is intended.</li>
+</ul>
+<p>Options in the address: <code>?works=weiss,glikl</code> (default: all works of <code>works.json</code>),
+<code>&amp;pages=6</code> (pages per work), <code>&amp;widths=1536,600</code>, <code>&amp;diff=0</code> (layout rules only).</p>
+<p id="state">Starting…</p>
+<table id="out"><thead><tr><th>Work</th><th>Pages</th><th>Layout rules</th><th>Elements</th><th>Different from live</th></tr></thead><tbody></tbody></table>
+<pre id="detail"></pre>
+<script>
+(function () {
+  var Q = new URLSearchParams(location.search);
+  var LIVE = 'https://openseforim.org';
+  var WIDTHS = (Q.get('widths') || '1536,600').split(',').map(Number);
+  var NPAGES = Number(Q.get('pages') || 6);
+  var DIFF = Q.get('diff') !== '0';
+  var PROPS = ('display,grid-template-columns,grid-template-areas,grid-area,column-gap,row-gap,font-family,font-size,' +
+    'font-weight,font-style,line-height,color,background-color,margin-top,margin-right,margin-bottom,margin-left,' +
+    'padding-top,padding-right,padding-bottom,padding-left,border-top-width,border-right-width,border-bottom-width,' +
+    'border-left-width,border-top-style,border-bottom-style,border-left-style,border-top-color,border-bottom-color,' +
+    'border-left-color,border-top-left-radius,text-align,max-width,min-width,width,height,opacity,text-decoration-line,' +
+    'vertical-align,position,left,right,top,bottom,order,white-space,direction,unicode-bidi,flex-wrap,flex-direction,' +
+    'justify-content,align-items,overflow-x,cursor,letter-spacing,text-transform,border-collapse,scroll-margin-top,' +
+    'list-style-type,padding-inline-start,translate,transform,z-index,visibility,filter').split(',');
+  // display states of a reading page: attributes and classes of <html>, as os.js and os-scan.js set them
+  var STATES = [
+    { name: 'default', attrs: {}, cls: [] },
+    { name: 'margin', attrs: { 'data-os-mv': '1', 'data-os-mn': '1' }, cls: [] },
+    { name: 'narrow', attrs: { 'data-os-width': 'narrow' }, cls: [] },
+    { name: 'margin+narrow', attrs: { 'data-os-mv': '1', 'data-os-mn': '1', 'data-os-width': 'narrow' }, cls: [] },
+    { name: 'one text', attrs: { 'data-os-cols': 'en' }, cls: [] },
+    { name: 'scan', attrs: {}, cls: ['os-scan-on'] },
+    { name: 'scan+margin', attrs: { 'data-os-mv': '1', 'data-os-mn': '1' }, cls: ['os-scan-on'] },
+    { name: 'scan+margin+narrow', attrs: { 'data-os-mv': '1', 'data-os-mn': '1', 'data-os-width': 'narrow' }, cls: ['os-scan-on'] }
+  ];
+  var ALLATTR = ['data-os-mv', 'data-os-mn', 'data-os-width', 'data-os-cols'];
+  var $ = function (id) { return document.getElementById(id); };
+  var result = { done: false, error: null, works: [] };
+  window.__styleCheck = result;
+
+  function name(e) {
+    var c = typeof e.className === 'string' && e.className.trim() ? '.' + e.className.trim().split(/\s+/).join('.') : '';
+    var p = e.parentElement;
+    return e.tagName.toLowerCase() + c + (p ? ' < ' + p.tagName.toLowerCase() + (typeof p.className === 'string' && p.className.trim() ? '.' + p.className.trim().split(/\s+/)[0] : '') : '');
+  }
+  // two lengths that differ by less than 3 px: a web font that came late, not a style rule
+  function near(a, b) {
+    var x = /^(-?[\d.]+)px$/.exec(a), y = /^(-?[\d.]+)px$/.exec(b);
+    return !!(x && y && Math.abs(x[1] - y[1]) < 3);
+  }
+  function sig(doc, win) {
+    var out = [];
+    Array.prototype.forEach.call(doc.body.querySelectorAll('*'), function (e) {
+      if (/^(SCRIPT|STYLE|LINK|META)$/.test(e.tagName)) return;
+      var c = win.getComputedStyle(e);
+      out.push([e, PROPS.map(function (p) { return c.getPropertyValue(p); })]);
+    });
+    return out;
+  }
+  function load(url, w) {
+    return new Promise(function (res) {
+      var f = document.createElement('iframe');
+      f.style.width = w + 'px';
+      f.onload = function () { res(f); };
+      f.src = url;
+      document.body.appendChild(f);
+    });
+  }
+  function setState(doc, st) {
+    var r = doc.documentElement;
+    ALLATTR.forEach(function (a) { r.removeAttribute(a); });
+    r.classList.remove('os-scan-on');
+    Object.keys(st.attrs).forEach(function (a) { r.setAttribute(a, st.attrs[a]); });
+    st.cls.forEach(function (c) { r.classList.add(c); });
+  }
+  function layoutRules(doc, win, st, w, page, bad) {
+    var hd = doc.querySelector('header.chapter'), mn = doc.querySelector('main');
+    if (!hd || !mn || !mn.querySelector('.row')) return;
+    if (st.cls.length && w < 1000) return;          // no scan panel under 1000 px
+    var a = hd.getBoundingClientRect(), b = mn.getBoundingClientRect();
+    var say = function (t) { bad.push(page + ' | ' + w + ' px | ' + st.name + ' | ' + t); };
+    if (Math.abs(a.left - b.left) > 1 && win.getComputedStyle(hd).maxWidth === win.getComputedStyle(mn).maxWidth)
+      say('header left ' + Math.round(a.left) + ', text left ' + Math.round(b.left));
+    if (a.left < -1) say('header starts at ' + Math.round(a.left));
+    if (b.left < -1) say('text starts at ' + Math.round(b.left));
+    var row = mn.querySelector('.row'), r = row.getBoundingClientRect();
+    if (r.width > 0 && r.left < -1) say('first row starts at ' + Math.round(r.left));
+  }
+  var cssCache = {};
+  function liveCss(path) {
+    if (!cssCache[path]) cssCache[path] = fetch(LIVE + path, { cache: 'reload' }).then(function (r) { return r.ok ? r.text() : null; }, function () { return null; });
+    return cssCache[path];
+  }
+  async function pagesOf(slug) {
+    var r = await fetch('/' + slug + '/index.html');
+    if (!r.ok) return null;
+    var d = new DOMParser().parseFromString(await r.text(), 'text/html');
+    var seen = {}, links = [];
+    Array.prototype.forEach.call(d.querySelectorAll('a[href]'), function (a) {
+      var h = a.getAttribute('href').split('#')[0];
+      if (/^[\w.-]+\.html$/.test(h) && !seen[h]) { seen[h] = 1; links.push(h); }
+    });
+    var step = Math.max(1, Math.ceil(links.length / NPAGES));
+    var extra = links.filter(function (h) { return !/\d/.test(h); }).slice(0, 4);   // background, indexes
+    var pick = links.filter(function (h, i) { return i % step === 0 || extra.indexOf(h) >= 0; });
+    return ['index.html'].concat(pick.filter(function (h) { return h !== 'index.html'; }));
+  }
+  async function work(slug) {
+    var res = { slug: slug, pages: 0, layout: [], elements: 0, diffElements: 0, diffs: {}, notes: [] };
+    var pages = await pagesOf(slug);
+    if (!pages) { res.notes.push('no local index.html'); return res; }
+    res.pages = pages.length;
+    for (var wi = 0; wi < WIDTHS.length; wi++) for (var pi = 0; pi < pages.length; pi++) {
+      var w = WIDTHS[wi], pg = pages[pi];
+      var f = await load('/' + slug + '/' + pg, w), doc = f.contentDocument, win = f.contentWindow;
+      try {
+        if (doc.fonts && doc.fonts.ready) await doc.fonts.ready;
+        STATES.forEach(function (st) { setState(doc, st); layoutRules(doc, win, st, w, pg, res.layout); });
+        setState(doc, STATES[0]);
+        if (DIFF) {
+          var A = sig(doc, win);
+          var links = Array.prototype.filter.call(doc.querySelectorAll('link[rel="stylesheet"]'), function (l) {
+            return new URL(l.href).origin === location.origin;
+          });
+          for (var k = 0; k < links.length; k++) {
+            var path = new URL(links[k].href).pathname;
+            var css = await liveCss(path);
+            if (css === null) { if (res.notes.indexOf('not on the live site: ' + path) < 0) res.notes.push('not on the live site: ' + path); css = ''; }
+            var st2 = doc.createElement('style');
+            st2.textContent = css;
+            links[k].parentNode.replaceChild(st2, links[k]);
+          }
+          var B = sig(doc, win);
+          res.elements += A.length;
+          A.forEach(function (x, i) {
+            var pb = B[i][1], bad = false;
+            x[1].forEach(function (v, j) {
+              if (v !== pb[j] && !near(v, pb[j])) {
+                bad = true;
+                var key = name(x[0]) + ' | ' + PROPS[j] + ' | local ' + v.slice(0, 50) + ' | live ' + pb[j].slice(0, 50) + ' | ' + w + ' px';
+                res.diffs[key] = (res.diffs[key] || 0) + 1;
+              }
+            });
+            if (bad) res.diffElements++;
+          });
+        }
+      } catch (e) { res.notes.push(pg + ': ' + e); }
+      f.remove();
+    }
+    return res;
+  }
+  function show(r) {
+    var tr = document.createElement('tr');
+    var cell = function (t, cls) { var td = document.createElement('td'); td.textContent = t; if (cls) td.className = cls; tr.appendChild(td); };
+    cell(r.slug); cell(String(r.pages));
+    cell(r.layout.length ? r.layout.length + ' broken' : 'ok', r.layout.length ? 'bad' : 'ok');
+    cell(String(r.elements));
+    var kinds = Object.keys(r.diffs).length;
+    cell(DIFF ? (kinds ? r.diffElements + ' elements, ' + kinds + ' kinds' : 'none') : 'not run', kinds ? 'bad' : 'ok');
+    $('out').tBodies[0].appendChild(tr);
+    var lines = r.layout.map(function (x) { return r.slug + ' LAYOUT ' + x; })
+      .concat(Object.keys(r.diffs).slice(0, 40).map(function (k) { return r.slug + ' DIFF x' + r.diffs[k] + ' ' + k; }))
+      .concat(r.notes.map(function (x) { return r.slug + ' NOTE ' + x; }));
+    if (lines.length) $('detail').textContent += lines.join('\n') + '\n';
+  }
+  (async function () {
+    try {
+      var works = Q.get('works') ? Q.get('works').split(',') :
+        (await (await fetch('/works.json')).json()).map(function (w) { return w.slug; });
+      for (var i = 0; i < works.length; i++) {
+        $('state').textContent = 'Checking ' + works[i] + ' (' + (i + 1) + ' of ' + works.length + ')…';
+        var r = await work(works[i]);
+        result.works.push(r); show(r);
+      }
+      var broken = result.works.reduce(function (n, r) { return n + r.layout.length; }, 0);
+      $('state').textContent = 'Done. Layout rules broken: ' + broken + '. Works with a difference from live: ' +
+        result.works.filter(function (r) { return Object.keys(r.diffs).length; }).length + '.';
+    } catch (e) { result.error = String(e && e.stack || e); $('state').textContent = 'Error: ' + result.error; }
+    result.done = true;
+  })();
+})();
+</script>
+</body>
+</html>

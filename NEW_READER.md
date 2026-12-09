@@ -57,10 +57,14 @@ Candidate works and their research are in [openseforim/candidates](https://githu
 ## 6. Build the reader
 
 - [ ] Copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
-      `docs/style.css` from that reader, and `docs/work.json` (schema 1: slug, order, kind, title, author,
+      and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).
       `start` (the first reading page) makes the shared script show a "Start reading" button on the work's home page.
-- [ ] Head of every page: the page's own CSS, then `/assets/os.css` and `/assets/os.js` (see README).
+- [ ] Style sheet of a prose reader (two columns, a paragraph or a line per row, as `even-bohan`, `glikl`, `weiss`):
+      link the shared `/assets/reader.css`. Do not copy a `style.css` from another reader. Add a `docs/style.css`
+      only for rules that this work alone needs, and link it after `reader.css`.
+- [ ] Head of every page: `/assets/reader.css` (prose readers), the page's own CSS if it has one, then
+      `/assets/os.css` and `/assets/os.js` (see README).
       The build ends with `tools/postbuild.py <slug> docs`.
 - [ ] Phone layout: the source text comes before the English when the columns stack.
 - [ ] Scans: mark each printed page start in the text with a link to the scan (`a.pg`, or `a.scanlink` with

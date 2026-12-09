@@ -7,8 +7,9 @@ For each HTML page under site_dir it:
     Open Graph / Twitter tags, the site icons and, on the work's home page, JSON-LD from work.json;
   - adds a meta description when the page has none (from the first English paragraph);
   - adds lang="he" / "syr" / "ar" to right-to-left elements that have no lang attribute;
-  - adds ?v=<hash> to local .css/.js links, and to the shared /assets/*.css|js of this site repo, so browsers fetch
-    new files after a deploy (an old ?v= is replaced by the current hash);
+  - adds ?v=<hash> to the work's own .css/.js links, so browsers fetch new files after a deploy (an old ?v= is
+    replaced by the current hash); the shared /assets/*.css|js get no stamp, and an old stamp is removed
+    (assets/os.js keeps them fresh, see "freshen" there);
   - removes the old inline theme script (the early script below replaces it), and adds the shared os.css / os.js
     when a page does not load them;
   - writes the work's footer before </body> (<!--os:foot--> ... <!--/os:foot-->): edition, citation, licence, the
@@ -30,7 +31,7 @@ ASSET_REF = re.compile(r'(href|src)="([^"?]+\.(?:css|js))(?:\?v=[0-9a-f]{8})?"')
 LEGACY_THEME = re.compile(r"<script>var osT=localStorage\.getItem\('os-theme'\);osT&&osT!='auto'&&"
                           r"document\.documentElement\.setAttribute\('data-theme',osT\)</script>\n?")
 OG_IMAGE = SITE + "/assets/og.png"
-SKIP_DIRS = {"pipeline", "node_modules", ".git", "scans", "data", ".venv"}
+SKIP_DIRS = {"pipeline", "node_modules", ".git", "scans", "data", ".venv", "tools", "ux-review", "logs"}
 BLOCK = re.compile(r"\n?<!--os:seo-->.*?<!--/os:seo-->\n?", re.S)
 EARLY_BLOCK = re.compile(r"<!--os:early-->.*?<!--/os:early-->", re.S)
 # First thing in <head>, before any stylesheet: applies the saved theme (with a matching color-scheme meta, so the
@@ -111,7 +112,9 @@ def meta(attr, key, value):
 def stamp(m, base):
     attr, url = m.group(1), m.group(2)
     if url.startswith("/assets/"):
-        f = SITE_ROOT / url.lstrip("/")
+        # a shared file has no stamp: assets/os.js (freshen) gets a new copy by itself, so a change of a shared
+        # file needs no change in the pages of the works
+        return f'{attr}="{url}"'
     elif url.startswith(("http", "//", "/", "data:")):
         return m.group(0)
     else:

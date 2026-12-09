@@ -1,6 +1,8 @@
-r"""After a change of a shared asset (assets/os.js, os.css): run the post-build pass over every reader, so each page
-gets the new ?v=<hash> address, then commit and push only the pages that this pass changed.
-Before the push of the asset itself, check the readers with tools/style-check.html (see its first lines).
+r"""Run the post-build pass over every reader, then commit and push only the pages that this pass changed.
+Use it after a change of tools/postbuild.py that must reach the built pages (a new head tag, a new footer).
+It is NOT needed after a change of a shared asset (assets/os.js, os.css, reader.css): since 09-Dec-2026 the pages
+link these files with no ?v= stamp, and os.js gets a new copy by itself. Before the push of a shared asset, check
+the readers with tools/style-check.html (see its first lines).
 
 py -3.13 tools/restamp.py                 every reader
 py -3.13 tools/restamp.py weiss glikl     these readers

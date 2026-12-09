@@ -805,4 +805,34 @@
     }
   }, true);
   initWork();
+
+  // Shared files (/assets/*.css, *.js) are linked with no ?v= stamp, so a change of one of them needs no change in
+  // the pages of the works. The server lets a browser keep a file for 10 minutes. After the page is shown, each
+  // shared file of this page is read twice: the copy the browser has (no network), then the server's copy (a short
+  // "not changed" answer most times; this also puts a new copy in the browser's store for the next page). When the
+  // two differ, a style sheet is put in again at once; a script is new from the next page.
+  function freshen() {
+    if (!window.fetch || !window.Promise) return;
+    var seen = {};
+    Array.prototype.forEach.call(
+      document.querySelectorAll('link[rel="stylesheet"][href^="/assets/"], script[src^="/assets/"]'), function (el) {
+        var url = (el.getAttribute('href') || el.getAttribute('src')).split('?')[0];
+        if (seen[url]) return;
+        seen[url] = 1;
+        var mine;
+        fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
+          mine = t;
+          return mine === null ? null : fetch(url, { cache: 'no-cache' });
+        }).then(function (r) { return r && r.ok ? r.text() : null; }).then(function (now) {
+          if (now === null || now === mine || el.tagName !== 'LINK' || !el.parentNode) return;
+          var n = document.createElement('link');
+          n.rel = 'stylesheet';
+          n.href = url + '?v=' + Date.now().toString(36);
+          n.onload = function () { if (el.parentNode) el.parentNode.removeChild(el); };
+          el.parentNode.insertBefore(n, el.nextSibling);
+        }).catch(function () {});
+      });
+  }
+  if (document.readyState === 'complete') setTimeout(freshen, 1500);
+  else window.addEventListener('load', function () { setTimeout(freshen, 1500); });
 })();

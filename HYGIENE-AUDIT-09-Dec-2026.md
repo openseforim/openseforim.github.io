@@ -27,8 +27,18 @@ Before this audit every page pointed to `os.css?v=948cd6cc`, and to three differ
 change. `tools\restamp.py` was run on 09-Dec-2026: 19 works, 3,152 pages, all pushed. The diff was checked in
 six clones: only the `?v=` values changed.
 
-Rule for the future: after each change of `assets\os.css`, `os.js`, run `py -3.13 tools\restamp.py`.
-`os-scan.js` and `os-verses.js` are loaded by `os.js` with no stamp (see 4.4).
+**Changed later on 09-Dec-2026: the stamps of the shared files are gone.** GitHub Pages lets a browser keep every
+file for 10 minutes (`Cache-Control: max-age=600`), the pages too, so a stamp helped only on a reload and cost a push
+to 19 repositories for each shared change. Now the pages link `/assets/os.css`, `/assets/reader.css` and
+`/assets/os.js` with no `?v=`, and `os.js` has a function `freshen`: 1.5 seconds after the page is shown it compares
+the browser's copy of each shared file with the server's copy. A changed style sheet is put in again at once; a
+changed script (`os.js`, `os-scan.js`, `os-verses.js`) is new from the next page. A shared change is one push to
+`openseforim-site`. A work's own `style.css` and `app.js` keep their stamps (they are in the same repository as the
+pages). `tools\restamp.py` is needed only after a change of `tools\postbuild.py` that must reach the built pages.
+
+Test of `freshen`: on a local page, with the browser's copy of `os.css` replaced by an old text, the style sheet was
+put in again and `reader.css` (not changed) was left. Not tested: a real change on the live site; the next shared
+change is the first real case.
 
 ## 3. The readers are four families
 

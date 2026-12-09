@@ -7,7 +7,8 @@
    archive.org page (Barhebraeus: one scan per reader page) shows that page.
    The image: data-scan-img if given; else the page's own thumbnail with the same link (div.scans), enlarged;
    else an IIIF or archive.org image built from the link (MDZ / digitale-sammlungen, UB Frankfurt, archive.org).
-   A checkbox with class os-scan-toggle on the page works as a second switch. */
+   A checkbox with class os-scan-toggle on the page works as a second switch.
+   In a window narrower than 1000 px (a phone) there is no panel: a tap on a page marker opens the scan over the page. */
 (function () {
   if (document.documentElement.classList.contains('os-home')) return;  // a work's contents page is not a reading page
   var W = 900;  // requested image width
@@ -130,5 +131,66 @@
     ev.preventDefault(); shown = null; show(a);
   });
   window.addEventListener('resize', function () { if (!panel.hidden) show(current()); });
+
+  // ---- a narrow window (a phone): no room for the panel. A tap on a page marker opens the scan over the page:
+  // the image at the width of the window (pinch to zoom, or tap it for a larger image that scrolls), the pages
+  // before and after, and the link to the library. The Back button of the phone closes it.
+  var narrow = window.matchMedia('(max-width: 999px)');
+  var view = null, vImg, vLbl, vExt, vWait, vAt = -1, vPrev, vNext;
+  function vShow(i) {
+    vAt = i;
+    var a = marks[i], src = imageOf(a);
+    view.classList.remove('os-scanview-big');
+    if (vImg.getAttribute('src') !== src) { vWait.hidden = false; vWait.textContent = 'Loading the scan…'; vImg.src = src; }
+    vImg.alt = 'Scan: ' + labelOf(a);
+    vLbl.textContent = labelOf(a);
+    vExt.href = a.href;
+    vPrev.disabled = i <= 0; vNext.disabled = i >= marks.length - 1;
+    vImg.parentNode.scrollTop = 0; vImg.parentNode.scrollLeft = 0;
+  }
+  function vHide() {
+    if (!view || view.hidden) return;
+    view.hidden = true;
+    document.documentElement.classList.remove('os-scanview-on');
+  }
+  function vClose() {   // by the × button or Escape: go back over the history entry that the opening made
+    if (history.state && history.state.osScanView) history.back(); else vHide();
+  }
+  function vOpen(a) {
+    if (!view) {
+      view = document.createElement('div');
+      view.className = 'os-scanview'; view.setAttribute('role', 'dialog'); view.setAttribute('aria-modal', 'true');
+      view.setAttribute('aria-label', 'Page scan');
+      view.innerHTML = '<div class="os-scanview-head"><span class="os-scan-lbl"></span>' +
+        '<a class="os-scan-ext" rel="noopener" target="_blank" href="' + a.href + '">Library viewer ↗</a>' +
+        '<button type="button" class="os-scanview-prev" aria-label="The page before">‹</button>' +
+        '<button type="button" class="os-scanview-next" aria-label="The next page">›</button>' +
+        '<button type="button" class="os-scan-x" aria-label="Close the scan">×</button></div>' +
+        '<div class="os-scan-img"><img alt="" decoding="async"><p class="os-scan-wait">Loading the scan…</p></div>';
+      document.body.appendChild(view);
+      vImg = view.querySelector('img'); vLbl = view.querySelector('.os-scan-lbl'); vExt = view.querySelector('.os-scan-ext');
+      vWait = view.querySelector('.os-scan-wait');
+      vPrev = view.querySelector('.os-scanview-prev'); vNext = view.querySelector('.os-scanview-next');
+      vImg.addEventListener('load', function () { vWait.hidden = true; });
+      vImg.addEventListener('error', function () { vWait.hidden = false; vWait.textContent = 'The scan could not be loaded. Use the link "Library viewer".'; });
+      vImg.addEventListener('click', function () { view.classList.toggle('os-scanview-big'); });
+      vPrev.addEventListener('click', function () { if (vAt > 0) vShow(vAt - 1); });
+      vNext.addEventListener('click', function () { if (vAt < marks.length - 1) vShow(vAt + 1); });
+      view.querySelector('.os-scan-x').addEventListener('click', vClose);
+      window.addEventListener('popstate', vHide);
+      document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !view.hidden) vClose(); });
+      narrow.addEventListener && narrow.addEventListener('change', function () { if (!narrow.matches && !view.hidden) vClose(); });
+    }
+    view.hidden = false;
+    document.documentElement.classList.add('os-scanview-on');
+    vShow(marks.indexOf(a));
+    try { history.pushState({ osScanView: 1 }, ''); } catch (e) {}
+    view.querySelector('.os-scan-x').focus();
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.pg, a.pb, a.scanlink');
+    if (!a || !narrow.matches || marks.indexOf(a) < 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault(); vOpen(a);
+  });
   apply(get('os-scan') === '1' && window.matchMedia('(min-width: 1000px)').matches, true);
 })();

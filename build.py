@@ -1,10 +1,15 @@
 """Build the openseforim.org landing page, sitemap.xml and robots.txt from the readers' work.json files.
 
 py -3.13 build.py   (run from this folder; the reader clones are siblings in ..\\)
-py -3.13 build.py --only weiss   (export the downloads of one work only; the home page and the sitemap are still built)
+    Incremental: the downloads and the search index are made again only for the works whose pages changed since the
+    last run here (content hash of the built pages, kept in .build-state.json, which is not committed).
+py -3.13 build.py --all          (export every work again, as after a change of tools/export.py's output rules)
+py -3.13 build.py --only weiss   (export that one work, changed or not)
+py -3.13 build.py --no-export    (home page, sitemap and the other site pages only)
+At the end the build names the works whose entry in works.json differs from the last commit: commit only your own.
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
-import html, json, os, re, subprocess, sys
+import hashlib, html, json, os, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
@@ -116,7 +121,8 @@ CANDIDATES = ROOT / "openseforim-candidates"
 CAND_REPO = "https://github.com/openseforim/candidates"
 STATES = [("researched", "Researched", "Scans and existing work checked; ready for a pilot."),
           ("proposed", "Proposed", "Not checked yet: the details come from memory or a reader's suggestion and must be verified."),
-          ("started", "Started", "Now a reader on this site."),
+          ("started", "Started", "Now a reader on this site, in progress."),
+          ("done", "Done", "A reader on this site, complete in its planned extent."),
           ("set-aside", "Set aside", "Not a target for now, for the reason given.")]
 
 
@@ -289,6 +295,31 @@ def sitemap(works):
     print(f"sitemap.xml: {len(urls)} URLs", flush=True)
 
 
+STATE = HERE / ".build-state.json"
+
+
+def signature(w):
+    """Hash of a work's built pages and work.json, and of the export tools: the downloads depend on nothing else."""
+    h = hashlib.sha1()
+    base = w["_base"]
+    files = [p for p in base.rglob("*") if p.is_file() and (p.suffix == ".html" or p.name == "work.json")
+             and not SKIP_PARTS & set(p.relative_to(base).parts)]
+    for p in sorted(files) + [HERE / "tools" / "export.py", HERE / "tools" / "search_index.py"]:
+        h.update(p.name.encode("utf-8")); h.update(p.read_bytes())
+    return h.hexdigest()
+
+
+def changed_entries(ws):
+    """Slugs whose entry in works.json differs from the last commit of this repository."""
+    old = subprocess.run(["git", "-C", str(HERE), "show", "HEAD:works.json"], capture_output=True, text=True,
+                         encoding="utf-8").stdout
+    try:
+        old = {w["slug"]: w for w in json.loads(old)}
+    except ValueError:
+        return []
+    return [w["slug"] for w in ws if old.get(w["slug"]) != {k: v for k, v in w.items() if not k.startswith("_")}]
+
+
 if __name__ == "__main__":
     ws = load()
     (HERE / "index.html").write_text(landing(ws), encoding="utf-8")
@@ -309,9 +340,18 @@ if __name__ == "__main__":
     # the exported chapters: when a work's set of download files changes, its pages get the post-build pass again.
     # --only SLUG: export only that work (the other works' downloads are left as they are); ~4 min -> seconds
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    todo = []  # the works to export and to index for the search
     if "--no-export" not in sys.argv:
         for w in ws:
-            if w.get("kind") != "catalogue" and (only is None or w["slug"] == only):
+            if only is not None:
+                if w["slug"] == only:
+                    todo.append(w)
+            elif "--all" in sys.argv or state.get(w["slug"]) != signature(w):
+                todo.append(w)
+        print("export: " + (", ".join(w["slug"] for w in todo) or "nothing changed"), flush=True)
+        for w in todo:
+            if w.get("kind") != "catalogue":
                 out = HERE / "downloads" / w["slug"]
                 before = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()) if out.is_dir() else []
                 subprocess.run([sys.executable, str(HERE / "tools" / "export.py"), w["slug"], str(w["_base"]), str(out)],
@@ -322,7 +362,14 @@ if __name__ == "__main__":
                                    check=True)
     # the search index of each work (search/<slug>.json), for the search box in the strip
     if "--no-export" not in sys.argv:
-        subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py")] + ([only] if only else []), check=True)
+        if "--all" in sys.argv:
+            subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py")], check=True)
+        else:
+            for w in todo:
+                subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py"), w["slug"]], check=True)
+        for w in todo:  # after the post-build pass, which can change the pages
+            state[w["slug"]] = signature(w)
+        STATE.write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
     # short titles for the strip, for os.js (shown at once, with no flash of the slug)
     js = HERE / "assets" / "os.js"
     titles = json.dumps({w["slug"]: w.get("short_title", w["title"]) for w in ws}, ensure_ascii=False)  # *...* = italics, rendered by os.js
@@ -331,3 +378,7 @@ if __name__ == "__main__":
     js.write_text(t, encoding="utf-8")
     sitemap(ws)
     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+    ch = changed_entries(ws)
+    if ch:
+        print("works.json entries that differ from the last commit: " + ", ".join(ch)
+              + "  (another session's work can be among them)", flush=True)

@@ -4,3 +4,4 @@ logs/
 # local: preview config and internal review notes
 .claude/
 REVIEW-*.md
+.build-state.json

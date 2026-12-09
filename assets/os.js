@@ -397,6 +397,31 @@
     });
     row('Hebrew font').appendChild(fg);
   }
+  // A row of buttons in the display panel; the choice is kept in localStorage[key] and set as the attribute attr on
+  // <html> (the early script in <head> restores os-width, os-mv, os-cols, os-mn, os-refs before the page paints).
+  var seg = function (label, key, attr, opts, after) {
+    var cur = get(key) || '';
+    if (cur) root.setAttribute(attr, cur);
+    var g = el('div', { 'class': 'os-seg os-seg-text', role: 'group', 'aria-label': label });
+    opts.forEach(function (z) {
+      var b = el('button', { type: 'button', 'aria-pressed': String(z[0] === cur), title: z[2] }, z[1]);
+      b.addEventListener('click', function () {
+        if (z[0]) root.setAttribute(attr, z[0]); else root.removeAttribute(attr);
+        set(key, z[0]);
+        Array.prototype.forEach.call(g.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        if (after) after(z[0]);
+      });
+      g.appendChild(b);
+    });
+    var rw = row(label);
+    rw.classList.add('os-row-' + key.replace(/^os-/, ''));
+    rw.appendChild(g);
+    return rw;
+  };
+  // "Columns" (os-width, one choice for all works): '' wide, 'narrow', 'narrowest' (assets/os.css: the two columns
+  // close together; in the narrowest the Hebrew column is narrower than the English, as its lines are shorter)
+  var WIDTHS = [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together'],
+    ['narrowest', 'Narrowest', 'The two columns side by side in the middle of the page, with little space between them']];
   // Sentence pairs (issue #18): a row with class "segd" has <span class="s" data-s="N"> around each sentence group
   // in both columns. Pointing at a sentence lights up its pair; "Rows: Sentences" shows each pair as its own line.
   var segRows = document.querySelectorAll('.row.segd');
@@ -426,6 +451,10 @@
         }
       });
     }
+    // Rows that the editor divided into lines (Even Boḥan: .row.segd.lined) are short line pairs in the Sentences
+    // view: there "Columns" can bring the two columns together, as in the line-aligned readers below.
+    var widthRow = null;
+    var showWidth = function () { if (widthRow) widthRow.hidden = !root.classList.contains('os-sent'); };
     var curRows = get('os-rows') === 'sent' ? 'sent' : 'para';
     var rg = el('div', { 'class': 'os-seg os-seg-text', role: 'group', 'aria-label': 'Rows' });
     [['para', 'Paragraphs'], ['sent', 'Sentences']].forEach(function (z) {
@@ -435,6 +464,7 @@
         set('os-rows', z[0]);
         var hash = location.hash;
         sentences(z[0] === 'sent');
+        showWidth();
         Array.prototype.forEach.call(rg.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
         if (hash) { var t = document.getElementById(hash.slice(1)); if (t) t.scrollIntoView(); }
       });
@@ -442,6 +472,10 @@
     });
     row('Rows').appendChild(rg);
     if (curRows === 'sent') sentences(true);
+    if (document.querySelector('.row.segd.lined') && !document.querySelector('.blk .row')) {
+      widthRow = seg('Columns', 'os-width', 'data-os-width', WIDTHS);
+      showWidth();
+    }
     function light(ev, on) {
       var s = ev.target.closest && ev.target.closest('.row.segd span.s');
       if (!s) return;
@@ -458,24 +492,6 @@
   // screen (assets/os-verses.js reads the verses from /assets/tanakh/<Book>.json, a book at a time, when a row comes
   // into view). Both choices are kept for all such works.
   if (document.querySelector('.blk .row')) {
-    function seg(label, key, attr, opts, after) {
-      var cur = get(key) || '';
-      if (cur) root.setAttribute(attr, cur);
-      var g = el('div', { 'class': 'os-seg os-seg-text', role: 'group', 'aria-label': label });
-      opts.forEach(function (z) {
-        var b = el('button', { type: 'button', 'aria-pressed': String(z[0] === cur), title: z[2] }, z[1]);
-        b.addEventListener('click', function () {
-          if (z[0]) root.setAttribute(attr, z[0]); else root.removeAttribute(attr);
-          set(key, z[0]);
-          Array.prototype.forEach.call(g.children, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-          if (after) after(z[0]);
-        });
-        g.appendChild(b);
-      });
-      var rw = row(label);
-      rw.classList.add('os-row-' + key.replace(/^os-/, ''));
-      rw.appendChild(g);
-    }
     var marginNote = el('p', { 'class': 'os-disp-note' });
     var marginFits = function () {   // as the media queries of assets/os.css
       var tight = root.hasAttribute('data-os-width') || root.hasAttribute('data-os-cols');
@@ -499,8 +515,7 @@
     seg('Text', 'os-cols', 'data-os-cols',
       [['', 'Both', 'The Hebrew and the English side by side'], ['he', 'Hebrew', 'The Hebrew text only'],
        ['en', 'English', 'The English translation only']], function () { marginSay(); });
-    seg('Columns', 'os-width', 'data-os-width',
-      [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together']], function () { marginSay(); });
+    seg('Columns', 'os-width', 'data-os-width', WIDTHS, function () { marginSay(); });
     if (document.querySelector('.blk .row span.ref')) {
       seg('References', 'os-refs', 'data-os-refs',
         [['', 'Shown', 'The references in gray brackets are shown'], ['off', 'Hidden', 'A clean reading text, without the references']]);

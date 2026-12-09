@@ -345,6 +345,15 @@ a.os-wk .st{font:12px/1.4 var(--os-sans);color:var(--os-muted)}
 /* ---- line-aligned readers: Display > Columns > Narrow, and Bible verses in the margin (os.js, os-verses.js) ---- */
 @media (min-width:721px){
   html[data-os-width="narrow"] header.chapter:has(~ main .blk .row),html[data-os-width="narrow"] main:has(.blk .row){max-width:900px}
+  /* Narrowest: the Hebrew lines are about 0.6 of the English in width (Taḥkemoni, all gates), so the Hebrew column is
+     3/4 of the English one: at 17px about 400px and 300px. A row then wraps as often as at Narrow (34%); in em, so
+     the line breaks stay at every text size, but never wider than Narrow */
+  html[data-os-width="narrowest"] header.chapter:has(~ main .blk .row),html[data-os-width="narrowest"] main:has(.blk .row){max-width:min(48em,900px)}
+  html[data-os-width="narrowest"] .blk .row{grid-template-columns:2.4rem 4fr 3fr}
+  /* the same for rows divided into lines (Even Boḥan: .row.segd.lined), only in Display > Rows: Sentences */
+  html.os-sent[data-os-width="narrow"] header.chapter:has(~ main .row.segd.lined),html.os-sent[data-os-width="narrow"] main:has(.row.segd.lined){max-width:900px}
+  html.os-sent[data-os-width="narrowest"] header.chapter:has(~ main .row.segd.lined),html.os-sent[data-os-width="narrowest"] main:has(.row.segd.lined){max-width:min(48em,900px)}
+  html.os-sent[data-os-width="narrowest"] main:has(.row.segd.lined) .row{grid-template-columns:2.4rem 4fr 3fr}
 }
 .os-mv{display:none}
 /* the margin (Bible verses, notes) needs 21rem beside the text: from 1500px with wide columns, from 1240px with
@@ -357,11 +366,11 @@ a.os-wk .st{font:12px/1.4 var(--os-sans);color:var(--os-muted)}
   html:is([data-os-mv],[data-os-mn]) header.chapter:has(~ main .blk .row)::after{display:block}
 }
 @media (min-width:1240px){
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] main:has(.blk .row){translate:-10.5rem 0}
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .blk .row{position:relative}
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .os-mv{display:block}
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter{position:relative}
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter:has(~ main .blk .row)::after{display:block}
+  html:is([data-os-mv],[data-os-mn])[data-os-width] header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn])[data-os-width] main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn])[data-os-width] .blk .row{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-width] .os-mv{display:block}
+  html:is([data-os-mv],[data-os-mn])[data-os-width] header.chapter{position:relative}
+  html:is([data-os-mv],[data-os-mn])[data-os-width] header.chapter:has(~ main .blk .row)::after{display:block}
 }
 .os-mv{position:absolute;left:100%;top:0;width:20rem;margin-left:1rem;padding:2px .6rem 2px 6px;z-index:1;
   border-right:2px solid var(--os-line);

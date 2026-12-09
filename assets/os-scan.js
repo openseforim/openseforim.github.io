@@ -117,6 +117,8 @@
     if (!keep) set('os-scan', on ? '1' : '0');
     if (on) { show(current()); window.addEventListener('scroll', onScroll, { passive: true }); }
     else window.removeEventListener('scroll', onScroll);
+    // the margin (Bible verses, notes) goes off beside the panel when the window is not wide enough (os.css)
+    try { document.dispatchEvent(new CustomEvent('os-margin')); } catch (e) {}
   }
   btn.addEventListener('click', function () { apply(panel.hidden); });
   panel.querySelector('.os-scan-x').addEventListener('click', function () { apply(false); });

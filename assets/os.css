@@ -445,6 +445,19 @@ html[data-os-refs="off"] .blk .row span.ref{display:none}
   html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter{position:relative}
   html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter:has(~ main .blk .row)::after{display:block}
 }
+/* the scan panel takes min(42vw,700px) of the window: the margin then fits only from 2200px (wide columns) or
+   1940px (narrow columns, one text). Below that the margin is off while the scan is open; without this the text,
+   moved 10.5rem to the left for the margin, goes out of the window on the left. */
+@media (min-width:1000px) and (max-width:2199px){
+  html.os-scan-on:not(#os-none):not([data-os-width],[data-os-cols]) :is(header.chapter,main:has(.blk .row)){translate:none}
+  html.os-scan-on:not(#os-none):not([data-os-width],[data-os-cols]) .os-mv,
+  html.os-scan-on:not(#os-none):not([data-os-width],[data-os-cols]) header.chapter:has(~ main .blk .row)::after{display:none}
+}
+@media (min-width:1000px) and (max-width:1939px){
+  html.os-scan-on:not(#os-none) :is(header.chapter,main:has(.blk .row)){translate:none}
+  html.os-scan-on:not(#os-none) .os-mv,
+  html.os-scan-on:not(#os-none) header.chapter:has(~ main .blk .row)::after{display:none}
+}
 /* ---- a phone: the work and the chapter in a thin bar under the strip, after the heading has left the screen ---- */
 .os-chbar{display:none}
 @media (max-width:640px){

@@ -479,7 +479,8 @@
     var marginNote = el('p', { 'class': 'os-disp-note' });
     var marginFits = function () {   // as the media queries of assets/os.css
       var tight = root.hasAttribute('data-os-width') || root.hasAttribute('data-os-cols');
-      return window.matchMedia('(min-width:' + (tight ? 1240 : 1500) + 'px)').matches;
+      var scan = root.classList.contains('os-scan-on');   // the scan panel takes up to 700 px of the window
+      return window.matchMedia('(min-width:' + ((tight ? 1240 : 1500) + (scan ? 700 : 0)) + 'px)').matches;
     };
     var marginSay = function () {
       var on = root.hasAttribute('data-os-mv') || root.hasAttribute('data-os-mn');
@@ -490,6 +491,7 @@
     };
     var marginChanged = function () { document.dispatchEvent(new CustomEvent('os-margin')); marginSay(); };
     window.addEventListener('resize', marginSay);
+    document.addEventListener('os-margin', marginSay);   // also sent by os-scan.js when the scan panel opens or closes
     seg('Text', 'os-cols', 'data-os-cols',
       [['', 'Both', 'The Hebrew and the English side by side'], ['he', 'Hebrew', 'The Hebrew text only'],
        ['en', 'English', 'The English translation only']], function () { marginSay(); });

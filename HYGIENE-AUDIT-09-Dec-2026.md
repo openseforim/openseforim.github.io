@@ -201,3 +201,18 @@ Points to decide:
 | emden: scan | The reader had a scan column of its own (a check box "Scan", a third column 475 px wide at a 1,536 px window, its own storage key). The images are full pages | Moved to the shared Scan panel: the page mark has `data-scan-img` and `data-scan-label`; the own check box, column, script block and style rules are removed. The image is now 603 px wide at the same window and follows the page that is read. On a phone the shared panel is off, as in all works: the link to HebrewBooks stays, the inline image under the text is gone |
 | One page structure | Families C and D have other structures (`header.site` + `main.doc`; emden with no `main`). A rebuild of their pages changes every page of three long works for no visible gain | Not rebuilt. The contract is a table in `NEW_READER.md`: which element a shared function needs. A reader gets the function if it has the element |
 | Scans in Git | weiss: 1,402 PNG files with a palette, 900 px wide, 135 MB (about 96 KB each), pack 203 MB. frankel-darkhe: 347 JPEG, 900 px, 70 MB. glikl: 356 JPEG, 49 MB. The largest repository (weiss) is at about a fifth of the 1 GB soft limit of GitHub Pages | No move. The images are already at reading size. Rule for a new work: 900 px wide; if the library has an image server (IIIF, archive.org), load from it and keep nothing in Git; open the question again when a repository comes near 500 MB |
+
+## 9. Scan on a phone (09-Dec-2026)
+
+- In a window narrower than 1,000 px there is no scan panel. Now a tap on a page marker opens the scan over the page
+  (`os-scan.js`, class `os-scanview`): the image at the width of the window, a tap on it for a larger image that
+  scrolls, buttons for the page before and after, the link "Library viewer", and a close button. The Back button of
+  the phone closes it.
+- It works for every work that has the scan panel: the works with images in their repository, and the works that
+  load from a library (tested: lewysohn, loew, iggerot-kenaot).
+- Test at 375 px, local: emden, weiss, glikl, even-bohan, maagal-tov (1885 parts), meiri, both Frankel readers,
+  lewysohn, loew, iggerot-kenaot: the view opens, the image loads, zoom, next page and close work, the address of
+  the page does not change. Live: glikl.
+- First real test of the loader of section 2: a page that had the old `os.css` in the browser's cache changed to the
+  new sheet by itself about 2 seconds after the load. Limit seen: a script is not changed in the open page. With the
+  old `os-scan.js` in the cache (at most 10 minutes after a deploy), a tap still opens the library, as before.

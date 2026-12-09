@@ -328,20 +328,20 @@ a.os-wk .st{font:12px/1.4 var(--os-sans);color:var(--os-muted)}
 
 /* ---- line-aligned readers: Display > Columns > Narrow, and Bible verses in the margin (os.js, os-verses.js) ---- */
 @media (min-width:721px){
-  html[data-os-width="narrow"] header.chapter,html[data-os-width="narrow"] main:has(.blk .row){max-width:900px}
+  html[data-os-width="narrow"] header.chapter:has(~ main .blk .row),html[data-os-width="narrow"] main:has(.blk .row){max-width:900px}
 }
 .os-mv{display:none}
 /* the margin (Bible verses, notes) needs 21rem beside the text: from 1500px with wide columns, from 1240px with
    narrow columns or with one text only */
 @media (min-width:1500px){
-  html:is([data-os-mv],[data-os-mn]) header.chapter,html:is([data-os-mv],[data-os-mn]) main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn]) header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn]) main:has(.blk .row){translate:-10.5rem 0}
   html:is([data-os-mv],[data-os-mn]) .blk .row{position:relative}
   html:is([data-os-mv],[data-os-mn]) .os-mv{display:block}
   html:is([data-os-mv],[data-os-mn]) header.chapter{position:relative}
   html:is([data-os-mv],[data-os-mn]) header.chapter:has(~ main .blk .row)::after{display:block}
 }
 @media (min-width:1240px){
-  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter,html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] main:has(.blk .row){translate:-10.5rem 0}
   html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .blk .row{position:relative}
   html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] .os-mv{display:block}
   html:is([data-os-mv],[data-os-mn])[data-os-width="narrow"] header.chapter{position:relative}
@@ -436,10 +436,10 @@ html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he{disp
 html[data-os-refs="off"] .blk .row span.ref{display:none}
 @media (min-width:721px){
   html[data-os-cols] .blk .row{grid-template-columns:2.4rem 1fr}
-  html[data-os-cols] header.chapter,html[data-os-cols] main:has(.blk .row){max-width:680px}
+  html[data-os-cols] header.chapter:has(~ main .blk .row),html[data-os-cols] main:has(.blk .row){max-width:680px}
 }
 @media (min-width:1240px){
-  html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter,html:is([data-os-mv],[data-os-mn])[data-os-cols] main:has(.blk .row){translate:-10.5rem 0}
+  html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn])[data-os-cols] main:has(.blk .row){translate:-10.5rem 0}
   html:is([data-os-mv],[data-os-mn])[data-os-cols] .blk .row{position:relative}
   html:is([data-os-mv],[data-os-mn])[data-os-cols] .os-mv{display:block}
   html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter{position:relative}

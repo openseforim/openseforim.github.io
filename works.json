@@ -110,6 +110,36 @@
   },
   {
     "schema": 1,
+    "slug": "even-bohan",
+    "order": 27,
+    "kind": "translation",
+    "title": "Kalonymus ben Kalonymus, *Even Boḥan*",
+    "short_title": "*Even Boḥan*",
+    "title_he": "אבן בחן",
+    "author": "Kalonymus ben Kalonymus (1286 – after 1328)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · the opening, pp. 1–7 of 105",
+    "start": "part-01.html",
+    "start_label": "The opening",
+    "summary": "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, with an English translation paragraph by paragraph.",
+    "base_edition": {
+      "label": "Lemberg 1865 (ed. M. Wolf); archive.org scan",
+      "scan_url": "https://archive.org/details/evenboankalonymu01qalo",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.",
+    "cite": "Kalonymus ben Kalonymus, *Even Boḥan*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/even-bohan/",
+    "repo": "https://github.com/openseforim/even-bohan",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "maagal-tov",
     "order": 30,
     "kind": "translation",

@@ -56,7 +56,11 @@ Candidate works and their research are in [openseforim/candidates](https://githu
 
 ## 6. Build the reader
 
-- [ ] Copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
+- [ ] A reader made from the pages of a scan (as `even-bohan`, `frankel-darkhe`): copy `scripts/build_site.py` and
+      `scripts/config.py` of `even-bohan`. The script imports the shared `tools/oslib.py` of this repository (page
+      head, home page, background page, contents, Hebrew formatting); keep in the reader only what differs
+      (`parse_pages`, `fmt_en`, `part_page`). Do not copy a function that is in `oslib.py`.
+- [ ] Other kinds: copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).
       `start` (the first reading page) makes the shared script show a "Start reading" button on the work's home page.

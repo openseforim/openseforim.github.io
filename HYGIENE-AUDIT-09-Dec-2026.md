@@ -144,6 +144,25 @@ lewysohn, loew, barhebraeus and defus, which have no chapter header, so the layo
   call the one shared `tools\postbuild.py`. There is nothing to gain there. The real copies are `fmt_en`,
   `toc_html`, `page_label`, `index_page` and `work_json`.
 
+- **Build library, first step:** `tools\oslib.py` holds the code that was the same in several build scripts: the
+  page head, `read_blocks`, `split_spec`, the sentence-alignment helpers, `italics`, `page_label`, `fmt_he`, the
+  flat contents list, the home page, the background page, `work.json`, and the call of the post-build pass.
+
+  | Reader | `build_site.py` before | after | Uses from the library |
+  |---|---|---|---|
+  | even-bohan | 323 lines | 228 | all of the above |
+  | frankel-darkhe | 321 | 226 | all of the above |
+  | frankel-mevo | 279 | 199 | all but the alignment helpers and `italics` (it has none) |
+  | glikl | 285 | 216 | head, `read_blocks`, `page_label`, `fmt_he`, home, background, `work.json`, post-build (its contents list has books) |
+  | weiss | 369 | 331 | head, `read_blocks`, alignment helpers, post-build |
+
+  Check: each reader was built before the change (the build gave the committed pages, no difference) and after
+  it: no file in `docs\` changed in any of the five. The helper scripts that import `build_site` (`f_assemble.py`,
+  `seg_align.py`, `remap_refine.py`) still find the same names.
+  Still in each reader, because it differs from work to work: `parse_pages`, `fmt_en`, `part_page`.
+  Not moved yet: maagal-tov, iggerot-kenaot, mishnat-eretz-yisrael, meiri-avot-introduction (their scripts are of
+  another line), families A, C and D.
+
 ## 6. Where the scans come from
 
 | Source | Works | Notes |

@@ -24,8 +24,9 @@ from build import WORKS, ROOT  # noqa: E402
 
 # each reader's build command, relative to its clone; the last element is run with the clone as working folder
 BUILDS = {
-    # immanuel, tahkemoni and meor-einayim are not here: their scripts/build_page.py builds one page for each call
-    # (number, title and subtitle as arguments), so there is no one command that rebuilds the reader (found 10-Dec-2026)
+    # meor-einayim is not here: its scripts/build_page.py builds one page for each call (not checked since the
+    # clone is not on disk). immanuel and tahkemoni build every page with no arguments (since 10-Dec-2026).
+    "immanuel": "scripts/build_page.py", "tahkemoni": "scripts/build_page.py",
     "emden": "scripts/build_site.py",
     "maagal-tov": "scripts/build_site.py", "weiss": "scripts/build_site.py",
     "frankel-mevo": "scripts/build_site.py", "frankel-darkhe": "scripts/build_site.py",

@@ -1,4 +1,6 @@
-r"""Open Seforim: the shared build library of the prose readers (pages of a scan, two columns, a row per paragraph).
+r"""Open Seforim: the shared build library of the readers. The first sections are for the prose readers (pages of a
+scan, two columns, a row per paragraph); the section "line-aligned readers" at the end is for the verse readers
+(immanuel, tahkemoni, maaseh-shimshon: one row for each line).
 
 A reader's scripts/build_site.py imports it from the site clone that is beside the reader's clone:
 
@@ -184,3 +186,120 @@ def work_json(docs, work):
 def postbuild(slug, docs):
     """The shared post-build pass (tools/postbuild.py) over the built pages: head tags, footer, downloads."""
     subprocess.run([sys.executable, str(TOOLS / "postbuild.py"), slug, str(docs)], check=True)
+
+
+# ---- line-aligned readers (one row for each line of verse or rhymed prose) ----
+# Used by immanuel, tahkemoni and maaseh-shimshon. A part has: the source blocks (each a list of lines), an English
+# text file with one line for each source line and a blank line between blocks, and a JSON file of the ⚠ notes.
+
+# the head of a page of a reader that has its own docs/style.css and not the shared reader.css
+HEAD_LINES = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/assets/os.css">
+<script src="/assets/os.js" defer></script>
+</head>
+<body>
+"""
+
+
+def read_lines(path):
+    """The blocks of an English file: each block a list of its lines (not joined, as read_blocks does)."""
+    blocks, cur = [], []
+    for raw in path.read_text(encoding="utf-8").split("\n"):
+        line = raw.strip()
+        if line:
+            cur.append(line)
+        elif cur:
+            blocks.append(cur)
+            cur = []
+    if cur:
+        blocks.append(cur)
+    return blocks
+
+
+def fmt_ref(text):
+    """Escape a line of English; [Judg 14:3] becomes a gray reference that the verse panel reads."""
+    return re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', e(text, quote=False))
+
+
+def fmt_warn(text):
+    """⚠n becomes the call of note n at the end of the page. Use after fmt_ref (and after a reader's own marks)."""
+    return re.sub(r"\s*⚠(\d+)", r'<a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
+
+
+def count_check(he_blocks, en_blocks, kinds=None):
+    """True if the two sides do not agree in the number of blocks or of lines in a block (each fault is printed).
+    he_blocks, en_blocks: a list of lists of lines; kinds: an optional name for each block, for the message."""
+    bad = len(he_blocks) != len(en_blocks)
+    if bad:
+        print(f"block count: Hebrew {len(he_blocks)}, English {len(en_blocks)}")
+    for i, (h, x) in enumerate(zip(he_blocks, en_blocks)):
+        if len(h) != len(x):
+            bad = True
+            kind = f" ({kinds[i]})" if kinds else ""
+            print(f"block {i}{kind}: Hebrew {len(h)} lines, English {len(x)} lines: {x[0][:50] if x else ''}")
+    return bad
+
+
+def warn_check(en_blocks, notes):
+    """True if the ⚠ marks of the English and the numbers of the notes file differ (the fault is printed)."""
+    marks = re.findall(r"⚠(\d+)", "\n".join(l for x in en_blocks for l in x))
+    if sorted(marks) != sorted(notes):
+        print(f"⚠ marks {marks} and notes {list(notes)} differ")
+        return True
+    return False
+
+
+def warn_rows(notes, label=False):
+    """The list items of the ⚠ notes ({n: {"he": ..., "note": ...}}); label=True adds data-label for the passage bar."""
+    return "\n".join(
+        f'<li id="n{k}"' + (f' data-label="note ⚠{k}"' if label else "") +
+        f'><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
+        f' — {e(v["note"], quote=False)}</li>' for k, v in notes.items())
+
+
+def pager(keys, num, href, label):
+    """The span with the links to the page before and the page after `num` in `keys` ('' if there is neither).
+    href(k) gives the file name of page k, label(k) its short name ("Gate 4")."""
+    i = keys.index(num)
+    prev = f'<a href="{href(keys[i - 1])}" rel="prev">← {label(keys[i - 1])}</a>' if i > 0 else ""
+    nxt = f'<a href="{href(keys[i + 1])}" rel="next">{label(keys[i + 1])} →</a>' if i + 1 < len(keys) else ""
+    return f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
+
+
+def background_lines(root, docs, short, title_he, sub, units="Parts"):
+    """docs/background.html of a line-aligned reader, from BACKGROUND.md (nothing if the file is not there).
+    short: "al-Ḥarizi, Taḥkemoni"; sub: the line under the heading (HTML); units: "Parts", "Gates"."""
+    if not (root / "BACKGROUND.md").exists():
+        return
+    import markdown
+    md = re.sub(r"^# .*\n", "", (root / "BACKGROUND.md").read_text(encoding="utf-8"), count=1)
+    body = markdown.markdown(md, extensions=["extra"])
+    all_ = f"All {units.lower()}"
+    page = HEAD_LINES.format(title=f"Background for the reader — {short}") + f"""<header class="chapter">
+<nav class="crumb" aria-label="{units}"><span><a href="index.html">{all_}</a> · Background</span></nav>
+<p class="title-he" lang="he" dir="rtl">{title_he}</p>
+<h1>Background for the reader</h1>
+<p class="sub">{sub}</p>
+</header>
+<article class="bgnote">
+{body}
+</article>
+<footer><nav class="crumb foot" aria-label="{units}"><span><a href="index.html">{all_}</a></span></nav></footer>
+</body>
+</html>
+"""
+    (docs / "background.html").write_text(page, encoding="utf-8")
+    print("wrote docs/background.html")
+
+
+def toc_flat(items, note=None):
+    """The contents of a work with one flat list: items = [{"href", "n", "title"}], note = what is not translated yet."""
+    return toc().render([{"title": None, "sections": [{"label": "", "items": items}]}], note=note)

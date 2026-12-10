@@ -94,6 +94,13 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       `scripts/config.py` of `even-bohan`. The script imports the shared `tools/oslib.py` of this repository (page
       head, home page, background page, contents, Hebrew formatting); keep in the reader only what differs
       (`parse_pages`, `fmt_en`, `part_page`). Do not copy a function that is in `oslib.py`.
+- [ ] A line-aligned reader (verse or rhymed prose, one row for each line): copy `scripts/build_site.py`,
+      `scripts/config.py` and `BRIEF.md` of `maaseh-shimshon`. The script imports the section "line-aligned
+      readers" of `tools/oslib.py` (page head, reading of the English file, the count check, references and ⚠
+      marks, the notes list, the pager, the background page, the contents). Keep in the reader only what differs:
+      the parsing of the source text and the part page. The build must rebuild the whole reader with one command
+      and no arguments, and its line goes into `BUILDS` of `tools/build_all.py`. Shared small tools:
+      `tools/verses.py` (Bible references against the Tanakh on disk) and `tools/serve_reader.py` (preview).
 - [ ] Other kinds: copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).

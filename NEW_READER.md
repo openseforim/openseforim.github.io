@@ -4,6 +4,29 @@ A high-level standard procedure, written from the readers built so far (most rec
 Candidate works and their research are in [openseforim/candidates](https://github.com/openseforim/candidates)
 (shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder.
 
+## 0. Research the work first: sources, editions, literature
+
+Do this before the pilot, or in parallel with it (one subagent is enough). The result decides the base text, so it
+comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (10-Dec-2026).
+
+- [ ] **Full source survey**, written to `RESEARCH.md` in the reader's folder, each item with a URL and what was
+      seen there: the manuscripts (library, shelfmark, digitized images); every edition, with editor, year and
+      copyright state; all scans of the base edition and their quality; typed texts online (Project Ben-Yehuda,
+      Sefaria, Wikisource, Daat) and which edition each follows; translations into any language; the scholarship on
+      the work. End with a list "open questions / not found".
+- [ ] Rule for the survey: no fact from memory. Each fact has a source opened in the session; what could not be
+      opened is marked "not verified". No invented shelfmarks, page numbers or dates.
+- [ ] **Draft the background page** from the survey: `BACKGROUND.md` (see §9; models: tahkemoni, even-bohan). Only
+      verified facts go in. It is published with the reader when the owner approves it.
+- [ ] **Second search by another model.** Give the owner a prompt for GPT (with web search) that asks for the same
+      survey: it sometimes finds a scan, an edition or an article that the first search did not find. Write the
+      prompt to `GPT-SEARCH-PROMPT.md` in the reader's folder (model: `maaseh-shimshon/GPT-SEARCH-PROMPT.md`): the
+      work and what is already known, the list of things to find, "give a URL for each item and say if you opened
+      it", and "say what you could not find". When the owner brings the answer back, check each new item yourself
+      (open the URL) before it goes into `RESEARCH.md`: the answer is a list of leads, not of facts.
+- [ ] Copy the findings that matter to the candidate file (`checked:` with the date) and tell the owner what they
+      change: a better scan, a second manuscript, an existing translation, a later edition with a different text.
+
 ## 1. Choose and check the work
 
 - [ ] Public domain: author died 70+ years ago (EU) and published before 1931 (US). A modern edition of an old text
@@ -125,7 +148,7 @@ For every work, consider these three and **ask the owner** whether to make them 
 text is complete). Do not skip the question.
 
 - [ ] **Blog post** on ezrabrand.com about the work and how the edition was made (the `blogpost-writing` skill).
-- [ ] **Background page** for general readers: `BACKGROUND.md` in the repo, built as `docs/background.html` and linked
+- [ ] **Background page** for general readers (drafted in §0 from the source survey): `BACKGROUND.md` in the repo, built as `docs/background.html` and linked
       from the work's index (models: maagal-tov, tahkemoni). History, the author, the form, the world of the book,
       how to read this edition, further reading.
 - [ ] **Index of places and people** across the whole text (model: emden).

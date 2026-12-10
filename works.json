@@ -110,6 +110,33 @@
   },
   {
     "schema": 1,
+    "slug": "maaseh-shimshon",
+    "order": 26,
+    "kind": "translation",
+    "title": "Moses Ḥayyim Luzzatto, *Ma'aseh Shimshon*",
+    "short_title": "*Ma'aseh Shimshon*",
+    "title_he": "מעשה שמשון",
+    "author": "Moses Ḥayyim Luzzatto (Ramḥal, 1707–1746)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · the speakers and Act 1, scenes 1–4",
+    "start": "part-01.html",
+    "start_label": "Act 1",
+    "summary": "Ramḥal's play on Samson, written in his youth: Hebrew verse with an English translation line by line.",
+    "base_edition": {
+      "label": "Tel Aviv: Dvir, 1927 (ed. S. Ginzburg); text from Project Ben-Yehuda",
+      "scan_url": "https://hebrewbooks.org/44075"
+    },
+    "method": "Line-aligned Hebrew and English; the typed Hebrew text compared with the scan.",
+    "cite": "Moses Ḥayyim Luzzatto, *Ma'aseh Shimshon*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/maaseh-shimshon/",
+    "repo": "https://github.com/openseforim/maaseh-shimshon",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "even-bohan",
     "order": 27,
     "kind": "translation",

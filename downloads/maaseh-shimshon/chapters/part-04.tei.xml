@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Moses Ḥayyim Luzzatto, Ma&#x27;aseh Shimshon: Act 2</title>
+<author>Moses Ḥayyim Luzzatto</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/maaseh-shimshon/part-04.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Tel Aviv: Dvir, 1927 (ed. S. Ginzburg); text from Project Ben-Yehuda <ref target="https://hebrewbooks.org/44075">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English; the typed Hebrew text compared with the scan. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/maaseh-shimshon/part-04.html"><head>Act 2</head>
+<ab xml:id="s1" xml:lang="he">ראש ב[p. 27]</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Act 2</ab>
+<ab xml:id="s2" xml:lang="he">חלק א</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Scene 1</ab>
+<ab xml:id="s3" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Samson</ab>
+<ab xml:id="s4" xml:lang="he">אַךְ עַד מָתַי הֲלוֹם בָּדָד אֵשֵׁבָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">But how long shall I sit here alone, [Jer 15:17]</ab>
+<ab xml:id="s5" xml:lang="he">מֵאֵין כְּנֶגְדִי עֵזֶר?</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">without a helper fit for me? [Gen 2:18]</ab>
+<ab xml:id="s6" xml:lang="he">הִנֵּה מִנִּי שִׂים אָדָם עֲלֵי אָרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">See, since man was placed upon the earth, [Job 20:4]</ab>
+<ab xml:id="s7" xml:lang="he">לֹא נֶאֶמְנָה רוּחוֹ וְלֹא שָׁקֵטָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">his spirit was not steadfast and was not quiet, [Ps 78:8]</ab>
+<ab xml:id="s8" xml:lang="he">עַד כִּי אַחַת מִצַּלְעוֹתָיו לֻקָּחָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">until one of his ribs was taken [Gen 2:21]</ab>
+<ab xml:id="s9" xml:lang="he">בְּעֵת תַּרְדֵּמָה עַל עֵינָיו נָפָלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">at the time when a deep sleep fell upon his eyes; [Gen 2:21]</ab>
+<ab xml:id="s10" xml:lang="he">כִּי מֵעֲצָמָיו עֶצֶם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">for, bone of his bones, [Gen 2:23]</ab>
+<ab xml:id="s11" xml:lang="he">בָּשָׂר מִבְּשָׂרוֹ נִבְנְתָה לוֹ אֵשֶׁת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">flesh of his flesh, a wife was built for him. [Gen 2:23; Gen 2:22]</ab>
+<ab xml:id="s12" xml:lang="he">הֵן אֱלוֹהַּ מִמַּעַל</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">See, God above, [Job 31:2]</ab>
+<ab xml:id="s13" xml:lang="he">לְבַד (וְגַם זֶה לוֹ יְקַר תִּפְאֶרֶת)</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">He alone (and this too is His precious glory), [Esth 1:4]</ab>
+<ab xml:id="s14" xml:lang="he">מוֹשִיב יְחִידִים בָּיְתָה:41</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">sets the solitary in a home: [Ps 68:7]41</ab>
+<ab xml:id="s15" xml:lang="he">הִנֵּה בְדוֹר רִאשׁוֹן תְּשׁוֹמַם אֶרֶץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">see, in the first generation the earth would have been desolate</ab>
+<ab xml:id="s16" xml:lang="he">אִם לֹא אִשּׁה הָיָתָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">had there been no woman,</ab>
+<ab xml:id="s17" xml:lang="he">כִּי הִיא תְחַיֶּה זָרַע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">for she keeps seed alive. [Gen 7:3]</ab>
+<ab xml:id="s18" xml:lang="he">וְאִם לֵבָב הוּתַל בַּאֲהָבֶיהָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And if a deceived heart, [Isa 44:20] in its love for her,</ab>
+<ab xml:id="s19" xml:lang="he">נִפְתָּה עַד יִתְמְכוּ צְעָדָיו שָׁחַת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">was enticed until its steps take hold of the pit, [Prov 5:5]</ab>
+<ab xml:id="s20" xml:lang="he">לֹא לָהּ עָוֹן, לֹא חֵטְא וּמִשְׁפַּט מָוֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">the iniquity is not hers, no sin and no judgment of death, [Deut 22:26; Deut 21:22]</ab>
+<ab xml:id="s21" xml:lang="he">כִּי הוּא אֲשֶׁר עוֹכֵר שְׁאֵרוֹ. כָּכָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">for it is he who troubles his own flesh. [Prov 11:17] So</ab>
+<ab xml:id="s22" xml:lang="he">פְּרִי נְחוּמִים (אַךְ לָרִיק וָהֶבֶל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">the fruit of regrets (but for nothing and in vain, [Isa 49:4]</ab>
+<ab xml:id="s23" xml:lang="he">יַעַן בְּלֹא עֵת הֵם) לְשֹׂבַע נֶפֶשׁ</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">because they are out of season) to the fill of his soul [Prov 13:25]</ab>
+<ab xml:id="s24" xml:lang="he">יֹאכַל, כִּי כֵן יָאָתָה.42[p. 28]</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">he will eat, for so it is fitting. [Jer 10:7]42</ab>
+<ab xml:id="s25" xml:lang="he">מַה מִּדְּבַשׁ מָתוֹק וּמִצּוּף מֶגֶד</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">What is sweeter than honey, and more choice than the honeycomb, [Judg 14:18; Prov 16:24]</ab>
+<ab xml:id="s26" xml:lang="he">לְחֵךְ יִטְעַם אוֹתוֹ? אַךְ עוֹד שְׂבֹעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">to the palate that tastes it? [Job 34:3] Yet when one is still sated</ab>
+<ab xml:id="s27" xml:lang="he">טוּבוֹ – כֵּן יְקִיאֶנּוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">with its good, so he vomits it. [Prov 25:16]</ab>
+<ab xml:id="s28" xml:lang="he">הֵן יְשַׂמַּח חַיִּים דַּם עִנְבֵי-חֶמֶד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">See, the blood of pleasant grapes gladdens life, [Eccl 10:19; Gen 49:11]</ab>
+<ab xml:id="s29" xml:lang="he">יֶשִׁיב נֶפֶשׁ אֹבֵד וּמָרֵי-נָפֶשׁ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">it restores the soul of the perishing and of the bitter of soul; [Lam 1:16; Prov 31:6]</ab>
+<ab xml:id="s30" xml:lang="he">אַךְ אִם יָסִיר גְּבוּל וְיִפְרֹץ הֶרֶב,</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">but if one removes the boundary and breaks out to excess,</ab>
+<ab xml:id="s31" xml:lang="he">לֹא תַעֲרֹךְ אֵלָיו חֶרֶב נוֹקֶמֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">an avenging sword does not compare to it, [Lev 26:25]</ab>
+<ab xml:id="s32" xml:lang="he">כִּי פְּצָעָיו יַרְבֶּה וַאֲבוֹי יֶרֶב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">for it multiplies wounds, [Job 9:17] and &quot;alas&quot; increases.</ab>
+<ab xml:id="s33" xml:lang="he">לְמִי אוֹי? לְמִי חַכְלִילוּת עֵינַיִם?</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Who has woe? Who has redness of eyes? [Prov 23:29]</ab>
+<ab xml:id="s34" xml:lang="he">כֵּן חוֹלְלָה אִשּׁה לְטוֹבַת גֶּבֶר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">So a woman was brought forth for the good of a man,</ab>
+<ab xml:id="s35" xml:lang="he">כִּי יֶחְסַר בִּלְתָּהּ כָּל שׁוּבָה וָנַחַת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">for without her he lacks all rest and quiet, [Isa 30:15]</ab>
+<ab xml:id="s36" xml:lang="he">תֶּחְסַר גּוּפָתוֹ חֵצִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">his body lacks a half;</ab>
+<ab xml:id="s37" xml:lang="he">בַּל יִקָּרֵא אָדָם עַד כִּי גַם יַחַד</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">he is not called &quot;man&quot; (adam) until together [Gen 5:2]</ab>
+<ab xml:id="s38" xml:lang="he">אִישׁ וְאִשּׁה חֻבָּרוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">man and woman are joined.</ab>
+<ab xml:id="s39" xml:lang="he">אַךְ אִם נִשְׂבַּע אוֹתָהּ – כֵּן נְקִיאֶנָּהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">But if we have our fill of her, so we vomit her; [Prov 25:16]</ab>
+<ab xml:id="s40" xml:lang="he">תַּחַת טוֹבָה תָּשִׁיב רַק רָעָה לָנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">instead of good she returns only evil to us. [Prov 17:13]</ab>
+<ab xml:id="s41" xml:lang="he">אַךְ כִּי נִשְׁמֹר חֹק וְדַת הוּשָׂמָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">But if we keep the statute and the law that was set</ab>
+<ab xml:id="s42" xml:lang="he">אִשּׁה לָנוּ לָקַחַת</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">for us, to take a wife</ab>
+<ab xml:id="s43" xml:lang="he">לְבַד לְעֵזֶר, לֹא לְאֶבֶן נֶגֶף,</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">only as a help, [Gen 2:18] not as a stone of stumbling, [Isa 8:14]</ab>
+<ab xml:id="s44" xml:lang="he">כִּי לֹא יִקַּח לִבֵּנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">so that our heart is not taken</ab>
+<ab xml:id="s45" xml:lang="he">צְבִי תָאֳרָהּ, טֹהַר עַפְעַפֶּיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">by the beauty of her form, the purity of her eyelids, [Prov 6:25]</ab>
+<ab xml:id="s46" xml:lang="he">בֵּין עֶדְנֵי-הַשְׁקֵט נִרְוֶה דוֹדֶיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">amid the delights of quiet we will drink our fill of her love; [Prov 7:18]</ab>
+<ab xml:id="s47" xml:lang="he">לֹא תְאֻנֶּה רָעָה, לֹא יִקְרַב נֶגַע</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">no evil will befall, no plague will come near [Ps 91:10]</ab>
+<ab xml:id="s48" xml:lang="he">בְּאָהֳלֵי טוּבֵנוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">the tents of our good.</ab>
+<ab xml:id="s49" xml:lang="he">כֵּן גַם אָנֹכִי אֵלְכָה אָשׁוּבָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">So I too will go and return [Hos 2:9]</ab>
+<ab xml:id="s50" xml:lang="he">אֶל אֵשֶׁת נְעוּרַי וְלֹא לָנֶצַח</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">to the wife of my youth, [Prov 5:18] and not for ever</ab>
+<ab xml:id="s51" xml:lang="he">אֶקְצֹף, לֹא אֶטֹּר סֶלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">will I be angry, I will not keep my anger, selah. [Isa 57:16; Ps 103:9; Jer 3:12]</ab>
+<ab xml:id="s52" xml:lang="he">אַךְ אֶשְׁמְרָה לְפִי מַחֲסוֹם, אֶשְׁמֹרָה[p. 29]</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">But I will keep a muzzle on my mouth, I will keep [Ps 39:2]</ab>
+<ab xml:id="s53" xml:lang="he">אֶת דַּרְכִּי, פֶּן חֵלֶק שְׂפָתֶיהָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">my way, lest the smoothness of her lips [Prov 7:21]</ab>
+<ab xml:id="s54" xml:lang="he">עוֹד לְבָבִי תַּדִּיחַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">lead my heart astray again. [Prov 7:21]</ab>
+<ab xml:id="s55" xml:lang="he">אֶקַּח מִנִּי נָחָשׁ צֳרִי, וְרַעַל</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">I will take balm from the serpent, and the poison</ab>
+<ab xml:id="s56" xml:lang="he">מְרוֹרָתוֹ אַשְׁלִיךְ – וְאָז אַצְלִיחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">of its gall [Job 20:14] I will throw away; and then I will prosper. [Josh 1:8]</ab>
+<ab xml:id="s57" xml:lang="he">אַיֶּלֶת אֲהָבַי, אָשׁוּב אֵלֶיהָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">The doe of my love, [Prov 5:19] I will return to her,</ab>
+<ab xml:id="s58" xml:lang="he">אָלִין, וְאַךְ נִשְׁמָר, בְּבֵין שָׁדֶיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">I will lodge, though on guard, between her breasts. [Song 1:13]</ab>
+<ab xml:id="s59" xml:lang="he">הֵן לֹא יִצְמַח מֶגֶד תְּבוּאוֹת שֶׁמֶשׁ</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">See, the choice yield brought forth by the sun does not grow [Deut 33:14]</ab>
+<ab xml:id="s60" xml:lang="he">אִם אֵין תַּלְמֵי-שָׂדַי וּמֶגֶד-אָרֶץ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">if there are no furrows of the field and choice things of the earth: [Hos 12:12; Deut 33:16]</ab>
+<ab xml:id="s61" xml:lang="he">בְּאֵין אִשּׁה אִישׁ כֵּן לֹא יִפְרֹץ פָּרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">so, without a woman, a man will not spread out and increase;</ab>
+<ab xml:id="s62" xml:lang="he">תְּבוֹאֵהוּ שׁוֹאָה וּמְשׁוֹאָה אָמֶשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">ruin and desolation come upon him by night. [Job 30:3]</ab>
+<ab xml:id="s63" xml:lang="he">חלק ב</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">Scene 2</ab>
+<ab xml:id="s64" xml:lang="he">שמשון וחותנו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">Samson and his father-in-law.</ab>
+<ab xml:id="s65" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">Samson</ab>
+<ab xml:id="s66" xml:lang="he">הִנֵּה, חוֹתְנִי, בָּאתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">See, my father-in-law, I have come</ab>
+<ab xml:id="s67" xml:lang="he">שֵׁנִית לְחֵיק בִּתֶּךָ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">a second time to the bosom of your daughter:</ab>
+<ab xml:id="s68" xml:lang="he">בִּגְדִי-עִזִּים זֶה אָבֹא לָהּ הַחֶדְרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">with this kid of the goats I will go in to her, into the chamber. [Judg 15:1]</ab>
+<ab xml:id="s69" xml:lang="he">חותנו</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">His father-in-law</ab>
+<ab xml:id="s70" xml:lang="he">לֹא תָבֹא שָׁמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">You shall not go in there. [Judg 15:1]</ab>
+<ab xml:id="s71" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">Samson</ab>
+<ab xml:id="s72" xml:lang="he">לָמָּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">Why?</ab>
+<ab xml:id="s73" xml:lang="he">חותנו</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">His father-in-law</ab>
+<ab xml:id="s74" xml:lang="he">אוּלָם דְּבַר אֱמֶת לְךָ אַגִּידָה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">Indeed, I will tell you a true word:</ab>
+<ab xml:id="s75" xml:lang="he">הִנֵּה רָאֹה רָאִיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">see, I surely saw [Exod 3:7]</ab>
+<ab xml:id="s76" xml:lang="he">כִּי שְׂנֵאתָהּ –</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">that you hated her— [Judg 15:2]</ab>
+<ab xml:id="s77" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">Samson</ab>
+<ab xml:id="s78" xml:lang="he">וַאֲנִי שְׂנֵאתִיהָ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">And I hated her?</ab>
+<ab xml:id="s79" xml:lang="he">חותנו</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">His father-in-law</ab>
+<ab xml:id="s80" xml:lang="he">אִם לֹא שְׂנֵאתָהּ, לָמָּה בָהּ מָאַסְתָּ וַתַּעֲזֹב אוֹתָהּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">If you did not hate her, why did you despise her and leave her?</ab>
+<ab xml:id="s81" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">Samson</ab>
+<ab xml:id="s82" xml:lang="he">וּמֶה עָשִׂיתָ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">And what have you done?</ab>
+<ab xml:id="s83" xml:lang="he">חותנו</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">His father-in-law</ab>
+<ab xml:id="s84" xml:lang="he">הִנֵּה לְמֵרֵעֲךָ נְתַתִּיהָ.[p. 30]</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">See, I have given her to your companion. [Judg 15:2]</ab>
+<ab xml:id="s85" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">Samson</ab>
+<ab xml:id="s86" xml:lang="he">הוֹי אִישׁ בֶּן בְּלִיָעַל!</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">Woe, man, worthless fellow! [2 Sam 16:7]</ab>
+<ab xml:id="s87" xml:lang="he">הֲלֹא זָכֹר תִּזְכֹּר, הֲלֹא יָדַעְתָּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">Do you not surely remember, do you not know [Deut 7:18]</ab>
+<ab xml:id="s88" xml:lang="he">אִם יֵשׁ לְאֵל יָדִי אֶתְכֶם לִבְלֹעַ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">that it is in the power of my hand to swallow you up! [Gen 31:29]</ab>
+<ab xml:id="s89" xml:lang="he">אֶל אִישׁ אֲשֶׁר כָּמוֹנִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">To a man such as me</ab>
+<ab xml:id="s90" xml:lang="he">אֶת הַדָּבָר הַזֶּה תַעֲשֶׂה! סוּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">you do this thing! Turn away,</ab>
+<ab xml:id="s91" xml:lang="he">זָקֵן וּכְסִיל, פֶּן בֵּין יָדַי אוֹתָכָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">old and foolish man, [Eccl 4:13] lest between my hands I</ab>
+<ab xml:id="s92" xml:lang="he">אֶסְפֹּק וְאַכְחִיד, וְאֶת כָּל עַמֶּךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">clap you and destroy you, and all your people</ab>
+<ab xml:id="s93" xml:lang="he">אֲשַׁלְּחָה לְפִי חָרֶב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">I send to the edge of the sword.</ab>
+<ab xml:id="s94" xml:lang="he">חותנו</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">His father-in-law</ab>
+<ab xml:id="s95" xml:lang="he">לֹא יֶחֱרֶה אַפֶּךָ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">Let not your anger burn: [Gen 44:18]</ab>
+<ab xml:id="s96" xml:lang="he">הֲלֹא אֲחוֹתָהּ הִיא טוֹבָה מִמֶּנָּהּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">is not her sister better than she? [Judg 15:2]</ab>
+<ab xml:id="s97" xml:lang="he">תְּהִי נָא לְךָ תַּחְתֶּיהָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">Let her be yours, I pray, in her place. [Judg 15:2]</ab>
+<ab xml:id="s98" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">Samson</ab>
+<ab xml:id="s99" xml:lang="he">עוֹד מִצְחֲךָ כִּנְחוּשָׁה תָּעֵזָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">Still your forehead is bold, like bronze, [Isa 48:4]</ab>
+<ab xml:id="s100" xml:lang="he">וּשְׂפָתֶיךָ מִרְמָה נֶגְדִּי תַבַּעְנָה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">and your lips pour out deceit against me! [Ps 34:14; Ps 119:171]</ab>
+<ab xml:id="s101" xml:lang="he">אַךְ הַפַּעַם נִקֵּיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">But this time I am blameless</ab>
+<ab xml:id="s102" xml:lang="he">מִפְּלִשְׁתִּים, אֲשֶׁר אָרַע לָהֵמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">toward the Philistines, when I do them harm. [Judg 15:3]</ab>
+<ab xml:id="s103" xml:lang="he">עַתָּה יֶחֱזוּ אִם יָדִי עָצֵמָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">Now they will see whether my hand is mighty.</ab>
+<ab xml:id="s104" xml:lang="he">בֵּין קַמוֹתֵיהֶם לַפִּידַי יֵלֵכוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">Among their standing grain my torches will go, [Judg 15:5]</ab>
+<ab xml:id="s105" xml:lang="he">לַבַּת-אִשָׁם תֹּאכַל שָׁמִיר וָשָׁיִת:</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">the flame of their fire will consume thorns and briers: [Exod 3:2; Isa 9:17]</ab>
+<ab xml:id="s106" xml:lang="he">כֵּן חֶרְפָּתִי אֶנָּקֵם, כִּי יְלַחֵכוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">so I will be avenged for my disgrace, for they will lick up, [Num 22:4]</ab>
+<ab xml:id="s107" xml:lang="he">מִגָּדִישׁ וְעַד קָמָה, עַד כֶּרֶם זָיִת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">from the shocks to the standing grain, to the olive vineyard. [Judg 15:5]</ab>
+<ab xml:id="s108" xml:lang="he">חלק ג</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">Scene 3</ab>
+<ab xml:id="s109" xml:lang="he">שרי פלשתים ופלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">The chiefs of the Philistines, and Philistines.</ab>
+<ab xml:id="s110" xml:lang="he">שרים</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">The chiefs</ab>
+<ab xml:id="s111" xml:lang="he">מִי זֶה עָשָׂה זֹאת לָנוּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">Who has done this to us? [Judg 15:6]</ab>
+<ab xml:id="s112" xml:lang="he">מִי מְלָאוֹ לִבּוֹ לַעֲשׂוֹת כָּכָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">Who has filled his heart to do so? [Esth 7:5]</ab>
+<ab xml:id="s113" xml:lang="he">פלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">Philistines</ab>
+<ab xml:id="s114" xml:lang="he">שִׁמְשׁוֹן חֲתַן תִּמְנִי, מוּדָע בָּאָרֶץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">Samson, the Timnite&#x27;s son-in-law, known in the land, [Judg 15:6]</ab>
+<ab xml:id="s115" xml:lang="he">כִּי חוֹתְנוֹ אֵשֶׁת-חֵיקוֹ מֶנְּהוּ[p. 31]</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">because his father-in-law took the wife of his bosom from him</ab>
+<ab xml:id="s116" xml:lang="he">לָקַח וַיִּתְּנָהּ לְמֵרֵעֵהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">and gave her to his companion. [Judg 15:6]</ab>
+<ab xml:id="s117" xml:lang="he">שרים</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">The chiefs</ab>
+<ab xml:id="s118" xml:lang="he">אוּלָם פֶּשַׁע אֵין לוֹ וּמִשְׁפַּט-מָוֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">But he has no transgression and no judgment of death, [Deut 19:6]</ab>
+<ab xml:id="s119" xml:lang="he">כִּי חוֹתְנוֹ הוּא הַמֵּסֵב כָּל אֵלֶּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">for it is his father-in-law who has brought about all these things,</ab>
+<ab xml:id="s120" xml:lang="he">הוּא וּבִתּוֹ, זוֹנָה בַת-בְּלִיָעַל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">he and his daughter, a harlot, a worthless woman. [1 Sam 1:16]</ab>
+<ab xml:id="s121" xml:lang="he">כֵּן נְשַׁלְחָהּ בָּאֵשׁ לְבָעֵר אָוֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">So let us send her into the fire, to burn away iniquity,</ab>
+<ab xml:id="s122" xml:lang="he">וּמִמֶּנּוּ נִנָּקֵּם, כִּי הֵרַע לָנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">and on him let us be avenged, for he has done us harm,</ab>
+<ab xml:id="s123" xml:lang="he">בַּאֲשֶׁר רַעֲיָתוֹ בָאֵשׁ נַצִּיתָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">in that we set his beloved on fire.</ab>
+<ab xml:id="s124" xml:lang="he">(יבוא שמשון)</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">(Samson comes)</ab>
+<ab xml:id="s125" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">Samson</ab>
+<ab xml:id="s126" xml:lang="he">מַה תִּמְרוֹת עָשָׁן אֲשֶׁר רָאִיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">What columns of smoke are these that I have seen [Joel 3:3; Song 3:6]</ab>
+<ab xml:id="s127" xml:lang="he">כַּעֲשַׁן הַכִּבְשָׁן עוֹלוֹת מֵהֵנָּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">going up from there like the smoke of a furnace? [Exod 19:18]</ab>
+<ab xml:id="s128" xml:lang="he">פלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">Philistines</ab>
+<ab xml:id="s129" xml:lang="he">הֵן הוּא עֲשַׁן אִשּׁךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">See, it is the smoke of your wife,</ab>
+<ab xml:id="s130" xml:lang="he">אֲשֶׁר שְׂרָפָנוּ! יַעַן</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">whom we have burned! Because</ab>
+<ab xml:id="s131" xml:lang="he">אַתָּה שָׂרַפְתָּ לָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">you burned for us</ab>
+<ab xml:id="s132" xml:lang="he">מֵיטַב כָּל שָׂדֶה וּמֵיטַב כָּל כָּרֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">the best of every field and the best of every vineyard. [Exod 22:4]</ab>
+<ab xml:id="s133" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">Samson</ab>
+<ab xml:id="s134" xml:lang="he">אִם תַּעֲשׂוּן כָּזֹאת, כִּי אִם נִקַּמְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">If you do such a thing, then I will surely be avenged [Judg 15:7]</ab>
+<ab xml:id="s135" xml:lang="he">בָכֶם, אַחַר אֶחְדָּל, אָז תֶּחֱזֶינָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">on you, and after that I will cease; [Judg 15:7] then my eyes</ab>
+<ab xml:id="s136" xml:lang="he">עֵינַי גְּאוֹנֵיכֶם – בְּעֵת תִּשְׂבָּעוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">will see your pride, when you are sated</ab>
+<ab xml:id="s137" xml:lang="he">פְּרִי חַטֹאתֵיכֶם, וְהֵם יִדְמָעוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">with the fruit of your sins, [Prov 1:31] and they will weep.</ab>
+<ab xml:id="s138" xml:lang="he">חֶרֶב תִּתְמֹךְ יָדִי, חֶרֶב נוֹקֶמֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">My hand will hold the sword, the avenging sword, [Lev 26:25]</ab>
+<ab xml:id="s139" xml:lang="he">לִנְקֹם נִקְמָתִי מִפְּלִשְׁתִּים אֵּלֶּה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">to take my vengeance on these Philistines! [Num 31:2; Judg 16:28]</ab>
+<ab xml:id="s140" xml:lang="he">תּוֹרִישֵׁמוֹ יָדִי בְיוֹם מִלְחֶמֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">My hand will drive them out [Exod 15:9] on the day of battle;</ab>
+<ab xml:id="s141" xml:lang="he">מִזְּרוֹעַ עֻזִּי עַזּוּתָם תֵּלֶא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">from the arm of my strength their might will grow faint.</ab>
+<ab xml:id="s142" xml:lang="he">(ילחם בהם ויכם).</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">(He fights with them and strikes them.) [Judg 15:8]</ab>
+<ab xml:id="s143" xml:lang="he">חלק ד</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">Scene 4</ab>
+<ab xml:id="s144" xml:lang="he">פלשתים ויהודה.[p. 32]</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">Philistines and Judah.</ab>
+<ab xml:id="s145" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">Judah</ab>
+<ab xml:id="s146" xml:lang="he">מַה זֶּה לָכֶם וְלָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">What is this between you and us,</ab>
+<ab xml:id="s147" xml:lang="he">כִּי עֲלִיתֶם הֲלוֹם כְּיוֹם מִלְחֶמֶת?</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">that you have come up here as on a day of battle? [Judg 15:10]</ab>
+<ab xml:id="s148" xml:lang="he">פלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">Philistines</ab>
+<ab xml:id="s149" xml:lang="he">אִם תֹּאבוּ וּשְׁמַעְתֶּם לְקוֹל מִלֵּינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">If you are willing and listen to the voice of our words, [Isa 1:19]</ab>
+<ab xml:id="s150" xml:lang="he">לָכֶם לֹא נָרַע, אַךְ אִם תְּמָאֵנוּ –</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">we will do you no harm; but if you refuse— [Isa 1:20]</ab>
+<ab xml:id="s151" xml:lang="he">חֶרֶב תְּאֻכְּלוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">you will be devoured by the sword. [Isa 1:20]</ab>
+<ab xml:id="s152" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">Judah</ab>
+<ab xml:id="s153" xml:lang="he">וּמָה תַּחְפֹּצוּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">And what do you want?</ab>
+<ab xml:id="s154" xml:lang="he">פלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">Philistines</ab>
+<ab xml:id="s155" xml:lang="he">אִישׁ צַר וְאוֹיֵב, זֶה שִׁמְשׁוֹן, נַחְפֹּצָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">A man, an adversary and an enemy, this Samson, we want, [Esth 7:6]</ab>
+<ab xml:id="s156" xml:lang="he">כִּי עַל קָדְקֳדוֹ חֲמָסוֹ נוֹרִידָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">so that we bring down his violence on his own crown. [Ps 7:17]</ab>
+<ab xml:id="s157" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">Judah</ab>
+<ab xml:id="s158" xml:lang="he">עַתָּה נִבְחֲרָה לָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">Now let us choose for ourselves [Exod 17:9]</ab>
+<ab xml:id="s159" xml:lang="he">אַנְשֵׁי-חַיִל וְנָקוּמָה נֵלֵכָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">men of valor, and let us arise and go [Gen 43:8]</ab>
+<ab xml:id="s160" xml:lang="he">אוֹתוֹ לֶאֱסֹר אִם נַעֲצָר-כֹּחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">to bind him, if we can muster strength. [Judg 15:10; 1 Chr 29:14]</ab>
+<ab xml:id="s161" xml:lang="he">חלק ה</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">Scene 5</ab>
+<ab xml:id="s162" xml:lang="he">יהודה ושמשון.</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">Judah and Samson.</ab>
+<ab xml:id="s163" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">Judah</ab>
+<ab xml:id="s164" xml:lang="he">מַה-זֹּאת עָשִׂיתָ לָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">What is this that you have done to us, [Judg 15:11]</ab>
+<ab xml:id="s165" xml:lang="he">לְהַבְאִישׁ אֶת רֵיחֵנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">to make our smell stink [Exod 5:21]</ab>
+<ab xml:id="s166" xml:lang="he">בְּעֵינֵי פְּלִשְׁתִּים? הֲלֹא יָדַעְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">in the eyes of the Philistines? [Exod 5:21] Do you not know</ab>
+<ab xml:id="s167" xml:lang="he">כִּי מוֹשְׁלִים הֵם בָּנוּ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">that they rule over us! [Judg 15:11]</ab>
+<ab xml:id="s168" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">Samson</ab>
+<ab xml:id="s169" xml:lang="he">כְּמוֹ עָשׂוּ לִי, כֵּן לָהֵם עָשִׂיתִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">As they did to me, so I have done to them. [Judg 15:11]</ab>
+<ab xml:id="s170" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">Judah</ab>
+<ab xml:id="s171" xml:lang="he">הֲלֹא תֵדַע, כִּי קָצְרָה יָדֵנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">Do you not know that our hand is short, [Isa 50:2]</ab>
+<ab xml:id="s172" xml:lang="he">וְאִם נִלָּחֵם בָּם – אַךְ נַהֲפֹךְ עֹרֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">and if we fight against them, we will only turn our backs? [Josh 7:8]</ab>
+<ab xml:id="s173" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">Samson</ab>
+<ab xml:id="s174" xml:lang="he">וּמַה תֹּאבוּ מִמֶּנִּי?</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">And what do you want from me?</ab>
+<ab xml:id="s175" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">Judah</ab>
+<ab xml:id="s176" xml:lang="he">לֶאֱסָרְךָ יָרַדְנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">We have come down to bind you [Judg 15:12]</ab>
+<ab xml:id="s177" xml:lang="he">וּלְתִתְּךָ בְיַד פְּלִשְׁתִּים אֵלֶּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">and to give you into the hand of these Philistines, [Judg 15:12]</ab>
+<ab xml:id="s178" xml:lang="he">כִּי כֵן עָלוּ עָלֵינוּ[p. 33]</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">for so they came up against us,</ab>
+<ab xml:id="s179" xml:lang="he">הוֹמִים בְּעֶבְרָתָם, אֲחוּזֵי חֶרֶב</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">raging in their fury, holding swords, [Song 3:8]</ab>
+<ab xml:id="s180" xml:lang="he">לֵאמֹר: אוֹ כִי שִׁמְשׁוֹן תִּתְּנוּ לָנוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">saying: Either you give Samson to us,</ab>
+<ab xml:id="s181" xml:lang="he">אוֹ כִי נִבְלַתְכֶם לְעוֹף הַשָּׁמַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">or your carcasses to the birds of the sky [Ps 79:2]</ab>
+<ab xml:id="s182" xml:lang="he">נִתְּנָה לְפִי חָרֶב.</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">we will give, to the edge of the sword.</ab>
+<ab xml:id="s183" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">Samson</ab>
+<ab xml:id="s184" xml:lang="he">אִם פֶּן תִּפְגּעוּן בִּי לִי תִּשָּׁבֵעוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">Swear to me that you will not fall upon me, [Judg 15:12]</ab>
+<ab xml:id="s185" xml:lang="he">כִּי תֵּאֵסְרוּ אוֹתִי לָכֶם אַנִּיחַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">and I will let you bind me.</ab>
+<ab xml:id="s186" xml:lang="he">יהודה</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">Judah</ab>
+<ab xml:id="s187" xml:lang="he">לֹא, כִּי נֶאֱסָרְךָ רַק, וּנְתַנּוּךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">No, but we will only bind you, and we will give you [Judg 15:13]</ab>
+<ab xml:id="s188" xml:lang="he">בְיָדָם וְהָמֵת לֹא נְמִיתֶךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">into their hand, and we will surely not kill you. [Judg 15:13]</ab>
+<ab xml:id="s189" xml:lang="he">עַתָּה הַנִּיחָה לָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">Now let us [Exod 32:10]</ab>
+<ab xml:id="s190" xml:lang="he">לָאֱסָרְךָ, אִם נַפְשֵׁנוּ יְקָרָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">bind you, if our life is precious</ab>
+<ab xml:id="s191" xml:lang="he">בְּעֵינֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">in your eyes. [2 Kgs 1:13]</ab>
+<ab xml:id="s192" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">Samson</ab>
+<ab xml:id="s193" xml:lang="he">אַנִּיחָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">I will let you.</ab>
+<ab xml:id="s194" xml:lang="he">חלק ו</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">Scene 6</ab>
+<ab xml:id="s195" xml:lang="he">פלשתים, יהודה, ושמשון אסור בידם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">Philistines, Judah, and Samson bound in their hands.</ab>
+<ab xml:id="s196" xml:lang="he">פלשתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">Philistines</ab>
+<ab xml:id="s197" xml:lang="he">הִנֵּה פֹּה אוֹיְבֵנוּ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">See, here is our enemy!</ab>
+<ab xml:id="s198" xml:lang="he">הִנֵּה פֹּה זֶה הָאִישׁ מַרְעִישׁ הָאָרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">See, here is this man who makes the earth shake, [Isa 14:16]</ab>
+<ab xml:id="s199" xml:lang="he">יָעֹז בְּרֹב עֻזּוֹ, יִגְבַּהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">who grows bold in the greatness of his strength, who is lifted high.</ab>
+<ab xml:id="s200" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">Samson</ab>
+<ab xml:id="s201" xml:lang="he">הִנֵּנִי!</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">Here I am!</ab>
+<ab xml:id="s202" xml:lang="he">מָה עוֹד אֲדַבֵּר וְהַיוֹם הִגִּיעַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">What more shall I say, now that the day has come</ab>
+<ab xml:id="s203" xml:lang="he">אֲשֶׁר גַּם גְּאוֹנִי יוּרַד לִשְׁאוֹלָה,43</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">when even my pride is brought down to Sheol, [Isa 14:11]43</ab>
+<ab xml:id="s204" xml:lang="he">אֲשֶׁר נָבֹל תִּבֹּל זְרוֹעִי רָמָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">when my lofty arm will surely wither, [Exod 18:18; Job 38:15]</ab>
+<ab xml:id="s205" xml:lang="he">אֲשֶׁר בֵּין עֲבוֹתִים מָעֻזִּי תֵּלֶא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">when my strength grows faint among cords? [Judg 15:13]</ab>
+<ab xml:id="s206" xml:lang="he">שִׂמְחוּ, שִׂמְחוּ עָלַי ורֹאשׁ הָנִיעוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">Rejoice, rejoice over me, and shake your heads, [2 Kgs 19:21; Ps 22:8]</ab>
+<ab xml:id="s207" xml:lang="he">כִּי כֵן שָׁבַת נוֹגֵשׂ, נָפַל לָאָרֶץ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">for so the oppressor has ceased, [Isa 14:4] he has fallen to the earth;</ab>
+<ab xml:id="s208" xml:lang="he">הַמַּלְבִּישְׁכֶם אֵימָה, עוֹטְכֶם פַּחַד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">he who clothed you with terror, [2 Sam 1:24] who wrapped you in dread,</ab>
+<ab xml:id="s209" xml:lang="he">בֵּין יְדֵיכֶם נָפַל!– אַךְ מַה-תַּחְשֹׁבוּ?[p. 34]</ab>
+<ab type="translation" xml:lang="en" corresp="#s209">has fallen between your hands! But what do you think? [Nah 1:9]</ab>
+<ab xml:id="s210" xml:lang="he">זֶה רַק לְרָעַתְכֶם: וַחֲזוּ עָתָּה!</ab>
+<ab type="translation" xml:lang="en" corresp="#s210">This is only to your harm: and see now!</ab>
+<ab xml:id="s211" xml:lang="he">(ימסו אסוריו ויכם בלחי החמור)</ab>
+<ab type="translation" xml:lang="en" corresp="#s211">(His bonds melt, and he strikes them with the jawbone of the ass) [Judg 15:14–15]</ab>
+<ab xml:id="s212" xml:lang="he">רְאוּ אֵיפֹא כִּי כֵן שָׁדוּד נָפָלְתִּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s212">See, then, that so I have fallen, despoiled; [Judg 5:27]</ab>
+<ab xml:id="s213" xml:lang="he">יָדַי אֲסוּרוֹת הֵן, וּמָה עוֹד אָעַשׂ?44</ab>
+<ab type="translation" xml:lang="en" corresp="#s213">my hands are bound, and what more can I do?44</ab>
+<ab xml:id="s214" xml:lang="he">בְּיַד אוֹיְבַי אָנִי!</ab>
+<ab type="translation" xml:lang="en" corresp="#s214">I am in the hand of my enemies!</ab>
+<ab xml:id="s215" xml:lang="he">בִּלְחִי הַחֲמוֹר אֶלֶף אִישׁ הִכֵּיתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s215">With the jawbone of the ass I have struck a thousand men; [Judg 15:16]</ab>
+<ab xml:id="s216" xml:lang="he">שׁוּבוּ, שׁוּבוּ עָדַי וְתַאֵסְרוּנִי!..</ab>
+<ab type="translation" xml:lang="en" corresp="#s216">come back, come back to me and bind me!..</ab>
+<ab xml:id="s217" xml:lang="he">שׁוּבוּ, שׁוּבוּ עָדַי וְהֲמִיתוּנִי!..</ab>
+<ab type="translation" xml:lang="en" corresp="#s217">come back, come back to me and kill me!..</ab>
+<ab xml:id="s218" xml:lang="he">אוּלָם לְשׁוֹנִי בַצָּמָא נָשָׁתָּה -</ab>
+<ab type="translation" xml:lang="en" corresp="#s218">But my tongue is parched with thirst; [Isa 41:17]</ab>
+<ab xml:id="s219" xml:lang="he">מָה אֶעֱשֶׁה אֵיפֹא וּמַיִם אָיִן?</ab>
+<ab type="translation" xml:lang="en" corresp="#s219">what then shall I do, when there is no water?</ab>
+<ab xml:id="s220" xml:lang="he">אַךְ נִלְאֵיתִי נְשֹׂא וַעֲצָמַי חָרוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s220">But I am weary of bearing it, [Isa 1:14] and my bones are burned. [Job 30:30]</ab>
+<ab xml:id="s221" xml:lang="he">חוּסָה נָא, צוּרִי, חוּשָה וַעֲנֵנִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s221">Have pity, I pray, my Rock, make haste and answer me,</ab>
+<ab xml:id="s222" xml:lang="he">כִּי אֶת גָּדְלְךָ וְעֹצֶם יָדֶךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s222">for your greatness and the might of your hand [Deut 3:24; Deut 8:17]</ab>
+<ab xml:id="s223" xml:lang="he">בְּיַד עַבְדְּךָ הֵן הַיּוֹם הֶראֵיתָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s223">you have shown today by the hand of your servant. [Deut 3:24; Judg 15:18]</ab>
+<ab xml:id="s224" xml:lang="he">אַל נָא תַּעֲמֹד בְּרָחוֹק תַּעֲלִימָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s224">Do not stand far off, hiding [Ps 10:1]</ab>
+<ab xml:id="s225" xml:lang="he">לְעִתּוֹת בַּצָּרָה לִי, פֶּן אָמוּתָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s225">in times of trouble from me, [Ps 10:1] lest I die [Judg 15:18]</ab>
+<ab xml:id="s226" xml:lang="he">צִחֵה-צָמָא וּבְיַד עֲרֵלִים אֵלֶּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s226">parched with thirst, [Isa 5:13] and in the hand of these uncircumcised [Judg 15:18]</ab>
+<ab xml:id="s227" xml:lang="he">בְּלִי כֹחַ אֶפֹּלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s227">I fall without strength. [Lam 1:6]</ab>
+<ab xml:id="s228" xml:lang="he">(ישתה מן הסלע אשר במכתש)</ab>
+<ab type="translation" xml:lang="en" corresp="#s228">(He drinks from the rock that is in the hollow) [Judg 15:19]</ab>
+<ab xml:id="s229" xml:lang="he">הִנֵּה שָׁבָה רוּחִי אֲשֶׁר קָצָרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s229">See, my spirit has come back, [Judg 15:19] which had grown short,</ab>
+<ab xml:id="s230" xml:lang="he">בֵּין חַרְבוֹנֵי צִמְאָה אֲשֶׁר סֻגָּרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s230">which had been shut in the drought of thirst. [Ps 32:4]</ab>
+<ab xml:id="s231" xml:lang="he">אִם הִרְבְּתָה מָוֶת תּוֹצְאוֹתֶיהָ45</ab>
+<ab type="translation" xml:lang="en" corresp="#s231">If death has multiplied its ways out, [Ps 68:21]45</ab>
+<ab xml:id="s232" xml:lang="he">לֹא אֵדְעָה כֻּלָּם, אַךְ זֹאת יָדָעְתִּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s232">I do not know them all; but this I have known,</ab>
+<ab xml:id="s233" xml:lang="he">כִי מָוֶת בְּיַד צָמָא: תַּחְלוּאֶיהָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s233">that death is in the hand of thirst: its sicknesses [Deut 29:21]</ab>
+<ab xml:id="s234" xml:lang="he">רַבִּים, כִּי כֵן כִּמְעַט מֵהֶם גָוָעְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s234">are many, for so I almost perished of them.</ab>
+<ab xml:id="s235" xml:lang="he">חלק ז</ab>
+<ab type="translation" xml:lang="en" corresp="#s235">Scene 7</ab>
+<ab xml:id="s236" xml:lang="he">שמשון בעזה. מגיד ועזתים.[p. 35]</ab>
+<ab type="translation" xml:lang="en" corresp="#s236">Samson in Gaza. A messenger and men of Gaza.</ab>
+<ab xml:id="s237" xml:lang="he">מגיד</ab>
+<ab type="translation" xml:lang="en" corresp="#s237">A messenger</ab>
+<ab xml:id="s238" xml:lang="he">הֲלֹא תֵדְעוּ, עַזָּתִים, כִּי הֵנָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s238">Do you not know, men of Gaza, that here [Judg 16:2]</ab>
+<ab xml:id="s239" xml:lang="he">בָא זֶה הָאִישׁ שִׁמְשׁוֹן מַרְגִּיז הָאָרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s239">this man Samson has come, who makes the earth tremble? [Judg 16:2; Isa 14:16]</ab>
+<ab xml:id="s240" xml:lang="he">עזתים</ab>
+<ab type="translation" xml:lang="en" corresp="#s240">Men of Gaza</ab>
+<ab xml:id="s241" xml:lang="he">אֶת זֹאת נַעֲשֶה לְמַעַן הַצְלִיחַ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s241">This we will do, in order to succeed:</ab>
+<ab xml:id="s242" xml:lang="he">כְּחֵרֵשׁ לֹא יִשְׁמַע אֶת-כָּל-מְאוּמָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s242">like a deaf man he will hear nothing at all; [Ps 38:14]</ab>
+<ab xml:id="s243" xml:lang="he">לֹא נְדַבֵּר עַד עֶת-בּוֹא אוֹר הַבֹּקֶר:</ab>
+<ab type="translation" xml:lang="en" corresp="#s243">we will not speak until the time when the morning light comes; [Judg 16:2]</ab>
+<ab xml:id="s244" xml:lang="he">כִּי נַעֲלֶה אֵלָיו בְּשָׁכְבוֹ בֶטַח,</ab>
+<ab type="translation" xml:lang="en" corresp="#s244">for we will go up to him while he lies secure,</ab>
+<ab xml:id="s245" xml:lang="he">וְהוּא הֵן לֹא נִשְׁמַר, וַהֲרַגְנוּהוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s245">and he, see, is not on guard; and we will kill him. [Judg 16:2]</ab>
+<ab xml:id="s246" xml:lang="he">(שמשון על הר חברון עם הדלת)</ab>
+<ab type="translation" xml:lang="en" corresp="#s246">(Samson on the hill of Hebron, with the door) [Judg 16:3]</ab>
+<ab xml:id="s247" xml:lang="he">שמשון</ab>
+<ab type="translation" xml:lang="en" corresp="#s247">Samson</ab>
+<ab xml:id="s248" xml:lang="he">מַה תַּחְשְׁבוּ אֵיפֹא? כִּי אִם שָׁכַבְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s248">What then do you think? [Nah 1:9] That if I lay down</ab>
+<ab xml:id="s249" xml:lang="he">לֹא אֶשְׁמְרָה נַפְשִׁי, אוֹ כִּי אִישָׁנָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s249">I would not guard my life, or that I would sleep?</ab>
+<ab xml:id="s250" xml:lang="he">לֹא יִבָּצֵר מִמֶּנִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s250">Nothing will be withheld from me [Gen 11:6]</ab>
+<ab xml:id="s251" xml:lang="he">עֵצוֹת לָנוּס מִכֶּם – וַחֲזוּ עָתָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s251">of the plans to flee from you; and see now,</ab>
+<ab xml:id="s252" xml:lang="he">כִּי אֱלֹהֵי אָבִי בְעֶזְרִי סֶלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s252">for the God of my father is my help, selah: [Exod 18:4]</ab>
+<ab xml:id="s253" xml:lang="he">מֵרְדֹף אַחֲרַי רוּחֲכֶם תֵּלַהּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s253">your spirit will grow faint from pursuing after me. [Gen 47:13]</ab>
+<ab xml:id="s254" xml:lang="he">מָה יַעֲשׂוּ אֵיפֹא, וְאִם נוֹסָדוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s254">What then will they do, even if they have taken counsel [Ps 2:2]</ab>
+<ab xml:id="s255" xml:lang="he">יַחְדָּו בְּנֵי-חֲלוֹף, נֶגֶד אֱלוֹהַּ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s255">together, the sons of passing away, against God? [Ps 2:2; Prov 31:8]</ab>
+<ab xml:id="s256" xml:lang="he">עֲלֵי אַדִּיר הֵם לַשָּׁוְא נוֹעָדוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s256">Against the Mighty One they have gathered in vain, [Ps 48:5]</ab>
+<ab xml:id="s257" xml:lang="he">כִּי גָבֹהַּ עֻזִּי מֵעַל גָּבֹהַּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s257">for my strength is high, above the high. [Eccl 5:7]</ab>
+</div>
+</body></text>
+</TEI>

@@ -18,6 +18,9 @@ def q(s):
 
 for slug, (folder, src) in WORKS.items():
     repo = HERE.parent / folder
+    if not (repo / src / "work.json").exists():  # the reader's folder is not on this disk: nothing to write
+        print(f"{slug}: folder not on disk, left out")
+        continue
     w = json.loads((repo / src / "work.json").read_text(encoding="utf-8"))
     title = w["title"].replace("*", "")
     kind = {"translation": "Hebrew/source text with English translation", "source": "source text",

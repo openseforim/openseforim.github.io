@@ -2,7 +2,7 @@
 
 A high-level standard procedure, written from the readers built so far (most recently *Ma'agal Tov*, 24-Nov-2026).
 Candidate works and their research are in [openseforim/candidates](https://github.com/openseforim/candidates)
-(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder.
+(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder. A reader whose clone is not on the disk does not stop `build.py`: its entry, downloads, search index and sitemap lines stay as they are.
 
 ## 0. Research the work first: sources, editions, literature
 

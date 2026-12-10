@@ -57,8 +57,20 @@ e = html.escape
 
 def load():
     works = []
+    # A reader whose folder is not on this disk keeps its entry of works.json, its downloads, its search index and
+    # its lines of the sitemap as they are (they were made when the folder was here). So one reader can be built and
+    # published without a clone of every other reader.
+    kept = {w["slug"]: w for w in json.loads((HERE / "works.json").read_text(encoding="utf-8"))}
     for slug, (folder, src) in WORKS.items():
         base = ROOT / folder / src
+        if not (base / "work.json").exists():
+            if slug not in kept:
+                sys.exit(f"{slug}: no {base / 'work.json'} and no entry in works.json")
+            w = dict(kept[slug])
+            w["_base"], w["_absent"] = None, True
+            print(f"{slug}: folder not on disk; entry, downloads and sitemap lines kept as they are", flush=True)
+            works.append(w)
+            continue
         w = json.loads((base / "work.json").read_text(encoding="utf-8"))
         assert w["slug"] == slug, (slug, w["slug"])
         w["_base"] = base
@@ -279,7 +291,14 @@ def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
             for rel in ("", "about/", "next/", "resources/")]
+    old_map = HERE / "sitemap.xml"
+    old = re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", old_map.read_text(encoding="utf-8")) if old_map.exists() else []
     for w in works:
+        if w.get("_absent"):
+            keep = [(u, d) for u, d in old if u.startswith(f"https://openseforim.org/{w['slug']}/")]
+            urls += keep
+            print(f"{w['slug']}: {len(keep)} pages (kept from the last sitemap)", flush=True)
+            continue
         base = w["_base"]
         dates = commit_dates(ROOT / WORKS[w["slug"]][0])
         pages = sorted(p for p in base.rglob("*.html")
@@ -347,6 +366,8 @@ if __name__ == "__main__":
     todo = []  # the works to export and to index for the search
     if "--no-export" not in sys.argv:
         for w in ws:
+            if w.get("_absent"):
+                continue
             if only is not None:
                 if w["slug"] == only:
                     todo.append(w)

@@ -130,6 +130,8 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       an option must name that structure (`main:has(.blk .row)`, `header.chapter:has(~ main .blk .row)`), not a
       bare `header.chapter`.
 - [ ] Phone layout: the source text comes before the English when the columns stack.
+- [ ] The same order in the notes: where a note of the edition is shown in both languages, the Hebrew of the note
+      comes first and its English after it (owner, 10-Dec-2026).
 - [ ] Scans: mark each printed page start in the text with a link to the scan (`a.pg`, or `a.scanlink` with
       `data-scan-img` for copies kept in the reader). The shared `os-scan.js` then adds the "Scan" button and the
       margin panel by itself. Test one link in the library's viewer: archive.org's viewer can leave out images.

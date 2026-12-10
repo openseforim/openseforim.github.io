@@ -2,7 +2,7 @@
 
 A high-level standard procedure, written from the readers built so far (most recently *Ma'agal Tov*, 24-Nov-2026).
 Candidate works and their research are in [openseforim/candidates](https://github.com/openseforim/candidates)
-(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder. A reader whose clone is not on the disk does not stop `build.py`: its entry, downloads, search index and sitemap lines stay as they are.
+(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder (a clone on another drive: a junction in that folder, see `judaica\tools\link_readers_on_d.py`). A reader whose clone is not on the disk does not stop `build.py`: its entry, downloads, search index and sitemap lines stay as they are.
 
 ## 0. Research the work first: sources, editions, literature
 
@@ -76,6 +76,17 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       abbreviations: ⚠n in the text and a note at the end of the page. Do not guess silently.
 - [ ] Credit: "by Claude (Anthropic), directed and reviewed by Ezra Brand".
 - [ ] The owner approves new translation text before it is published.
+- [ ] A work translated by several agents at the same time (model: `maaseh-shimshon`, 10-Dec-2026): write a
+      `BRIEF.md` in the reader (rules, fixed names, the commands), and give each agent one part. An agent writes
+      only the files of its part: `data/part-NN.en.txt` (the English), `part-NN.notes.json` (the ⚠ notes),
+      `part-NN.ed.en.json` (English of the editor's notes), `part-NN.fixes.json` (typing faults of the source
+      text and the page starts, both read on the scan). The build script gives the agent two commands:
+      `--show NN` (the source text of the part, as the build sees it) and `--check NN` (counts, note calls; it
+      writes only that part's page). No agent runs git or the full build. Measured: four Opus agents, 928 lines
+      of verse with the scan comparison and every Bible reference checked, 812,000 tokens (about 875 for a
+      line), 10 to 17 minutes each, no rework.
+- [ ] Compare vocalized Hebrew strings only after `unicodedata.normalize("NFC", …)` on both sides: the order of
+      the vowel points and the dagesh differs between sources, and a search for a string then finds nothing.
 
 ## 6. Build the reader
 
@@ -115,6 +126,16 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 - [ ] Scans: mark each printed page start in the text with a link to the scan (`a.pg`, or `a.scanlink` with
       `data-scan-img` for copies kept in the reader). The shared `os-scan.js` then adds the "Scan" button and the
       margin panel by itself. Test one link in the library's viewer: archive.org's viewer can leave out images.
+- [ ] The Scan button needs an image address for each page. `os-scan.js` makes one from a link to MDZ, UB
+      Frankfurt or archive.org. A scan from another place (HebrewBooks, a PDF on disk) has none: keep page
+      images in the reader (`docs/scans/pNN.jpg`, 900 px wide, greyscale; `scripts/make_scans.py`) and give each
+      page mark `data-scan-img` and `data-scan-label`. Without this the reader has no Scan button
+      (`maaseh-shimshon`, first version). Put a mark on the first row of each part too, for the page on which
+      the part starts. A page mark must look like a link (a border and the word "scan"), not small gray text.
+- [ ] A text from Project Ben-Yehuda: link each chapter or scene heading to its section there
+      (`https://benyehuda.org/read/<id>#ch<n>`; read the anchors from the page, do not count them), and the
+      link at the top of a part to the first section of that part. Give the link the class `self`, which the
+      export skips.
 - [ ] Class names: check that a new class does not collide with one that `tools/export.py` treats specially
       (scan-page links: use `scanlink`, which the export skips; `.pg` is a page citation in Bochart and Lewysohn and is kept).
 - [ ] Give each row and note a `data-label` with its printed page or scan ("row 7, pp. 2–3", "note 2 (p. 3)"): the

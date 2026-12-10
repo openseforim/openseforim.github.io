@@ -62,7 +62,7 @@ def load():
     # published without a clone of every other reader.
     kept = {w["slug"]: w for w in json.loads((HERE / "works.json").read_text(encoding="utf-8"))}
     for slug, (folder, src) in WORKS.items():
-        base = ROOT / folder / src
+        base = (ROOT / folder / src).resolve()  # a clone can be a junction to another drive: one real path for all tools
         if not (base / "work.json").exists():
             if slug not in kept:
                 sys.exit(f"{slug}: no {base / 'work.json'} and no entry in works.json")

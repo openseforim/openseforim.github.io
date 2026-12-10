@@ -5,6 +5,9 @@ py -3.13 tools/build_all.py --only weiss,bochart     only these readers (then th
 py -3.13 tools/build_all.py --postbuild-only  no reader builds: the post-build pass over every reader's pages only
 py -3.13 tools/build_all.py --no-site         no build.py and no check_downloads.py (readers and the link check only)
 py -3.13 tools/build_all.py --no-export       build.py without the downloads (as build.py --no-export)
+py -3.13 tools/build_all.py --skip hyman      do not run these readers' build scripts (hyman: its pipeline data is not in the clone)
+
+A reader whose clone is not on this disk is left out; so is one with no entry in BUILDS or no build script on disk.
 
 Writes a log to logs/build_all_<YYYY-MM-DD_HHMM>.log as well as to the screen. The reader clones must be beside this
 repo (paths in build.py WORKS). Nothing is committed or pushed.
@@ -21,11 +24,14 @@ from build import WORKS, ROOT  # noqa: E402
 
 # each reader's build command, relative to its clone; the last element is run with the clone as working folder
 BUILDS = {
-    "emden": "scripts/build_site.py", "immanuel": "scripts/build_page.py", "tahkemoni": "scripts/build_page.py",
-    "maagal-tov": "scripts/build_site.py", "meor-einayim": "scripts/build_page.py", "weiss": "scripts/build_site.py",
+    # immanuel, tahkemoni and meor-einayim are not here: their scripts/build_page.py builds one page for each call
+    # (number, title and subtitle as arguments), so there is no one command that rebuilds the reader (found 10-Dec-2026)
+    "emden": "scripts/build_site.py",
+    "maagal-tov": "scripts/build_site.py", "weiss": "scripts/build_site.py",
     "frankel-mevo": "scripts/build_site.py", "frankel-darkhe": "scripts/build_site.py",
     "glikl": "scripts/build_site.py", "iggerot-kenaot": "scripts/build_site.py",
-    "even-bohan": "scripts/build_site.py",
+    "even-bohan": "scripts/build_site.py", "ari-nohem": "scripts/build_site.py",
+    "kaftor-va-ferah": "scripts/build_site.py", "maaseh-shimshon": "scripts/build_site.py",
     "mishnat-eretz-yisrael": "scripts/build_site.py",
     "hyman": "pipeline/build_site.py",  # the machine-translation pages (mt/) come from ..\hyman-mt-test\build_site.py
     "bochart": "build_site.py", "lewysohn": "build_site.py", "loew": "build_site.py", "barhebraeus": "build_site.py",
@@ -76,6 +82,8 @@ def link_check(slugs):
                     target = page.parent / u
                 target = Path(unquote(str(target)))
                 n += 1
+                if u.startswith("/") and first[0] in mounts and not mounts[first[0]].is_dir():
+                    continue  # a link to a reader that is not on this disk cannot be checked
                 if not (target.is_file() or (target.is_dir() and (target / "index.html").is_file())):
                     missing.append(f"{slug or '(site)'}/{rel.as_posix()}: {u}")
     say(f"link check: {n} local links, {len(missing)} missing")
@@ -91,14 +99,29 @@ def main():
     args = sys.argv[1:]
     only = next((a.split("=", 1)[1] if "=" in a else args[args.index(a) + 1] for a in args if a.startswith("--only")), "")
     slugs = [s for s in WORKS if not only or s in only.split(",")]
+    # a reader whose clone is not on this disk is left out (build.py keeps its entry and downloads as they are)
+    absent = [s for s in slugs if not (ROOT / WORKS[s][0] / WORKS[s][1] / "work.json").exists()]
+    nobuild = [s for s in slugs if s not in absent and s not in BUILDS and "--postbuild-only" not in args]
+    if absent:
+        say("not on disk, left out: " + ", ".join(absent))
+    if nobuild:
+        say("no entry in BUILDS, not built (pages as they are): " + ", ".join(nobuild))
+    skip = next((x.split("=", 1)[1] if "=" in x else args[args.index(x) + 1] for x in args if x.startswith("--skip")), "")
+    if skip:
+        say("skipped on request (pages as they are): " + skip)
+    slugs = [s for s in slugs if s not in absent]
+    nobuild += [s for s in slugs if s in skip.split(",")]
     say(f"build_all {datetime.now():%d-%b-%Y %H:%M}: {', '.join(slugs)}")
     for s in slugs:
         folder, src = WORKS[s]
         clone = ROOT / folder
         if "--postbuild-only" in args:
             run([sys.executable, str(HERE / "tools" / "postbuild.py"), s, str(clone / src)], HERE)
-        else:
+        elif s in BUILDS and s not in nobuild:
             script = (clone / BUILDS[s]).resolve()
+            if not script.exists():
+                say(f"{s}: build script not on disk ({script}), not built (pages as they are)")
+                continue
             run([sys.executable, str(script)], script.parent if s == "defus" else clone)
     if "--no-site" not in args:
         run([sys.executable, str(HERE / "build.py")] + (["--no-export"] if "--no-export" in args else []), HERE)

@@ -46,6 +46,9 @@ def main():
         slug = w["slug"]
         if w.get("kind") == "catalogue" or (only and slug != only):
             continue
+        if w.get("_absent"):  # the reader's folder is not on this disk: its index stays as it is
+            print(f"{slug}: folder not on disk, index kept", flush=True)
+            continue
         d = one(slug, w["_base"])
         if not d["u"]:
             print(f"{slug}: no units, no index", flush=True)

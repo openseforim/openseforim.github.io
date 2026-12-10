@@ -41,6 +41,9 @@ def main():
         if args and slug not in args:
             continue
         clone = ROOT / folder
+        if not (clone / src).is_dir():
+            print(f"{slug}: folder not on disk, left out", flush=True)
+            continue
         before = set() if "--include-dirty" in sys.argv else dirty(clone)
         r = subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), slug, str(clone / src)], cwd=HERE,
                            capture_output=True, text=True, encoding="utf-8")

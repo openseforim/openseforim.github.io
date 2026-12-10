@@ -358,6 +358,36 @@
   },
   {
     "schema": 1,
+    "slug": "kaftor-va-ferah",
+    "order": 39,
+    "kind": "translation",
+    "title": "Estori ha-Parḥi, *Kaftor va-Feraḥ*",
+    "short_title": "*Kaftor va-Feraḥ*",
+    "title_he": "כפתור ופרח",
+    "author": "Estori ha-Parḥi (c. 1280–c. 1355)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · Chapter 6 (part 1): Jerusalem and the Temple site",
+    "start": "part-01.html",
+    "start_label": "Chapter 6 (part 1)",
+    "summary": "The first comprehensive Hebrew geography and realia of the Land of Israel (1322), with an English translation paragraph by paragraph.",
+    "base_edition": {
+      "label": "ed. A. M. Luncz, Jerusalem 1897–99; HebrewBooks 32811/32812",
+      "scan_url": "https://hebrewbooks.org/32811",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the Luncz scan, with Luncz's footnotes translated below each part.",
+    "cite": "Estori ha-Parḥi, *Kaftor va-Feraḥ*, Hebrew text (ed. Luncz 1897–99) with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/kaftor-va-ferah/",
+    "repo": "https://github.com/openseforim/kaftor-va-ferah",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "hyman",
     "order": 40,
     "kind": "translation",

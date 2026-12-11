@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Moses Ḥayyim Luzzatto, Migdal Oz</title>
+<author>Moses Ḥayyim Luzzatto</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/migdal-oz/</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Text from Project Ben-Yehuda (after Berlin: Schocken, 1934) <ref target="https://benyehuda.org/read/8443">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, with the notes of the edition. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/migdal-oz/part-01.html"><head>The dedication, the story of the parable, the speakers, the prologue</head>
+<ab xml:id="s1" xml:lang="he">מִגְדַּל־עֹז או תֻּמַּת יְשָׁרִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Migdal Oz (&quot;Tower of Strength&quot;) [Prov 18:10], or Tummat Yesharim (&quot;The Integrity of the Upright&quot;) [Prov 11:3]</ab>
+<ab xml:id="s2" xml:lang="he">שיר ממשל לכבוד המשכיל ונבון כמהח&quot;ר ישראל</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">A poem made of a parable, in honor of the enlightened and understanding, the honored sage R. Israel</ab>
+<ab xml:id="s3" xml:lang="he">בנימין, בן הרב הגדול החכם הכולל מ&quot;ו כמוהר&quot;ר</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Benjamin, son of the great rabbi, the all-embracing sage, our teacher and master, the honored R.</ab>
+<ab xml:id="s4" xml:lang="he">ישעיהו באסאן נר&quot;ו</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">Isaiah Bassan, may the Merciful One guard and redeem him,</ab>
+<ab xml:id="s5" xml:lang="he">ביום חתונתו וביום שמחת לבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">on the day of his wedding and on the day of the gladness of his heart. [Song 3:11]</ab>
+<ab xml:id="s6" xml:lang="he">מנחה היא מנחת ידידות מאת הצעיר</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">It is an offering, an offering of friendship, from the young</ab>
+<ab xml:id="s7" xml:lang="he">משה חיים בלא&quot;א יעקב חי לוצאטו יצ&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Moses Ḥayyim, son of my lord father Jacob Ḥai Luzzatto, may his Rock and Redeemer guard him.</ab>
+<ab xml:id="s8" xml:lang="he">זה חלק אדם באשר אדם הוא, נפש חיה, לבטא בשפתים ככל אשר תאוה נפשו. כי על כן יִתְרָה לו מבהמות ארץ. זה חלק אדם באשר הוא אדם, כקטון כגדול, אין יתרון לחכם מן הכסיל; אכן רוח הוא באנוש דַבֵּר דבר דָבוּר על אפניו, ומליצה תמתיק בפיו, אף כי חוד חידה ומשול משל; אשר על כן יאמר: &quot;להבין משל ומליצה דברי חכמים וחידותם&quot;, נחלת חכמי לב איפוא אלה. והיה לנו לעינים החכם מכל האדם, כי יגיד עליו אמרו: &quot;אִזֵן וחקר ותקן משלים הרבה&quot;; ומשלי שועלים ואחרים כמוהם הנמצאים לחז&quot;ל, המה יורונו יאמרו לנו, כי לא שוא ודבר כזב תועבת ה&#x27; יחשבו אלה, גם כי אמנם שקר המה, אשר בדו מלבם ללמד דעת את העם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">This is the portion of man in that he is man, a living soul [Gen 2:7]: to utter with the lips [Lev 5:4] all that his soul desires. For by this he has more than the beasts of the earth [Job 35:11]. This is the portion of man in that he is man, the small as the great [Deut 1:17]; the wise has no advantage over the fool [Eccl 6:8]. But it is a spirit in man [Job 32:8] to speak a word fitly spoken [Prov 25:11], and that eloquence should be sweet in his mouth, and still more to put forth a riddle and speak a parable [Ezek 17:2]. Therefore it is said: &quot;To understand a parable and a figure, the words of the wise and their riddles&quot; [Prov 1:6]; these, then, are the inheritance of the wise of heart. And the wisest of all men [1 Kgs 5:11] shall be as eyes for us [Num 10:31], for his own word tells of him [Job 36:33]: &quot;He weighed and searched out and set in order many parables&quot; [Eccl 12:9]. And the fox fables [Sanhedrin 38b] and others like them that are found with our Sages of blessed memory teach us and tell us [Job 8:10] that these are not counted as falsehood and a lying word [Prov 30:8], an abomination to the Lord [Prov 12:22], even though they are indeed untrue, things that they invented from their own heart [1 Kgs 12:33] to teach the people knowledge [Eccl 12:9].</ab>
+<ab xml:id="s9" xml:lang="he">תורָה אמת דברה, אל אחת משתים יביט המשל (והיה כל מבקש לראות היעמדו דברי, בין משלי חכמים הלא יחקר זאת): או מעשה יגיד לְדֵעָה תולדות מה, והיה כזה משל: &quot;צדיק מצרה נחלץ&quot; ומשל: &quot;כרכושתא ושנרא עבדו הילולא מתרבא דביש גדא&quot;; או דברים יספר להורותינו משפטי צדק ללמד דעת מוסר השכל, והיה כזה משל יותם בן ירובעל: &quot;הלוך הלכו העצים למשוח עליהם&quot; וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">A teaching that speaks truth: a parable looks to one of two things (and whoever wishes to see whether my words will stand [Esth 3:4], let him search this out among the parables of the Sages). Either it tells an event, to make known what comes of something; such is the parable &quot;The righteous is delivered from trouble&quot; [Prov 11:8], and the parable &quot;The weasel and the cat made a feast from the fat of the luckless one&quot; [Sanhedrin 105a]. Or it relates things to instruct us in righteous judgments, to teach knowledge and the discipline of good sense [Prov 1:3]; such is the parable of Jotham son of Jerubbaal: &quot;The trees once went to anoint a king over them&quot; [Judg 9:8], and so on.</ab>
+<ab xml:id="s10" xml:lang="he">יום טובה היום הזה, יום הוא כי מִשְּׁנָתִי יעירני, יום חתונת משכיל ונבון, דודי ורעי אלופי ומיודעי כמהח&quot;ר ישראל בנימין, בן הרב הגדול החכם הכולל מ&quot;ו כמוהר&quot;ר ישעיהו באסאן נר&quot;ו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">A day of good is this day, a day that rouses me from my sleep: the wedding day of an enlightened and understanding man, my beloved and my friend [Song 5:16], my companion and my familiar friend [Ps 55:14], the honored sage R. Israel Benjamin, son of the great rabbi, the all-embracing sage, our teacher and master, the honored R. Isaiah Bassan, may the Merciful One guard and redeem him,</ab>
+<ab xml:id="s11" xml:lang="he">אשר לקח לו הבתולה הצנועה מרת טובה בת מלך כמוהו, מאן מלכי רבנן, בת החכם הכולל החסיד כמוהר&quot;ר מנחם קראקוביה זצוק&quot;ל, יום כי קול קורא באזני, קורא באהלי חשך: מה לך נרדם? זכור אל תשכח חסדי מורך אביו אשר קטונת מהם, וזכור אהבתו כי רבה היא אהבת עולמים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">who has taken for himself the modest maiden, Mistress Tovah, a king&#x27;s daughter as he is a king&#x27;s son (&quot;Who are the kings? The rabbis&quot; [Gittin 62a]), the daughter of the all-embracing sage, the pious, the honored R. Menaḥem Cracovia, may the memory of the righteous and holy be for a blessing; a day when a voice calls in my ears, calls in the tents of darkness: &quot;What is it with you, sleeper? [Jonah 1:6] Remember, do not forget [Deut 9:7] the kindnesses of your teacher, his father, of which you are too small [Gen 32:11], and remember his love, for it is great, an everlasting love [Jer 31:3].&quot;</ab>
+<ab xml:id="s12" xml:lang="he">אל קול הקריאה הקיצותי ואבינה, ובהביני אשתומם, כי לא אדע מה אדבר ומה אחריש. אם אמרתי אספרה תפארתם ותהלתם על תכליתן, אחטא ואשמתי, בשומי קץ לאשר אין קץ לו: וגם כי אֹמר אחת מכל תהלות צדקתם ומשירי אהודנה, מורשי לבבי נבוכים, כי רבו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">At the sound of the call I awoke and understood; and when I understood I was astonished, for I do not know what I should speak and what I should pass over in silence. If I said, &quot;I will tell [Ps 73:15] their glory and their praise to their full measure,&quot; I would sin and be guilty, for I would set an end to what has no end. And even if I say one of all the praises of their righteousness, and with my song I praise it [Ps 28:7], the thoughts of my heart [Job 17:11] are perplexed, for they are many.</ab>
+<ab xml:id="s13" xml:lang="he">החרש לא אוכל, ודַבֵּר לא אדע, מה לעשות כי תקראנה כאלה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">To be silent I am not able, and to speak I do not know how. What is to be done when such things befall? [Lev 10:19]</ab>
+<ab xml:id="s14" xml:lang="he">במדרש הקדוש קדוש מדבר, ידמה במשלו תורת ה&#x27; ואשר חפץ בה אל נערה בתולה, בת מלך היא ונעלמה בעיני כל חי, במגדל עוז אשר לה חביון חתום, אל אוהבה אחד תגלה ואיש בלתו לא ידעה. זאת לקחתי היום ותהי לי למוסדותי, לבנות עליה משלי, והנה לפניך. כי זה דודי חכם ונבון נפל חבלו בנעימים בת מלכים, מאן מלכי רבנן, והיו תואמים בני מלכים גם יחד, בן ת&quot;ח ובת ת&quot;ח, אשר קנה לו, ויחדיו יהיה תמימים, בצדקם אחדים, וביד צדקה יֵחַדוּ, אשרי שזה ילד, אשרי שזאת גִדֵל, כי הם זֶרַע בֵּרַךְ ה&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">In the holy Midrash a holy one speaks [Dan 8:13]; in his parable he likens the Torah of the Lord, and the one who delights in it, to a young maiden: she is a king&#x27;s daughter and hidden from the eyes of all living [Job 28:21], in a tower of strength [Prov 18:10] that is her sealed hiding place; to her one lover she reveals herself, and no man but he has known her [Gen 24:16]. This I have taken today, and it has become my foundation, to build my parable upon it; and here it is before you. For this my beloved, wise and understanding, his lot has fallen in pleasant places [Ps 16:6]: a daughter of kings (&quot;Who are the kings? The rabbis&quot;); and they are twinned [Exod 26:24], the children of kings both together, the son of a scholar and the daughter of a scholar, whom he has acquired for himself. And together they shall be whole [Exod 26:24], one in their righteousness, and in the hand of righteousness they shall be united. Happy is he who begot this one, happy is he who raised that one, for they are seed that the Lord has blessed [Isa 61:9].</ab>
+<ab xml:id="s15" xml:lang="he">פתשגן המשל</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">The content of the parable</ab>
+<ab xml:id="s16" xml:lang="he">מגדל היה בראש הר עֹז מהררי קדם, והיה המגדל ההוא מבצר אמיץ וחזק, וגנה על ראשו טובה מאד, ואיש אין יבוא בו, כי כל מבוא לא נמצא לו. ויעבֵר המלך רם בכל מדינות מלכותו קול לאמר: אשר יבוא אל המגדל ואל גנו יעלה, ונתתי את שלומית בתי לו לאשה; כי אמר יד אל תהי בו, כי מעוז לי הוא. ושלומית היתה יפת תאר ויפת מראה. ויהי היום והנה נער עובר, שלום בן מלך ענמים, ויפן אל המגדל ויראהו והנה אין שער למגדל, והגנה עליו מלמעלה, וישקף אליו ויָבן בכל ההר, וימצא מערה לירכתים בנקיק סלעים, ותתכס דשא; ויבוא בה ויתהלך בה, והנה היא מבוא המגדל. ויעל למגדל, וימצא שער לו, ויפתח את דלתות השער, ועל פניו כטיט מֻדבק; בפתחו ויפול ארצה. ויעל אל הגנה, וילך בה ויצא, ואת דבר המלך לא ידע. ויהי בעבור איש, זיפה שמו, אשר שמע את דבר המלך, וירא את הפתח, ויתמה, ויחפש, ויחקור, וירא כי אין איש, וירץ אל המלך ויאמר: יתבשר נא אדוני המלך, אשר מצא עבדך אל המגדל מבואו, וגם באתי בו, ואל הגנה אשר עליו עליתי, וזה פריה. וישמח המלך מאד, ויקם מכסאו, ויחבקהו וינשקהו, ויתן תודה לה&#x27;, ויאמר לתת את שלומית בתו לו לאשה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">There was a tower on the top of Mount Oz (&quot;Strength&quot;), one of the mountains of the East [Num 23:7]. That tower was a strong and mighty fortress, and on its top was a very good garden; and no man could come into it, for no entrance to it was found. And King Ram sent a proclamation through all the provinces of his kingdom [Ezra 1:1], saying: &quot;Whoever comes into the tower and goes up to its garden, to him I will give Shelomit my daughter as a wife&quot;; for he said: &quot;Let no hand be upon it [1 Sam 18:17], for it is my stronghold.&quot; And Shelomit was beautiful in form and beautiful in appearance [Gen 29:17]. And one day, behold, a youth was passing by, Shalom, son of the king of Anamim. He turned toward the tower and saw it, and behold, the tower had no gate, and the garden was upon it above. He gazed at it and examined the whole mountain, and found a cave at its far side, in a cleft of the rocks [Jer 13:4], covered with grass. He came into it and walked in it, and behold, it was the entrance of the tower. He went up to the tower and found a gate to it, and he opened the doors of the gate; and on its face was something like clay stuck on, and when he opened, it fell to the ground. He went up to the garden and walked in it and went out; and he did not know the king&#x27;s word. And then a man passed by, Zifah by name, who had heard the king&#x27;s word. He saw the opening and wondered, and he searched and inquired and saw that there was no one. And he ran to the king and said: &quot;Let my lord the king receive good tidings [2 Sam 18:31]: your servant has found the entrance to the tower, and I also came into it, and I went up to the garden that is upon it, and this is its fruit [Num 13:27].&quot; And the king rejoiced greatly, and rose from his throne and embraced him and kissed him [Gen 33:4], and gave thanks to the Lord, and said that he would give him Shelomit his daughter as a wife.</ab>
+<ab xml:id="s17" xml:lang="he">בימים ההם חשק שלום בשלומית, ותכל נפשו אליה, ושלומית אהבתו, כי נבון דבר הוא, גבור חיל וטוב תאר. ותתרע שלומית את זיפה מיראתה את אביה. ובלבבה מאסתהו. ויודע לעדה, והיא בשלום חפצה. ותצרור את שלומית, ותתנכל אותה להמיתה. ויהי היום ותשלח עדה את שפחת שלומית, ובידה מנחה מאת שלומית לזיפה, ושלומית לא ידעה. ודְבַר עדה את זיפה ביד משמע עבדה בסתר לאמר: השמר לך, כי היום שולחת שלומית מנחה לך להמיתך. ויגד משמע לאיה, אוהבת זיפה, כדברים האלה, ותלך איה ותגד לזיפה ויבא לפני המלך. ויהי בבוא מנחת שלומית, וינסוה, ויראו כי מות בה, ויצו המלך ויתפשו את שלומית ויביאוה אל רחוב העיר להשרף, והמוקד מבוער לפניה. ויבוא שלום ויראה, וירץ לפני המלך ויאמר: בי אדוני העון, והמלך ובתו נקיים; תהי נא ידך בי המלך, הרגני נא הרוג, ושלומית חיה תחיה. ושלומית צועקת: לא כן אבי, למה תחטא בדם נקי, אנכי החוטאת, המיתֵני, ומדוע ימות שלום, וצדיק הוא, ודמו ידרש מיד המלך. ויהי הם נדונים, ויאמר שלום בנפשו: אבל אשם אנכי, על דבר המגדל אשר לא יראתי לנגוע בו, והנה גמול ידי אשר אמר להשיבני. כי פתח שלום דלתות המגדל, וימצא אחריהן מחוקה כדברים האלה: &quot;לְקְרוֹב הֲלוֹם יִשָּׂאֲךְ לִבֶּךְ, עָלַי לְשַׁלֵּם לָךְ גְּמוּל יָדֶיךָ&quot;. ויחרד המלך כשמעו, ויאמר אל שלום: מה־מגדל?</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">In those days Shalom desired Shelomit, and his soul pined for her; and Shelomit loved him, for he was prudent in speech, a mighty man of valor and handsome [1 Sam 16:18]. And Shelomit showed friendship to Zifah [Prov 22:24], from her fear of her father, but in her heart she rejected him. And it became known to Adah, and she desired Shalom. And she became the enemy of Shelomit and plotted against her to put her to death [Gen 37:18]. And one day Adah sent Shelomit&#x27;s maidservant with a gift in her hand from Shelomit to Zifah, and Shelomit did not know. And Adah&#x27;s word came to Zifah in secret by the hand of Mishma her servant, saying: &quot;Take care, for today Shelomit sends you a gift to kill you.&quot; And Mishma told these things to Ayah, who loved Zifah, and Ayah went and told Zifah, and he came before the king. And when Shelomit&#x27;s gift came, they tested it and saw that death was in it. And the king commanded, and they seized Shelomit and brought her to the square of the city to be burned, and the pyre was burning before her. And Shalom came and saw, and ran before the king and said: &quot;Upon me, my lord, is the guilt [1 Sam 25:24], and the king and his daughter are guiltless [2 Sam 14:9]. Let your hand, O king, be upon me [2 Sam 24:17]; kill me, I pray [Num 11:15], and let Shelomit live.&quot; And Shelomit cried out: &quot;Not so, my father [Gen 48:18]! Why should you sin against innocent blood [1 Sam 19:5]? I am the sinner; put me to death. And why should Shalom die? He is righteous, and his blood will be required from the king&#x27;s hand.&quot; While they were disputing, Shalom said to himself: &quot;Truly I am guilty [Gen 42:21], in the matter of the tower, which I did not fear to touch; and here is the recompense of my hands, which it said it would pay back to me.&quot; For Shalom had opened the doors of the tower and found engraved behind them these words: &quot;Your heart lifts you up to come near here [Exod 3:5]; it is for me to pay you the recompense of your hands.&quot; And the king trembled when he heard, and said to Shalom: &quot;What tower?</ab>
+<ab xml:id="s18" xml:lang="he">ומה גמול אשר אמרת? אל נא תכחד דבר מכל אשר עשית. ויאמר שלום! אבל אנכי חטאתי, ואבוא יום בהר עז, ואתבונן על מגדל אַיִן, וארא והנה אין שער למגדל, והגנה עליו טובה מאד; ואשקיף עליו ואדרוש, והנה מערה בסתר ההר במורד, ואבוא בה ואתהלך בה, ואמצאה מבוא המגדל, ואעל אל ראשו ואמצא את פתחו, ואפתח את דלתותיו, ותפול האדמה אשר על פניו. וימהר המלך ויחבקהו וינשקהו ויפול על צואריו ויבכה. ויקרא אל שלומית בתו ויאמר: קומי קומי שלומית, קומי קומי אל תיראי, הנה ישעך יבוא לך, זה היום תשמחי. ויִוָעץ המלך את דרדע ואת הימן, ויאמרו ליָרֵא את זיפה; ויירא זיפה ויודֶה, לא כחד דבר. גם חלומות חלם המלך אשר כח אלה הגידוהו, ויאמר להבינם, ולא יכול, עד אשר באו. ויצו המלך, ויסירו הכבלים אשר לשלומית, ואת מאסרי שלום פתחו, וירא כל העם וירונו, כי שמעו בדבר שלום אל המלך. וילכו הארמונה ויעשו שם משתה גדול, ויתן את שלומית לשלום לאשה. ותאהב שלומית את שלום, וימצא חן בעיני המלך, ויהי לו לבן, כי בנים לא היו לו, ויושביהו על כסא ממלכתו, וימשול בכל בני קדם, ותכון מלכותו מאד.1</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">And what is the recompense of which you spoke? Do not hide, I pray, a thing [1 Sam 3:17] of all that you have done.&quot; And Shalom said: &quot;Truly I have sinned [Josh 7:20]. I came one day to Mount Oz and looked closely at the tower of Ayin1, and I saw, and behold, the tower had no gate, and the garden upon it was very good. I gazed at it and searched, and behold, a cave in the covert of the mountain, on the slope; and I came into it and walked in it, and found that it was the entrance of the tower. I went up to its top and found its opening, and I opened its doors, and the earth that was on its face fell.&quot; And the king hastened and embraced him and kissed him and fell on his neck and wept [Gen 33:4]. And he called to Shelomit his daughter and said: &quot;Arise, arise, Shelomit; arise, arise, do not fear. Behold, your salvation comes to you [Isa 62:11]; this is the day; rejoice.&quot; And the king took counsel with Darda and with Heman, and they said to frighten Zifah; and Zifah was afraid and confessed, and hid nothing. The king had also dreamed dreams, which had told him all these things, and he had sought to understand them and could not, until they came about. And the king commanded, and they took off the fetters that were on Shelomit and opened the bonds of Shalom; and all the people saw and shouted for joy [Lev 9:24], for they had heard of Shalom&#x27;s word to the king. And they went to the palace and made a great feast there, and he gave Shelomit to Shalom as a wife. And Shelomit loved Shalom, and he found favor in the eyes of the king and became a son to him [Exod 2:10], for he had no sons. And he seated him on the throne of his kingdom, and he ruled over all the people of the East, and his kingdom was firmly established [1 Kgs 2:12].</ab>
+<ab xml:id="s19" xml:lang="he">ואלה שמות המובאים:</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">And these are the names of those who are brought on:</ab>
+<ab xml:id="s20" xml:lang="he">רָם, מלך קדם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Ram, king of the East.</ab>
+<ab xml:id="s21" xml:lang="he">שְׁלוֹמִית, בתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">Shelomit, his daughter.</ab>
+<ab xml:id="s22" xml:lang="he">זִיפָה, אומר כי הוא מצא שער המגדל, חתן שולמית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Zifah, who says that he found the gate of the tower; the bridegroom of Shelomit.</ab>
+<ab xml:id="s23" xml:lang="he">שָׁלוֹם, בן מלך אגמים ענמים אוהב שלומית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Shalom, son of the king of Agamim Anamim, who loves Shelomit.</ab>
+<ab xml:id="s24" xml:lang="he">אַיָּה, אוהבת זיפה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">Ayah, who loves Zifah.</ab>
+<ab xml:id="s25" xml:lang="he">עֲדָה, אוהבת שלום.2</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">Adah, who loves Shalom.2</ab>
+<ab xml:id="s26" xml:lang="he">עַרִי, קוסם, אוהב עדה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Eri, a sorcerer, who loves Adah.</ab>
+<ab xml:id="s27" xml:lang="he">עֲנָה, עבדי רם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">Anah, of the servants of Ram.</ab>
+<ab xml:id="s28" xml:lang="he">אִמֵּר עבדי רם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">Immer, of the servants of Ram.</ab>
+<ab xml:id="s29" xml:lang="he">בַּת־שׁוּעַ, שפחת שלומית.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">Bat-Shua, the maidservant of Shelomit.</ab>
+<ab xml:id="s30" xml:lang="he">חֶבֶר שָׁרִים</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">A company of princes</ab>
+<ab xml:id="s31" xml:lang="he">כָּבוּל, עבד זיפה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">Kabul, the servant of Zifah.</ab>
+<ab xml:id="s32" xml:lang="he">מִשְׁמָע, עבד עדה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">Mishma, the servant of Adah.</ab>
+<ab xml:id="s33" xml:lang="he">דַּרְדָּע, יועץ המלך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Darda, the king&#x27;s counselor.</ab>
+<ab xml:id="s34" xml:lang="he">צָדוֹק, שר צבא המלך.</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">Zadok, the commander of the king&#x27;s army.</ab>
+<ab xml:id="s35" xml:lang="he">בֻּקִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">Bukki</ab>
+<ab xml:id="s36" xml:lang="he">עֻזִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">Uzzi</ab>
+<ab xml:id="s37" xml:lang="he">אַסִּיר</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">Assir</ab>
+<ab xml:id="s38" xml:lang="he">הֵימָן, חוזה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">Heman, a seer.</ab>
+<ab xml:id="s39" xml:lang="he">שִׁמְעִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">Shimei</ab>
+<ab xml:id="s40" xml:lang="he">אֶצְבּוֹן</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Ezbon</ab>
+<ab xml:id="s41" xml:lang="he">שׁוּנִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">Shuni</ab>
+<ab xml:id="s42" xml:lang="he">חָנָן, מודע לשלום</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">Hanan, a familiar friend of Shalom</ab>
+<ab xml:id="s43" xml:lang="he">מבוא המשל</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">The prologue of the parable</ab>
+<ab xml:id="s44" xml:lang="he">המשל מדבר</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">The Parable speaks</ab>
+<ab xml:id="s45" xml:lang="he">פִּי הַמְּדַבֵּר, וַאֲנִי הִנֵּנִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">It is my mouth that speaks [Gen 45:12], and I, here I am,</ab>
+<ab xml:id="s46" xml:lang="he">הַשָּׂם לְאוֹרָה חשֶׁךְ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">who turns darkness to light, [Isa 42:16]</ab>
+<ab xml:id="s47" xml:lang="he">נוֹתֵן לְנַעַר דָּעַת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">who gives knowledge to a youth, [Prov 1:4]</ab>
+<ab xml:id="s48" xml:lang="he">מֵבִין פְּתָאִים שֵׂכֶל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">who makes the simple understand good sense; [Ps 119:130]</ab>
+<ab xml:id="s49" xml:lang="he">וּדְבַר אֱמֶת אַגִּיד אֲשֶׁר נִסְתָּרָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">and I tell a word of truth that was hidden,</ab>
+<ab xml:id="s50" xml:lang="he">עוֹטֶה לְבוּשׁ בַּדִּים, וְלֹא נִכְחָדָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">I who wear a garment of linen [Dan 12:6], and it is not concealed.</ab>
+<ab xml:id="s51" xml:lang="he">פִּי הַמְּדַבֵּר הוּא, וּמָשָׁל אָנִי;</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">It is my mouth that speaks, and I am Parable;</ab>
+<ab xml:id="s52" xml:lang="he">מָשָׁל, אֲשֶׁר מֵאָז בְּהַשְׂכִּיל גָבֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">Parable, who, ever since man grew wise,</ab>
+<ab xml:id="s53" xml:lang="he">הוּכַן בְּפִי זִקְנֵי וְחַכְמֵי קֶדֶם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">has been set ready in the mouth of the elders and the sages of old.</ab>
+<ab xml:id="s54" xml:lang="he">הֵן יוֹם לְיָדִי בָא אֲשֶׁר אִוִּיתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">See, a day has come to my hand that I longed for,</ab>
+<ab xml:id="s55" xml:lang="he">לָשִׁית לְאוֹר יָפְיִי, וּבוֹ אַגְדִּילָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">to set my beauty in the light; and on it I will make great</ab>
+<ab xml:id="s56" xml:lang="he">הוֹד מַעֲשַׂי, אַגְדִּיל שְׁמִי לָנֶצַח;</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">the splendor of my works, I will make my name great forever;</ab>
+<ab xml:id="s57" xml:lang="he">כִּי אוֹהֲבַי אָשִׁירָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">for I will sing of those I love,</ab>
+<ab xml:id="s58" xml:lang="he">אָשִׁיר נְבוֹנֵי לֵב כְּלִילֵי צֶדֶק,</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">I will sing of the understanding of heart, perfect in righteousness,</ab>
+<ab xml:id="s59" xml:lang="he">הַתּוֹאֲמִים גַּם יָחַד;</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">who are twinned together; [Exod 26:24]</ab>
+<ab xml:id="s60" xml:lang="he">גִּזְעֵי חֲכָמִים תּוֹמְכֵי תִפְאֶרֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">the stock of sages, the upholders of glory,</ab>
+<ab xml:id="s61" xml:lang="he">אָשִׁיר וְהָשִׁיר אוֹסֶף,3</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">I will sing, and sing again,3</ab>
+<ab xml:id="s62" xml:lang="he">אָשִׁיר וְלֹא אֶכְלֶה, בְּאֶפֶס קֵצֶה.4</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">I will sing and not hold back4, with no end at all.</ab>
+<ab xml:id="s63" xml:lang="he">מִגְדַּל תְּבוּנֹות אַתָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">The tower of understanding: you,</ab>
+<ab xml:id="s64" xml:lang="he">דּוֹדִי הֲלֹא פָתַחְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">my beloved, have surely opened it,</ab>
+<ab xml:id="s65" xml:lang="he">אַף כִּי כְבָר לָכָדְתָּ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">and indeed you have already captured it;</ab>
+<ab xml:id="s66" xml:lang="he">וּשְׂכָרְךָ נִתָּנָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">and as your reward there is given</ab>
+<ab xml:id="s67" xml:lang="he">זֹאת בַּת־חֲכָמִים, בַּת כְּלִילַת יֹפִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">this daughter of sages, a daughter perfect in beauty. [Lam 2:15]</ab>
+<ab xml:id="s68" xml:lang="he">חֶבְרַת נְעִימוֹת זֹאת אֲחֻזַּת ישֶׁר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">A pleasant company is this, held fast by uprightness,</ab>
+<ab xml:id="s69" xml:lang="he">שוֹרֵק בְּשׂוֹרֵק יָחַד,5</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">choice vine with choice vine together, [Jer 2:21]5</ab>
+<ab xml:id="s70" xml:lang="he">קִשְׁרֵי יְדִידוּתָם אֱמֶת וָחָסֶד;</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">the bonds of their love are truth and kindness;</ab>
+<ab xml:id="s71" xml:lang="he">יִבְטַח לְבָבִי בָם אֲשֶׁר יִתֵּנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">my heart trusts in them that they will yet give</ab>
+<ab xml:id="s72" xml:lang="he">פִּרְיָם כְּמוֹהֶם עוֹד, וּמָתוֹק יֶהִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">their fruit, like themselves, and it will be sweet.</ab>
+<ab xml:id="s73" xml:lang="he">כִּי לֹא מְרוֹרוֹת־רַעַל</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">For it is not bitter poison</ab>
+<ab xml:id="s74" xml:lang="he">יתֵּן דְּבַשׁ וָנֹפֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">that honey and the honeycomb give. [Ps 19:11]</ab>
+<ab xml:id="s75" xml:lang="he">עַתָּה שְׂמַח, דּוֹדִי, וְטוֹב לִבֶּךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">Now rejoice, my beloved, and let your heart be glad,</ab>
+<ab xml:id="s76" xml:lang="he">וּבְיַעֲלַת־הַחֵן תְּהִי לָנֶצַח</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">and with the graceful doe [Prov 5:19] may you be forever</ab>
+<ab xml:id="s77" xml:lang="he">שָׁלֵו שְׂבַע רָצוֹן נְוֵה צִדְקֶךָ.6</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">at ease, sated with favor [Deut 33:23], in your abode of righteousness. [Jer 31:23]6</ab>
+</div>
+</body></text>
+</TEI>

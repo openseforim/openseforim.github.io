@@ -167,6 +167,33 @@
   },
   {
     "schema": 1,
+    "slug": "migdal-oz",
+    "order": 27,
+    "kind": "translation",
+    "title": "Moses Ḥayyim Luzzatto, *Migdal Oz*",
+    "short_title": "*Migdal Oz*",
+    "title_he": "מגדל עוז",
+    "author": "Moses Ḥayyim Luzzatto (Ramḥal, 1707–1746)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · the front matter and the prologue",
+    "start": "part-01.html",
+    "start_label": "The dedication",
+    "summary": "Ramḥal's allegorical wedding play of the closed tower and the king's daughter: Hebrew verse with an English translation line by line.",
+    "base_edition": {
+      "label": "Text from Project Ben-Yehuda (after Berlin: Schocken, 1934)",
+      "scan_url": "https://benyehuda.org/read/8443"
+    },
+    "method": "Line-aligned Hebrew and English, with the notes of the edition.",
+    "cite": "Moses Ḥayyim Luzzatto, *Migdal Oz*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/migdal-oz/",
+    "repo": "https://github.com/openseforim/migdal-oz",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "ari-nohem",
     "order": 28,
     "kind": "translation",

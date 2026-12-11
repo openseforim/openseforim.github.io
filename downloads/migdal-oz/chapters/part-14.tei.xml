@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Moses Ḥayyim Luzzatto, Migdal Oz: Act 4, scene 3</title>
+<author>Moses Ḥayyim Luzzatto</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/migdal-oz/part-14.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Text from Project Ben-Yehuda (after Berlin: Schocken, 1934) <ref target="https://benyehuda.org/read/8443">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, with the notes of the edition. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/migdal-oz/part-14.html"><head>Act 4, scene 3</head>
+<ab xml:id="s1" xml:lang="he">ענין ג</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Scene 3</ab>
+<ab xml:id="s2" xml:lang="he">(שלום, שמעי, אצבון ושוני שלשה רעיו)</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">(Shalom, Shimei, Ezbon and Shuni, his three friends)</ab>
+<ab xml:id="s3" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Shalom:</ab>
+<ab xml:id="s4" xml:lang="he">רֵעַי! כְּאֵבִי רָב; וְיוֹתֵר יִרֶב250</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">My friends! My pain is great;250 and it grows still more</ab>
+<ab xml:id="s5" xml:lang="he">אִם אֶזְכְּרָה כִּי נִסְתְּרָה לָנֶצַח</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">if I remember that hidden forever</ab>
+<ab xml:id="s6" xml:lang="he">גַּם כָּל־יְשׁוּעָה מֶנִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">from me is also all salvation.</ab>
+<ab xml:id="s7" xml:lang="he">הוֹי יוֹם! וְלֹא יוֹם הוּא, אֲבָל לֵיל אֹפֶל,</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Woe, day! And it is not a day, but a night of gloom,</ab>
+<ab xml:id="s8" xml:lang="he">הַיּוֹם אֲשֶׁר יֻלַּדְתִּי:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">the day on which I was born: [Jer 20:14]</ab>
+<ab xml:id="s9" xml:lang="he">לָמָּה לְיַד עָמָל וְשִׁבְרוֹן רוּחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">why, into the hand of toil and brokenness of spirit, [Jer 20:18]</ab>
+<ab xml:id="s10" xml:lang="he">אוֹתִי הֲלוֹם הוֹצֵאתָ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">did you bring me out here?</ab>
+<ab xml:id="s11" xml:lang="he">מֶה לֹא הֲרַת עוֹלָם וְקִבְרִי שַׂמְתָּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">Why was it not pregnant forever, and why did you not make my grave, [Jer 20:17]251</ab>
+<ab xml:id="s12" xml:lang="he">רֶחֶם אֲשֶׁר בּוֹ לַעֲנוֹת רֻקַּמְתִּי?251</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">the womb in which I was woven to suffer? [Ps 139:15]</ab>
+<ab xml:id="s13" xml:lang="he">&quot;אִם עַל־עֲצֵי שָׂדֶה לְהַכְרִית יַעַל</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">&quot;If against the trees of the field, to cut them down, there goes up</ab>
+<ab xml:id="s14" xml:lang="he">&quot;גַּרְזֶן, וְאִם יַזְקִינוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">&quot;an axe, and if they grow old, [Job 14:8]</ab>
+<ab xml:id="s15" xml:lang="he">&quot;קָצִיר כְּמוֹ־נֶטַע לְרֵיחַ־מַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">&quot;they yield a crop like a plant at the scent of water; [Job 14:9]</ab>
+<ab xml:id="s16" xml:lang="he">&quot;הֵן יַחֲלִיפוּ עוֹד, וְלֹא יָמוּתוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">&quot;see, they sprout again, and they do not die. [Job 14:7]</ab>
+<ab xml:id="s17" xml:lang="he">וּלְבַב אֱנוֹשׁ כָּמוֹנִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">But the heart of a mortal like me</ab>
+<ab xml:id="s18" xml:lang="he">יָמִית בְּאֵין־תִּקְוָה כְּאֵב וָשֶׁבֶר.252</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">pain and breaking put to death, with no hope. [Job 14:19]252</ab>
+<ab xml:id="s19" xml:lang="he">לָמָּה לְעָמָל אוֹר, וְחַיִּים לָמָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Why does He give light to the toiler, and life, why</ab>
+<ab xml:id="s20" xml:lang="he">יִתֵּן לְמָרֵי נָפֶשׁ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">to the bitter in soul? [Job 3:20]</ab>
+<ab xml:id="s21" xml:lang="he">הֵן רַק שְׁאוֹל שִׂבְרָם, לְכַלּוֹת שָׁמָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">See, only Sheol is their hope, to end there</ab>
+<ab xml:id="s22" xml:lang="he">רָגְזָם וּמַכְאוֹבָם, וְשָׁם יָנוּחוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">their raging and their pain; and there they rest. [Job 3:17]</ab>
+<ab xml:id="s23" xml:lang="he">שמעי:</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Shimei:</ab>
+<ab xml:id="s24" xml:lang="he">עַד־אָן, יְדִיד נַפְשִׁי, תְּכַל נַפְשֶׁךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">How long, beloved of my soul, will you wear out your soul [Job 19:2]</ab>
+<ab xml:id="s25" xml:lang="he">בֵּין־נַהֲרֵי יָנוֹן וְחַבְלֵי עֹנִי?</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">between rivers of grief and cords of affliction?</ab>
+<ab xml:id="s26" xml:lang="he">&quot;בֵּין אַרְמְנוֹת אַלּוֹן לְבַקֵּשׁ לחם253</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">&quot;Between palaces of oak,253 to seek bread,</ab>
+<ab xml:id="s27" xml:lang="he">&quot;יָשִׂים נְתִיבָה בַּמְּצוּלָה גָּבֶר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">&quot;a man sets a path in the deep. [Isa 43:16; Ps 107:24]</ab>
+<ab xml:id="s28" xml:lang="he">&quot;כִּי שָׁם בְּכַנְפֵי רוּחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">&quot;For there on the wings of the wind [Ps 104:3]</ab>
+<ab xml:id="s29" xml:lang="he">&quot;קַל עַל־פְּנֵי־מֵימָיו מְעוֹפֵף יֵלַךְ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">&quot;he goes light, flying over the face of its waters.</ab>
+<ab xml:id="s30" xml:lang="he">&quot;וַיְהִי בְהַרְעִים רֶגַע</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">&quot;But when, in a moment, there thunders</ab>
+<ab xml:id="s31" xml:lang="he">&quot;מוֹשֵׁל בְּעֹז עוֹלָם, וְיִתֶּן אֹמֶר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">&quot;He who rules in might forever [Ps 66:7], and He gives the word, [Ps 68:12]</ab>
+<ab xml:id="s32" xml:lang="he">&quot;רַגְלֵי סְעָרָה, מִנְּשָׁרִים קַלּוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">&quot;the feet of the storm, swifter than eagles, [2 Sam 1:23]</ab>
+<ab xml:id="s33" xml:lang="he">&quot;הוֹמִים בְּעֶבְרָתָם הֲלֹא יָבֹאוּ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">&quot;roaring in their fury, do they not come?</ab>
+<ab xml:id="s34" xml:lang="he">&quot;בָּרָד וְזֶרֶם קֶטֶב</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">&quot;Hail and a destroying downpour [Isa 28:2]</ab>
+<ab xml:id="s35" xml:lang="he">&quot;יַכּוּ שְׁאוֹן גַּלִּים, וְנֶגְדָם הֵמָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">&quot;strike the roar of the waves [Ps 65:8], and against them they</ab>
+<ab xml:id="s36" xml:lang="he">&quot;אָז יַעֲלוּ שָּמיִם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">&quot;then go up to the heavens,</ab>
+<ab xml:id="s37" xml:lang="he">&quot;אַחַר תְּהוֹמוֹת הַעֲמֵק יֵרֵדוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">&quot;afterwards go down deep into the depths. [Ps 107:26]</ab>
+<ab xml:id="s38" xml:lang="he">&quot;עוֹשֵׂי מְלָאכָה בָּם כְּקַש יָנוּעוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">&quot;Those who do their work on them reel like straw, [Ps 107:23; Ps 107:27]</ab>
+<ab xml:id="s39" xml:lang="he">&quot;וּכְבָר בְּפִיהֶם יַחַד254</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">&quot;and already in their mouth254 together</ab>
+<ab xml:id="s40" xml:lang="he">&quot;יִבָּלְעוּ כֻּלָּם וּפָלִיט אָיִן, -</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">&quot;they are all swallowed, and there is no survivor, —</ab>
+<ab xml:id="s41" xml:lang="he">&quot;אִם לֹא בְחָכְמָתוֹ מְאַמֵּץ כֹּחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">&quot;unless by his wisdom, strengthening his power, [Nah 2:2]</ab>
+<ab xml:id="s42" xml:lang="he">&quot;רַב חוֹבְלִים יָעֹז לְמִפְלָט לָמוֹ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">&quot;the chief of the sailors [Jonah 1:6] grows strong to give them escape.</ab>
+<ab xml:id="s43" xml:lang="he">&quot;כִּי כַאֲשֶׁר עוֹד יֶחֱזַק הַסַּעַר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">&quot;For as the storm grows ever stronger,</ab>
+<ab xml:id="s44" xml:lang="he">&quot;כֵּן יֶחֱזַק לִבּוֹ וְיַאְמֵץ כֹּחַ,255</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">&quot;so his heart grows strong, and he strengthens his power,255</ab>
+<ab xml:id="s45" xml:lang="he">&quot;עַד יַעֲמָד־לוֹ מִמְּלַאכְתּוֹ רָוַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">&quot;until relief arises for him out of his work. [Esth 4:14]</ab>
+<ab xml:id="s46" xml:lang="he">&quot;כֵּן אִישׁ אֲשֶׁר סַבּוּהוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">&quot;So a man whom</ab>
+<ab xml:id="s47" xml:lang="he">&quot;בַּלִהוֹת מְרִי כַמָּיִם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">&quot;terrors of bitterness have surrounded like water, [Job 27:20; Ps 88:18]</ab>
+<ab xml:id="s48" xml:lang="he">&quot;אִם אִישׁ־תְּבוּנוֹת הוּא, הֲלֹא אַךְ תֹּקֶף</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">&quot;if he is a man of understanding, will he not only strength</ab>
+<ab xml:id="s49" xml:lang="he">&quot;יַלְבִּישׁ לְבָבוֹ; כִּי בְרֹאשׁ הַתֹּרֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">&quot;put on his heart? For at the top of the mast</ab>
+<ab xml:id="s50" xml:lang="he">&quot;רַב־חוֹבְלִים יָקוּם, מְחַפֵּשׂ עֵזֶר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">&quot;the chief of the sailors rises, seeking help,</ab>
+<ab xml:id="s51" xml:lang="he">&quot;לָתוּר מְנוּחָה לוֹ, וְיִמְצָאֶנָּה.256</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">&quot;to search out rest for himself, and he finds it.256</ab>
+<ab xml:id="s52" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">Shalom:</ab>
+<ab xml:id="s53" xml:lang="he">אָמְנָם אֲנִי יָדַעְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">Indeed I knew</ab>
+<ab xml:id="s54" xml:lang="he">כִּי כֹה יְדַבֵּר רֵעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">that thus a friend would speak</ab>
+<ab xml:id="s55" xml:lang="he">אוֹהֵב שְׁלוֹם רֵעוֹ, וְלֹא נָגוּעַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">who loves the peace of his friend, and is not stricken.</ab>
+<ab xml:id="s56" xml:lang="he">&quot;מַה־טּוֹב לְיַד־נָהָר אֱמֹר: &quot;חַזֵּקוּ&quot;,</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">&quot;How good it is, by a river, to say: &quot;Be strong,&quot;</ab>
+<ab xml:id="s57" xml:lang="he">&quot;אֶל טוֹבְעִים בּוֹ: &quot;כֹּחֲכֶם!&quot; כִּי מַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">&quot;to those drowning in it: &quot;Your strength!&quot; for the waters</ab>
+<ab xml:id="s58" xml:lang="he">&quot;אֵילָו בְּלִי יַגִּיעוּ.257</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">&quot;do not reach him.257</ab>
+<ab xml:id="s59" xml:lang="he">נַפְשִׁי, וְלֹא אַתֶּם, אֲהָהּ יוֹדַעַת258</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">My soul, and not you, alas, knows258</ab>
+<ab xml:id="s60" xml:lang="he">הַיּוֹם מְרִי שִׂיחִי. אֲנִי הָשְׁבַּרְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">today the bitterness of my complaint. [Job 23:2] I am broken.</ab>
+<ab xml:id="s61" xml:lang="he">לַחְמִי בְמֵעַי מָר; וּמָסַךְ בֶּכִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">My bread in my bowels is bitter [Job 20:14]; and weeping is mingled, [Ps 102:10]</ab>
+<ab xml:id="s62" xml:lang="he">אִם יוֹם לְפִי יָבֹא, וְאֶטְעַם, יָיִן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">if a day comes to my mouth and I taste it, into the wine.</ab>
+<ab xml:id="s63" xml:lang="he">אָדָם יְלוּד אִשָּׁה, כְּצֵל פּוֹרֵחַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">Man born of woman, like a fleeting shadow, [Job 14:1; Job 14:2]</ab>
+<ab xml:id="s64" xml:lang="he">יָמָיו חֲרוּצִים הֵם; וְרַק יַרְחִיבוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">his days are determined [Job 14:5]; and only they widen,</ab>
+<ab xml:id="s65" xml:lang="he">גַּם מִבְּלִי גָבוֹל, יְגוֹנָיו סֶלָה.259</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">even without bound, his sorrows forever.259</ab>
+<ab xml:id="s66" xml:lang="he">אָנָּא אֱלֹהֵי קֶדֶם,</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">I pray, God of old, [Deut 33:27]</ab>
+<ab xml:id="s67" xml:lang="he">אָנָּא שְׁעֵה מִמֶּנּוּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">I pray, look away from him, [Job 14:6]</ab>
+<ab xml:id="s68" xml:lang="he">עַד כִּי צְבָאוֹ יִרֶץ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">until he has fulfilled his term of service. [Job 14:6; Job 7:1]</ab>
+<ab xml:id="s69" xml:lang="he">מָה עֹז לְבָבוֹ, כִּי יְיַחֵל נֵצַח?260</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">What is the strength of his heart, that he should hope forever? [Job 6:11]260</ab>
+<ab xml:id="s70" xml:lang="he">הַאִם נְחוּשָׁה הוּא, וְנַפְשׁוֹ אָבֶן?</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">Is he bronze, and his soul stone? [Job 6:12]</ab>
+<ab xml:id="s71" xml:lang="he">לָמָּה לְמִפְגָּע לָךְ נְתַתּוֹ? לָמָּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">Why have You set him as a target for You? Why? [Job 7:20]</ab>
+<ab xml:id="s72" xml:lang="he">כִּי גַם כְּבָר עָלַי לְמַשָּׂא אָנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">For already I am a burden to myself. [Job 7:20]</ab>
+<ab xml:id="s73" xml:lang="he">אָנָּא חֲדַל מֶנִּי, מְעַט אַבְלִיגָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">I pray, leave off from me, that I may take a little comfort. [Job 10:20; Job 7:16]</ab>
+<ab xml:id="s74" xml:lang="he">הִנֵּה לְעָפָר עַתָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">See, now in the dust</ab>
+<ab xml:id="s75" xml:lang="he">אֶשְׁכַּב, וְאֵינִי עוֹד, וְלֹא אָשׁוּבָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">I shall lie, and I am no more, and I shall not return. [Job 7:21; Job 7:10]</ab>
+<ab xml:id="s76" xml:lang="he">אצבון:</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">Ezbon:</ab>
+<ab xml:id="s77" xml:lang="he">עַד־אָן תְּמַלֶּל־אֵל, יְדִידִי? לָמָּה265</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">How long will you speak against God, my friend? Why [Job 8:2]265</ab>
+<ab xml:id="s78" xml:lang="he">תִּתֵּן לְאַשְׁמָה פִיךָ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">do you give your mouth to guilt? [Eccl 5:5]</ab>
+<ab xml:id="s79" xml:lang="he">גָּבְהֵי שְׁחָקִים שׁוּר, יְלִידֵי עָיִשׁ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">Look at the heights of the skies [Job 35:5], the offspring of the Bear; [Job 38:32]</ab>
+<ab xml:id="s80" xml:lang="he">כִּי עַל־מְרוֹמֵיהֶם לְכִסֵּא יֵשֶׁב</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">for upon their heights, on the throne, there sits [Ps 9:5]</ab>
+<ab xml:id="s81" xml:lang="he">שׁוֹפֵט אֱלֹהִים, בַּל־יְעַוֵּת צֶדק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">God the Judge, who does not pervert justice. [Job 8:3]</ab>
+<ab xml:id="s82" xml:lang="he">לִזְבוּל עֲרָפֶל לוֹ, וְחוּג שָׁמַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">Thick darkness is His dwelling [Job 22:13], and the circle of the heavens [Job 22:14]</ab>
+<ab xml:id="s83" xml:lang="he">נָתִיב לְרַגְלָיו שָׁם, אֲשֶׁר יִשְׁאָלוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">He has set as a path for His feet, so that they ask,</ab>
+<ab xml:id="s84" xml:lang="he">&quot;אַיּוֹ מְקוֹמוֹ&quot; גַּם עֲבָדָיו שָׁמָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">&quot;Where is His place?&quot;, even His servants there.</ab>
+<ab xml:id="s85" xml:lang="he">מַה־תַּעֲשֶׂה־לּוֹ אִם חֲטָאִים תֶּרֶב?</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">What do you do to Him if you multiply sins? [Job 35:6]</ab>
+<ab xml:id="s86" xml:lang="he">אוֹ מֶה אֲשֶׁר צָדַקְתָּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">Or what, if you are righteous,</ab>
+<ab xml:id="s87" xml:lang="he">מִיָדְךָ יִקָּח? הֲלֹא רִשְׁעֶךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">does He take from your hand? [Job 35:7] Does not your wickedness</ab>
+<ab xml:id="s88" xml:lang="he">עַל־רֹאשְׁךָ יֵרֵד, וְשָׁב אֵלֶיךָ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">come down on your own head, and return to you? [Ps 7:17]</ab>
+<ab xml:id="s89" xml:lang="he">כִּי־תֶאֱרֹג פַּחִים סְבִיבוֹתֶיךָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">If you weave snares around you, [Job 22:10]</ab>
+<ab xml:id="s90" xml:lang="he">הֵם רַגְלְךָ יִלְכֹּדוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">they will catch your own foot. [Ps 9:16]</ab>
+<ab xml:id="s91" xml:lang="he">לֹא יַחֲזִיק יַד־רָע, וְלֹא לָנֶצַח</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">He does not uphold the hand of evil, and not forever</ab>
+<ab xml:id="s92" xml:lang="he">יִמְאַס אֱלֹהִים תָּם; אֲבָל יַשְׁגִּיחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">does God reject the blameless [Job 8:20]; but He watches</ab>
+<ab xml:id="s93" xml:lang="he">מֵרוּם מְכוֹנוֹ צַעֲדֵי אִישׁ הֵנָּה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">from the height of His dwelling place [Ps 33:14] the steps of man here, [Job 34:21]</ab>
+<ab xml:id="s94" xml:lang="he">כִּי רַק כְּאֹרַח אִישׁ לְהַמְצִיאֶנּוּ.261</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">for only according to a man&#x27;s way does He make it find him. [Job 34:11]261</ab>
+<ab xml:id="s95" xml:lang="he">יַגִּיד בְּמוּסַר אַף לְאַנְשֵׁי רֶשַׁע262</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">He tells, by discipline, even to men of wickedness262</ab>
+<ab xml:id="s96" xml:lang="he">אֶת־פָּעֳלָם כִּי רָע; אֲשֶׁר יָשׁוּבוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">their deeds, that they are evil; that they should return. [Job 36:9; Job 36:10]</ab>
+<ab xml:id="s97" xml:lang="he">אִם יִשְׁמְעוּ, בַּטּוֹב יְכַלּוּ יֶתֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">If they listen, they will finish in good the rest</ab>
+<ab xml:id="s98" xml:lang="he">מִסְפַּר יְמֵיהֶם עוֹד; וְאִם עַד־אֵלֶּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">of the number of their days [Job 36:11]; and if to these things</ab>
+<ab xml:id="s99" xml:lang="he">לֹא יִשְׁמְעוּ, בַּשֶּׁלַח</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">they do not listen, by the sword</ab>
+<ab xml:id="s100" xml:lang="he">עוֹד תַּעֲבֹר נַפְשָׁם, שְׁאוֹל יִפֹּלוּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">their soul will yet pass away, they will fall to Sheol. [Job 36:12]</ab>
+<ab xml:id="s101" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">Shalom:</ab>
+<ab xml:id="s102" xml:lang="he">גַּם־לִי כְמוֹכֶם לֵב, וְלֹא נָפַלְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">I too have a heart like you, and I do not fall short [Job 12:3]</ab>
+<ab xml:id="s103" xml:lang="he">מִכֶּם, אֲשֶׁר תַּכְלִימוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">of you, that you should shame [Job 19:3]</ab>
+<ab xml:id="s104" xml:lang="he">אוֹתִי בְחִנָּם. גַּם אֲנִי יָדַעְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">me for nothing. I too know</ab>
+<ab xml:id="s105" xml:lang="he">כִּי בַמְּרוֹמִים אֵל, מְצוּקֵי אֶרֶץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">that God is on high; the pillars of the earth [1 Sam 2:8]</ab>
+<ab xml:id="s106" xml:lang="he">עַל־פָּעֳלָם יִשְׁפֹּט, וְיִשְׁפֹּט צֶדֶק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">He judges for their deeds, and He judges justly.</ab>
+<ab xml:id="s107" xml:lang="he">אַךְ־זֹאת פְּלִיאָה מֶנִּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">But this is too wondrous for me, [Ps 139:6]</ab>
+<ab xml:id="s108" xml:lang="he">כִּי מִשְּׁאוֹל אַכְזָר, וְעַז כַּמָּוֶת,</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">that one crueler than Sheol, and strong as death, [Song 8:6]</ab>
+<ab xml:id="s109" xml:lang="he">מַשִּׂיג גְּבוּל יָתוֹם, וְדַל בַּשַּׁעַר</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">who moves the border of the orphan [Prov 23:10], and the poor in the gate</ab>
+<ab xml:id="s110" xml:lang="he">מַטֶּה, בְּלֹא יֵדַע יְרַחֵם עֹנִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">turns aside [Amos 5:12], who does not know how to pity the afflicted,</ab>
+<ab xml:id="s111" xml:lang="he">שָׁלֵו שְׂבַע רָצוֹן יְהִי נָוֵהוּ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">at ease, sated with favor, should his abode be; [Deut 33:23]</ab>
+<ab xml:id="s112" xml:lang="he">וּבְבֵית נְקִיִּים רַק זְוָעָה סֶלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">and in the house of the innocent only horror forever;</ab>
+<ab xml:id="s113" xml:lang="he">שָׁם קִנְּנוּ, שָׁם יִפְרְחוּ לַבֹּקֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">there they have nested, there they blossom in the morning,</ab>
+<ab xml:id="s114" xml:lang="he">רַק כָּל־מְרוֹרוֹת, רַק חֳלִי וָקָצֶף.</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">only all bitter things [Job 13:26], only sickness and wrath. [Eccl 5:16]</ab>
+<ab xml:id="s115" xml:lang="he">שוני:</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">Shuni:</ab>
+<ab xml:id="s116" xml:lang="he">שָׁלוֹם, הֲזֹאת יָדַעְתָּ,263</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">Shalom, do you know this,263 [Job 20:4]</ab>
+<ab xml:id="s117" xml:lang="he">כִּי כַחֲלוֹם יָעוּף, כְּחֶזְיוֹן לָיְלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">that like a dream it flies away, like a vision of the night, [Job 20:8]</ab>
+<ab xml:id="s118" xml:lang="he">שִמְחַת בְּנֵי־נָבָל וְגִילַת־רָשָׁע?</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">the joy of the sons of the base [Job 30:8] and the gladness of the wicked? [Job 20:5]</ab>
+<ab xml:id="s119" xml:lang="he">אִם־יַעֲלֶה שִׂיאוֹ לְעָב יַגִּיעַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">If his loftiness goes up, if he reaches to the cloud, [Job 20:6]</ab>
+<ab xml:id="s120" xml:lang="he">רֶגַע שְׁאוֹל יֵחַת, וּמֵקִים אָיִן.</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">in a moment he is shattered to Sheol [Job 21:13], and there is none to raise him.</ab>
+<ab xml:id="s121" xml:lang="he">בָּנָיו יְרַצּוּ דָל, וְהֵם יָקִיאוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">His sons will seek the favor of the poor, and they will vomit up [Job 20:10; Job 20:15]</ab>
+<ab xml:id="s122" xml:lang="he">הוֹן יוֹלְדָם בָּלַע בְּתַרְמִית־עֹשֶק;</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">the wealth of their father, which he swallowed by fraud and oppression;</ab>
+<ab xml:id="s123" xml:lang="he">כִּי עַד־מְלֹאת סִפְקוֹ וְלֹא־עוֹד יָגֶל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">for it lasts until his plenty is full, and he will rejoice no more. [Job 20:22]</ab>
+<ab xml:id="s124" xml:lang="he">אִם יֶחֱטָא צַדִּיק, וְחֶטְאוֹ פֶשַׁע,264</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">If a righteous man sins, his sin is a transgression;264</ab>
+<ab xml:id="s125" xml:lang="he">עוֹדוֹ יְשֻׁלַּם לוֹ, וְנָקִי יֶהִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">he is still requited for it [Prov 11:31], and he will be clean</ab>
+<ab xml:id="s126" xml:lang="he">בֵּין־מִשְׁכְּנוֹת שָׁלוֹם, אֲשֶׁר מִמָּעַל.</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">among the dwellings of peace that are above. [Isa 32:18]</ab>
+<ab xml:id="s127" xml:lang="he">כִּי לֹא לְעַוֶּת־אִישׁ אֱלוֹהַּ יֵרֶא,</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">For God does not look to wrong a man, [Lam 3:36]</ab>
+<ab xml:id="s128" xml:lang="he">כִּי־לֹא־יְשַׁלֵּם רָע תְּמוּרַת צֶדֶק.</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">for He does not repay evil in exchange for righteousness.</ab>
+<ab xml:id="s129" xml:lang="he">הִנֵּה אֱנוֹשׁ אַשְׁרָיו וְיוֹכִיחֶנּוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">See, happy is the mortal whom He reproves [Job 5:17],</ab>
+<ab xml:id="s130" xml:lang="he">צוּרוֹ כְּאָב אֶת־בֵּן, לְהַשְׂבִּיעֵהוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">his Rock, as a father the son [Prov 3:12], to sate him</ab>
+<ab xml:id="s131" xml:lang="he">שׂבַע שְׂמָחוֹת אֶת־יְשָרִים סֶלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">with fullness of joys [Ps 16:11], with the upright, forever.</ab>
+<ab xml:id="s132" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">Shalom:</ab>
+<ab xml:id="s133" xml:lang="he">הִנֵּה כְאֵלֶּה עוֹד כְּבָר שָׁמַעְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">See, things like these I have already heard,</ab>
+<ab xml:id="s134" xml:lang="he">רַבּוֹת תְּשׁוּבוֹת שָׁוְא וְדִבְרֵי רוּחַ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">many vain answers and words of wind; [Job 16:3]</ab>
+<ab xml:id="s135" xml:lang="he">אָמְנָם אֲנִי נַפְשִׁי הֲכִי יָדָעְתִּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">but I, do I not know my own soul?</ab>
+<ab xml:id="s136" xml:lang="he">הֵן אֵל אֱמֶת יִרְאֶה, וְעַד בַּשַּׁחַק</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">See, the God of truth sees, and the witness in the sky [Ps 89:38]</ab>
+<ab xml:id="s137" xml:lang="he">יִסְפֹּר צְעָדַי יָחַד,</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">counts my steps together, [Job 31:4]</ab>
+<ab xml:id="s138" xml:lang="he">וּבְמֹאזְנֵי צִדְקוֹ דְרָכַי יַעַל:</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">and on the scales of His justice He weighs my ways: [Job 31:6]</ab>
+<ab xml:id="s139" xml:lang="he">פִּתִּי לְבַדִּי אִם לְפִי הֵבֵאתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">if I brought my morsel to my mouth alone, [Job 31:17]</ab>
+<ab xml:id="s140" xml:lang="he">בַּל־יֹאכְלוּ דַלִּים רְעֵבִים מֶנָּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">so that the hungry poor did not eat of it;</ab>
+<ab xml:id="s141" xml:lang="he">אִם מִבְּלִי לִלְבּשׁ בְּיוֹם הַשֶּׁלֶג</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">if for lack of clothing on the day of snow</ab>
+<ab xml:id="s142" xml:lang="he">אֹבַד וְדַל רָאִיתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">I saw one perishing and poor, [Job 31:19]</ab>
+<ab xml:id="s143" xml:lang="he">כִּי גֵז כְּבָשַׂי לֹא חֲלָצָיו שָׁמָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">and did not put the fleece of my sheep on his loins there,</ab>
+<ab xml:id="s144" xml:lang="he">אַלְבִּישׁ וְיִתְחַמֵּם וְחַי בָּהֵמָּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">so that he was warmed and lived by it; [Job 31:20]</ab>
+<ab xml:id="s145" xml:lang="he">אִם אֶת קְשֵׁה־יוֹם לֹא לְבָבִי מַיִם</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">if for one whose day was hard [Job 30:25] my heart did not as water</ab>
+<ab xml:id="s146" xml:lang="he">הָלַךְ לְקוֹל בִּכְיוֹ, וְלֹא קָדַרְתִּי;</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">go at the sound of his weeping [Josh 7:5], and I did not go darkened; [Job 30:28]</ab>
+<ab xml:id="s147" xml:lang="he">אִם פִּיד מְשַׂנְאִי־לִי כְּחַג שָׂמֵחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">if the ruin of one who hates me was like a festival of rejoicing to me, [Job 31:29]</ab>
+<ab xml:id="s148" xml:lang="he">הָיָה, וְהִתְעוֹרַרְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">and I roused myself</ab>
+<ab xml:id="s149" xml:lang="he">אִם רָע מְצָאוֹ סֶלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">when evil found him, ever. [Job 31:29]</ab>
+<ab xml:id="s150" xml:lang="he">כִּי הִנְנִי הַיּוֹם כְּבָר גֹּוֵעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">For see, today I am already dying</ab>
+<ab xml:id="s151" xml:lang="he">בֵּין־נַחֲלֵי יָגוֹן, וְלֹא אֶמְצָאָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">among streams of grief, and I do not find</ab>
+<ab xml:id="s152" xml:lang="he">כִּמְעַט צְדָקָה רַחֲמִים וָחֶסֶד. -</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">even a little righteousness, mercy and kindness. —</ab>
+<ab xml:id="s153" xml:lang="he">אָמְנָם בְּעַצְמוֹתַי מְהַלֵּךְ עַתָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">But in my bones there goes now</ab>
+<ab xml:id="s154" xml:lang="he">מָה, לֹא אֲנִי אֵדַע, אֱמֶת אָחוּשָׁה266</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">something, I do not know what; truly I feel266</ab>
+<ab xml:id="s155" xml:lang="he">רַגְלִי כְמוֹ נִדְחֶה; וְלָכֵן, אָנָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">my foot as if driven; and therefore, where</ab>
+<ab xml:id="s156" xml:lang="he">לֹא אֵדְעָה, אֶדְמֶה אֲשֶׁר יַנְחֵנִי.267</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">I do not know, I think it leads me.267</ab>
+<ab xml:id="s157" xml:lang="he">אֶל־מוּל־רְחוֹב הָעִיר לְבֵית הַמֶּלֶךְ</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">Toward the street of the city, to the king&#x27;s house,</ab>
+<ab xml:id="s158" xml:lang="he">אֵלֵךְ וְאֶרְאֶה מָה. וְאַתֶּם שֵׁבוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">I will go and see what it is. And you, sit</ab>
+<ab xml:id="s159" xml:lang="he">עַל־מַעֲשֵׂיכֶם פֹּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">here at your work.</ab>
+<ab xml:id="s160" xml:lang="he">רעיו:</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">His friends:</ab>
+<ab xml:id="s161" xml:lang="he">לְכָה; יַצְלִיחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">Go; may He prosper</ab>
+<ab xml:id="s162" xml:lang="he">אֶת־דַּרְכְּךָ הוֹפֵךְ מְסִבּוֹת אָרֶץ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">your way [Gen 24:40], He who turns the courses of the earth! [Job 37:12]</ab>
+</div>
+</body></text>
+</TEI>

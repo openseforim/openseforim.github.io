@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Moses Ḥayyim Luzzatto, Migdal Oz: Act 3, scenes 5–7</title>
+<author>Moses Ḥayyim Luzzatto</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/migdal-oz/part-12.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Text from Project Ben-Yehuda (after Berlin: Schocken, 1934) <ref target="https://benyehuda.org/read/8443">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Line-aligned Hebrew and English, with the notes of the edition. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/migdal-oz/part-12.html"><head>Act 3, scenes 5–7</head>
+<ab xml:id="s1" xml:lang="he">ענין ה</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Scene 5</ab>
+<ab xml:id="s2" xml:lang="he">(משמע עבד עדה שלוח לזיפה ופגה באיה)</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">(Mishma, Adah&#x27;s servant, sent to Zifah, meets Ayah)</ab>
+<ab xml:id="s3" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Mishma:</ab>
+<ab xml:id="s4" xml:lang="he">אָרוּץ מְהֵרָה, פֶּן בְּטֶרֶם בָּאתִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">I will run quickly, lest before I have come,</ab>
+<ab xml:id="s5" xml:lang="he">שִׁפְחַת שְׁלוֹמִית בֹּגְדָה תַגִּיעַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">the maidservant of Shelomit, a traitor, arrives.</ab>
+<ab xml:id="s6" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Ayah:</ab>
+<ab xml:id="s7" xml:lang="he">אָן לֶכְתְּךָ, מִשְׁמָע, אֲשֶׁר תָּרוּצָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Where are you going, Mishma, that you run so?</ab>
+<ab xml:id="s8" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">Mishma:</ab>
+<ab xml:id="s9" xml:lang="he">אַיָּה, דְּעִי־נָא פֶלֶא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Ayah, know, I pray, a wonder.</ab>
+<ab xml:id="s10" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">Ayah:</ab>
+<ab xml:id="s11" xml:lang="he">מַה־זֶּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">What is it?</ab>
+<ab xml:id="s12" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">Mishma:</ab>
+<ab xml:id="s13" xml:lang="he">לְהַצִּיל הִנְנִי רָץ עַתָּה</ab>
+<ab type="translation" xml:lang="en" corresp="#s13">To rescue, here I am running now,</ab>
+<ab xml:id="s14" xml:lang="he">מִבֹּגְדִים זִיפָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s14">Zifah from traitors.</ab>
+<ab xml:id="s15" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s15">Ayah:</ab>
+<ab xml:id="s16" xml:lang="he">אֲהָהּ! מָה־אֵלֶּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s16">Alas! What are these things?</ab>
+<ab xml:id="s17" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s17">Mishma:</ab>
+<ab xml:id="s18" xml:lang="he">כִּי שָׁלְחָה הַיּוֹם בְּיַד בַּת־שׁוּעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s18">For today, by the hand of Bat-Shua,</ab>
+<ab xml:id="s19" xml:lang="he">מִנְחָה שְׁלוֹמִית לוֹ מְכַסַּת מָוֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s19">Shelomit has sent him a gift that covers death.</ab>
+<ab xml:id="s20" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s20">Ayah:</ab>
+<ab xml:id="s21" xml:lang="he">אַךְ מִי לְךָ הִגִּיד?</ab>
+<ab type="translation" xml:lang="en" corresp="#s21">But who told you?</ab>
+<ab xml:id="s22" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s22">Mishma:</ab>
+<ab xml:id="s23" xml:lang="he">עֲדָה הִגִּידָה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s23">Adah told it;</ab>
+<ab xml:id="s24" xml:lang="he">אַף שָׁלְחָה אוֹתִי, אֲשֶׁר אוֹדִיעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s24">and she also sent me, so that I should make it known</ab>
+<ab xml:id="s25" xml:lang="he">אוֹתוֹ, וְלֹא יָמוּת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s25">to him, and he will not die.</ab>
+<ab xml:id="s26" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s26">Ayah:</ab>
+<ab xml:id="s27" xml:lang="he">מְבֹרָךְ תֶּהִי!</ab>
+<ab type="translation" xml:lang="en" corresp="#s27">May you be blessed!</ab>
+<ab xml:id="s28" xml:lang="he">אָמְנָם עֲשֵׂהֵ־נָא חָסֶד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s28">But do me, I pray, a kindness.</ab>
+<ab xml:id="s29" xml:lang="he">הִנֵּה זְמָן הַרְבֵּה אֲשֶׁר חָלִיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s29">See, it is a long time that I have been sick</ab>
+<ab xml:id="s30" xml:lang="he">עַל־אַהֲבָתוֹ, כִּי כְחֵרֵשׁ פֶּתֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s30">for love of him [Song 2:5], for like a deaf adder</ab>
+<ab xml:id="s31" xml:lang="he">מִזַּעֲקָתִי אֹזֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s31">against my cry he stops</ab>
+<ab xml:id="s32" xml:lang="he">יֶאְטֹם, וְלֹא יַחְמֹל, וְרוּחִי צָרָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s32">his ear [Ps 58:5], and has no pity, and my spirit is in distress.</ab>
+<ab xml:id="s33" xml:lang="he">עַתָּה הֲלֹא אֶרְאֶה לְשֶׁבֶר שֵׂבֶר,228</ab>
+<ab type="translation" xml:lang="en" corresp="#s33">Now shall I not see a hope for my breaking228,</ab>
+<ab xml:id="s34" xml:lang="he">אִם־תַּעֲזֹב מִלֶּכֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s34">if you will refrain from going</ab>
+<ab xml:id="s35" xml:lang="he">אַתָּה לְהַגִּיד לוֹ, וְלִי תַנִּיחַ229</ab>
+<ab type="translation" xml:lang="en" corresp="#s35">yourself to tell him, and leave it to me229</ab>
+<ab xml:id="s36" xml:lang="he">הַיּוֹם לְהַגִּיד; כִּי בְזֹאת אֹחִילָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s36">today to tell? For in this I hope</ab>
+<ab xml:id="s37" xml:lang="he">אוּלַי יְדִידוּתוֹ שְׂכָרִי יִתֶּן,</ab>
+<ab type="translation" xml:lang="en" corresp="#s37">that perhaps he will give me his friendship as my reward,</ab>
+<ab xml:id="s38" xml:lang="he">תַּחַת אֲשֶׁר אַצִּילָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s38">because I will have saved</ab>
+<ab xml:id="s39" xml:lang="he">נַפְשֹׁו וְלֹא־יִגְוָע.</ab>
+<ab type="translation" xml:lang="en" corresp="#s39">his soul, and he will not perish.</ab>
+<ab xml:id="s40" xml:lang="he">משמע:</ab>
+<ab type="translation" xml:lang="en" corresp="#s40">Mishma:</ab>
+<ab xml:id="s41" xml:lang="he">גְּבִרְתִּי, לֵכִי:</ab>
+<ab type="translation" xml:lang="en" corresp="#s41">My lady, go:</ab>
+<ab xml:id="s42" xml:lang="he">יִתֵּן שְׁאֵלָתֵךְ אֱלֹהֵי קֶדֶם!</ab>
+<ab type="translation" xml:lang="en" corresp="#s42">may the God of old [Deut 33:27] grant your request [1 Sam 1:17]!</ab>
+<ab xml:id="s43" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s43">Ayah:</ab>
+<ab xml:id="s44" xml:lang="he">אֵין־רַע לְאִישׁ כִּי טוֹב לְאָחִיו אֵינוֹ.230</ab>
+<ab type="translation" xml:lang="en" corresp="#s44">There is no ill for a man that is not good for his brother.230</ab>
+<ab xml:id="s45" xml:lang="he">אַךְ עָמְקוּ הַגְבֵּהַּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s45">But truly, the height has gone deep,</ab>
+<ab xml:id="s46" xml:lang="he">אַךְ הַעֲמֵק גָּבָהוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s46">but truly, the depth has gone high,</ab>
+<ab xml:id="s47" xml:lang="he">עַל־רֹאשׁ שְׁחָקִים מַחְשְׁבוֹת צוּרֵנוּ!</ab>
+<ab type="translation" xml:lang="en" corresp="#s47">above the top of the skies, the thoughts of our Rock! [Ps 92:6; Isa 55:9]</ab>
+<ab xml:id="s48" xml:lang="he">בֵּין־סַעֲרוֹת תֵּימָן בְּיוֹם הַקָּיִץ</ab>
+<ab type="translation" xml:lang="en" corresp="#s48">Amid the storms of the south [Zech 9:14] on a summer day</ab>
+<ab xml:id="s49" xml:lang="he">יֶחְשַׁךְ וְנִכְסָה שָׁמֶשׁ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s49">it grows dark, and the sun is covered;</ab>
+<ab xml:id="s50" xml:lang="he">מֵאוֹצְרוֹתָיו רוּחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s50">from His storehouses a wind [Jer 10:13]</ab>
+<ab xml:id="s51" xml:lang="he">יֵצֵא כְּקוֹל־שַׁדַּי מְפֹצֵץ סָלַע;</ab>
+<ab type="translation" xml:lang="en" corresp="#s51">goes out like the voice of the Almighty [Ezek 1:24], shattering rock;</ab>
+<ab xml:id="s52" xml:lang="he">יַרְעֵם בְּקוֹלוֹ אֵל, וְאֵשׁ אֹכֶלֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s52">God thunders with His voice [Job 37:5], and a devouring fire</ab>
+<ab xml:id="s53" xml:lang="he">סָבִיב תְּלַהֵט בֵּין־גְּבוּרוֹת גָּשֶׁם:</ab>
+<ab type="translation" xml:lang="en" corresp="#s53">blazes around [Ps 97:3] amid the mighty rains:</ab>
+<ab xml:id="s54" xml:lang="he">וַיְהִי בְהִתְחַזֵּק שְׁאוֹן הַסַּעַר,</ab>
+<ab type="translation" xml:lang="en" corresp="#s54">and when the roar of the storm grows strong,</ab>
+<ab xml:id="s55" xml:lang="he">הִנֵּה נְהָרָה פֶתַע,</ab>
+<ab type="translation" xml:lang="en" corresp="#s55">behold, suddenly a light,</ab>
+<ab xml:id="s56" xml:lang="he">כִּי־לֹא יְשַׂבֵּר גָּבֶר,231</ab>
+<ab type="translation" xml:lang="en" corresp="#s56">beyond what a man could hope,231</ab>
+<ab xml:id="s57" xml:lang="he">שֶׁמֶשׁ כְּגִבּוֹר שָׂשׂ, וְיָאֶר לָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s57">the sun rejoicing like a mighty man [Ps 19:6], and it gives us light</ab>
+<ab xml:id="s58" xml:lang="he">גַּם מֵאֲשֶׁר הֵאִיר בְּטֶרֶם אֵלֶּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s58">even more than it shone before these things.</ab>
+<ab xml:id="s59" xml:lang="he">כֵּן הוּא בְהֵקִּיף אִישׁ מְצָרֵי עֹנִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s59">So it is when the straits of affliction [Lam 1:3] surround a man:</ab>
+<ab xml:id="s60" xml:lang="he">אָז כַּאֲשֶׁר יַחְשֹׁב בְּאֵין תּוֹחֶלֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s60">then, when he thinks, without hope,</ab>
+<ab xml:id="s61" xml:lang="he">חָלְיוֹ הֱיוֹת לָנֶצַח,</ab>
+<ab type="translation" xml:lang="en" corresp="#s61">that his sickness will be forever,</ab>
+<ab xml:id="s62" xml:lang="he">פִּתְאֹם וּמִמֶּרְחָק מְזוֹרוֹ יֵתֶא.-</ab>
+<ab type="translation" xml:lang="en" corresp="#s62">suddenly and from afar his healing [Hos 5:13] comes.—</ab>
+<ab xml:id="s63" xml:lang="he">עַתָּה לְזִיפָה אֵלְכָה, אַגִּידָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s63">Now I will go to Zifah, I will tell</ab>
+<ab xml:id="s64" xml:lang="he">כִּי בוֹ שְׁלוֹמִית בֹּגְדָה מִרְשַׁעַת;232</ab>
+<ab type="translation" xml:lang="en" corresp="#s64">that Shelomit, a wicked traitor, deals treacherously with him232;</ab>
+<ab xml:id="s65" xml:lang="he">אַךְ אֵלְכָה מַהֵר, וְלֹא תַגִּיעַ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s65">but I will go quickly, so that she does not arrive</ab>
+<ab xml:id="s66" xml:lang="he">טֶרֶם אֲשֶׁר אָבֹא אֲנִי, בַּת־שׁוּעַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s66">before I come, Bat-Shua.</ab>
+<ab xml:id="s67" xml:lang="he">ענין ו</ab>
+<ab type="translation" xml:lang="en" corresp="#s67">Scene 6</ab>
+<ab xml:id="s68" xml:lang="he">(עדה ושלום)</ab>
+<ab type="translation" xml:lang="en" corresp="#s68">(Adah and Shalom)</ab>
+<ab xml:id="s69" xml:lang="he">עדה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s69">Adah:</ab>
+<ab xml:id="s70" xml:lang="he">שָׁלוֹם יְדִידִי! הֵן אֲנִי עָשִׂיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s70">Shalom, my beloved! See, I have done</ab>
+<ab xml:id="s71" xml:lang="he">אֶת־כָּל־אֲשֶׁר הִשִּׂיגָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s71">all that my hand</ab>
+<ab xml:id="s72" xml:lang="he">יָדִי לְהוֹעִילֶךָ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s72">could reach to help you;</ab>
+<ab xml:id="s73" xml:lang="he">לוּ עוֹד עֲשׂה יָכֹלְתִּי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s73">if I could do still more,</ab>
+<ab xml:id="s74" xml:lang="he">לֹא־אֶעֱזֹב; אַךְ הֶרֶב233</ab>
+<ab type="translation" xml:lang="en" corresp="#s74">I would not leave off233; but greatly</ab>
+<ab xml:id="s75" xml:lang="he">תַּקְשֶׁה לְבָבָהּ סֶלָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s75">she hardens her heart forever,</ab>
+<ab xml:id="s76" xml:lang="he">רַעְיָתְךָ הַזֹּאת אֲשֶׁר אָהָבְתָּ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s76">this beloved of yours whom you have loved.</ab>
+<ab xml:id="s77" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s77">Shalom:</ab>
+<ab xml:id="s78" xml:lang="he">הֵן זֶה קְשִׁי יוֹמִי, אֲשֶׁר כָּאֶבֶן</ab>
+<ab type="translation" xml:lang="en" corresp="#s78">See, this is the hardness of my day, that like stone</ab>
+<ab xml:id="s79" xml:lang="he">יַקְשֶׁה לְבָבָהּ בָּהּ לְהַכְעִיסֵנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s79">she hardens her heart against me, to vex me.</ab>
+<ab xml:id="s80" xml:lang="he">מָה אֶעֱשֶׂה? הֵן זֶה לְבַד נָתָנוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s80">What shall I do? See, this alone they have given,</ab>
+<ab xml:id="s81" xml:lang="he">בֵּין־כּוֹכְבֵי מָרוֹם לְנַפְשִׁי חֵלֶק:</ab>
+<ab type="translation" xml:lang="en" corresp="#s81">among the stars on high, as a portion to my soul:</ab>
+<ab xml:id="s82" xml:lang="he">אִם־הִיא לְבָבָהּ סֶלַע</ab>
+<ab type="translation" xml:lang="en" corresp="#s82">if she makes her heart a rock</ab>
+<ab xml:id="s83" xml:lang="he">תָּשִׁית לְעַנּוֹתִי, אֲנִי כָמוֹהָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s83">to afflict me, I, like her,</ab>
+<ab xml:id="s84" xml:lang="he">אָשִׁית לְבָבִי סֶלַע</ab>
+<ab type="translation" xml:lang="en" corresp="#s84">will make my heart a rock</ab>
+<ab xml:id="s85" xml:lang="he">לָשֵׂאת כְּאֵבִי נֶצַח.</ab>
+<ab type="translation" xml:lang="en" corresp="#s85">to bear my pain forever.</ab>
+<ab xml:id="s86" xml:lang="he">עדה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s86">Adah:</ab>
+<ab xml:id="s87" xml:lang="he">שָׁלוֹם יְדִידִי, הֵן חֲכַם־לֵב אָתָּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s87">Shalom, my beloved, see, you are wise of heart;</ab>
+<ab xml:id="s88" xml:lang="he">הִנֵּה כְבָר יָדַעְתָּ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s88">see, you already know,</ab>
+<ab xml:id="s89" xml:lang="he">&quot;כִּי לֹא לְרַחֵם גֶּבֶר</ab>
+<ab type="translation" xml:lang="en" corresp="#s89">&quot;that a man is not to be pitied</ab>
+<ab xml:id="s90" xml:lang="he">&quot;חָפֵץ בְּחָלְיוֹ וַאֲרוּכָה יִבֶז.</ab>
+<ab type="translation" xml:lang="en" corresp="#s90">&quot;who delights in his sickness and despises the cure.</ab>
+<ab xml:id="s91" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s91">Shalom:</ab>
+<ab xml:id="s92" xml:lang="he">מַה־זֹּאת וּבֹזֶה אָנִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s92">What is this? And do I despise</ab>
+<ab xml:id="s93" xml:lang="he">&quot;הַיּוֹם אֲרוּכָתִי? עֲדָה, מָה אֵלֶּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s93">&quot;today my cure? Adah, what are these things?</ab>
+<ab xml:id="s94" xml:lang="he">עדה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s94">Adah:</ab>
+<ab xml:id="s95" xml:lang="he">הֵן יֵשׁ לְאֵל יָדֶךָ234</ab>
+<ab type="translation" xml:lang="en" corresp="#s95">See, it is in the power of your hand [Gen 31:29]234</ab>
+<ab xml:id="s96" xml:lang="he">לִמְצֹא אֲרוּכָה לָךְ, וְתַעַזְבֶנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s96">to find a cure for yourself, and you forsake it.</ab>
+<ab xml:id="s97" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s97">Shalom:</ab>
+<ab xml:id="s98" xml:lang="he">לֹא אֵדְעָה מָה אֵלֶּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s98">I do not know what these things are;</ab>
+<ab xml:id="s99" xml:lang="he">אִמְרִי, אֲשֶׁר אָבִינָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s99">speak, that I may understand.</ab>
+<ab xml:id="s100" xml:lang="he">עדה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s100">Adah:</ab>
+<ab xml:id="s101" xml:lang="he">רַק תַּאֲוָה תָמִיר, וְנִרְפָּא אָתָּה.235</ab>
+<ab type="translation" xml:lang="en" corresp="#s101">Only exchange your desire235, and you are healed.</ab>
+<ab xml:id="s102" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s102">Shalom:</ab>
+<ab xml:id="s103" xml:lang="he">אִמְרִי אֲשֶׁר אָמִירָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s103">Say that I should exchange:</ab>
+<ab xml:id="s104" xml:lang="he">נַפְשִׁי וְלִבִּי טֶרֶם.236</ab>
+<ab type="translation" xml:lang="en" corresp="#s104">my soul and my heart first236.</ab>
+<ab xml:id="s105" xml:lang="he">עדה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s105">Adah:</ab>
+<ab xml:id="s106" xml:lang="he">אַךְ לֹא כְבָר אָמַרְתִּי</ab>
+<ab type="translation" xml:lang="en" corresp="#s106">But did I not already say</ab>
+<ab xml:id="s107" xml:lang="he">כִּי יֵשׁ לְאֵל יָדֶךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s107">that it is in the power of your hand</ab>
+<ab xml:id="s108" xml:lang="he">לִמְצֹא אֲרוּכָה לָךְ, וְתַעַזְבֶנָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s108">to find a cure for yourself, and you forsake it?</ab>
+<ab xml:id="s109" xml:lang="he">אוֹיַבְתְּךָ תִּרְדֹּף אֲשֶׁר צָמֵאָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s109">You pursue your enemy, who thirsts</ab>
+<ab xml:id="s110" xml:lang="he">לִרְאוֹת נְקָמָה מִמְּךָ, הַנִּיחַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s110">to see vengeance on you, leaving</ab>
+<ab xml:id="s111" xml:lang="he">עַלְמָה אֲשֶׁר רַק־עַל־יְדִידוּתֶךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s111">a maiden who only for love of you</ab>
+<ab xml:id="s112" xml:lang="he">אֶל־שַׁעֲרֵי מוֹתָהּ כְּבָר הִגִּיעָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s112">has already come to the gates of her death. [Ps 107:18]</ab>
+<ab xml:id="s113" xml:lang="he">אָנָּא חֲדַל, שָׁלוֹם, חֲדַל מֵאֵלֶּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s113">I pray, cease, Shalom, cease from these things;</ab>
+<ab xml:id="s114" xml:lang="he">אָנָּא עֲזֹב נָא רֶגֶל</ab>
+<ab type="translation" xml:lang="en" corresp="#s114">I pray, leave, I pray, the foot</ab>
+<ab xml:id="s115" xml:lang="he">גֵאֶה אֲשֶׁר יָנוּס וְיַעַזְבֶךָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s115">of pride [Ps 36:12] that flees and forsakes you,</ab>
+<ab xml:id="s116" xml:lang="he">וּלְחֵיקֵךְ הַקְרֵב, כְּצֵל הוֹלֶכֶת237</ab>
+<ab type="translation" xml:lang="en" corresp="#s116">and bring near to your bosom237 the one who like a shadow walks</ab>
+<ab xml:id="s117" xml:lang="he">רַק אַחֲרֶיךָ סֶלָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s117">only after you forever,</ab>
+<ab xml:id="s118" xml:lang="he">עַלְמָה אֲשֶׁר אֵלֶיךָ</ab>
+<ab type="translation" xml:lang="en" corresp="#s118">a maiden who to you</ab>
+<ab xml:id="s119" xml:lang="he">שִׁפְחָה לְעוֹלָמִים הֱיוֹת חָפֵצָה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s119">desires to be a maidservant forever,</ab>
+<ab xml:id="s120" xml:lang="he">אֶל־אוֹת תְּנוּפַת־יָד אֲשֶׁר תָּרִימָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s120">who at the sign of the waving of the hand that you raise</ab>
+<ab xml:id="s121" xml:lang="he">תָּרוּץ לְמִשְׁמַעְתֶּךָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s121">will run to your bidding,</ab>
+<ab xml:id="s122" xml:lang="he">אִם קֹר וְאִם חֹם הוּא, וְיוֹם וָלָיְלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s122">whether it is cold or heat, and day and night. [Gen 8:22]</ab>
+<ab xml:id="s123" xml:lang="he">זֹאת נַחֲלַת שַׁדַּי אֲשֶׁר בָּאַתְךָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s123">This is the inheritance from the Almighty [Job 31:2] that has come to you;</ab>
+<ab xml:id="s124" xml:lang="he">אַל תַּעֲזֹב אוֹתָהּ, וְאַל תִּבְזֶנָּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s124">do not forsake it, and do not despise it;</ab>
+<ab xml:id="s125" xml:lang="he">כִּי־לֹא סְגוֹר תַּחְתֶּיהָ238</ab>
+<ab type="translation" xml:lang="en" corresp="#s125">for gold cannot be given in exchange for it238 [Job 28:15]</ab>
+<ab xml:id="s126" xml:lang="he">יֻתַּן וְיַעַרְכֶנָּה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s126">nor be equal to it [Job 28:17]:</ab>
+<ab xml:id="s127" xml:lang="he">לָשׂוּשׂ בְּאֵין־עָמָל וְאֵין־מַרְשִׁיעַ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s127">to rejoice without toil and with none to condemn.</ab>
+<ab xml:id="s128" xml:lang="he">שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s128">Shalom:</ab>
+<ab xml:id="s129" xml:lang="he">מִי זֹאת כְּבָר לֹא־אֵדְעָה אָנֹכִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s129">Who she is, I already do not know.</ab>
+<ab xml:id="s130" xml:lang="he">אָמְנָם דְּעִי, כִּי כַאֲשֶׁר הָיָתָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s130">But know that, just as Shelomit was</ab>
+<ab xml:id="s131" xml:lang="he">רֵאשִׁית יְדִידוּתִי שְׁלוֹמִית, תֶּהִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s131">the beginning of my love, she will be,</ab>
+<ab xml:id="s132" xml:lang="he">אִם־תֶּאֱהַב אוֹתִי וְאִם תִּבְזֵנִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s132">whether she loves me or despises me,</ab>
+<ab xml:id="s133" xml:lang="he">גַּם־סוֹף וְתַכְלִית לוֹ;וְלֹא אֵדָעָה239</ab>
+<ab type="translation" xml:lang="en" corresp="#s133">also its end and its goal239; and I will not know</ab>
+<ab xml:id="s134" xml:lang="he">מִבַּלְעֲדֵי אוֹתָהּ אֲהָבִים סֶלָה.240</ab>
+<ab type="translation" xml:lang="en" corresp="#s134">love apart from her240, forever.</ab>
+<ab xml:id="s135" xml:lang="he">ענין ז</ab>
+<ab type="translation" xml:lang="en" corresp="#s135">Scene 7</ab>
+<ab xml:id="s136" xml:lang="he">(זיפה, איה בבית זיפה)</ab>
+<ab type="translation" xml:lang="en" corresp="#s136">(Zifah, Ayah, in Zifah&#x27;s house)</ab>
+<ab xml:id="s137" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s137">Zifah:</ab>
+<ab xml:id="s138" xml:lang="he">מַה־לָּךְ בְּבֵיתִי?</ab>
+<ab type="translation" xml:lang="en" corresp="#s138">What are you doing in my house?</ab>
+<ab xml:id="s139" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s139">Ayah:</ab>
+<ab xml:id="s140" xml:lang="he">הָהּ לְבַב הָאֶבֶן!</ab>
+<ab type="translation" xml:lang="en" corresp="#s140">Ah, heart of stone! [Ezek 11:19]</ab>
+<ab xml:id="s141" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s141">Zifah:</ab>
+<ab xml:id="s142" xml:lang="he">גַּם פֹּה בְאַנְחוֹתַיִךְ</ab>
+<ab type="translation" xml:lang="en" corresp="#s142">Here too with your sighs</ab>
+<ab xml:id="s143" xml:lang="he">נַפְשִׁי לְעֵנּוֹת בָּאת בְּדִבְרֵי רוּחַ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s143">have you come to afflict my soul with words of wind [Job 16:3]?</ab>
+<ab xml:id="s144" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s144">Ayah:</ab>
+<ab xml:id="s145" xml:lang="he">הֵן לֹא לְעַנּוֹתֶךָ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s145">See, not to afflict you,</ab>
+<ab xml:id="s146" xml:lang="he">אַכְזָר יְדִידִי, בָּאתִי;</ab>
+<ab type="translation" xml:lang="en" corresp="#s146">cruel beloved, have I come;</ab>
+<ab xml:id="s147" xml:lang="he">כִּי לַחְשׂךְ מִמָּוֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s147">but to keep you back from death [Ps 78:50],</ab>
+<ab xml:id="s148" xml:lang="he">אוֹתְךָ, וְלֹא תִגְוַע בְּבֹגֵד קָשֶׁר.241</ab>
+<ab type="translation" xml:lang="en" corresp="#s148">you, so that you do not perish by a treacherous plot241.</ab>
+<ab xml:id="s149" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s149">Zifah:</ab>
+<ab xml:id="s150" xml:lang="he">מֶה־תֹּאמְרִי?</ab>
+<ab type="translation" xml:lang="en" corresp="#s150">What are you saying?</ab>
+<ab xml:id="s151" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s151">Ayah:</ab>
+<ab xml:id="s152" xml:lang="he">כִּי לַחְשׂךְ מִמָּוֶת</ab>
+<ab type="translation" xml:lang="en" corresp="#s152">That to keep back from death</ab>
+<ab xml:id="s153" xml:lang="he">אֶת־נַפְשְׁךָ הַיּוֹם הֲלוֹם הִנֵּנִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s153">your soul, here I am today.</ab>
+<ab xml:id="s154" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s154">Zifah:</ab>
+<ab xml:id="s155" xml:lang="he">מַה־תֹּאמְרִי? מַה־קָּשֶׁר?</ab>
+<ab type="translation" xml:lang="en" corresp="#s155">What are you saying? What plot?</ab>
+<ab xml:id="s156" xml:lang="he">מַה־בּוֹגְדִים? מָה אֵלֶּה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s156">What traitors? What are these things?</ab>
+<ab xml:id="s157" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s157">Ayah:</ab>
+<ab xml:id="s158" xml:lang="he">נֶפֶשׁ אֲשֶׁר יָקָרָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s158">A soul who is dearer</ab>
+<ab xml:id="s159" xml:lang="he">מִנַּפְשְׁךָ אֵלֶיךָ242</ab>
+<ab type="translation" xml:lang="en" corresp="#s159">than your own soul, to you242</ab>
+<ab xml:id="s160" xml:lang="he">אֶת־נַפְשְׁךָ צֹדָה, וְגַם לָכָדָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s160">is hunting your soul [Prov 6:26], and would also have caught</ab>
+<ab xml:id="s161" xml:lang="he">אֹותָה כְּבָר, לוּ עַד־הֲלוֹם לֹא־בָאתִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s161">it already, had I not come here.</ab>
+<ab xml:id="s162" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s162">Zifah:</ab>
+<ab xml:id="s163" xml:lang="he">מִי־זֹאת? הֲלֹא תַגִּידִי?</ab>
+<ab type="translation" xml:lang="en" corresp="#s163">Who is she? Will you not tell?</ab>
+<ab xml:id="s164" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s164">Ayah:</ab>
+<ab xml:id="s165" xml:lang="he">אַךְ־זֹאת שְׁלוֹמִית הִיא, אֲשֶׁר שׁוֹלַחַת</ab>
+<ab type="translation" xml:lang="en" corresp="#s165">It is Shelomit, she who sends</ab>
+<ab xml:id="s166" xml:lang="he">הַיּוֹם לְךָ לָבוּשׁ מְגָדִים מָוֶת.</ab>
+<ab type="translation" xml:lang="en" corresp="#s166">you today death in a garment of sweet things.</ab>
+<ab xml:id="s167" xml:lang="he">רַעְיָתְךָ זֹאת הִיא אֲשֶׁר אָהָבְתָּ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s167">This is your beloved whom you have loved;</ab>
+<ab xml:id="s168" xml:lang="he">זה־לך שכר־היום ידידות243</ab>
+<ab type="translation" xml:lang="en" corresp="#s168">this is your day&#x27;s wage of friendship243.</ab>
+<ab xml:id="s169" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s169">Zifah:</ab>
+<ab xml:id="s170" xml:lang="he">שָׁקֶר!</ab>
+<ab type="translation" xml:lang="en" corresp="#s170">A lie!</ab>
+<ab xml:id="s171" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s171">Ayah:</ab>
+<ab xml:id="s172" xml:lang="he">שֶׁקֶר? הֲלֹא תִרְאֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s172">A lie? Will you not see?</ab>
+<ab xml:id="s173" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s173">Zifah:</ab>
+<ab xml:id="s174" xml:lang="he">וּמַה־זֶּה ארֶא?</ab>
+<ab type="translation" xml:lang="en" corresp="#s174">And what is it I shall see?</ab>
+<ab xml:id="s175" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s175">Ayah:</ab>
+<ab xml:id="s176" xml:lang="he">תִּרְאֶה אֲשֶׁר תָּבִיא לְךָ בַּת־שׁוּעַ</ab>
+<ab type="translation" xml:lang="en" corresp="#s176">You will see the gift that Bat-Shua will bring you</ab>
+<ab xml:id="s177" xml:lang="he">מֵאֵת שְׁלוֹמִית שַׁי, וְתִבְחָנֶנּוּ</ab>
+<ab type="translation" xml:lang="en" corresp="#s177">from Shelomit, and you will test it,</ab>
+<ab xml:id="s178" xml:lang="he">אִם לֹא בְתוֹכוֹ רוֹשׁ.</ab>
+<ab type="translation" xml:lang="en" corresp="#s178">whether there is not poison in it.</ab>
+<ab xml:id="s179" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s179">Zifah:</ab>
+<ab xml:id="s180" xml:lang="he">הֲלֹא נַבְחִינָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s180">Surely we will test it.</ab>
+<ab xml:id="s181" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s181">Ayah:</ab>
+<ab xml:id="s182" xml:lang="he">תִּרְאֶה, יְדִיד אַכְזָר, אֲשֶׁר אָהַבְתָּ;</ab>
+<ab type="translation" xml:lang="en" corresp="#s182">You will see, cruel friend, whom you loved;</ab>
+<ab xml:id="s183" xml:lang="he">תַּבִּיט אֲשֶׁר מָאָסְתָּ:</ab>
+<ab type="translation" xml:lang="en" corresp="#s183">you will look at whom you despised:</ab>
+<ab xml:id="s184" xml:lang="he">רַעְיָתְךָ לָךְ תֶּאֱרֹב לַנָּפֶשׁ,</ab>
+<ab type="translation" xml:lang="en" corresp="#s184">your beloved lies in wait for your life,</ab>
+<ab xml:id="s185" xml:lang="he">אוֹיַבְתְּךָ תַּצִּילְךָ מִמֶּנָּה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s185">your enemy saves you from her.</ab>
+<ab xml:id="s186" xml:lang="he">אַךְ אִם־אֱמֶת זֹאת הִיא, לְתָעֵב תֹּסֶף</ab>
+<ab type="translation" xml:lang="en" corresp="#s186">But if this is true, will you continue to abhor</ab>
+<ab xml:id="s187" xml:lang="he">אוֹתִי כְמֵאָז? אוֹ בְךָ אָגִילָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s187">me as before? Or shall I rejoice in you?</ab>
+<ab xml:id="s188" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s188">Zifah:</ab>
+<ab xml:id="s189" xml:lang="he">אֶרְאֶה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s189">I will see.</ab>
+<ab xml:id="s190" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s190">Ayah:</ab>
+<ab xml:id="s191" xml:lang="he">וּמָה תִרְאֶה? הֲזֶה תָּשִׁיבָה</ab>
+<ab type="translation" xml:lang="en" corresp="#s191">And what will you see? Is this what you will return</ab>
+<ab xml:id="s192" xml:lang="he">אֵלַי גְּמוּל, אַחַר אֲשֶׁר פָּדִיתִי</ab>
+<ab type="translation" xml:lang="en" corresp="#s192">to me as recompense, after I have redeemed</ab>
+<ab xml:id="s193" xml:lang="he">אֶת־נַפְשְׁךָ מִמָּוֶת?</ab>
+<ab type="translation" xml:lang="en" corresp="#s193">your soul from death?</ab>
+<ab xml:id="s194" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s194">Zifah:</ab>
+<ab xml:id="s195" xml:lang="he">אַל־תִּירְאִי; כִּי אִם אֱמֶת זֹאת תֶּהִי,</ab>
+<ab type="translation" xml:lang="en" corresp="#s195">Do not fear; for if this proves true,</ab>
+<ab xml:id="s196" xml:lang="he">לֹא־אֶשְׁכְּחָהָ חַסְדֵּךְ, אֲחוֹתִי, סֶלָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s196">I will not forget your kindness, my sister, ever.</ab>
+<ab xml:id="s197" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s197">Ayah:</ab>
+<ab xml:id="s198" xml:lang="he">אַךְ תֶּאֱהַב אוֹתִי בְכָל לִבֶּךָ?</ab>
+<ab type="translation" xml:lang="en" corresp="#s198">But will you love me with all your heart?</ab>
+<ab xml:id="s199" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s199">Zifah:</ab>
+<ab xml:id="s200" xml:lang="he">אַל־תִּירְאִי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s200">Do not fear.</ab>
+<ab xml:id="s201" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s201">Ayah:</ab>
+<ab xml:id="s202" xml:lang="he">הִשָּׁבְעָה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s202">Swear.</ab>
+<ab xml:id="s203" xml:lang="he">זיפה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s203">Zifah:</ab>
+<ab xml:id="s204" xml:lang="he">נִשְׁבָּעְתּי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s204">I have sworn.</ab>
+<ab xml:id="s205" xml:lang="he">איה:</ab>
+<ab type="translation" xml:lang="en" corresp="#s205">Ayah:</ab>
+<ab xml:id="s206" xml:lang="he">אִם־כֵּן בְּזֹאת חַיַּי תְּלוּאִים הֵמָּה;</ab>
+<ab type="translation" xml:lang="en" corresp="#s206">If so, on this my life hangs [Deut 28:66];</ab>
+<ab xml:id="s207" xml:lang="he">אַךְ בָּאֱמֶת נִתְלוּ, וּמָה אָגוּרָה?</ab>
+<ab type="translation" xml:lang="en" corresp="#s207">but it hangs on the truth, and what shall I fear?</ab>
+<ab xml:id="s208" xml:lang="he">תִּצְמַח אֱמֶת, תִּצְמַח, וְיִשְׁעִי יָחַד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s208">Let truth spring up [Ps 85:12], let it spring up, and my salvation together.</ab>
+</div>
+</body></text>
+</TEI>

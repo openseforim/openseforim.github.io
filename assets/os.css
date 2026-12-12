@@ -351,7 +351,7 @@ html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);fo
 .os-cat-list{list-style:none;margin:0;padding:0}
 .os-cat-list li{border-bottom:1px solid var(--os-line)}
 .os-cat-empty{color:var(--os-muted);margin:24px 0}
-html:not(#os) a.os-ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) 5.2em minmax(0,3.2fr);gap:4px 20px;align-items:baseline;
+html:not(#os) a.os-ct{display:grid;grid-template-columns:minmax(0,4.6fr) minmax(0,3.3fr) 5.2em minmax(0,4.6fr);gap:4px 20px;align-items:baseline;
   padding:9px 10px;margin:0 -10px;border-radius:6px;text-decoration:none;color:var(--os-fg)}
 html:not(#os) a.os-ct:hover,html:not(#os) a.os-ct:focus-visible{background:var(--os-card)}
 a.os-ct .ti{display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-width:0}
@@ -363,7 +363,7 @@ a.os-ct :is(.au,.lg){font:13px/1.45 var(--os-sans);color:var(--os-muted)}
 a.os-ct .au b{font-weight:400;color:var(--os-fg)}
 a.os-ct .au .lgm{display:none}
 a.os-ct .sx{display:flex;gap:6px;align-items:baseline;min-width:0;font:12px/1.4 var(--os-sans);color:var(--os-muted)}
-a.os-ct .sx .ex{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+a.os-ct .sx .ex{min-width:0;overflow-wrap:anywhere}
 a.os-ct .sm{grid-column:1/-1;font-size:.9rem;opacity:.8;display:none}
 .os-cat-sum a.os-ct .sm{display:block}
 /* the status mark: complete is quiet, in progress has the accent colour */

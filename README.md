@@ -16,9 +16,15 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
 
   A site with its own palette (Defus) adds `class="os-own-palette"` to `<html>`. Pages still work without
   these files (for example in a local preview); they only lose the strip and the shared colours.
-- Add a work: give its repo a `work.json`, add it to `WORKS` in `build.py`, run `py -3.13 build.py`.
+- Add a work: give its repo a `work.json`, add it to `WORKS` in `build.py`, and to `GROUPS` (its subject on the home
+  page) and `YEAR` (the year it was written or first printed), then run `py -3.13 build.py`. A work that is not in
+  `GROUPS` goes to "Other" at the end of the home page; a work with no `YEAR` goes last in its subject.
   The whole procedure, from candidate to live reader: [NEW_READER.md](NEW_READER.md).
-- `build.py` makes `index.html` (cards), `works.json` and `sitemap.xml` from each reader's `work.json`.
+- `build.py` makes `index.html`, `works.json` and `sitemap.xml` from each reader's `work.json`. The home page is one
+  list, one row for each work, by subject and by year in each subject; `assets/os-home.js` gives the find box, the
+  order (subject, period, title) and the filters for status and language. A row shows `short_title` (or `title`),
+  `title_he`, `author`, the language (`source_lang`; Hebrew if there is none) and `status_label`: a label that
+  starts with "In progress" gets the in-progress mark, and the text after " · " is the extent.
 - `tools/export.py` writes `downloads/<slug>/<slug>.txt|.tei.xml|.epub` from a work's built pages (build.py runs it for
   every text work; `py -3.13 build.py --no-export` skips it). The footer of each work links them.
 - `tools/postbuild.py` (run by every reader's build; the build stops if it fails) writes the head tags (canonical, Open

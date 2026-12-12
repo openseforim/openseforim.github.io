@@ -158,12 +158,14 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       and OCR experiments. `LICENSE` (CC BY-SA 4.0 for texts and translation; MIT for code where the repo has much code),
       README with status table, sources, method, layout, licence.
 - [ ] GitHub Pages from `main` `/docs`; topics `judaica`, `hebrew`, `open-seforim`, `translation`.
-- [ ] Site: add the slug to `WORKS` in `build.py`, run `tools/citation_files.py`, then `build.py`
-      (cards, `works.json`, sitemap, downloads), then `tools/check_downloads.py`.
+- [ ] Site: add the slug to `WORKS` in `build.py`, to one subject in `GROUPS`, and to `YEAR` (the year the work was
+      written or first printed; it gives the order in the subject and the period). Without these the work goes
+      to "Other" at the end of the home page. Run `tools/citation_files.py`, then `build.py`
+      (home page list, `works.json`, sitemap, downloads), then `tools/check_downloads.py`.
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
 - [ ] Candidates: `status: started` and `reader:` URL; push; the site build updates /next/.
-- [ ] Check live after the Pages builds: rows, links, notes, canonical URL, landing card, /next/, downloads.
+- [ ] Check live after the Pages builds: rows, links, notes, canonical URL, the row on the home page (subject, status, language), /next/, downloads.
 
 ## 8. After publishing
 

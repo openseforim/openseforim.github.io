@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Joseph Karo, Maggid Meisharim: Job</title>
+<author>Joseph Karo</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/maggid-meisharim/part-47.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Vilna 1875; scan of the University of Toronto copy (archive.org) <ref target="https://archive.org/details/sefermagidmeshar00karouoft">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Hebrew and English in aligned rows; Hebrew read from the scan, with the typed text of Sefaria as a draft. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/maggid-meisharim/part-47.html"><head>Job</head>
+<ab xml:id="s1" xml:lang="he">איוב סימן לב</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Job, Section 32</ab>
+<ab xml:id="s2" xml:lang="he">אור ליום ז&#x27; ה&#x27; לניסן ה&#x27; עמך וגו&#x27; הלא שדרוני לאלפותך ולגלאה לך רזא יקירא בהן כל אלה יפעל אל פעמים שלש עם גבר דהא איכא למידק מאי פעמים שלש אי תלת זמנין איהו דמגלגל הל&quot;ל הן כל אלה יפעל אל שלש פעמים עם גבר מאי פעמים. ותו מאי עם גבר. ותו דכתיב על שלשה פשעי ישראל ועל ארבעה לא אשיבנו דמשמע דארבעה זימנין והכא קאמר תלתא. אבל רזא דמלתא דלגברא דהוא דחיל חטאין מגלגל ג&#x27; פעמים לזככה יתיה אבל למאן דלאו איהו דחיל חטאין לא מגלגלי אלא תרין זימנין כי היכי דלא יתקלקל בזמנא תליתאה ויצא שכרו בהפסדו וזהו שאמר שלש עם גבר דהיינו דחיל חטאין כמא דמתרגמינן איש חיל ומאי דכתיב ועל ארבעה לא אשיבנו היינו לציבור ובכן ואתה שלום:</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">On the eve of the seventh day, the 5th of Nisan. The Lord is with you, etc. Have they not sent me to teach you and to reveal to you a precious secret in: Behold, all these things God does twice, three times with a man [Job 33:29]? For there is to examine: what is &quot;twice, three times&quot; [pa&#x27;amayim shalosh]? If it is three times that He makes [a man] revolve [in transmigration], it should have said: Behold, all these things God does three times with a man; what is &quot;twice&quot;? And further: what is with a man [gever]? And further, for it is written: For three transgressions of Israel, and for four, I will not revoke it [Amos 2:6], which implies four times, and here it says three. But the secret of the matter: a man who fears sin, He makes revolve three times, to purify him; but one who does not fear sin, they make revolve only two times, so that he will not be spoiled the third time and his reward go out in his loss [cf. Mishnah Avot 5:11]; and this is what it says, three times with a gever, that is, one who fears sin, as we translate a man of valour [ish ḥayil] [cf. Onkelos Exod 18:21, gevarin deḥila, God-fearing men]. And what is written: and for four I will not revoke it, that is for a community. And so: and you, peace:</ab>
+<ab xml:id="s3" xml:lang="he">תם ונשלם שבח לאל בורא עולם.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Finished and completed; praise to God, Creator of the world.</ab>
+<ab xml:id="s4" xml:lang="he">ותשלם המלאכה יפה ומפוארה בעזה&quot;י ביום טוב מנחם שנת מלוא כף נחת לפ&quot;ק. ע&quot;י המגיה העוסק במלאכת שמים בנציון בלא&quot;א הרב וכו&#x27; מו&quot;ה ירמיהו עקיבא זצ&quot;ל אלפס מילידי ווילנא.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">And the work was completed, fine and splendid, with the help of God, on the good [tov; = 17] day of Menaḥem [Av], the year a handful of quietness [melo khaf naḥat, Eccl 4:6; = 635, 1875] by the short count; by the proofreader, who is engaged in the work of heaven, Ben-Zion, son of my lord my father, the rabbi, etc., our teacher R. Jeremiah Akiva, may the memory of the righteous be for a blessing, Alfes, of the natives of Vilna.</ab>
+</div>
+</body></text>
+</TEI>

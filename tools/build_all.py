@@ -31,7 +31,7 @@ BUILDS = {
     "maagal-tov": "scripts/build_site.py", "weiss": "scripts/build_site.py",
     "frankel-mevo": "scripts/build_site.py", "frankel-darkhe": "scripts/build_site.py",
     "glikl": "scripts/build_site.py", "iggerot-kenaot": "scripts/build_site.py",
-    "even-bohan": "scripts/build_site.py", "ari-nohem": "scripts/build_site.py",
+    "even-bohan": "scripts/build_site.py", "ari-nohem": "scripts/build_site.py", "maggid-meisharim": "scripts/build_site.py",
     "kaftor-va-ferah": "scripts/build_site.py", "maaseh-shimshon": "scripts/build_site.py", "migdal-oz": "scripts/build_site.py",
     "mishnat-eretz-yisrael": "scripts/build_site.py",
     "hyman": "pipeline/build_site.py",  # the machine-translation pages (mt/) come from ..\hyman-mt-test\build_site.py

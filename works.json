@@ -224,6 +224,36 @@
   },
   {
     "schema": 1,
+    "slug": "maggid-meisharim",
+    "order": 29,
+    "kind": "translation",
+    "title": "Joseph Karo, *Maggid Meisharim*",
+    "short_title": "*Maggid Meisharim*",
+    "title_he": "מגיד משרים",
+    "author": "Joseph Karo (1488–1575)",
+    "source_lang": "Hebrew and Aramaic",
+    "status_label": "In progress · the preface and the Admonitions (pp. 3–7 of 104)",
+    "start": "part-01.html",
+    "start_label": "The publisher's preface",
+    "summary": "The mystical diary of the author of the Shulḥan Arukh: what his heavenly maggid said to him at night, with an English translation.",
+    "base_edition": {
+      "label": "Vilna 1875; scan of the University of Toronto copy (archive.org)",
+      "scan_url": "https://archive.org/details/sefermagidmeshar00karouoft",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Hebrew and English in aligned rows; Hebrew read from the scan, with the typed text of Sefaria as a draft.",
+    "cite": "Joseph Karo, *Maggid Meisharim*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/maggid-meisharim/",
+    "repo": "https://github.com/openseforim/maggid-meisharim",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "maagal-tov",
     "order": 30,
     "kind": "translation",

@@ -28,6 +28,7 @@ WORKS = {
     "migdal-oz": ("migdal-oz", "docs"),
     "iggerot-kenaot": ("iggerot-kenaot", "docs"),
     "ari-nohem": ("ari-nohem", "docs"),
+    "maggid-meisharim": ("maggid-meisharim", "docs"),
     "mishnat-eretz-yisrael": ("mishnat-eretz-yisrael", "docs"),
     "kaftor-va-ferah": ("kaftor-va-ferah", "docs"),
     "maagal-tov": ("maagal-tov", "docs"),
@@ -45,7 +46,7 @@ WORKS = {
 # the home page groups works by subject; a work not listed here goes to "Other"
 GROUPS = [
     ("Rabbinic history and the Talmud", ["weiss", "hyman", "meiri-avot-introduction", "meor-einayim", "frankel-mevo", "frankel-darkhe",
-                                         "iggerot-kenaot", "ari-nohem", "mishnat-eretz-yisrael", "kaftor-va-ferah"]),
+                                         "iggerot-kenaot", "ari-nohem", "maggid-meisharim", "mishnat-eretz-yisrael", "kaftor-va-ferah"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Hebrew literature", ["tahkemoni", "immanuel", "even-bohan", "maaseh-shimshon", "migdal-oz"]),
     ("Animals and plants of the Bible and the Talmud", ["bochart", "lewysohn", "loew"]),

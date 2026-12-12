@@ -29,6 +29,14 @@
   }
   apply(theme);
 
+  // Referrer policy: a link to another site (Sefaria, a library's scan) sends no referrer; links inside the site
+  // keep it. Pages built since 12-Dec-2026 have the tag in <head> (tools/postbuild.py); this covers the older ones.
+  if (!document.querySelector('meta[name="referrer"]')) {
+    var rp = document.createElement('meta');
+    rp.name = 'referrer'; rp.content = 'same-origin';
+    document.head.appendChild(rp);
+  }
+
   if (GOATCOUNTER && location.hostname === 'openseforim.org') {
     var gc = document.createElement('script');
     gc.async = true; gc.src = 'https://gc.zgo.at/count.js';

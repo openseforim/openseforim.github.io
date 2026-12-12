@@ -37,7 +37,9 @@ EARLY_BLOCK = re.compile(r"<!--os:early-->.*?<!--/os:early-->", re.S)
 # First thing in <head>, before any stylesheet: applies the saved theme (with a matching color-scheme meta, so the
 # blank page before the first paint is not in the device's colours), text size and Hebrew font.
 # Keys and fonts match assets/os.js. Bochart's old 'bh-size' choice is taken over once.
-EARLY = ("<!--os:early--><script>(function(){try{var d=document.documentElement,L=localStorage,"
+# The referrer policy: a link to another site (Sefaria, a library's scan) sends no referrer; links inside the site
+# keep it. assets/os.js sets the same policy for a page that was built before 12-Dec-2026.
+EARLY = ("<!--os:early--><meta name=\"referrer\" content=\"same-origin\"><script>(function(){try{var d=document.documentElement,L=localStorage,"
          "t=L.getItem('os-theme')||'auto';if(t==='paper'&&d.classList.contains('os-own-palette'))t='light';"
          "if(t!=='auto')d.setAttribute('data-theme',t);var m=document.createElement('meta');m.name='color-scheme';"
          "m.content=t==='dark'?'dark':t==='auto'?'light dark':'light';document.head.appendChild(m);"

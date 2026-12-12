@@ -43,16 +43,29 @@ WORKS = {
     "barhebraeus": ("barhebraeus-chronography", "docs"),
     "defus": ("defus", "."),
 }
-# the home page groups works by subject; a work not listed here goes to "Other"
+# the home page lists the works by subject; a work not listed here goes to "Other"
 GROUPS = [
-    ("Rabbinic history and the Talmud", ["weiss", "hyman", "meiri-avot-introduction", "meor-einayim", "frankel-mevo", "frankel-darkhe",
-                                         "iggerot-kenaot", "ari-nohem", "maggid-meisharim", "mishnat-eretz-yisrael", "kaftor-va-ferah"]),
+    ("History of the Mishnah and the Talmud", ["weiss", "frankel-darkhe", "frankel-mevo", "hyman", "mishnat-eretz-yisrael",
+                                               "meiri-avot-introduction"]),
+    ("Kabbalah, philosophy and controversy", ["maggid-meisharim", "ari-nohem", "iggerot-kenaot", "meor-einayim"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Hebrew literature", ["tahkemoni", "immanuel", "even-bohan", "maaseh-shimshon", "migdal-oz"]),
-    ("Animals and plants of the Bible and the Talmud", ["bochart", "lewysohn", "loew"]),
-    ("Syriac", ["barhebraeus"]),
-    ("Tools", ["defus"]),
+    ("Land, animals and plants", ["kaftor-va-ferah", "bochart", "lewysohn", "loew"]),
+    ("Source texts and tools", ["barhebraeus", "defus"]),
 ]
+# the year a work was written or first printed (approximate): the order inside a subject, and the order by period.
+# A work with no year here goes last.
+YEAR = {
+    "tahkemoni": 1220, "iggerot-kenaot": 1232, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
+    "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639,
+    "bochart": 1663, "glikl": 1691, "maaseh-shimshon": 1724, "migdal-oz": 1727, "emden": 1752, "maagal-tov": 1753,
+    "lewysohn": 1858, "frankel-darkhe": 1859, "frankel-mevo": 1870, "weiss": 1871, "hyman": 1910, "loew": 1924,
+    "mishnat-eretz-yisrael": 2008, "defus": 2026,
+}
+PERIODS = [(1500, "Medieval (to 1500)"), (1800, "Early modern (1500–1800)"), (10 ** 6, "Modern (from 1800)")]
+# the language of the source text: work.json's source_lang (a code or a name); with none, Hebrew
+LANG_NAMES = {"he": "Hebrew", "la": "Latin", "de": "German", "syr": "Syriac"}
+SOURCE_LANG = {"glikl": "Yiddish"}
 SKIP_PARTS = {"pipeline", "node_modules", ".git", "scans"}
 e = html.escape
 
@@ -85,14 +98,36 @@ def ital(s):
     return re.sub(r"\*(.+?)\*", r"<i>\1</i>", e(s))
 
 
-def card(w):
-    """One work: the whole block is the link; title (in the link colour), Hebrew title, summary, status as a grey line."""
-    he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
+def home_facts(w):
+    """What a row of the home page shows, and what its filters read."""
     st = w.get("status_label", "")
-    st = ("In progress: " + st[len("In progress · "):]) if st.startswith("In progress · ") else st.replace("Complete · ", "Complete: ")
-    st = f'<span class="st">{ital(st)}</span>' if st else ""
-    return (f'    <a class="os-wk" href="/{w["slug"]}/"><span class="tt">{ital(w["title"])}</span>{he}'
-            f'<span class="sm">{ital(w.get("summary", ""))}</span>{st}</a>')
+    word, _, extent = st.partition(" · ")
+    if word.startswith("In progress"):
+        key, word = "progress", "In progress"
+    elif word.startswith(("Sample", "Prototype")):
+        key = "sample"
+    else:  # "Complete", or a status such as "Imrei Binah complete": the whole label is then the extent
+        key, word, extent = "complete", "Complete", (extent if word == "Complete" else st)
+    m = re.match(r"(.*?)\s*\(([^()]*\d[^()]*)\)\s*$", w.get("author", ""))
+    lang = w.get("source_lang") or SOURCE_LANG.get(w["slug"], "he")
+    year = YEAR.get(w["slug"], 9999)
+    return {"status": key, "word": word, "extent": extent, "author": m.group(1) if m else w.get("author", ""),
+            "dates": m.group(2) if m else "", "lang": LANG_NAMES.get(lang, lang), "year": year,
+            "period": next(i for i, (end, _) in enumerate(PERIODS) if year < end)}
+
+
+def card(w):
+    """One work, one row: the book title (the link colour) and the Hebrew title; the author, the dates and the
+    language; the status mark and the extent. The summary is in the row but hidden until "Summaries" is on."""
+    f = home_facts(w)
+    he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
+    dates = f' · {e(f["dates"])}' if f["dates"] else ""
+    return (f'    <li data-st="{f["status"]}" data-lang="{e(f["lang"])}" data-y="{f["year"]}" data-p="{f["period"]}">'
+            f'<a class="os-ct" href="/{w["slug"]}/"><span class="ti"><span class="tt">{ital(w.get("short_title") or w["title"])}</span>{he}</span>'
+            f'<span class="au"><b>{e(f["author"])}</b>{dates}<span class="lgm"> · {e(f["lang"])}</span></span>'
+            f'<span class="lg">{e(f["lang"])}</span>'
+            f'<span class="sx"><span class="os-st {f["status"]}">{e(f["word"])}</span><span class="ex">{ital(f["extent"])}</span></span>'
+            f'<span class="sm">{ital(w.get("summary", ""))}</span></a></li>')
 
 
 def landing(works):
@@ -100,8 +135,17 @@ def landing(works):
     listed = {s for _, slugs in GROUPS for s in slugs}
     groups = [(t, [by[s] for s in slugs if s in by]) for t, slugs in GROUPS]
     groups.append(("Other", [w for w in works if w["slug"] not in listed]))
-    sections = "\n".join(f'  <section class="os-grp"><h2>{e(t)}</h2>\n  <div class="os-wks">\n' + "\n".join(card(w) for w in ws)
-                         + "\n  </div></section>" for t, ws in groups if ws)
+    # in each subject, from the oldest work to the newest
+    sections = "\n".join(f'  <h2 class="os-cat-h">{e(t)}<span class="n">{len(ws)}</span></h2>\n  <ul class="os-cat-list">\n'
+                         + "\n".join(card(w) for w in sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999)))
+                         + "\n  </ul>" for t, ws in groups if ws)
+    facts = [home_facts(w) for w in works]
+    n_st = {k: sum(f["status"] == k for f in facts) for k in ("complete", "progress")}
+    langs = {}
+    for f in facts:
+        langs[f["lang"]] = langs.get(f["lang"], 0) + 1
+    lang_opts = "".join(f'<option value="{e(l)}">{e(l)} ({n})</option>' for l, n in sorted(langs.items(), key=lambda x: -x[1]))
+    periods = e(json.dumps([t for _, t in PERIODS], ensure_ascii=False))
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Seforim: Hebrew and Judaica classics in English translation</title>
@@ -112,6 +156,7 @@ def landing(works):
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
+<script src="/assets/os-home.js" defer></script>
 </head><body class="os-landing">
 <main class="wrap os-hm" id="works">
   <section class="hero">
@@ -120,7 +165,17 @@ def landing(works):
     <p class="os-hero-method">The English is made with AI models from named printed editions, and it is open to correction. <a href="/about/">How the editions are made</a></p>
     <p class="os-cont" id="os-cont" hidden></p>
   </section>
+  <div class="os-cat-bar" id="os-cat-bar" hidden>
+    <input id="os-cat-q" type="search" placeholder="Find a title or an author" aria-label="Find a work by title or author">
+    <select id="os-cat-order" aria-label="Order of the list"><option value="subject">By subject</option><option value="period">By period</option><option value="title">By title, A–Z</option></select>
+    <select id="os-cat-status" aria-label="Status"><option value="">Any status</option><option value="complete">Complete ({n_st["complete"]})</option><option value="progress">In progress ({n_st["progress"]})</option></select>
+    <select id="os-cat-lang" aria-label="Language of the source text"><option value="">Any language</option>{lang_opts}</select>
+    <button id="os-cat-sum" type="button" aria-pressed="false">Summaries</button>
+    <span class="os-cat-count" id="os-cat-count" aria-live="polite"></span>
+  </div>
+  <div id="os-cat" data-periods="{periods}">
 {sections}
+  </div>
   <p class="os-hm-more"><a href="/about/">How the editions are made</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}

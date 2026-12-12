@@ -191,11 +191,14 @@ FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><
 # ---- /next/: planned and proposed works, from the openseforim/candidates repo (local clone ..\openseforim-candidates)
 CANDIDATES = ROOT / "openseforim-candidates"
 CAND_REPO = "https://github.com/openseforim/candidates"
-STATES = [("researched", "Researched", "Scans and existing work checked; ready for a pilot."),
-          ("proposed", "Proposed", "Not checked yet: the details come from memory or a reader's suggestion and must be verified."),
-          ("started", "Started", "Now a reader on this site, in progress."),
-          ("done", "Done", "A reader on this site, complete in its planned extent."),
-          ("set-aside", "Set aside", "Not a target for now, for the reason given.")]
+# the sections of the page, in order: key, heading, status mark (word, class of .os-st), note
+STATES = [("started", "In progress", ("In progress", "progress"), "A reader on this site that is not complete yet."),
+          ("queued", "Next in the queue", ("Queued", "queued"), "The works that come next, in this order."),
+          ("researched", "Researched", ("Researched", "researched"), "Scans and existing work checked; ready for a pilot."),
+          ("proposed", "Proposed", ("Proposed", "sample"), "Not checked yet: the details must be verified."),
+          ("done", "Complete", ("Complete", "complete"), "A reader on this site, complete in its planned extent."),
+          ("set-aside", "Set aside", ("Set aside", "sample"), "Not a target for now, for the reason given.")]
+ROADMAP = f"{CAND_REPO}/issues/1"
 
 
 def md_inline(s):
@@ -220,50 +223,92 @@ def load_candidates():
     return out
 
 
-def cand_card(c):
-    he = f'\n      <div class="he" lang="he" dir="rtl">{e(c["title_he"])}</div>' if c.get("title_he") else ""
-    meta = " · ".join(md_inline(x) for x in (c.get("published"), c.get("language")) if x)
-    rows = []
-    for key, label in (("scans", "Scans"), ("existing", "Existing work"), ("reason", "Set aside because")):
+def cand_facts(c, labels):
+    """What a row of /next/ shows. A work with a `queue` number that is not yet a reader stands in the queue section.
+    The extent of a reader comes from its status line in works.json, so it is never older than the home page."""
+    key = c.get("status", "proposed")
+    if c.get("queue") and key in ("researched", "proposed"):
+        key = "queued"
+    m = re.match(r"(.*?)\s*\(([^()]*\d[^()]*)\)\s*$", c.get("author", ""))
+    lang = re.split(r"[ ,(]", c.get("language", "Hebrew"), maxsplit=1)[0]
+    stage = c.get("stage", "")
+    if not stage and c.get("reader") in labels:
+        stage = labels[c["reader"]].partition(" · ")[2] or labels[c["reader"]]
+    t = re.match(r"[^*]+, (\*.+)$", c["title"])  # "Author, *Title*": the author has a column of its own
+    return {"key": key, "author": m.group(1) if m else c.get("author", ""), "dates": m.group(2) if m else "",
+            "lang": {"Western": "Yiddish"}.get(lang, lang), "stage": stage, "title": t.group(1) if t else c["title"],
+            "queue": int(c["queue"]) if key == "queued" else 0}
+
+
+def cand_row(c, f, mark):
+    he = f'<span class="he" lang="he" dir="rtl">{e(c["title_he"])}</span>' if c.get("title_he") else ""
+    dates = f' · {e(f["dates"])}' if f["dates"] else ""
+    qn = f'<span class="qn">{f["queue"]}</span>' if f["queue"] else ""
+    rows = [f'<p>{md_inline(c.get("why", ""))}</p>']
+    for key, label in (("published", "Editions"), ("language", "Language"), ("scans", "Scans"),
+                       ("existing", "Existing work"), ("reason", "Set aside because")):
         if c.get(key):
             rows.append(f'<p><b>{label}:</b> {md_inline(c[key])}</p>')
-    if c.get("notes"):
-        rows.extend(f'<p>{md_inline(para.strip())}</p>' for para in re.split(r"\n\s*\n", c["notes"]) if para.strip())
+    rows.extend(f'<p>{md_inline(para.strip())}</p>' for para in re.split(r"\n\s*\n", c["notes"]) if para.strip())
     rows.append(f'<p class="cmeta">Checked: {e(c.get("checked", "not checked"))} · added {e(c.get("added", ""))} · '
                 f'<a href="{CAND_REPO}/blob/main/candidates/{c["slug"]}.md">Source file</a></p>')
-    details = f'\n      <details><summary>Details</summary>{"".join(rows)}</details>'
-    link = (f'\n      <a class="open" href="{e(c["reader"])}">Open the reader →</a>' if c.get("reader") else "")
-    return f'''    <article class="card" id="{c["slug"]}">
-      <h3>{md_inline(c["title"])}</h3>{he}
-      <div class="meta">{meta}</div>
-      <p>{md_inline(c.get("why", ""))}</p>{details}{link}
-    </article>'''
+    if c.get("reader"):
+        rows.insert(0, f'<p><a class="open" href="{e(c["reader"])}">Open the reader →</a></p>')
+    return (f'    <details class="os-nx" id="{c["slug"]}" data-st="{f["key"]}" data-lang="{e(f["lang"])}">'
+            f'<summary><span class="ti"><span class="tt">{qn}{md_inline(f["title"])}</span>{he}</span>'
+            f'<span class="au"><b>{e(f["author"])}</b>{dates}<span class="lgm"> · {e(f["lang"])}</span></span>'
+            f'<span class="lg">{e(f["lang"])}</span>'
+            f'<span class="sx"><span class="os-st {mark[1]}">{mark[0]}</span><span class="ex">{md_inline(f["stage"])}</span></span></summary>'
+            f'<div class="nx-d">{"".join(rows)}</div></details>')
 
 
-def next_page(cands):
-    parts = []
-    for key, label, note in STATES:
-        cs = [c for c in cands if c.get("status") == key]
+def next_page(cands, works=()):
+    labels = {w["url"]: w.get("status_label", "") for w in works if w.get("url")}
+    facts = [(c, cand_facts(c, labels)) for c in cands]
+    plain = lambda s: re.sub(r"[^a-z ]", "", s.lower())  # noqa: E731
+    parts, n_st = [], {}
+    for key, label, mark, note in STATES:
+        cs = sorted((cf for cf in facts if cf[1]["key"] == key),
+                    key=lambda cf: (cf[1]["queue"], plain(cf[1]["author"]), plain(cf[1]["title"])))
+        n_st[key] = len(cs)
         if cs:
-            parts.append(f'  <h2 class="sect">{label} <span class="count">{len(cs)}</span></h2>\n  <p class="sect-note">{note}</p>\n'
-                         f'  <section class="grid">\n' + "\n".join(cand_card(c) for c in cs) + "\n  </section>")
+            parts.append(f'  <section class="os-nx-sec" data-st="{key}">\n'
+                         f'  <h2 class="os-cat-h">{label}<span class="n">{len(cs)}</span><span class="nt">{note}</span></h2>\n'
+                         + "\n".join(cand_row(c, f, mark) for c, f in cs) + "\n  </section>")
+    langs = {}
+    for _, f in facts:
+        langs[f["lang"]] = langs.get(f["lang"], 0) + 1
+    lang_opts = "".join(f'<option value="{e(l)}">{e(l)} ({n})</option>' for l, n in sorted(langs.items(), key=lambda x: -x[1]))
+    st_opts = "".join(f'<option value="{k}">{label} ({n_st[k]})</option>' for k, label, _, _ in STATES if n_st[k])
+    today = date.today().strftime("%d-%b-%Y")
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planned and proposed works · Open Seforim</title>
-<meta name="description" content="Works that could become new Open Seforim readers: what they are, where the scans are, and what is already translated.">
+<meta name="description" content="What Open Seforim is working on, what comes next, and the works that could become new readers: where the scans are, and what is already translated.">
 <link rel="canonical" href="https://openseforim.org/next/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
+<script src="/assets/os-next.js" defer></script>
 </head><body class="os-landing">
-<main class="wrap">
+<main class="wrap os-hm" id="works">
   <section class="hero">
     <h1>Planned and proposed works</h1>
-    <p>Works that could become new readers: the source text from page scans, checked against the scans, with an English translation. Each must be in the public domain, and should not already have a good open translation.</p>
-    <p class="hero-actions"><a class="open" href="{CAND_REPO}/issues/new?template=suggest-a-work.yml">Suggest a work</a> <a href="{CAND_REPO}">The list on GitHub</a></p>
+    <p>What is in work, what comes next, and the works that could become new readers. Each must be in the public domain, and should not already have a good open translation.</p>
+    <p class="os-hero-method">{n_st["started"]} in progress · {n_st["queued"]} in the queue · {n_st["researched"] + n_st["proposed"]} more candidates · {n_st["done"]} complete. State of the list: {today}. Select a work to see its scans and the existing translations.</p>
+    <p class="hero-actions"><a class="open" href="{CAND_REPO}/issues/new?template=suggest-a-work.yml">Suggest a work</a> <a href="{ROADMAP}">The roadmap, with the details of each step</a> <a href="{CAND_REPO}">The list on GitHub</a></p>
   </section>
+  <div class="os-cat-bar" id="os-cat-bar" hidden>
+    <input id="os-cat-q" type="search" placeholder="Find a title or an author" aria-label="Find a work by title or author">
+    <select id="os-cat-status" aria-label="Status"><option value="">Any status</option>{st_opts}</select>
+    <select id="os-cat-lang" aria-label="Language of the source text"><option value="">Any language</option>{lang_opts}</select>
+    <span class="os-cat-count" id="os-cat-count" aria-live="polite"></span>
+  </div>
+  <div id="os-nx">
 {chr(10).join(parts)}
+  </div>
+  <p class="os-hm-more"><a href="/">The readers</a> · <a href="/about/">How the editions are made</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>
@@ -407,7 +452,7 @@ if __name__ == "__main__":
     print(f"index.html: {len(ws)} works", flush=True)
     cands = load_candidates()
     (HERE / "next").mkdir(exist_ok=True)
-    (HERE / "next" / "index.html").write_text(next_page(cands), encoding="utf-8")
+    (HERE / "next" / "index.html").write_text(next_page(cands, ws), encoding="utf-8")
     print(f"next/index.html: {len(cands)} candidates", flush=True)
     res = json.loads((HERE / "resources.json").read_text(encoding="utf-8"))
     (HERE / "resources").mkdir(exist_ok=True)

@@ -290,6 +290,7 @@ def next_page(cands, works=()):
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
+<link rel="stylesheet" href="/assets/os-next.css">
 <script src="/assets/os-next.js" defer></script>
 </head><body class="os-landing">
 <main class="wrap os-hm" id="works">

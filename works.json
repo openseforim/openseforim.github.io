@@ -528,6 +528,36 @@
   },
   {
     "schema": 1,
+    "slug": "zunz-namen",
+    "order": 40,
+    "kind": "translation",
+    "title": "Leopold Zunz, *Namen der Juden*",
+    "short_title": "*Namen der Juden*",
+    "title_he": "",
+    "author": "Leopold Zunz (1794–1886)",
+    "source_lang": "German",
+    "status_label": "In progress · 3 parts (the foreword and pp. 1–21 of 125)",
+    "start": "part-01.html",
+    "start_label": "Foreword",
+    "summary": "A history of Jewish personal names from the Bible to 1837, written against a Prussian order on first names, with an English translation.",
+    "base_edition": {
+      "label": "Leipzig 1837; scan of the Harvard copy (archive.org)",
+      "scan_url": "https://archive.org/details/namenderjudenein00zunz_0",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the layout read from the scan.",
+    "cite": "Leopold Zunz, *Namen der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/zunz-namen/",
+    "repo": "https://github.com/openseforim/zunz-namen",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "bochart",
     "order": 50,
     "kind": "translation",

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Leopold Zunz, Namen der Juden: Foreword</title>
+<author>Leopold Zunz</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/zunz-namen/part-01.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>Leipzig 1837; scan of the Harvard copy (archive.org) <ref target="https://archive.org/details/namenderjudenein00zunz_0">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the layout read from the scan. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/zunz-namen/part-01.html"><head>Foreword</head>
+<ab xml:id="s1" xml:lang="de">Vorwort.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Foreword.</ab>
+<ab xml:id="s2" xml:lang="de">Aeltere und neuere Schriftsteller, zum Theil in amtlichen Stellungen, haben wie über vieles die Juden Berührende, so auch über deren Namen Irrthümer verbreitet, und es schien mir ein tieferes Eingehen in den Gegenstand, zumal in einem Augenblick nicht überflüssig, wo demselben in Folge einer bekannten — wie es heisst, suspendirten — Maassregel, ein grösseres Interesse sich zugewandt hat. Der folgende Versuch soll den geschichtlichen Gang verdeutlichen, den bei den Juden die Namen (Vornamen) genommen haben; zugleich aber will er als ein Programm betrachtet sein zu dem in diesen Tagen einfallenden zweitausendjährigen Jubiläum der von Juda Makkabäus gestifteten Befreiungsfeier (Chanuka), denn wahrlich umsonst ist diese lange Reihe von Jahren für die Menschheit, also auch für Israel nicht dahingeschritten.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">Older and more recent writers, in part in official positions, have, as about much that concerns the Jews, so also about their names spread errors, and it seemed to me that a deeper entering into the subject was not superfluous, especially at a moment when, in consequence of a well-known — as it is said, suspended — measure, a greater interest has turned to it. The following essay is meant to make clear the historical course that the names (first names) have taken among the Jews; at the same time, however, it wishes to be regarded as a programme for the two-thousand-year jubilee, falling in these days, of the festival of liberation (Chanuka) founded by Judah Maccabee; for truly, not in vain has this long series of years passed for mankind, and so also for Israel.</ab>
+<ab xml:id="s3" xml:lang="de">Näher als jemals stehen in den civilisirten Staaten die Juden der Emancipation. Die zermalmten Widersacher verstummen; hie und da kräht ein Hahn, — nicht den Tag verkündet er, nur seinen Dünkel. Sollte Empfindung für Wohl und Weh grosser Gesammtheiten, Eifer für Recht und Gleichstellung, den Weg finden können zu Köpfen, wo es nachtet, zu Herzen, die nie schmelzen? Sind solche Menschen selber emancipirt?</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">Nearer than ever do the Jews in the civilised states stand to emancipation. The crushed adversaries fall silent; here and there a cock crows — it announces not the day, only its own conceit. Should feeling for the weal and woe of great communities, zeal for right and equality, be able to find the way to heads where it is night, to hearts that never melt? Are such people themselves emancipated?</ab>
+</div>
+</body></text>
+</TEI>

@@ -136,15 +136,17 @@ def index_page(root, docs, C, toc_html):
     """docs/index.html: the title, the link to the background page (if BACKGROUND.md is there), the contents."""
     bg = ('<p class="about-link"><a href="background.html">Background for the reader →</a></p>'
           if (root / "BACKGROUND.md").exists() else "")
-    page = HEAD.format(title=f"{C.SHORT}: Hebrew and English") + f"""<header class="home">
+    src = getattr(C, "SRC_NAME", "Hebrew")   # a reader with a source text in Latin letters sets SRC_NAME and LANGS
+    orig = (f'<span lang="he" dir="rtl">{C.TITLE_HE}</span>' if src == "Hebrew" else f"<i>{C.TITLE_HE}</i>")
+    page = HEAD.format(title=f"{C.SHORT}: {getattr(C, 'LANGS', 'Hebrew and English')}") + f"""<header class="home">
 <h1>{C.TITLE_HTML}</h1>
-<p class="sub">{C.SUBTITLE} · <span lang="he" dir="rtl">{C.TITLE_HE}</span></p>
+<p class="sub">{C.SUBTITLE} · {orig}</p>
 </header>
 <article>
 {bg}
 {toc_html}
 
-<details class="os-edition"><summary>About this book and edition: the author, the Hebrew text, the method, other translations</summary>
+<details class="os-edition"><summary>About this book and edition: the author, the {src} text, the method, other translations</summary>
 <p>{C.ABOUT}</p>
 {C.INDEX_BODY}
 </details>

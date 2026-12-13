@@ -166,7 +166,7 @@ def background_page(root, docs, C):
     md = re.sub(r"^# .*\n", "", (root / "BACKGROUND.md").read_text(encoding="utf-8"), count=1)
     page = HEAD.format(title=f"Background for the reader — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Background</span></nav>
-<p class="title-he" lang="he" dir="rtl">{C.TITLE_HE}</p>
+{'<p class="title-he" lang="he" dir="rtl">' if getattr(C, "SRC_NAME", "Hebrew") == "Hebrew" else '<p class="title-he src" dir="ltr">'}{C.TITLE_HE}</p>
 <h1>Background for the reader</h1>
 </header>
 <article class="bgnote">

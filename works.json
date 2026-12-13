@@ -589,6 +589,32 @@
   },
   {
     "schema": 1,
+    "slug": "rapoport-toladot",
+    "order": 60,
+    "kind": "translation",
+    "title": "Solomon Judah Rapoport, *Toladot*: Rabbi Nathan of Rome",
+    "short_title": "*Toladot*: Nathan of Rome",
+    "title_he": "תולדות רבנו נתן איש רומי",
+    "author": "Solomon Judah Leib Rapoport (1790–1867)",
+    "status_label": "In progress · main text of the biography (pp. 9–18)",
+    "start": "part-01.html",
+    "start_label": "The life of Rabbi Nathan",
+    "summary": "The biography of Nathan ben Jehiel of Rome, author of the Arukh: a founding study of Jewish historical scholarship, with an English translation paragraph by paragraph.",
+    "base_edition": {
+      "label": "Warsaw 1913; archive.org scan",
+      "scan_url": "https://archive.org/details/toladotkerakh1el12rapo"
+    },
+    "method": "Paragraph-aligned Hebrew and English; Hebrew from OCR checked against the scan.",
+    "cite": "Solomon Judah Rapoport, *Toladot*: Rabbi Nathan of Rome, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/rapoport-toladot/",
+    "repo": "https://github.com/openseforim/rapoport-toladot",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "lewysohn",
     "order": 60,
     "kind": "translation",

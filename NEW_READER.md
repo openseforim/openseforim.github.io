@@ -78,6 +78,10 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       "the language of Ishmael" → Arabic, medieval Edom → the Christians, the era of contracts → the Seleucid era,
       לשון הקודש → Hebrew. The full rule and its exceptions are in `judaica\AGENTS.md` ("Rules that came out of the
       work"). Put it in the brief, and search the finished English for the old forms.
+- [ ] The end of a quotation (עכ"ל, ע"כ, עד כאן, "hucusque"): the quotation marks are enough, so leave it out of
+      the English. Not "…," thus far his words. Where the source must be named: "…" (the words of the *Arukh*).
+      Only a quotation without marks keeps "thus far his words" (עכ"ל) or "thus far [his words]" (ע"כ). Put it in
+      the brief (rapoport-toladot issue 5).
 - [ ] Dates in a Jewish era get the common-era year in translator's [brackets], every time, also when the source
       gives only a century: `the year 4866 [1105/6]`, `5589 [1828/9]` (small count), `1139 of the Seleucid era
       [827/8]` (CE = SE − 312 / − 311), `3450 [312/311 BCE]`, `the ninth century of the fifth millennium

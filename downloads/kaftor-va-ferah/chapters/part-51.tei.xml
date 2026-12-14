@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc>
+<titleStmt><title>Estori ha-Parḥi, Kaftor va-Feraḥ: Chapter 11 (part 32): From Mahanaim to the Sea of Galilee</title>
+<author>Estori ha-Parḥi</author>
+<editor>Ezra Brand</editor></titleStmt>
+<publicationStmt><publisher>Open Seforim</publisher>
+<pubPlace>https://openseforim.org/kaftor-va-ferah/part-51.html</pubPlace>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+</publicationStmt>
+<sourceDesc><bibl>ed. A. M. Luncz, Jerusalem 1897–99; HebrewBooks 32811/32812 <ref target="https://hebrewbooks.org/32811">scans</ref></bibl></sourceDesc>
+</fileDesc>
+<encodingDesc><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the Luncz scan, with Luncz&#x27;s footnotes translated below each part. Each source segment (ab) is followed by its English translation (ab type="translation", corresp).</p></encodingDesc>
+</teiHeader>
+<text><body>
+<div type="chapter" n="1" facs="https://openseforim.org/kaftor-va-ferah/part-51.html"><head>Chapter 11 (part 32): From Mahanaim to the Sea of Galilee</head>
+<ab xml:id="s1" xml:lang="he">עוד כתיב גבי חלק גד (יהושע י&quot;ג כ&quot;ו) מחשבון עד רמת המצפה ובטנים וממחנים עד גבול דביר. ובעמק בית הרם ובית נמרה וסכת וצפון יתר ממלכות סיחון מלך חשבון וגבול עד קצה ים כנרת עבר הירדן מזרחה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s1">Of Gad’s allotment it is further written (Joshua 13:26), “From Heshbon to Ramath Mizpeh and Betonim, and from Mahanaim to the border of Debir [Joshua 13:26 reads לדבר]. And in the valley, Beit Haram, Beit Nimrah, Succoth and Zaphon, the rest of the kingdoms of Sihon king of Heshbon, and the boundary as far as the end of the Sea of Kinneret, east of the Jordan.”</ab>
+<ab xml:id="s2" xml:lang="he">מלך ערד ארצו לדרום חשבון יום ונקרא ערדך. בדגשות הדל&quot;ת. וסמוך ליה אלעלא וקורין לה עלה.</ab>
+<ab type="translation" xml:lang="en" corresp="#s2">The king of Arad’s land is a day south of Heshbon. It is called ‘Araddakh, with a dagesh in the dalet. Nearby is Elealeh, which they call ‘Ala.</ab>
+<ab xml:id="s3" xml:lang="he">כתיב (ש&quot;ב ב&#x27; כ&quot;ט) וילכו כל הבתרון ויבאו מחנים. הבתרון קורין לו אלאתרון מחנים מחנה, ומחנים הוא למזרח בית שאן ביושר כחצי יום, וסמוך לו לדרומו שעה עיר שמה אלאסתיב אומרים שהוא מקום אליהו התשבי זכיר לטוב, והיא בגבול גד שמא היה שם ביתו ז&quot;ל כי משבט גד היה מולדתו, וכמו שכתבנו בסוף הספר.</ab>
+<ab type="translation" xml:lang="en" corresp="#s3">It is written (II Samuel 2:29), “They went through all Bithron and came to Mahanaim.” They call Bithron al-Athrun and Mahanaim Maḥna. Mahanaim is about half a day due east of Beit She’an. Nearby, an hour to the south, is a town called al-Istib. They say it was the home of Elijah the Tishbite, of blessed memory. It is in the territory of Gad. Perhaps his house was there, for he was of the tribe of Gad by birth, as we have written at the end of the book.</ab>
+<ab xml:id="s4" xml:lang="he">ולצפון זה אלאסתיב יש נחל מים קיץ וחורף, ועליו גנות ופרדסים וקורין לו ואד אליבאס כלומר נחל יבש. ושמעתי, כאשר תמהתי לשם חלוף הפועל[1] כי שמו המיוחד ואד אליאס: כלומר נחל אליהו, כי כן קוראין לאליהו ז&quot;ל. ואין לחשב שנקרא כן מפני יבש גלעד, כי רחוק הוא מאד.</ab>
+<ab type="translation" xml:lang="en" corresp="#s4">North of this al-Istib is a stream that flows summer and winter, with gardens and orchards along its banks. They call it Wadi al-Yabas, meaning Dry Stream. When I expressed surprise at a name so contrary to the facts,[1] I heard that its proper name was Wadi Ilyas, meaning Elijah’s Stream, for that is what they call Elijah of blessed memory. One should hardly think that it was named after Jabesh Gilead, which is very far away.</ab>
+<ab xml:id="s5" xml:lang="he">ורש&quot;י ז&quot;ל כתב (מ&quot;א י&quot;ז א&#x27;) שם העיר ששמה תשוב, ויהיה תשבי כמו המורשתי.</ab>
+<ab type="translation" xml:lang="en" corresp="#s5">Rashi of blessed memory wrote (I Kings 17:1), “The name of the town is Tashuv.” [Rashi in the Sefaria text reads תושב rather than תשוב.] Thus “the Tishbite” would be like “the Morashtite.”</ab>
+<ab xml:id="s6" xml:lang="he">יבש גלעד הוא מזרחי לבית שאן ביושר כשלש שעות וקורין לו נופן והוא לשון יובש בערבי. ואל יבש והבתרון הוא דרומי למחנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s6">Jabesh Gilead is about three hours due east of Beit She’an. They call it Nufan, which denotes dryness in Arabic. Jabesh and Bithron lie south of Mahanaim.</ab>
+<ab xml:id="s7" xml:lang="he">ולזה, אותם שהיו במלחמה בגבעון וברח אבנר ואנשיו לעבר הירדן והלכו בערבה כל הלילה ההוא עברו הירדן וילכו כל הבתרון ויבאו (משם) מחנים (ש&quot;ב ב&#x27; כ&quot;ט), וגבעון סמוך לנוב ונוב לדרום ארץ ישראל, אם כן בהכרח באו תחלה לבתרון ומשם למחנים.</ab>
+<ab type="translation" xml:lang="en" corresp="#s7">Hence the course taken by those who fought at Gibeon. Abner and his men fled toward Transjordan, walked through the Arabah all that night, crossed the Jordan, went through all Bithron and came (from there) to Mahanaim (II Samuel 2:29). Gibeon is near Nob, and Nob is in the south of the Land of Israel. They must therefore have come first to Bithron and from there to Mahanaim.</ab>
+<ab xml:id="s8" xml:lang="he">לפי מה שהתבאר [הרי] מה שאנו יושבי בית שאן רואים מן הערבה מזרחה ולצפון עד ים כנרת, הוא לשבט גד. וכן כתוב (ש&quot;א י&quot;ג ז&#x27;) ועברים עברו את הירדן ארץ גד וגלעד, ורש&quot;י ז&quot;ל כתב פרשת אלה הדברים (ג&#x27; י&quot;ז) כנרת מעבר הירדן המערבי היא, ונחלת בני גד מעבר הירדן מזרחי, ונפל גורלו רוחב הירדן מנגדו ועד מעבר שפתו.</ab>
+<ab type="translation" xml:lang="en" corresp="#s8">From what we have established, [it follows that] the stretch of the Arabah that we inhabitants of Beit She’an see to the east and north as far as the Sea of Kinneret belongs to the tribe of Gad. So it is written (I Samuel 13:7), “Hebrews crossed the Jordan to the land of Gad and Gilead.” Rashi of blessed memory wrote in the portion Elleh ha-Devarim (3:17), “Kinneret is on the western side of the Jordan and the inheritance of the children of Gad on the eastern side. The width of the Jordan opposite it, as far as the other side of its bank, fell to [Gad’s] lot.”</ab>
+<ab xml:id="s9" xml:lang="he">דע שבארץ גלעד היום עיר וקורין לה עגלון, ואינה עגלון הכתוב בל&quot;א מלכים (יהושע י&quot;ב י&quot;ב) כי היא מעבר הירדן מערבה בחלק יהודה,</ab>
+<ab type="translation" xml:lang="en" corresp="#s9">Know that today there is a town in the land of Gilead called ‘Ajlun. It is distinct from Eglon, mentioned among the thirty-one kings (Joshua 12:12), for that town is west of the Jordan in the allotment of Judah.</ab>
+<ab xml:id="s10" xml:lang="he">וכל הארץ ההיא נחלת ישראל וגבולם, שכן כתוב (תהלים קל&quot;ו כ&quot;ב) נחלה לישראל[2] עבדו, וכתיב (מ&quot;ב י&#x27; ל&quot;ב) ויכם חזאל בכל גבול ישראל מן הירדן מזרח השמש וכו&#x27;.</ab>
+<ab type="translation" xml:lang="en" corresp="#s10">All that land is Israel’s inheritance and lies within its borders, for it is written (Psalms 136:22), “An inheritance for Israel[2] His servant,” and again (II Kings 10:32 [continuing in v. 33]), “Hazael struck them throughout the territory of Israel, from the Jordan eastward …”</ab>
+<ab xml:id="s11" xml:lang="he">כי הרי הנחל מלא מים תמיד? (p. 312)</ab>
+<ab type="translation" xml:lang="en" corresp="#s11">For is the stream not always full of water?</ab>
+<ab xml:id="s12" xml:lang="he">ר&quot;ל נחלת שני השבטים וחצי במזרח הירדן. ועל זה מביא ראי&#x27; מהפסוק נחלה לישראל עבדו, ר&quot;ל שנחלת סיחון ועוג הנז&#x27; לפניו, גם הם [אם כי אינם מארץ כנען] נחלת ישראל עבדו, כארץ כנען בעצמה. (p. 312)</ab>
+<ab type="translation" xml:lang="en" corresp="#s12">He means the inheritance of the two and a half tribes east of the Jordan. For this he adduces the verse “An inheritance for Israel His servant.” That is, the domains of Sihon and Og mentioned just before it, [although outside the land of Canaan,] are also an inheritance for Israel His servant, just as much as the land of Canaan itself.</ab>
+</div>
+</body></text>
+</TEI>

@@ -558,6 +558,36 @@
   },
   {
     "schema": 1,
+    "slug": "zunz-vortraege",
+    "order": 41,
+    "kind": "translation",
+    "title": "Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*",
+    "short_title": "*Die gottesdienstlichen Vorträge der Juden*",
+    "title_he": "",
+    "author": "Leopold Zunz (1794–1886)",
+    "source_lang": "German",
+    "status_label": "In progress · chapter 1 of 24 (pp. 1–13)",
+    "start": "part-01.html",
+    "start_label": "Chapter 1",
+    "summary": "The first history of the midrash and of the synagogue sermon, from the Bible to 1832, with an English translation.",
+    "base_edition": {
+      "label": "2nd edition, Frankfurt am Main 1892; scan of the Harvard copy (archive.org)",
+      "scan_url": "https://archive.org/details/bub_gb_INgLAAAAYAAJ",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German at the left and English at the right in aligned rows, each note under the row that calls it; German from OCR, with the Hebrew and Greek words, the brackets and the notes read from the scan.",
+    "cite": "Leopold Zunz, *Die gottesdienstlichen Vorträge der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/zunz-vortraege/",
+    "repo": "https://github.com/openseforim/zunz-vortraege",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "bochart",
     "order": 50,
     "kind": "translation",

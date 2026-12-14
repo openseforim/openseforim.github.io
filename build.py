@@ -34,6 +34,7 @@ WORKS = {
     "maagal-tov": ("maagal-tov", "docs"),
     "glikl": ("glikl", "docs"),
     "zunz-namen": ("zunz-namen", "docs"),
+    "zunz-vortraege": ("zunz-vortraege", "docs"),
     "weiss": ("weiss-dor-dor", "docs"),
     "frankel-mevo": ("frankel-mevo", "docs"),
     "frankel-darkhe": ("frankel-darkhe", "docs"),
@@ -47,7 +48,7 @@ WORKS = {
 }
 # the home page lists the works by subject; a work not listed here goes to "Other"
 GROUPS = [
-    ("History of the Mishnah and the Talmud", ["weiss", "frankel-darkhe", "frankel-mevo", "hyman", "mishnat-eretz-yisrael",
+    ("History of the Mishnah and the Talmud", ["zunz-vortraege", "weiss", "frankel-darkhe", "frankel-mevo", "hyman", "mishnat-eretz-yisrael",
                                                "meiri-avot-introduction"]),
     ("Kabbalah, philosophy and controversy", ["maggid-meisharim", "ari-nohem", "iggerot-kenaot", "meor-einayim"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
@@ -62,7 +63,7 @@ YEAR = {
     "tahkemoni": 1220, "iggerot-kenaot": 1232, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
     "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639,
     "bochart": 1663, "glikl": 1691, "maaseh-shimshon": 1724, "migdal-oz": 1727, "emden": 1752, "maagal-tov": 1753,
-    "rapoport-toladot": 1829, "zunz-namen": 1837, "lewysohn": 1858, "frankel-darkhe": 1859, "frankel-mevo": 1870, "weiss": 1871, "hyman": 1910, "loew": 1924,
+    "rapoport-toladot": 1829, "zunz-vortraege": 1832, "zunz-namen": 1837, "lewysohn": 1858, "frankel-darkhe": 1859, "frankel-mevo": 1870, "weiss": 1871, "hyman": 1910, "loew": 1924,
     "mishnat-eretz-yisrael": 2008, "defus": 2026,
 }
 PERIODS = [(1500, "Medieval (to 1500)"), (1800, "Early modern (1500–1800)"), (10 ** 6, "Modern (from 1800)")]

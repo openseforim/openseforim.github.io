@@ -74,6 +74,10 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       build can check that the counts agree.
 - [ ] Biblical and rabbinic phrases: references in [gray brackets]. Uncertain renderings and unresolved
       abbreviations: ⚠n in the text and a note at the end of the page. Do not guess silently.
+- [ ] Medieval names of peoples, lands and eras get their plain modern name: Ishmaelites → Arabs or Muslims,
+      "the language of Ishmael" → Arabic, medieval Edom → the Christians, the era of contracts → the Seleucid era,
+      לשון הקודש → Hebrew. The full rule and its exceptions are in `judaica\AGENTS.md` ("Rules that came out of the
+      work"). Put it in the brief, and search the finished English for the old forms.
 - [ ] Credit: "by Claude (Anthropic), directed and reviewed by Ezra Brand".
 - [ ] The owner approves new translation text before it is published.
 - [ ] A work translated by several agents at the same time (model: `maaseh-shimshon`, 10-Dec-2026): write a

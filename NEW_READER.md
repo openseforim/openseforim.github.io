@@ -78,6 +78,11 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       "the language of Ishmael" → Arabic, medieval Edom → the Christians, the era of contracts → the Seleucid era,
       לשון הקודש → Hebrew. The full rule and its exceptions are in `judaica\AGENTS.md` ("Rules that came out of the
       work"). Put it in the brief, and search the finished English for the old forms.
+- [ ] Dates in a Jewish era get the common-era year in translator's [brackets], every time, also when the source
+      gives only a century: `the year 4866 [1105/6]`, `5589 [1828/9]` (small count), `1139 of the Seleucid era
+      [827/8]` (CE = SE − 312 / − 311), `3450 [312/311 BCE]`, `the ninth century of the fifth millennium
+      [4800–4899 AM, c. 1040–1140 CE]`. AM y = CE (y − 3761)/(y − 3760). Put it in the brief, and search the
+      finished English for four-digit years and "millennium" with no bracket after them (rapoport-toladot issue 1).
 - [ ] Credit: "by Claude (Anthropic), directed and reviewed by Ezra Brand".
 - [ ] The owner approves new translation text before it is published.
 - [ ] A work translated by several agents at the same time (model: `maaseh-shimshon`, 10-Dec-2026): write a

@@ -8,7 +8,6 @@ element whose children hold the source text (class he / heb / syr / de, or lang 
 work gives byte-identical files.
 """
 import html, json, re, sys, zipfile
-from datetime import date
 from pathlib import Path
 from bs4 import BeautifulSoup, NavigableString
 

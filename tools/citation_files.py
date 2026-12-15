@@ -2,7 +2,7 @@
 
 py -3.13 tools/citation_files.py      (reads WORKS from build.py; run again after work.json changes)
 """
-import json, re, sys
+import json, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = Path(__file__).resolve().parent.parent

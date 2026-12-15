@@ -205,7 +205,21 @@ def jsonld(work, url):
             b["url"] = work["base_edition"]["scan_url"]
         d["isBasedOn"] = b
     if work.get("kind") == "catalogue":
+        # Google Dataset search: creator is expected; identifier, sameAs, keywords, temporalCoverage and
+        # distribution are recommended (work.json keys "keywords", "temporal_coverage", "data_download").
         d["@type"] = "Dataset"
+        d["creator"] = {"@type": "Person", "name": "Ezra Brand", "url": "https://www.ezrabrand.com/"}
+        if work.get("doi"):
+            d["identifier"] = "https://doi.org/" + work["doi"]
+        if work.get("repo"):
+            d["sameAs"] = work["repo"]
+        if work.get("keywords"):
+            d["keywords"] = work["keywords"]
+        if work.get("temporal_coverage"):
+            d["temporalCoverage"] = work["temporal_coverage"]
+        if work.get("data_download"):
+            d["distribution"] = [{"@type": "DataDownload", "contentUrl": f["url"], "encodingFormat": f["format"]}
+                                 for f in work["data_download"]]
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 

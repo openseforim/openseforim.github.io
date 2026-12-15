@@ -114,3 +114,11 @@ After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, w
   change that is meant). All 21 readers on disk pass; 2 warnings, both real: Even Boḥan note 322 (missing in the
   print) and Lewysohn `mammals.html`, where note mark 69 occurs twice and 70 is missing. Kit 0.5.0 `oskit.crawl` +
   site workflow `crawl.yml` (weekly, Monday): first run 3,378 sitemap pages and 7,168 linked files, 0 errors.
+- **Item 1 finished for every reader on disk:** the 12 family C/D readers (Ari Nohem, Immanuel, Kaftor, Lewysohn,
+  Löw, Ma'aseh Shimshon, Maggid Meisharim, Migdal Oz, Rapoport, Taḥkemoni, Zunz *Namen*, Zunz *Vorträge*) also
+  build and publish on GitHub Actions: 21 readers in all. Live: 329 of 329 files equal the local builds. Faults
+  found and fixed on the way: paths by the repo's folder name (Lewysohn, Löw: the post-build pass did nothing on
+  CI, caught by the pre-deploy check), a fixed corpora path (Zunz *Vorträge*: Yerushalmi links fell back to the
+  Mishnah, caught by the check run), next links that depended on files in `docs/` (Immanuel, caught by the live
+  hash check), `requests` and the IIIF manifests (Lewysohn, Löw). Kit 0.5.1 (input `pip`), 0.5.2 (the post-build
+  pass stops on a folder with no pages).

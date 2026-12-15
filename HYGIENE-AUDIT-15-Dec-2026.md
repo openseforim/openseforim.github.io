@@ -100,11 +100,11 @@ After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, w
   `glikl`, `weiss`, `maagal-tov`, `iggerot-kenaot`, `mishnat-eretz-yisrael`, `meiri-avot-introduction` build and
   publish on GitHub Actions; their built pages are no longer in git. Check runs: 0 differences; live: 361 of 361
   files equal the local builds. Families C and D still commit their pages.
-- **Item 7 (Sefaria key), mostly done:** kit 0.3.0 has `oskit.sefaria` (`get`, `post`, `text`, `knn_search`; key
+- **Item 7 (Sefaria key), done:** kit 0.3.0 has `oskit.sefaria` (`get`, `post`, `text`, `knn_search`; key
   from `OSKIT_SEFARIA_KEY` or the git-ignored `.secrets` file, header `x-api-key`) and the workflow
   `sefaria-check.yml` (run by hand). Callers found: no build script calls the API today; `assets/os-verses.js` calls
   `/api/v3/texts/` from the browser with no key (it must never get this key; later, a second key limited to
   openseforim.org); `talmud-nlp-indexer` (not Open Seforim) calls `/api/texts/` with `requests`. A CI run without
-  a key: text call ok, semantic search 401 `api_key_required`, as expected. Left: the owner sets the secret
-  (`gh secret set SEFARIA_API_KEY -R openseforim/kit`; the agent may not read the key file), then a run of
-  `sefaria-check` tests the key. Optional: "Publish project" on Sefaria's developer page.
+  a key: text call ok, semantic search 401 `api_key_required`, as expected. The owner set the secret
+  `SEFARIA_API_KEY` on `openseforim/kit`; the `sefaria-check` run with it: key found, text call ok, semantic search
+  ok (3 results). (A `primary_category: Talmud` filter gave 0 results; the check uses no filter.) Optional: "Publish project" on Sefaria's developer page.

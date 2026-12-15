@@ -108,3 +108,9 @@ After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, w
   a key: text call ok, semantic search 401 `api_key_required`, as expected. The owner set the secret
   `SEFARIA_API_KEY` on `openseforim/kit`; the `sefaria-check` run with it: key found, text call ok, semantic search
   ok (3 results). (A `primary_category: Talmud` filter gave 0 results; the check uses no filter.) Optional: "Publish project" on Sefaria's developer page.
+- **Architecture item 5 (automatic checks), done:** kit 0.4.0 `oskit.check` runs before every CI deploy (titles,
+  JSON-LD, work.json, every internal link and image, download links; against the live site: no page may vanish, no
+  page may lose more than 25% of its text; an error stops the deploy; "allow-shrink" on a hand-started run for a
+  change that is meant). All 21 readers on disk pass; 2 warnings, both real: Even Boḥan note 322 (missing in the
+  print) and Lewysohn `mammals.html`, where note mark 69 occurs twice and 70 is missing. Kit 0.5.0 `oskit.crawl` +
+  site workflow `crawl.yml` (weekly, Monday): first run 3,378 sitemap pages and 7,168 linked files, 0 errors.

@@ -21,7 +21,7 @@ The weak point is the first ten seconds, on the site and on GitHub.
    among the home page's readers; most of the 25 works on the home page are missing. Generate it from the same list
    as the home page (the `work.json` files that `openseforim-site/build.py` reads), so it cannot go stale again, and
    add three lines: what the project is, why it exists, how to help.
-   - [ ] done
+   - [x] done 15-Dec-2026: `build.py` writes `profile/README.md` (all works by subject, with reader, repo and status) into the clone `..\openseforim-dotgithub`; `py -3.13 build.py --profile` writes only the profile (see the site README). Pushed.
 2. **The reader READMEs start with build plumbing.** Since 15-Dec-2026 the first paragraph under each title is the
    CI note ("The pages are built by GitHub Actions ..."). A new visitor should see, in this order:
    1. one sentence on what the book is and why it matters;
@@ -33,7 +33,7 @@ The weak point is the first ten seconds, on the site and on GitHub.
 
    Write the top block as a template in the kit (`openseforim-kit`) so the 21 READMEs stay alike. Do not change
    the description of the work or the translation notes themselves beyond moving them; the owner decides wording.
-   - [ ] done
+   - [x] done 15-Dec-2026: the kit README has the template ("A reader's README"); `openseforim-kit/scripts/readme_top_block.py` writes the top block (Read it, status, cite, "Found a mistake?") from `works.json` between markers and moved the build note to `## For developers` in all 21 readers. The descriptions are not changed. All 21 CI builds succeeded.
 3. **Repo details.** Gaps found on 15-Dec-2026:
    - `kaftor-va-ferah`: no description, no homepage link;
    - `maggid-meisharim`, `zunz-vortraege`: no homepage link;
@@ -41,7 +41,7 @@ The weak point is the first ten seconds, on the site and on GitHub.
 
    Use one shared set of topics on every reader repo, so they are found together: `judaica`, `hebrew`,
    `english-translation`, `digital-humanities`, `open-access` (plus the work's own, such as `talmud`, `kabbalah`).
-   - [ ] done
+   - [x] done 15-Dec-2026: description and homepage set; topics `judaica`, `hebrew`, `english-translation`, `digital-humanities`, `open-access`, `open-seforim` added to the 25 reader repos with an English translation (Barhebraeus: no `hebrew`, no `english-translation`); `german`, `yiddish`, `aramaic`, `mishnah`, `geography` added where they apply; `kit` has topics.
 
 ## B. The home page (the main front door)
 

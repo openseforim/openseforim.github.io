@@ -1,0 +1,84 @@
+# Code hygiene audit of the Judaica workspace, 15-Dec-2026
+
+Scope: every git repository in `C:\Users\ezrab\Ezra Brandt\Claude\judaica\` (30 repos, with the junctions to
+`D:\Claude\judaica\`), the workspace `tools\` folder, and the folders that are not repositories. The 09-Dec-2026
+audit (`HYGIENE-AUDIT-09-Dec-2026.md`) covered page structure and shared CSS; this one covers the state of the
+repositories and the code. The owner said no other session was working, so every uncommitted change was reviewed
+and settled.
+
+Method: `git fetch` + status of every repo (uncommitted, untracked, behind/ahead, stashes, branches); a review of
+each uncommitted change; a scan of tracked files and of all history for API keys; the largest tracked files and repo
+sizes; a stdlib check of every tracked `.py` file (`tools\hygiene_check.py`: syntax errors, unused imports, absolute
+paths that do not exist); a grep for old paths from before the 29-Nov-2026 move; a comparison of the scripts that
+are copied between readers; references to each script in `openseforim-site\tools\`.
+
+## Settled
+
+| Repo | What was there | Decision |
+|---|---|---|
+| ari-nohem, frankel-darkhe | `scripts\mt_refs.py` (new) and a 4-line `cite.py` change, uncommitted since 11-Dec-2026. The same files are committed in 5 other readers. The pages had never been built with them | Committed. Both readers rebuilt: Frankel Darkhe got 21 Mishneh Torah links to Sefaria (the diff was checked: the only change in the pages is the new links); Ari Nohem's pages did not change |
+| kaftor-va-ferah | Clone 19 commits behind GitHub; the same two files, equal to the ones on GitHub; my SEO head changes | Reset to GitHub, the post-build pass run again, committed |
+| rapoport-toladot | `data\work\refcheck.tsv` (reference-check results, 14-Dec-2026) untracked | Committed (9 KB, a record of the checks) |
+| openseforim-site | `ux-review\` untracked since 05-Dec-2026 (UX review, home-page prototypes, screenshots) | Added to `.gitignore`: this repo is the live site, so a commit would publish the draft pages at openseforim.org/ux-review/. The repo already keeps `REVIEW-*.md` local |
+| openseforim-candidates, talmud-nlp-indexer | 1 and 19 commits behind GitHub, no local changes | Pulled |
+| openseforim-site | Local `.git` 786 MB (688 MB of loose objects) | `git gc`: now 181 MB. Nothing changed on GitHub |
+
+After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, which has no remote by design).
+
+## Fixed in code
+
+- **Post-build pass (`tools\postbuild.py`)**: on a re-run, an old, longer `og:title` replaced the new home title, so
+  5 works kept "…: text and English translation" in `og:title` after the SEO fix of this morning. A work home's made
+  title now always wins. The description extractor now treats a list of numbers ("Pp. 114, 115, 116") as one mark,
+  so the numbered layout line is found as boilerplate on every page (Even Boḥan, Frankel Darkhe, Kaftor). All
+  readers on disk were run again and pushed.
+- **Unused imports** removed from the live build scripts: `hashlib` in 4 `build_site.py` (left over from the
+  move to `oslib.py`), `re` in Immanuel's `build_page.py`, `re` in `tools\citation_files.py`, `date` in
+  `tools\export.py`. Even Boḥan was built after the change: no page changed. 30 more unused imports are in one-off
+  scripts (`data\work\` of ari-nohem and frankel-darkhe, `talmud-nlp-indexer`) and were left.
+- No syntax errors, and no absolute path to a folder that does not exist, in any tracked `.py` file. No old
+  `Claude\<name>` path (from before the move) in any script.
+
+## Secrets
+
+- No API key in any tracked file, in any repo. The full history of all 30 repos (all branches) has no OpenRouter, Anthropic, Google or GitHub key either (`git log --all -G` with the key patterns).
+- The key files are in the workspace root, which is not a repository: `openseforim-key.txt`, `goatcounter-token.txt`,
+  `NLI_API_KEY.txt`, `nli-api.txt`, and **`bochart-hierozoicon.txt`, which is an OpenRouter key with a misleading
+  name**. Rename it (for example `openrouter-key-bochart.txt`) or delete it if it is the same key as
+  `openseforim-key.txt`. During this audit its first bytes were printed in the session transcript by mistake
+  (nothing was sent to an outside service); rotate the key if you want to be safe.
+- `ari-nohem\data\work\part4\N*.keys.txt` are note keys (Hebrew lemmas), not secrets.
+
+## Open, by value
+
+1. **One copy of `cite.py` and `mt_refs.py` (high value, medium risk).** `cite.py` is in 8 readers in 3 versions:
+   Frankel Darkhe and Rapoport do not link the short Bible book names ("Gen", "Isa", "1 Kgs") that the newer copy
+   links outside brackets; Even Boḥan has a third version. `mt_refs.py` is in 7 readers (one version). Move both to
+   `openseforim-site\tools\` beside `oslib.py`, import them from there, rebuild the 8 readers and check each diff
+   (new links only). Same pattern, lower value: `verses.py` (5 copies, 2 versions), `seg_align.py` (4 copies,
+   4 versions), `make_scans.py` (11 copies, 6 versions).
+2. **Site repo growth (watch).** `openseforim/openseforim.github.io` is 186 MB on GitHub; the tree is 386 MB, of
+   which `downloads\` is 315 MB and `search\` 66 MB. Each build that changes a work commits its new 15 MB TEI and
+   text files again (the downloads changed on 7 of the last 9 days). GitHub's soft limit is about 1 GB. If it
+   passes 500 MB: publish the downloads as GitHub release assets or in a separate repo.
+3. **Readers not on disk**: emden, weiss, maagal-tov, meor-einayim, bochart, barhebraeus (as AGENTS.md says);
+   also the private `hebrew-print-inventory` repo, which builds Defus (`D:` has only its `raw\` data). AGENTS.md now
+   says so.
+4. **Logs tracked in Git**: `glikl\data\mt\run_*.log` (5 files, 68 KB). Harmless records of the 04-Dec-2026 run;
+   leave them.
+5. **Workspace `tools\` folder**: 9 one-off scripts of the 29-Nov-2026 move (`split_*.py`, `move_*.py`,
+   `cleanup_29-Nov-2026.py`, `fix_*_after_split.py`) and 4 helper scripts of this morning's SEO pass
+   (`_seo_*.py`; the delete was not allowed in this session). Move the move scripts to `tools\archive\` and delete
+   `_seo_*.py`.
+6. `openseforim-site\tools\indexnow.py` has no reference in the code because the GitHub Action
+   `.github\workflows\indexnow.yml` calls it; it works (last 6 runs succeeded).
+
+## Done after the audit (15-Dec-2026)
+
+- **Open item 1 is done: the build kit.** `oskit` (repo `openseforim/kit`, local `openseforim-kit`) holds `oslib`,
+  `postbuild`, `toc`, `verses` (moved from `tools\`) and one copy of `cite` and `mt_refs` (the reader copies are
+  deleted). 21 readers import `from oskit import ...`; the old files in `tools\` only load the kit. Check: all 17
+  readers with a build script, plus Immanuel, Taḥkemoni and Hyman, rebuilt through the kit: identical pages, but
+  Frankel Darkhe (17 new Bible links) and Rapoport (11), from the newest `cite`; and Kaftor part 22, where a
+  Yerushalmi link to a halakhah that Sefaria does not have (Ḥallah 4:8) now goes to the chapter (the same result
+  with the old tools: the committed page was built in another session).

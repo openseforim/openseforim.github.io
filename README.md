@@ -27,7 +27,8 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   starts with "In progress" gets the in-progress mark, and the text after " · " is the extent.
 - `tools/export.py` writes `downloads/<slug>/<slug>.txt|.tei.xml|.epub` from a work's built pages (build.py runs it for
   every text work; `py -3.13 build.py --no-export` skips it). The footer of each work links them.
-- `tools/postbuild.py` (run by every reader's build; the build stops if it fails) writes the head tags (canonical, Open
+- `oskit.postbuild` (in the build kit, repo `openseforim/kit`; `tools/postbuild.py` here only loads it; run by
+  every reader's build, and the build stops if it fails) writes the head tags (canonical, Open
   Graph, Google Scholar `citation_*`, `?v=` stamps), the work's footer (edition, citation, licence, downloads of the
   whole work and of the chapter, corrections) and, for the chapters that `export.py` exported, `<link rel="prev/next">`
   and a shared pager when the page has no previous/next links of its own. `build.py` runs it again for a work whose

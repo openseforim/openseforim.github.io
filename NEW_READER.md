@@ -104,16 +104,19 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 ## 6. Build the reader
 
 - [ ] A reader made from the pages of a scan (as `even-bohan`, `frankel-darkhe`): copy `scripts/build_site.py` and
-      `scripts/config.py` of `even-bohan`. The script imports the shared `tools/oslib.py` of this repository (page
+      `scripts/config.py` of `even-bohan`. The script imports the shared build library from the build kit, `from oskit import oslib` (repo
+      `openseforim/kit`, local clone `openseforim-kit`, installed with
+      `py -3.13 -m pip install --no-build-isolation -e ../openseforim-kit`) (page
       head, home page, background page, contents, Hebrew formatting); keep in the reader only what differs
-      (`parse_pages`, `fmt_en`, `part_page`). Do not copy a function that is in `oslib.py`.
+      (`parse_pages`, `fmt_en`, `part_page`). Do not copy a function that is in `oslib`. Citation links: `from oskit import cite` (never a copy of
+      `cite.py` in the reader). A change of shared code goes into the kit (see its README: the rebuild check).
 - [ ] A line-aligned reader (verse or rhymed prose, one row for each line): copy `scripts/build_site.py`,
       `scripts/config.py` and `BRIEF.md` of `maaseh-shimshon`. The script imports the section "line-aligned
-      readers" of `tools/oslib.py` (page head, reading of the English file, the count check, references and ⚠
+      readers" of `oskit.oslib` (page head, reading of the English file, the count check, references and ⚠
       marks, the notes list, the pager, the background page, the contents). Keep in the reader only what differs:
       the parsing of the source text and the part page. The build must rebuild the whole reader with one command
       and no arguments, and its line goes into `BUILDS` of `tools/build_all.py`. Shared small tools:
-      `tools/verses.py` (Bible references against the Tanakh on disk) and `tools/serve_reader.py` (preview).
+      `py -3.13 -m oskit.verses` (Bible references against the Tanakh on disk) and `tools/serve_reader.py` (preview).
 - [ ] Other kinds: copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).
@@ -123,14 +126,14 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       only for rules that this work alone needs, and link it after `reader.css`.
 - [ ] Head of every page: `/assets/reader.css` (prose readers), the page's own CSS if it has one, then
       `/assets/os.css` and `/assets/os.js` (see README).
-      The build ends with `tools/postbuild.py <slug> docs`.
+      The build ends with `oslib.postbuild(slug, DOCS)` (= `py -3.13 -m oskit.postbuild <slug> docs`).
 - [ ] Page structure that the shared files read (the contract; a reader of any kind gets a shared function only
       if its pages have the element):
 
       | Element in the page | What the shared files do with it |
       |---|---|
       | `nav.crumb > span` with a link to `index.html` and the part's name (`All parts · Part 4`) | the floating strip with the current part and the contents menu (`os.js`) |
-      | `nav.os-toc` on `index.html` (made by `tools/toc.py`) | the contents menu of every page of the work |
+      | `nav.os-toc` on `index.html` (made by `oskit.toc`) | the contents menu of every page of the work |
       | `header.chapter` | where the floating strip starts to show |
       | a bar of the reader's own: `.bar` or `nav.where` | it keeps its place under the site bar |
       | `main` > `.blk` > `.row` with `.he` and `.en` (line-aligned readers) | the Display options Text, Columns, References, and the margin for Bible verses and notes |

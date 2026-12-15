@@ -43,7 +43,9 @@ All readers on disk were run through `postbuild.py` again (this also gave them t
 - **Short Hyman descriptions**: 103 entries under 50 characters; they are the whole first sentence of a short entry.
 - **CLS 0.114** on the home page in a Lighthouse mobile run (limit 0.1). A second throttled run recorded no layout
   shift, so it may be font loading; check with field data in Search Console (Core Web Vitals) before work on it.
-- From 02-Dec-2026, still open: Bing Webmaster Tools (import from Search Console), IndexNow (a GitHub Action),
+- IndexNow is done (correction, same day): `.github/workflows/indexnow.yml` (03-Dec-2026) sends the changed
+  sitemap URLs on each push and daily; its last 6 runs succeeded.
+- From 02-Dec-2026, still open: Bing Webmaster Tools (import from Search Console),
   README "Read it here" lines in the newer readers, and the Hyman machine-translation pages (56 % of the sitemap):
   look at "Crawled – currently not indexed" in Search Console.
 

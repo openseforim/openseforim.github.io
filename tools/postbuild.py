@@ -108,7 +108,7 @@ def english_chunks(body):
 
 def boiler_key(c):
     """A stretch with its numbers blanked ('350 lines. One row is...'), to find the text that pages repeat."""
-    return re.sub(r"\d+", "#", c)
+    return re.sub(r"\d+(?:\s*[,–-]\s*\d+)*", "#", c)  # a list or range of numbers ('Pp. 114, 115, 116') is one mark
 
 
 def first_english(body, avoid=()):
@@ -481,7 +481,8 @@ def process(page, root, slug, work, order=None, titles=None, shared=None, avoid=
     title = html.unescape(" ".join(title_m.group(1).split())) if title_m else "Open Seforim"
     # a re-run on pages whose <title> this pass already shortened: the full title is still in og:title
     # (a fresh build has no earlier block, so this only acts on a re-run over pages this pass already processed)
-    if prev_og and len(html.unescape(prev_og.group(1))) > len(title):
+    # (not on a work's home page: its title is made from work.json above, and an old og:title must not undo a change)
+    if prev_og and not (is_home and work and home_title(work)) and len(html.unescape(prev_og.group(1))) > len(title):
         title = html.unescape(prev_og.group(1))
     # a long <title> (Weiss chapter titles that list a dozen sages, up to 235 characters) is cut by search engines:
     # shorten the page part at a word boundary and keep the work's name after " — "; og:title keeps the full title

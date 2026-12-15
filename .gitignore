@@ -5,3 +5,5 @@ logs/
 .claude/
 REVIEW-*.md
 .build-state.json
+# internal UX review and home-page prototypes (local only; this repo is the live site)
+ux-review/

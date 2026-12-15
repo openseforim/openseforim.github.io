@@ -72,6 +72,20 @@ After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, w
    `_seo_*.py`.
 6. `openseforim-site\tools\indexnow.py` has no reference in the code because the GitHub Action
    `.github\workflows\indexnow.yml` calls it; it works (last 6 runs succeeded).
+7. **Sefaria API key (to do; added 15-Dec-2026 at the owner's request).** Sefaria has had API keys since
+   14-Dec-2026: one key per project, sent in an `x-api-key` header. Today only the new semantic search endpoint
+   needs one; later all API endpoints will (Sefaria emails before the limits start). The owner made a key.
+   - Where it is: `C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-kit\.secrets\sefaria-api-key.txt`
+     (moved from the Desktop; `.secrets/` is in the kit's `.gitignore`, checked with `git check-ignore`).
+   - To do: (a) test the key with one call to the API (a text call and a semantic search call); (b) find every
+     place that calls the Sefaria API (the corpora come from the public storage bucket through `gcloud`, which
+     needs no key; the readers only link to sefaria.org, which needs none); (c) add one helper to the kit, for example
+     `oskit.sefaria.get(path)`, that reads the key from `OSKIT_SEFARIA_KEY` or the `.secrets` file and sends the
+     header, and use it in those places; in CI the key is a GitHub Actions secret. Never put the key in a page's
+     JavaScript: anyone can read it there. (d) Optional: "Publish project" on
+     https://www.sefaria.org/settings/developer. Docs: https://developers.sefaria.org/reference/getting-started
+   - The other key files in the workspace root (`openseforim-key.txt`, `goatcounter-token.txt`, `NLI_API_KEY.txt`,
+     `nli-api.txt`, `bochart-hierozoicon.txt`) could move to the same `.secrets\` folder (item of the Secrets section).
 
 ## Done after the audit (15-Dec-2026)
 

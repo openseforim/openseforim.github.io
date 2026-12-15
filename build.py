@@ -187,6 +187,52 @@ def landing(works):
 '''
 
 
+# ---- the org profile on GitHub (github.com/openseforim): profile/README.md of the repo openseforim/.github,
+# local clone ..\openseforim-dotgithub. Made from the same list as the home page, so it cannot go stale.
+PROFILE = ROOT / "openseforim-dotgithub" / "profile" / "README.md"
+
+
+def profile_md(works):
+    by = {w["slug"]: w for w in works}
+    listed = {s for _, slugs in GROUPS for s in slugs}
+    groups = [(t, [by[s] for s in slugs if s in by]) for t, slugs in GROUPS]
+    groups.append(("Other", [w for w in works if w["slug"] not in listed]))
+    cell = lambda s: s.replace("|", "\\|")
+    out = ["# Open Seforim", "",
+           "Free English translations of Hebrew and Judaica classics, beside the original text and the page scans. "
+           "Read them at **[openseforim.org](https://openseforim.org/)**.", "",
+           "Why: so that readers who do not read the original language can read these books, with the source always "
+           "beside the English. The English is made with AI models from named printed editions, and it is open to "
+           "correction: [how the editions are made](https://openseforim.org/about/).", "",
+           "To help: found a mistake? Open an issue on the work's repository. To suggest a book, open an issue at "
+           "[openseforim/candidates](https://github.com/openseforim/candidates).", ""]
+    for t, ws in groups:
+        if not ws:
+            continue
+        out += [f"## {t}", "", "| Work | Reader | Repository | Status |", "|---|---|---|---|"]
+        for w in sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999)):
+            url = w.get("url") or f"https://openseforim.org/{w['slug']}/"
+            repo = w.get("repo") or f"https://github.com/openseforim/{w['slug']}"
+            st = w.get("status_label") or home_facts(w)["word"]
+            out.append(f"| {cell(w['title'])} | [{url.split('://', 1)[1].rstrip('/')}]({url}) "
+                       f"| [{repo.rstrip('/').rsplit('/', 1)[1]}]({repo}) | {cell(st)} |")
+        out.append("")
+    out += ["Texts and translations are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); code is "
+            "under MIT. To cite a work, use the citation in the footer of its reader (with its Zenodo DOI where there is one). "
+            "Edited by [Ezra Brand](https://www.ezrabrand.com/).", "",
+            "<!-- Made by openseforim.github.io/build.py from the readers' work.json files. Do not edit by hand. -->", ""]
+    return "\n".join(out)
+
+
+def write_profile(works):
+    if not PROFILE.parent.parent.is_dir():
+        print(f"org profile: no clone at {PROFILE.parent.parent}; not written", flush=True)
+        return
+    PROFILE.parent.mkdir(exist_ok=True)
+    PROFILE.write_text(profile_md(works), encoding="utf-8", newline="\n")
+    print(f"org profile: {PROFILE} ({len(works)} works)", flush=True)
+
+
 FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><p>Open Seforim — open readers for Hebrew '
         'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/next/">Planned works</a> · '
         '<a href="/resources/">Resources</a> · '
@@ -461,6 +507,9 @@ def changed_entries(ws):
 
 if __name__ == "__main__":
     ws = load()
+    write_profile(ws)
+    if "--profile" in sys.argv:  # only the org profile
+        sys.exit(0)
     (HERE / "index.html").write_text(landing(ws), encoding="utf-8")
     (HERE / "works.json").write_text(json.dumps([{k: v for k, v in w.items() if not k.startswith("_")} for w in ws],
                                                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

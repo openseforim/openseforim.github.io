@@ -25,6 +25,12 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   order (subject, period, title) and the filters for status and language. A row shows `short_title` (or `title`),
   `title_he`, `author`, the language (`source_lang`; Hebrew if there is none) and `status_label`: a label that
   starts with "In progress" gets the in-progress mark, and the text after " · " is the extent.
+- The org profile on GitHub (<https://github.com/openseforim>, file `profile/README.md` of the repo
+  `openseforim/.github`) is also made by `build.py`, from the same list as the home page: subjects from `GROUPS`,
+  order from `YEAR`, and title, links and `status_label` from each `work.json`. It needs the clone
+  `..\openseforim-dotgithub` beside this folder (`git clone https://github.com/openseforim/.github openseforim-dotgithub`).
+  Every run of `build.py` writes it; `py -3.13 build.py --profile` writes only the profile. Then commit and push
+  `profile/README.md` in that clone. Do not edit the file by hand.
 - `tools/export.py` writes `downloads/<slug>/<slug>.txt|.tei.xml|.epub` from a work's built pages (build.py runs it for
   every text work; `py -3.13 build.py --no-export` skips it). The footer of each work links them.
 - `oskit.postbuild` (in the build kit, repo `openseforim/kit`; `tools/postbuild.py` here only loads it; run by

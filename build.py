@@ -39,6 +39,7 @@ WORKS = {
     "frankel-mevo": ("frankel-mevo", "docs"),
     "frankel-darkhe": ("frankel-darkhe", "docs"),
     "rapoport-toladot": ("rapoport-toladot", "docs"),
+    "arukh": ("arukh", "docs"),
     "meor-einayim": ("meor-einayim", "docs"),
     "bochart": ("bochart-hierozoicon", "docs"),
     "lewysohn": ("lewysohn-zoologie", "docs"),
@@ -55,12 +56,12 @@ GROUPS = [
     ("Jewish history and names", ["rapoport-toladot", "zunz-namen"]),
     ("Hebrew literature", ["tahkemoni", "immanuel", "even-bohan", "maaseh-shimshon", "migdal-oz"]),
     ("Land, animals and plants", ["kaftor-va-ferah", "bochart", "lewysohn", "loew"]),
-    ("Source texts and tools", ["barhebraeus", "defus"]),
+    ("Source texts and tools", ["arukh", "barhebraeus", "defus"]),
 ]
 # the year a work was written or first printed (approximate): the order inside a subject, and the order by period.
 # A work with no year here goes last.
 YEAR = {
-    "tahkemoni": 1220, "iggerot-kenaot": 1232, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
+    "arukh": 1101, "tahkemoni": 1220, "iggerot-kenaot": 1232, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
     "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639,
     "bochart": 1663, "glikl": 1691, "maaseh-shimshon": 1724, "migdal-oz": 1727, "emden": 1752, "maagal-tov": 1753,
     "rapoport-toladot": 1829, "zunz-vortraege": 1832, "zunz-namen": 1837, "lewysohn": 1858, "frankel-darkhe": 1859, "frankel-mevo": 1870, "weiss": 1871, "hyman": 1910, "loew": 1924,

@@ -558,6 +558,36 @@
   },
   {
     "schema": 1,
+    "slug": "arukh",
+    "order": 40,
+    "kind": "translation",
+    "title": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*",
+    "short_title": "*Arukh*",
+    "title_he": "ספר הערוך",
+    "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
+    "source_lang": "Hebrew and Aramaic",
+    "status_label": "Pilot · the letter Vav (Kohut, vol. 3)",
+    "start": "part-01.html",
+    "start_label": "The letter Vav",
+    "summary": "The first great dictionary of the Talmud and the Midrash, in the text of Kohut's critical edition, with an English translation.",
+    "base_edition": {
+      "label": "Kohut, Aruch Completum, Vienna 1878–92; scan on archive.org",
+      "scan_url": "https://archive.org/details/arukh-hashalem-vienna-1892-images",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Hebrew and English in aligned rows, one row for each entry; Hebrew read from the scan, with the archive.org OCR as a draft and Sefaria's text as a second witness.",
+    "cite": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/arukh/",
+    "repo": "https://github.com/openseforim/arukh",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "zunz-vortraege",
     "order": 41,
     "kind": "translation",

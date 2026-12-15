@@ -750,6 +750,23 @@
     "licence": {
       "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "keywords": [
+      "Hebrew printing",
+      "Hebrew books",
+      "Judaica",
+      "incunabula",
+      "digitized books",
+      "library catalogues",
+      "bibliography"
+    ],
+    "temporal_coverage": "1469/1920",
+    "data_download": [
+      {
+        "url": "https://openseforim.org/defus/data/editions.json",
+        "format": "application/json"
+      }
+    ],
+    "page_title": "Defus: open scans of printed Hebrew books and Judaica, 1469–1920"
   }
 ]

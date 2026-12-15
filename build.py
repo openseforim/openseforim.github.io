@@ -389,9 +389,11 @@ def commit_dates(repo):
     return dates
 
 
-def lastmod(page, dates):
-    """The page's last content commit; for a page not committed yet, its file date."""
-    return dates.get(os.path.normcase(str(page.resolve()))) or date.fromtimestamp(page.stat().st_mtime).isoformat()
+def lastmod(page, dates, fallback=None):
+    """The page's last content commit. A page that is not in git (a reader built on GitHub Actions, whose built pages
+    are not committed): `fallback`, the reader's last content commit; else (the site's own pages) the file date."""
+    return (dates.get(os.path.normcase(str(page.resolve()))) or fallback
+            or date.fromtimestamp(page.stat().st_mtime).isoformat())
 
 
 def is_redirect(page):
@@ -414,13 +416,14 @@ def sitemap(works):
             continue
         base = w["_base"]
         dates = commit_dates(ROOT / WORKS[w["slug"]][0])
+        last = max(dates.values(), default=None)  # the reader's last content commit (not [head-only])
         pages = sorted(p for p in base.rglob("*.html")
                        if not SKIP_PARTS & set(p.relative_to(base).parts) and p.name != "404.html"
                        and not is_redirect(p))
         for p in pages:
             rel = p.relative_to(base).as_posix()
             rel = "" if rel == "index.html" else rel.removesuffix("index.html")
-            urls.append((f"https://openseforim.org/{w['slug']}/{rel}", lastmod(p, dates)))
+            urls.append((f"https://openseforim.org/{w['slug']}/{rel}", lastmod(p, dates, last)))
         print(f"{w['slug']}: {len(pages)} pages", flush=True)
     body = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
     (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'

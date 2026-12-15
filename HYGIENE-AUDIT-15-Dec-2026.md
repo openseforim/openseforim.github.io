@@ -122,3 +122,8 @@ After this, all 30 repos are clean and level with GitHub (but `hyman-mt-test`, w
   Mishnah, caught by the check run), next links that depended on files in `docs/` (Immanuel, caught by the live
   hash check), `requests` and the IIIF manifests (Lewysohn, Löw). Kit 0.5.1 (input `pip`), 0.5.2 (the post-build
   pass stops on a folder with no pages).
+- **Cleanups (15-Dec-2026, evening):** kit 0.6.0 moves every workflow to the current GitHub action versions
+  (Node.js 24; no more deprecation warnings), and all 21 readers use it; the site's `crawl.yml` and `indexnow.yml`
+  too. Lewysohn note 70 has its mark again (the page mark `[p. 151]` stood after the note mark in the English; the
+  German was right). `hyman-mt-test` has a remote now: the private repo `openseforim/hyman-mt`. Left for the owner:
+  delete `judaica\tools\_seo_*.py`; rotate the OpenRouter key (in `judaica\bochart-hierozoicon.txt`).

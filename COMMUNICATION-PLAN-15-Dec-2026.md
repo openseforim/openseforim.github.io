@@ -76,7 +76,7 @@ The weak point is the first ten seconds, on the site and on GitHub.
 9. **A clear way to help.** A short "Help" page: report a mistake, suggest a book, point to a better scan. An issue
    template for corrections in each reader repo (`.github/ISSUE_TEMPLATE/correction.md`). Volunteers come when the
    first step is small and clear.
-   - [ ] done
+   - [x] done 15-Dec-2026: `/help/` (reading a work, reporting a mistake, other ways to help), linked from the menu, the Display panel, the footers, About and the home page. One form for all repos, in the org repo `openseforim/.github` (`.github/ISSUE_TEMPLATE/`: `correction.yml`, `better-scan.yml`, `config.yml` with Suggest a book and Help); labels `correction` and `scan` in every public repo. "Report a mistake" (`os.js`, kit `postbuild`) opens the form with the passage filled in.
 10. **A one-page explainer for partners.** The diagram (`openseforim-kit/docs/how-it-works.svg`) plus three numbers
     (works, pages, languages), for libraries, Sefaria, teachers of university courses, possible funders.
     - [ ] done

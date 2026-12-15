@@ -550,6 +550,26 @@
     var t = 'Line ' + a.textContent.trim() + ': link and citation';
     a.title = t; a.setAttribute('aria-label', t);
   });
+  // Notes: a visible way back to the text. A note reference is <a href="#NOTE" id="REF"> in the text; the readers
+  // link the note back with <a href="#REF"> (mostly its number, which did not look like a way back; in Mishnat
+  // Eretz Yisrael it stood in the line-number gutter). That link gets a ↩ and says what it does.
+  (function () {
+    var done = [];
+    Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"][id]'), function (ref) {
+      var note = document.getElementById(decodeURIComponent(ref.getAttribute('href').slice(1)));
+      if (!note || note === ref || note.contains(ref) || done.indexOf(note) >= 0) return;
+      var back = null;
+      Array.prototype.forEach.call(note.querySelectorAll('a[href^="#"]'), function (a) {
+        if (!back && decodeURIComponent(a.getAttribute('href').slice(1)) === ref.id) back = a;
+      });
+      if (!back) return;
+      done.push(note);
+      back.title = 'Back to the text';
+      back.setAttribute('aria-label', 'Note ' + back.textContent.trim() + ': back to the text');
+      if (/[↩↑⤴]/.test(note.textContent)) return;  // the reader shows an arrow already
+      back.appendChild(el('span', { 'class': 'os-fnback', 'aria-hidden': 'true' }, '↩'));
+    });
+  })();
   function placePanel() {  // the panel is fixed, under the button, wherever the button is (strip or reader bar)
     var r = disp.getBoundingClientRect();
     panel.style.top = Math.round(r.bottom + 6) + 'px';

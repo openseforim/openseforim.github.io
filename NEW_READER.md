@@ -189,6 +189,14 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       to `work.json`, rerun `citation_files.py` and `build.py`.
 - [ ] Old URLs: only for a repo moved into the org (`EzraBrand.github.io` 404 map and `build_redirects.py`).
 - [ ] Record the state (what is checked, translated, next part) in the repo README and in the candidate file.
+- [ ] **After the pilot, before the next parts: brainstorm improvements** (owner, 15-Dec-2026, after the *Arukh*
+      pilot). Give the owner a short ranked list in three groups: (a) changes to the method that every later part
+      inherits: an independent review of the whole pilot with a fault count by type (it decides if each part needs a
+      review pass), references not yet checked against the texts, a term list for recurring formulas in the brief,
+      steps the pilot showed must be in the brief from the start; (b) features that make the reader useful for its
+      genre: anchors and a list of entries, links between parts, links to Sefaria, comparison with other witnesses;
+      (c) smaller items: search, Zenodo, outside readers, the size and order of the next parts with a time estimate
+      from the pilot's figures. Recommend which to do before the next part, and do the agreed ones first.
 
 ## 9. Companion pieces: ask the owner about each one
 

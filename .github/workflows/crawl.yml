@@ -1,0 +1,24 @@
+# Weekly crawl of the live site with the build kit (python -m oskit.crawl): every page of the sitemap and every file
+# those pages link to on openseforim.org. A broken page or link fails the run (GitHub then sends a notice); the job
+# summary lists what is wrong, and crawl-report.json (artifact) has the full lists.
+name: crawl
+on:
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.5.0"
+      - run: python -m oskit.crawl https://openseforim.org --summary "$GITHUB_STEP_SUMMARY" --report crawl-report.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-report
+          path: crawl-report.json

@@ -12,13 +12,13 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.5.0"
       - run: python -m oskit.crawl https://openseforim.org --summary "$GITHUB_STEP_SUMMARY" --report crawl-report.json
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: crawl-report
           path: crawl-report.json

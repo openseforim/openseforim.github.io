@@ -49,23 +49,23 @@ The weak point is the first ten seconds, on the site and on GitHub.
    the page scans." Accurate, but general. What is special is that most of these works were never in English. For
    example: "Classic works of Jewish scholarship, most never translated into English, free to read beside the
    original and the page scan." (Wording: the owner's decision.)
-   - [ ] done
+   - [x] done 15-Dec-2026: the hero says "Most of these books were never in English. Now you can read them, free.", with three gains: in English (most for the first time), the original as digital text (search, copy, font and size), open and online also where a printed translation exists.
 5. **Help a first visit before the catalogue.** The page goes straight to filters and 25 cards: good for a returning
    reader, hard for a new one. Above the catalogue:
    - a small picture of a reader page (the side-by-side view explains itself);
    - one line on who it is for (students, scholars, curious readers);
    - "Start here": three picks, each with a one-line reason (for example Glikl's memoirs, *Ari Nohem*, Weiss).
      (The picks: the owner's decision.)
-   - [ ] done
+   - [x] done 15-Dec-2026: picture of a reader page in the sentence view (the Ḥida in Venice, `assets/home-reader.webp`), "Browse the works" button, and "Find your way in" with three picks chosen by the owner: Taḥkemoni, Ma'agal Tov, Weiss (`HOME_PICKS` in `build.py`).
 6. **Answer the trust question.** A reader's first question about an AI translation is "can I rely on this?". Give
    each work one short label for how much a person has checked it, for example "machine translation", "checked by
    the editor", "reviewed in full". Hyman already makes the distinction; make it the same everywhere (a field in
    `work.json`), and link the label to how corrections work. (The labels: the owner's decision.)
-   - [ ] done
+   - [ ] not done: the owner decided on 15-Dec-2026 to show no review labels for now.
 7. **Show the person.** The editor's name is at the bottom of the about page. On a small non-profit project, one
    line on the home page ("Edited by Ezra Brand, who chooses the works and checks the editions") builds more trust
    than method text.
-   - [ ] done
+   - [x] done 15-Dec-2026: editor line on the home page, with the sentence on how the English is made.
 
 ## C. Keeping readers and growing
 

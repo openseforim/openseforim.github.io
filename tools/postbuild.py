@@ -83,6 +83,8 @@ INLINE_TAG = re.compile(r"(?is)</?(?:a|i|em|b|strong|span|small|abbr|cite|bdi|q|
 
 def text_of(fragment):
     fragment = re.sub(r"(?is)<(script|style|nav|header|footer|select|form|button|sup)\b.*?</\1>", " ", fragment)
+    # margin marks inside a paragraph (row number, scan page, Sefaria paragraph, doubtful-reading sign) are not text
+    fragment = re.sub(r'(?is)<a\b[^>]*\bclass="[^"]*\b(?:ln|scanlink|sefaria|warn)\b[^"]*"[^>]*>.*?</a>', " ", fragment)
     fragment = re.sub(r"\s+", " ", fragment)  # a line break in the HTML source is not a break in the text
     fragment = re.sub(r"(?i)<br\s*/?>", "\n", fragment)
     fragment = INLINE_TAG.sub("", fragment)  # inline markup stays in its sentence (a name in <i> is not a break)
@@ -90,8 +92,8 @@ def text_of(fragment):
     return html.unescape(fragment)
 
 
-def first_english(body):
-    """First stretch of English prose after the h1, for a meta description."""
+def english_chunks(body):
+    """The stretches of English prose after the h1 (60 characters or more, mostly Latin letters)."""
     start = body.find("</h1>")
     t = text_of(body[start + 5:] if start >= 0 else body)
     for chunk in re.split(r"\n\s*\n|\n", t):
@@ -100,6 +102,20 @@ def first_english(body):
             continue
         letters = [ch for ch in c if ch.isalpha()]
         if not letters or sum(1 for ch in letters if LATIN.match(ch)) / len(letters) < 0.85:
+            continue
+        yield c
+
+
+def boiler_key(c):
+    """A stretch with its numbers blanked ('350 lines. One row is...'), to find the text that pages repeat."""
+    return re.sub(r"\d+", "#", c)
+
+
+def first_english(body, avoid=()):
+    """First stretch of English prose after the h1, for a meta description. A stretch whose boiler_key is in
+    `avoid` (text that 3 or more pages of the work repeat: a credit line, a note on the layout) is passed over."""
+    for c in english_chunks(body):
+        if boiler_key(c) in avoid:
             continue
         if len(c) > 158:
             c = c[:155].rsplit(" ", 1)[0].rstrip(",;:—-·– ") + "…"
@@ -141,6 +157,17 @@ def add_lang(m):
 LANG_NAMES = {"he": "Hebrew", "la": "Latin", "de": "German", "syr": "Syriac", "ar": "Arabic"}
 
 
+def src_lang(work):
+    """work.json source_lang as a code: it may be a code ('la') or a name ('Hebrew', 'Hebrew and Aramaic')."""
+    v = (work.get("source_lang") or "he").strip()
+    if v in LANG_NAMES:
+        return v
+    for code, name in LANG_NAMES.items():
+        if v.lower().startswith(name.lower()):
+            return code
+    return v
+
+
 def plain(s):
     return s.replace("*", "")
 
@@ -159,17 +186,20 @@ def home_title(work):
     kind = work.get("kind")
     if kind not in ("translation", "source"):
         return None
-    short = plain(work.get("short_title") or work["title"])
+    # no short_title: the *Title* part of 'Author, *Title*', so the author does not come twice
+    m = re.search(r"\*([^*]+)\*", work["title"])
+    short = plain(work.get("short_title") or (m.group(1) if m else work["title"]))
     m = re.match(r"(.+?), \*", work["title"])  # 'I. H. Weiss, *Dor Dor ve-Dorshav*' -> 'I. H. Weiss'
     by = m.group(1) if m else None
     rest = re.match(r"\*[^*]+\*,\s*(.+)$", work["title"])  # '*Iggerot Kena'ot*, Letters of Zeal'
     name = short + (f" ({work['title_he']})" if work.get("title_he") else "") + (f", {rest.group(1)}" if rest else "")
     if by:
         name += f" by {by}"
-    lang = LANG_NAMES.get(work.get("source_lang", "he"), "")
+    src = src_lang(work)
+    lang = LANG_NAMES.get(src, "")
     if kind == "source":
         return f"{name}: {lang} text".strip()
-    if work.get("source_lang", "he") == "he":
+    if src == "he" or not lang:
         return f"{name}: English translation"
     return f"{name}: {lang} text and English translation"
 
@@ -179,7 +209,7 @@ def jsonld(work, url):
          "publisher": {"@type": "Organization", "name": "Open Seforim", "url": SITE + "/"},
          "editor": {"@type": "Person", "name": "Ezra Brand"},
          "isAccessibleForFree": True}
-    src = work.get("source_lang", "he")
+    src = src_lang(work)
     if work.get("title_he"):
         d["alternateName"] = work["title_he"]
     if author_name(work):
@@ -413,7 +443,7 @@ def builder_descriptions(t):
             for v in re.findall(r'(?is)<meta\s+name="description"\s+content="([^"]*)"', head)]
 
 
-def process(page, root, slug, work, order=None, titles=None, shared=None):
+def process(page, root, slug, work, order=None, titles=None, shared=None, avoid=()):
     t = page.read_text(encoding="utf-8")
     if "</head>" not in t:
         return False
@@ -486,7 +516,7 @@ def process(page, root, slug, work, order=None, titles=None, shared=None):
     desc = html.unescape(desc_m.group(1)) if desc_m else ""
     tags = []
     if not desc:
-        desc = summary if is_home and summary else first_english(body)
+        desc = summary if is_home and summary else first_english(body, avoid)
         h = h1_text(body)
         if sibling and desc and h and h not in desc:
             desc = f"{h}. {desc}"
@@ -598,7 +628,10 @@ def main():
     from collections import Counter
     counts = Counter(d for p in pages for d in set(builder_descriptions(p.read_text(encoding="utf-8"))) if d)
     shared = {d for d, n in counts.items() if n >= 3}
-    changed = sum(process(p, root, slug, work, order, titles, shared) for p in sorted(pages))
+    # English text that 3 or more pages repeat (a credit line, a note on the layout) is no description of a page
+    boiler = Counter(k for p in pages for k in {boiler_key(c) for c in english_chunks(p.read_text(encoding="utf-8"))})
+    avoid = {k for k, n in boiler.items() if n >= 3}
+    changed = sum(process(p, root, slug, work, order, titles, shared, avoid) for p in sorted(pages))
     print(f"postbuild {slug or '(root)'}: {changed}/{len(pages)} pages updated", flush=True)
 
 

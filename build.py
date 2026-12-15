@@ -394,6 +394,12 @@ def lastmod(page, dates):
     return dates.get(os.path.normcase(str(page.resolve()))) or date.fromtimestamp(page.stat().st_mtime).isoformat()
 
 
+def is_redirect(page):
+    """A meta-refresh page (an old name kept for its links) is not a page of its own: keep it out of the sitemap."""
+    with open(page, encoding="utf-8", errors="replace") as f:
+        return bool(re.search(r'(?i)<meta\s+http-equiv="refresh"', f.read(3000)))
+
+
 def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
@@ -409,7 +415,8 @@ def sitemap(works):
         base = w["_base"]
         dates = commit_dates(ROOT / WORKS[w["slug"]][0])
         pages = sorted(p for p in base.rglob("*.html")
-                       if not SKIP_PARTS & set(p.relative_to(base).parts) and p.name != "404.html")
+                       if not SKIP_PARTS & set(p.relative_to(base).parts) and p.name != "404.html"
+                       and not is_redirect(p))
         for p in pages:
             rel = p.relative_to(base).as_posix()
             rel = "" if rel == "index.html" else rel.removesuffix("index.html")

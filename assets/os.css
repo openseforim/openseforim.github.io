@@ -328,6 +328,30 @@ html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);fo
 .os-hm .hero p{font-size:1.05rem}
 .os-hm p.os-cont{margin:14px 0 0;color:var(--os-fg);font:15px/1.5 var(--os-sans)}
 .os-hm p.os-cont[hidden]{display:none}
+/* Home page: hero with the three gains, picture, "Find your way in", editor line (15-Dec-2026) */
+.os-hm .os-hero2{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding:30px 0 6px}
+.os-hm .os-hero2 h1{display:block;font-size:1.85rem;line-height:1.25;margin:6px 0 12px}
+.os-kicker{display:flex;align-items:center;gap:8px;margin:0 !important;font:600 15px/1 var(--os-sans);color:var(--os-fg) !important}
+.os-kicker .logo{border-radius:6px}
+.os-gains{margin:0;padding:0 0 0 1.1em;color:var(--os-muted);font-size:1.02rem;line-height:1.5}
+.os-gains li{margin:0 0 4px}
+.os-gains b{color:var(--os-fg);font-weight:600}
+.os-hm .os-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;font:15px/1 var(--os-sans);margin:16px 0 0}
+.os-btn{background:var(--os-accent);color:var(--os-bg) !important;padding:10px 16px;border-radius:6px;text-decoration:none}
+.os-hero-i{margin:0}
+.os-hero-i img{display:block;width:100%;height:auto;max-height:400px;object-fit:cover;object-position:top;border:1px solid var(--os-line);border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.os-ways-h{font:600 1.15rem/1.3 var(--os-serif);margin:26px 0 10px}
+.os-ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.os-ways a{display:block;height:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--os-line);border-radius:8px;background:var(--os-card);color:inherit;text-decoration:none}
+.os-ways a:hover,.os-ways a:focus-visible{border-color:var(--os-accent)}
+.os-ways span{display:block}
+.os-ways .w,.os-ways .m{font:13px/1.4 var(--os-sans);color:var(--os-muted)}
+.os-ways .t{font-weight:600;margin:2px 0}
+.os-ways .r{margin-top:6px;font-size:.95rem}
+.os-ed{display:flex;gap:12px;align-items:flex-start;margin:22px 0 26px;padding:14px 0;border-top:1px solid var(--os-line);border-bottom:1px solid var(--os-line);font:15px/1.5 var(--os-sans)}
+.os-ed p{margin:0;max-width:52em}
+.os-av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--os-badge);display:grid;place-items:center;font-weight:600;font-size:14px}
+@media (max-width:760px){.os-hm .os-hero2{grid-template-columns:1fr;gap:20px}.os-hm .os-hero2 h1{font-size:1.5rem}}
 /* the home page as one catalogue list (issue 28): a tool bar (find box, order, status, language), then one row for
    each work. Without the script (os-home.js) the bar stays hidden and the list is in the order by subject. */
 .os-cat-bar{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:14px/1.3 var(--os-sans)}

@@ -564,6 +564,7 @@
       });
       if (!back) return;
       done.push(note);
+      back.classList.add('os-fnlink');  // os.css keeps it visible on a phone, where .ln is hidden
       back.title = 'Back to the text';
       back.setAttribute('aria-label', 'Note ' + back.textContent.trim() + ': back to the text');
       if (/[↩↑⤴]/.test(note.textContent)) return;  // the reader shows an arrow already

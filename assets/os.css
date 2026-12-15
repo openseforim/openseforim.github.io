@@ -330,6 +330,8 @@ html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);fo
 .os-hm p.os-cont[hidden]{display:none}
 /* Notes: the ↩ that os.js adds to a note's link back to the text */
 .os-fnback{margin-left:.15em;font-size:.9em;color:var(--os-accent);text-decoration:none;display:inline-block}
+/* on a phone reader.css hides the line numbers (.ln); a note's back link in that column stays, above the note */
+@media (max-width:720px){html:not(#os) .row>a.ln.os-fnlink{display:block;order:-2;text-align:left;opacity:1;font:600 .8rem/1.6 var(--os-sans);color:var(--os-accent)}}
 /* Home page: hero with the three gains, picture, "Find your way in", editor line (15-Dec-2026) */
 .os-hm .os-hero2{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding:30px 0 6px}
 .os-hm .os-hero2 h1{display:block;font-size:1.85rem;line-height:1.25;margin:6px 0 12px}

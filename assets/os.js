@@ -87,6 +87,7 @@
   nav.appendChild(el('a', { href: '/next/', 'class': 'os-about' }, 'Planned'));
   nav.appendChild(el('a', { href: '/resources/', 'class': 'os-about' }, 'Resources'));
   nav.appendChild(el('a', { href: '/about/', 'class': 'os-about' }, 'About'));
+  nav.appendChild(el('a', { href: '/help/', 'class': 'os-about' }, 'Help'));
   Array.prototype.forEach.call(nav.querySelectorAll('a'), function (a) {
     if (a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page');
   });
@@ -540,7 +541,7 @@
     marginSay();
   }
   var moreLinks = el('p', { 'class': 'os-disp-links' });
-  [['/about/', 'About'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
+  [['/about/', 'About'], ['/help/', 'Help'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
     moreLinks.appendChild(el('a', { href: x[0] }, x[1]));
   });
   panel.appendChild(moreLinks);
@@ -727,11 +728,12 @@
 
   // ---- cite this passage: a bar for the passage in the address (#anchor) ----
   var work = null, bar = null, reportLink = null;
-  // a new GitHub issue with the passage filled in (title: work, chapter, passage; body: the link)
+  // a new GitHub issue on the "Report a mistake" form (correction.yml in the org repo openseforim/.github), with
+  // the title (work, chapter, passage) and the passage link filled in
   function issueUrl(where, url) {
-    var title = plain(work.short_title || work.title) + ': ' + where;
-    var body = 'Passage: ' + url + '\n\nWhat is wrong (the reading or the translation), and what it should be:\n\n';
-    return work.repo + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+    var title = 'Correction: ' + plain(work.short_title || work.title) + ': ' + where;
+    return work.repo + '/issues/new?template=correction.yml&title=' + encodeURIComponent(title) +
+      '&passage=' + encodeURIComponent(url);
   }
   function passageLabel(t, id) {
     if (t.getAttribute('data-label')) return t.getAttribute('data-label');
@@ -762,7 +764,7 @@
     if (bar) { bar.remove(); bar = null; }
     if (reportLink && work && work.repo) {
       var ch0 = chapterTitle();
-      reportLink.href = ch0 ? issueUrl(ch0, location.origin + location.pathname) : work.repo + '/issues/new';
+      reportLink.href = issueUrl(ch0 || 'whole work', location.origin + location.pathname);
     }
     var id = decodeURIComponent(location.hash.slice(1));
     if (!work || !id || id === 'notes' || id === 'top' || id === 'os-main') return;

@@ -207,7 +207,7 @@ def landing(works):
   <div id="os-cat" data-periods="{periods}">
 {sections}
   </div>
-  <p class="os-hm-more"><a href="/about/">How the editions are made</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
+  <p class="os-hm-more"><a href="/about/">How the editions are made</a> · <a href="/help/">Help and corrections</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>
@@ -261,7 +261,7 @@ def write_profile(works):
 
 
 FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><p>Open Seforim — open readers for Hebrew '
-        'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/next/">Planned works</a> · '
+        'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/help/">Help</a> · <a href="/next/">Planned works</a> · '
         '<a href="/resources/">Resources</a> · '
         '<a href="https://www.ezrabrand.com/">ezrabrand.com</a> · <a href="https://github.com/openseforim">GitHub</a></p></div></div></footer>')
 
@@ -478,7 +478,7 @@ def is_redirect(page):
 def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
-            for rel in ("", "about/", "next/", "resources/")]
+            for rel in ("", "about/", "help/", "next/", "resources/")]
     old_map = HERE / "sitemap.xml"
     old = re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", old_map.read_text(encoding="utf-8")) if old_map.exists() else []
     for w in works:

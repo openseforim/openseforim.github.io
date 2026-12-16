@@ -879,6 +879,16 @@
         }).catch(function () {});
       });
   }
+  // GitHub issue forms ("Report a mistake", "Suggest a work", "Send a better scan", ...) open in a new tab, so the
+  // reader keeps their place in the text. Also links that os.js itself adds or rewrites later (the passage bar).
+  function newTab(a) {
+    if (!a || !/^https:\/\/github\.com\/[^#?]+\/issues\/new\b/.test(a.href || '')) return;
+    a.target = '_blank';
+    if (!/\bnoopener\b/.test(a.rel || '')) a.rel = ((a.rel || '') + ' noopener').trim();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a[href*="/issues/new"]'), newTab);
+  document.addEventListener('click', function (ev) { newTab(ev.target.closest && ev.target.closest('a[href]')); }, true);
+
   if (document.readyState === 'complete') setTimeout(freshen, 1500);
   else window.addEventListener('load', function () { setTimeout(freshen, 1500); });
 })();

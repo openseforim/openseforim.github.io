@@ -70,6 +70,7 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 
 ## 5. Translate
 
+- [ ] **Local Sefaria corpora for citation checks:** before translating or reviewing, check whether the key works and commentaries the author cites (e.g., Rashi, Tosafot, Rif, Rosh, Mishneh Torah commentaries, Rishonim, Midrash, Responsa) are already in `judaica\corpora\sefaria\`. Always feel free and lean toward downloading missing relevant works from Sefaria's public GCS bucket (`gs://sefaria-export/json/`) to local disk via `judaica\tools\fetch_sefaria_texts.py` (with `CLOUDSDK_AUTH_DISABLE_CREDENTIALS=true`), and record them in `judaica\AGENTS.md`.
 - [ ] One English unit per source unit (line, verse, paragraph or section, whatever the print gives), so the
       build can check that the counts agree.
 - [ ] Biblical and rabbinic phrases: references in [gray brackets]. Uncertain renderings and unresolved

@@ -224,6 +224,36 @@
   },
   {
     "schema": 1,
+    "slug": "tzitzat-novel-tzvi",
+    "order": 29,
+    "kind": "translation",
+    "title": "Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*",
+    "short_title": "*Kitzur Tzitzat Novel Tzvi*",
+    "title_he": "קצור ציצת נובל צבי",
+    "author": "Jacob Sasportas (c. 1610–1698)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · Parts 1–2 (Emden's introduction, Meldola's preface, and the 1665–1666 opening summary)",
+    "start": "part-01.html",
+    "start_label": "Jacob Emden's introduction",
+    "summary": "The letters and reports kept by Rabbi Jacob Sasportas against the Sabbatean movement in 1665–1668 (the 1737 abridgement, Odessa 1867), with an English translation.",
+    "base_edition": {
+      "label": "Odessa: M. A. Belinson, 1867; HathiTrust hvd.hwmqgn (Harvard copy)",
+      "scan_url": "https://babel.hathitrust.org/cgi/pt?id=hvd.hwmqgn",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked line by line against the Odessa 1867 scan.",
+    "cite": "Jacob Sasportas, *Kitzur Tzitzat Novel Tzvi*, Hebrew text (Odessa 1867) with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/tzitzat-novel-tzvi/",
+    "repo": "https://github.com/openseforim/tzitzat-novel-tzvi",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "maggid-meisharim",
     "order": 29,
     "kind": "translation",
@@ -566,7 +596,7 @@
     "title_he": "ספר הערוך",
     "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
     "source_lang": "Hebrew and Aramaic",
-    "status_label": "Pilot · the letter Vav (Kohut, vol. 3)",
+    "status_label": "In progress · 2 of 22 letters (ו–ז), part of ח",
     "start": "part-01.html",
     "start_label": "The letter Vav",
     "summary": "The first great dictionary of the Talmud and the Midrash, in the text of Kohut's critical edition, with an English translation.",
@@ -577,7 +607,7 @@
         "name": "public domain"
       }
     },
-    "method": "Hebrew and English in aligned rows, one row for each entry; Hebrew read from the scan, with the archive.org OCR as a draft and Sefaria's text as a second witness.",
+    "method": "Hebrew and English in aligned rows, one row for each entry; Hebrew read from the scan, with the OCR text as a draft and Sefaria's text as a second witness. Published letter by letter.",
     "cite": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/arukh/",
     "repo": "https://github.com/openseforim/arukh",

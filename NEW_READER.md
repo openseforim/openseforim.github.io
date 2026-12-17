@@ -181,7 +181,7 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       (home page list, `works.json`, sitemap, downloads), then `tools/check_downloads.py`.
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
-- [ ] Candidates: `status: started` and `reader:` URL; push; the site build updates /next/.
+- [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.
 - [ ] Check live after the Pages builds: rows, links, notes, canonical URL, the row on the home page (subject, status, language), /next/, downloads.
 
 ## 8. After publishing

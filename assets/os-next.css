@@ -33,3 +33,8 @@
   .os-nx .au .lgm{display:inline}
   .os-nx-sec .os-cat-h .nt{display:block;margin:2px 0 0}
 }
+/* a table in the notes of a work (a block of | lines in the candidate file) */
+.nx-d .nx-tw { overflow-x: auto; margin: .6rem 0; }
+.nx-d table { border-collapse: collapse; font-size: .92em; }
+.nx-d th, .nx-d td { border: 1px solid var(--os-line, #d9d4c7); padding: .25rem .5rem; text-align: left; vertical-align: top; }
+.nx-d th { font-weight: 600; }

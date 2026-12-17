@@ -6,6 +6,8 @@ py -3.13 build.py   (run from this folder; the reader clones are siblings in ..\
 py -3.13 build.py --all          (export every work again, as after a change of tools/export.py's output rules)
 py -3.13 build.py --only weiss   (export that one work, changed or not)
 py -3.13 build.py --no-export    (home page, sitemap and the other site pages only)
+py -3.13 build.py --next         (only /next/ and next/candidates.json, from works.json as it is; no reader clone needed.
+                                  GitHub Actions runs this each day and after a manual start: .github/workflows/next.yml)
 At the end the build names the works whose entry in works.json differs from the last commit: commit only your own.
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
@@ -289,6 +291,18 @@ def md_inline(s):
     return re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", s)
 
 
+def note_block(para):
+    """One paragraph of the notes. A block in which each line starts with | is a table (first row = the heads)."""
+    lines = para.splitlines()
+    if len(lines) < 2 or not all(x.lstrip().startswith("|") for x in lines):
+        return f"<p>{md_inline(para)}</p>"
+    cells = [[md_inline(x.strip()) for x in re.split(r"(?<!\\)\|", line.strip().strip("|"))] for line in lines]
+    body = [r for r in cells[1:] if not all(re.fullmatch(r":?-+:?", x) for x in r)]
+    tr = lambda r, tag: "<tr>" + "".join(f"<{tag}>{x}</{tag}>" for x in r) + "</tr>"  # noqa: E731
+    return (f'<div class="nx-tw"><table><thead>{tr(cells[0], "th")}</thead>'
+            f'<tbody>{"".join(tr(r, "td") for r in body)}</tbody></table></div>')
+
+
 def load_candidates():
     out = []
     for p in sorted((CANDIDATES / "candidates").glob("*.md")):
@@ -300,6 +314,50 @@ def load_candidates():
         c["slug"], c["notes"] = p.stem, m.group(2).strip()
         out.append(c)
     return out
+
+
+def list_date():
+    """The day of the last change of the candidate files (the last commit of that clone), so that a build with no
+    change of the list writes the same page again. With no git history: today."""
+    r = subprocess.run(["git", "-C", str(CANDIDATES), "log", "-1", "--format=%cs", "--", "candidates"],
+                       capture_output=True, text=True)
+    if subprocess.run(["git", "-C", str(CANDIDATES), "status", "--porcelain", "--", "candidates"],
+                      capture_output=True, text=True).stdout.strip():
+        return date.today()  # a change that is not committed yet
+    try:
+        return date.fromisoformat(r.stdout.strip())
+    except ValueError:
+        return date.today()
+
+
+def candidates_json(cands, works=()):
+    """next/candidates.json: the list as data (the header keys of each file, the notes, and the section of the page)."""
+    labels = {w["url"]: w.get("status_label", "") for w in works if w.get("url")}
+    rows = []
+    for c in cands:
+        f = cand_facts(c, labels)
+        rows.append({"slug": c["slug"], "section": f["key"], "language_group": f["lang"], "stage_shown": f["stage"],
+                     **{k: v for k, v in c.items() if k != "slug"},
+                     "page": f"https://openseforim.org/next/#{c['slug']}",
+                     "source": f"{CAND_REPO}/blob/main/candidates/{c['slug']}.md"})
+    return json.dumps({"about": "Candidate works of Open Seforim, from github.com/openseforim/candidates (CC BY-SA 4.0)",
+                       "state": list_date().isoformat(), "works": rows}, ensure_ascii=False, indent=1) + "\n"
+
+
+def write_next(ws):
+    """/next/ and its data file; then the check of the candidate files (tools/check.py of that repository)."""
+    cands = load_candidates()
+    (HERE / "next").mkdir(exist_ok=True)
+    (HERE / "next" / "index.html").write_text(next_page(cands, ws), encoding="utf-8")
+    (HERE / "next" / "candidates.json").write_text(candidates_json(cands, ws), encoding="utf-8")
+    print(f"next/index.html, next/candidates.json: {len(cands)} candidates", flush=True)
+    check = CANDIDATES / "tools" / "check.py"
+    if check.exists():
+        r = subprocess.run([sys.executable, str(check), "--works", str(HERE / "works.json")], capture_output=True,
+                           text=True, encoding="utf-8")
+        faults = [line for line in r.stdout.splitlines() if line.startswith(("ERROR", "WARN"))]
+        print("\n".join(["candidate files, to correct:"] + ["  " + x for x in faults]) if faults
+              else "candidate files: no fault", flush=True)
 
 
 def cand_facts(c, labels):
@@ -328,7 +386,7 @@ def cand_row(c, f, mark):
                        ("existing", "Existing work"), ("reason", "Set aside because")):
         if c.get(key):
             rows.append(f'<p><b>{label}:</b> {md_inline(c[key])}</p>')
-    rows.extend(f'<p>{md_inline(para.strip())}</p>' for para in re.split(r"\n\s*\n", c["notes"]) if para.strip())
+    rows.extend(note_block(para.strip()) for para in re.split(r"\n\s*\n", c["notes"]) if para.strip())
     rows.append(f'<p class="cmeta">Checked: {e(c.get("checked", "not checked"))} · added {e(c.get("added", ""))} · '
                 f'<a href="{CAND_REPO}/blob/main/candidates/{c["slug"]}.md">Source file</a></p>')
     if c.get("reader"):
@@ -359,12 +417,13 @@ def next_page(cands, works=()):
         langs[f["lang"]] = langs.get(f["lang"], 0) + 1
     lang_opts = "".join(f'<option value="{e(l)}">{e(l)} ({n})</option>' for l, n in sorted(langs.items(), key=lambda x: -x[1]))
     st_opts = "".join(f'<option value="{k}">{label} ({n_st[k]})</option>' for k, label, _, _ in STATES if n_st[k])
-    today = date.today().strftime("%d-%b-%Y")
+    today = list_date().strftime("%d-%b-%Y")
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planned and proposed works · Open Seforim</title>
 <meta name="description" content="What Open Seforim is working on, what comes next, and the works that could become new readers: where the scans are, and what is already translated.">
 <link rel="canonical" href="https://openseforim.org/next/">
+<link rel="alternate" type="application/json" href="/next/candidates.json" title="The list as data">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
@@ -377,7 +436,7 @@ def next_page(cands, works=()):
     <h1>Planned and proposed works</h1>
     <p>What is in work, what comes next, and the works that could become new readers. Each must be in the public domain, and should not already have a good open translation.</p>
     <p class="os-hero-method">{n_st["started"]} in progress · {n_st["queued"]} in the queue · {n_st["researched"] + n_st["proposed"]} more candidates · {n_st["done"]} complete. State of the list: {today}. Select a work to see its scans and the existing translations.</p>
-    <p class="hero-actions"><a class="open" href="{CAND_REPO}/issues/new?template=suggest-a-work.yml">Suggest a work</a> <a href="{ROADMAP}">The roadmap, with the details of each step</a> <a href="{CAND_REPO}">The list on GitHub</a></p>
+    <p class="hero-actions"><a class="open" href="{CAND_REPO}/issues/new?template=suggest-a-work.yml">Suggest a work</a> <a href="{ROADMAP}">The roadmap, with the details of each step</a> <a href="{CAND_REPO}">The list on GitHub</a> <a href="/next/candidates.json">The list as data (JSON)</a></p>
   </section>
   <div class="os-cat-bar" id="os-cat-bar" hidden>
     <input id="os-cat-q" type="search" placeholder="Find a title or an author" aria-label="Find a work by title or author">
@@ -535,6 +594,11 @@ def changed_entries(ws):
 
 
 if __name__ == "__main__":
+    if "--next" in sys.argv:  # only /next/, from works.json as it is: needs no reader clone (the workflow next.yml)
+        write_next(json.loads((HERE / "works.json").read_text(encoding="utf-8")))
+        # the tags in <head> of the site's own pages (theme script, Open Graph), as at the end of a full build
+        subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+        sys.exit(0)
     ws = load()
     write_profile(ws)
     if "--profile" in sys.argv:  # only the org profile
@@ -543,10 +607,7 @@ if __name__ == "__main__":
     (HERE / "works.json").write_text(json.dumps([{k: v for k, v in w.items() if not k.startswith("_")} for w in ws],
                                                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"index.html: {len(ws)} works", flush=True)
-    cands = load_candidates()
-    (HERE / "next").mkdir(exist_ok=True)
-    (HERE / "next" / "index.html").write_text(next_page(cands, ws), encoding="utf-8")
-    print(f"next/index.html: {len(cands)} candidates", flush=True)
+    write_next(ws)
     res = json.loads((HERE / "resources.json").read_text(encoding="utf-8"))
     (HERE / "resources").mkdir(exist_ok=True)
     (HERE / "resources" / "index.html").write_text(resources_page(res), encoding="utf-8")

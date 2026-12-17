@@ -8,6 +8,11 @@ py -3.13 build.py --only weiss   (export that one work, changed or not)
 py -3.13 build.py --no-export    (home page, sitemap and the other site pages only)
 py -3.13 build.py --next         (only /next/ and next/candidates.json, from works.json as it is; no reader clone needed.
                                   GitHub Actions runs this each day and after a manual start: .github/workflows/next.yml)
+py -3.13 build.py --allow-unclean arukh,weiss   (or "all": read these readers though their clone is unclean)
+A reader whose clone has files that are not committed, or commits that are not pushed or not pulled, is NOT read:
+its pages can show another session's unfinished work. Its entry, downloads and sitemap lines stay as they are, and
+the build says so (WARNING lines, and a list at the end). --only SLUG reads that reader in any state. Commit and
+push a reader before the site build.
 At the end the build names the works whose entry in works.json differs from the last commit: commit only your own.
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
@@ -79,7 +84,34 @@ SKIP_PARTS = {"pipeline", "node_modules", ".git", "scans"}
 e = html.escape
 
 
-def load():
+# Files that tools/citation_files.py of this repository writes into a reader clone: they do not make it "unclean".
+OWN_WRITES = {"CITATION.cff", ".zenodo.json"}
+HELD = {}  # slug -> why its clone was not read (filled by load)
+
+
+def clone_state(repo):
+    """Why the clone `repo` is not the published state of its reader: a list of reasons, empty when it is clean.
+    Unclean = files changed or new and not committed, or commits not pushed, or commits of origin not pulled (as
+    the local refs know them: no fetch is made here). The built pages are made from the working files, so pages of
+    an unclean clone can show work that another session has not finished (17-Dec-2026: an Arukh letter in work
+    came into the home page, the sitemap and works.json with a commit that added another reader)."""
+    r = subprocess.run(["git", "-C", str(repo), "status", "--porcelain", "-b"], capture_output=True, text=True,
+                       encoding="utf-8")
+    if r.returncode:
+        return []  # not a git repository: nothing to compare with
+    lines = r.stdout.splitlines()
+    why = []
+    m = re.search(r"\[(.+)\]$", lines[0]) if lines else None
+    if m:
+        why.append(m.group(1) + " (commits against origin)")
+    files = [l[3:].strip('"') for l in lines[1:] if l[3:].strip('"') not in OWN_WRITES]
+    if files:
+        why.append(f"{len(files)} file{'s' if len(files) > 1 else ''} not committed ({', '.join(files[:3])}{', ...' if len(files) > 3 else ''})")
+    return why
+
+
+def load(allow=()):
+    """The works. `allow`: slugs whose clone is read also when it is unclean ("all" for every one)."""
     works = []
     # A reader whose folder is not on this disk keeps its entry of works.json, its downloads, its search index and
     # its lines of the sitemap as they are (they were made when the folder was here). So one reader can be built and
@@ -93,6 +125,18 @@ def load():
             w = dict(kept[slug])
             w["_base"], w["_absent"] = None, True
             print(f"{slug}: folder not on disk; entry, downloads and sitemap lines kept as they are", flush=True)
+            works.append(w)
+            continue
+        why = [] if slug in allow or "all" in allow else clone_state(ROOT / folder)
+        if why:
+            if slug not in kept:
+                sys.exit(f"{slug}: a new reader, and its clone is unclean: {'; '.join(why)}.\n"
+                         f"Commit and push the reader first, or give --allow-unclean {slug}")
+            HELD[slug] = "; ".join(why)
+            w = dict(kept[slug])
+            w["_base"], w["_absent"] = None, True
+            print(f"WARNING {slug}: clone unclean ({HELD[slug]}): NOT read; entry, downloads and sitemap lines "
+                  f"kept as they are. To read it: --allow-unclean {slug}", flush=True)
             works.append(w)
             continue
         w = json.loads((base / "work.json").read_text(encoding="utf-8"))
@@ -600,7 +644,12 @@ if __name__ == "__main__":
         # the tags in <head> of the site's own pages (theme script, Open Graph), as at the end of a full build
         subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
         sys.exit(0)
-    ws = load()
+    # --allow-unclean SLUG[,SLUG] (or "all"): read these readers though their clone has changes that are not
+    # committed or not pushed; --only SLUG allows that reader too (the one in work).
+    allow = set(sys.argv[sys.argv.index("--allow-unclean") + 1].split(",")) if "--allow-unclean" in sys.argv else set()
+    if "--only" in sys.argv:
+        allow.add(sys.argv[sys.argv.index("--only") + 1])
+    ws = load(allow)
     write_profile(ws)
     if "--profile" in sys.argv:  # only the org profile
         sys.exit(0)
@@ -659,6 +708,11 @@ if __name__ == "__main__":
     js.write_text(t, encoding="utf-8")
     sitemap(ws)
     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+    if HELD:
+        print(f"\nWARNING: {len(HELD)} readers were NOT read, because their clone is unclean (their pages can show "
+              "unfinished work):", flush=True)
+        for k, v in HELD.items():
+            print(f"  {k}: {v}", flush=True)
     ch = changed_entries(ws)
     if ch:
         print("works.json entries that differ from the last commit: " + ", ".join(ch)

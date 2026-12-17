@@ -2,7 +2,7 @@
 
 A high-level standard procedure, written from the readers built so far (most recently *Ma'agal Tov*, 24-Nov-2026).
 Candidate works and their research are in [openseforim/candidates](https://github.com/openseforim/candidates)
-(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder (a clone on another drive: a junction in that folder, see `judaica\tools\link_readers_on_d.py`). A reader whose clone is not on the disk does not stop `build.py`: its entry, downloads, search index and sitemap lines stay as they are.
+(shown at <https://openseforim.org/next/>). Local clones are expected side by side in one folder (a clone on another drive: a junction in that folder, see `judaica\tools\link_readers_on_d.py`). A reader whose clone is not on the disk does not stop `build.py`: its entry, downloads, search index and sitemap lines stay as they are. The same holds for a reader whose clone is unclean (files not committed, commits not pushed or not pulled): `build.py` does not read it and prints a WARNING, so another session's unfinished work does not reach the site; commit and push the reader first, or give `--allow-unclean <slug>`.
 
 ## 0. Research the work first: sources, editions, literature
 

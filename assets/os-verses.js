@@ -151,6 +151,27 @@
     Array.prototype.forEach.call(d.querySelectorAll("sup, i.footnote, .footnote-marker"), function (x) { x.remove(); });
     return d.textContent.replace(/\s+/g, " ").trim();
   }
+  // The English of the Talmud on Sefaria (the William Davidson edition) prints the words of the Talmud in bold and
+  // the translator's additions in plain type. Keep that: <b>/<strong> stay as <b>, <i>/<em> as <i>; every other
+  // tag goes and all text is escaped, so nothing from the API reaches the page as markup.
+  function cleanRich(html) {
+    var d = document.createElement("div");
+    d.innerHTML = html;
+    Array.prototype.forEach.call(d.querySelectorAll("sup, i.footnote, .footnote-marker"), function (x) { x.remove(); });
+    function walk(n) {
+      var out = "";
+      Array.prototype.forEach.call(n.childNodes, function (c) {
+        if (c.nodeType === 3) { out += esc(c.nodeValue); return; }
+        if (c.nodeType !== 1) return;
+        var t = c.tagName, inner = walk(c);
+        if (t === "B" || t === "STRONG") out += inner.trim() ? "<b>" + inner + "</b>" : inner;
+        else if (t === "I" || t === "EM") out += inner.trim() ? "<i>" + inner + "</i>" : inner;
+        else out += (t === "BR" || t === "P" || t === "DIV" ? " " : "") + inner;
+      });
+      return out;
+    }
+    return walk(d).replace(/\s+/g, " ").trim();
+  }
 
   function fetchRef(s) {
     if (cache[s.ref]) return cache[s.ref];
@@ -162,13 +183,13 @@
       if (!r.ok) throw new Error(r.status === 404 ? "not found" : "HTTP " + r.status);
       return r.json();
     }).then(function (j) {
-      var d = { ref: j.ref || s.ref, heRef: j.heRef || "", he: "", en: "", heT: "", enT: "" };
+      var d = { ref: j.ref || s.ref, heRef: j.heRef || "", he: "", en: "", enHtml: "", heT: "", enT: "" };
       var vs = (j.versions || []).slice().sort(function (a, b) { // the preferred English first
         return (b.versionTitle === EN_BIBLE) - (a.versionTitle === EN_BIBLE);
       });
       vs.forEach(function (v) {
         if (v.language === "he" && !d.he) { d.he = clean(flat(v.text)); d.heT = v.versionTitle; }
-        if (v.language === "en" && !d.en) { var t = clean(flat(v.text)); if (t) { d.en = t; d.enT = v.versionTitle; } }
+        if (v.language === "en" && !d.en) { var t = clean(flat(v.text)); if (t) { d.en = t; d.enHtml = cleanRich(flat(v.text)); d.enT = v.versionTitle; } }
       });
       if (!d.he && !d.en) throw new Error("no text");
       return d;
@@ -242,7 +263,8 @@
       var link = "https://www.sefaria.org/" + encodeURIComponent(d.ref.replace(/ /g, "_")).replace(/%3A/g, ".") + "?lang=bi";
       pop.innerHTML = head(d.ref, d.heRef) + '<div class="os-vpop-body">' +
         (d.he ? '<p class="os-vpop-he" lang="he" dir="rtl">' + markHebrew(d.he, line) + "</p>" : "") +
-        (d.en ? '<p class="os-vpop-en" lang="en">' + esc(d.en) + "</p>" : "") + "</div>" +
+        (d.en ? '<p class="os-vpop-en" lang="en">' + (d.enHtml || esc(d.en)) + "</p>" : "") + "</div>" +
+        (d.enHtml.indexOf("<b>") >= 0 ? '<p class="os-vpop-src">Bold: the words of the text. Plain: the translator’s additions.</p>' : "") +
         '<p class="os-vpop-src">' + esc([d.heT, d.enT].filter(Boolean).join(" · ")) +
         ' · <a href="' + link + '" target="_blank" rel="noopener">Sefaria ↗</a></p>';
       place(btn);

@@ -67,6 +67,28 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       and running heads. Never "correct" a word from memory: if a word looks wrong, enlarge that line of the scan.
 - [ ] Note the typical OCR errors of the type (for example צ read as ל) in the repo's notes.
 - [ ] Keep raw OCR (`data/he_raw/`) and checked pages (`data/he/`) apart, so it is always clear what was checked.
+- [ ] **A reader whose text is typed already** (Project Ben-Yehuda, Sefaria, Wikisource) still gets the scan check,
+      and it comes **before** the translation of each part, not beside it (model: `krochmal-moreh`, 17-Dec-2026).
+      When the two ran at the same time, a wrong letter gave wrong English (עוו for עוז: "iniquity" for "force"),
+      the translators wrote "to be checked on the scan" notes that then had to be settled one by one, and every
+      correction broke the sentence pairs. Set this up at the start of the reader, not at the third batch:
+      1. **All page images one time.** Fetch the whole volume when the scan is chosen, not page by page as the
+         parts come (Google Books: `judaica\tools\google_books_fetch.js` and `google_books_save.py`, through the
+         chrome-devtools MCP; 428 pages in six calls).
+      2. **Strips one time.** Cut every page into five strips with a small overlap, in one shared folder beside
+         the page images (`scripts/scan_strips.py`). Agents that cut their own strips into a shared scratch folder
+         overwrote each other's files.
+      3. **A report with a fixed format, and a script that applies it.** The scan-check agent edits nothing; it
+         writes `data/scan/part-NN.tsv` with lines `fix` (typed words → print words), `page` (row and first words
+         of a printed page), `join` (a paragraph break that the print does not have) and `doubt` (not applied; a
+         person looks at the image). `scripts/scan_apply.py` checks every line against the text (each fix found
+         exactly one time, each page start in its row) and writes nothing when one line is at fault. The agent's
+         brief is its own file (`SCAN_BRIEF.md`), beside the translation brief.
+      4. **Look at the doubts yourself** before `--apply`: of about 45 findings of three agents, one was wrong
+         (a comma that the print does have).
+      5. About 2,500 words to one scan-check agent; it takes 2 to 5 minutes, so the translation waits little.
+      Measured without this order: three parts, 9,420 Hebrew words, six Opus agents, about 1.05 million tokens,
+      and four hand-written scripts to apply 24 corrections and 20 page starts.
 
 ## 5. Translate
 

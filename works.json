@@ -588,6 +588,31 @@
   },
   {
     "schema": 1,
+    "slug": "krochmal-moreh",
+    "order": 40,
+    "kind": "translation",
+    "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*",
+    "short_title": "*Moreh Nevukhei ha-Zeman*",
+    "title_he": "מורה נבוכי הזמן",
+    "author": "Naḥman Krochmal (1785–1840)",
+    "status_label": "In progress · the author's preface and Gates 1–4 of 17",
+    "start": "part-02.html",
+    "start_label": "The author's preface",
+    "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, with an English translation paragraph by paragraph.",
+    "base_edition": {
+      "label": "Warsaw 1894; Project Ben-Yehuda text"
+    },
+    "method": "Paragraph-aligned Hebrew and English, with sentence pairs; Hebrew from Project Ben-Yehuda, compared with the scan of Warsaw 1894.",
+    "cite": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/krochmal-moreh/",
+    "repo": "https://github.com/openseforim/krochmal-moreh",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "arukh",
     "order": 40,
     "kind": "translation",

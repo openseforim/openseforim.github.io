@@ -1,7 +1,6 @@
 /* Open Seforim: the shared style sheet of the prose readers (two columns, a paragraph or a line per row):
    Even Bohan, Frankel (Mevo, Darkhe), Glikl, Weiss, Ma'agal Tov, Iggerot Kena'ot, Mishnat Eretz Yisrael, Meiri.
-   A page loads this file, then its own style.css (only the rules of that work, if it has any), then os.css.
-   After a change: py -3.13 tools/restamp.py */
+   A page loads this file, then its own style.css (only the rules of that work, if it has any), then os.css. */
 :root {
   --bg: #fbfaf7; --fg: #1d1c1a; --muted: #77736b; --rule: #e4e0d6; --accent: #8a3b12; --hl: #f3eedf;
 }

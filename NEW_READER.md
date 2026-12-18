@@ -138,7 +138,7 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       readers" of `oskit.oslib` (page head, reading of the English file, the count check, references and ⚠
       marks, the notes list, the pager, the background page, the contents). Keep in the reader only what differs:
       the parsing of the source text and the part page. The build must rebuild the whole reader with one command
-      and no arguments, and its line goes into `BUILDS` of `tools/build_all.py`. Shared small tools:
+      and no arguments. Shared small tools:
       `py -3.13 -m oskit.verses` (Bible references against the Tanakh on disk) and `tools/serve_reader.py` (preview).
 - [ ] Other kinds: copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
@@ -200,7 +200,7 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 - [ ] Site: add the slug to `WORKS` in `build.py`, to one subject in `GROUPS`, and to `YEAR` (the year the work was
       written or first printed; it gives the order in the subject and the period). Without these the work goes
       to "Other" at the end of the home page. Run `tools/citation_files.py`, then `build.py`
-      (home page list, `works.json`, sitemap, downloads), then `tools/check_downloads.py`.
+      (home page list, `works.json`, sitemap).
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
 - [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.

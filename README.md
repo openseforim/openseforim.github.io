@@ -39,13 +39,11 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   whole work and of the chapter, corrections) and, for the chapters that `export.py` exported, `<link rel="prev/next">`
   and a shared pager when the page has no previous/next links of its own. `build.py` runs it again for a work whose
   download files changed.
-- `tools/build_all.py` builds every reader, then `build.py`, `check_downloads.py` and a check of all local links, with
-  a log in `logs/`; it stops at the first failure. `--only weiss,bochart`, `--postbuild-only`, `--no-site`,
-  `--no-export`. Sitemap dates come from git; mark a commit that changes only `<head>` tags with `[head-only]`.
+- The readers build on GitHub Actions (the kit's `build-reader.yml`), each with its own download files and search
+  index. To build every reader on this disk in one run, for a check of a kit change:
+  `py -3.13 openseforim-kit/scripts/rebuild_readers.py` (in the kit). `build.py` here makes the home page, and the
+  downloads and search index of the few readers that are not built on GitHub Actions.
 - `tools/citation_files.py` writes `CITATION.cff` and `.zenodo.json` into each work's repo, for GitHub's "Cite this
   repository" and Zenodo DOIs. Add `"doi"` to a work.json after Zenodo mints one; the footer and tags then use it.
 - `assets/os.js`: set `GOATCOUNTER` to the GoatCounter site code to turn on page counts. A `#anchor` in the address
   shows a "This passage" bar with Copy citation / Copy link.
-- `tools/check_downloads.py` tests every file in `downloads/`: EPUB (main epubcheck rules: mimetype, OPF, manifest, spine,
-  well-formed XHTML, links, nav, cover), TEI (well-formed, header, ids, links, empty segments) and plain text (UTF-8,
-  no HTML or interface text left). Run it after `build.py`.

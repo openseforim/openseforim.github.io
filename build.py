@@ -223,8 +223,6 @@ def landing(works):
 <meta name="description" content="Free English translations of classic Hebrew and Judaica books (Weiss, Hyman, Frankel, Emden, the Ḥida, al-Ḥarizi and more), beside the original text and the page scans.">
 <meta property="og:title" content="Open Seforim"><meta property="og:type" content="website">
 <link rel="canonical" href="https://openseforim.org/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
 <script src="/assets/os-home.js" defer></script>
@@ -473,8 +471,6 @@ def next_page(cands, works=()):
 <meta name="description" content="What Open Seforim is working on, what comes next, and the works that could become new readers: where the scans are, and what is already translated.">
 <link rel="canonical" href="https://openseforim.org/next/">
 <link rel="alternate" type="application/json" href="/next/candidates.json" title="The list as data">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
 <link rel="stylesheet" href="/assets/os-next.css">
@@ -526,8 +522,6 @@ def resources_page(data):
 <title>Open resources: scans, texts and catalogues · Open Seforim</title>
 <meta name="description" content="Where to find open scans and digital texts of Hebrew and Judaica books: Internet Archive, HathiTrust, the National Library of Israel, HebrewBooks, Sefaria, Wikisource, Project Ben-Yehuda and more, with notes from our work.">
 <link rel="canonical" href="https://openseforim.org/resources/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>
 </head><body class="os-landing">

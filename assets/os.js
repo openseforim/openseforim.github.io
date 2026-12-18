@@ -345,18 +345,14 @@
   // ---- display panel: theme, text size, Hebrew font (one choice for all works) ----
   // The choice is applied before the page paints by the early script that tools/postbuild.py writes in <head>.
   var SIZES = [['s', 'A−', 'Smaller'], ['', 'A', 'Normal'], ['l', 'A+', 'Larger'], ['xl', 'A++', 'Largest']];
-  // [key, label, CSS family, Google Fonts family parameter]; the default ('') is Noto Serif Hebrew
+  // [key, label, CSS family, (not used: the old Google Fonts parameter)]; the default ('') is Noto Serif Hebrew
   var HEFONTS = [['', 'Noto Serif', '"Noto Serif Hebrew"', 'Noto+Serif+Hebrew:wght@400;600'],
     ['frank', 'Frank Ruhl', '"Frank Ruhl Libre"', 'Frank+Ruhl+Libre:wght@400;600'],
     ['david', 'David', '"David Libre"', 'David+Libre:wght@400;500'],
     ['device', 'Device font', '"SBL Hebrew","Ezra SIL","Taamey Frank CLM","Frank Ruehl CLM",David,"Times New Roman"', '']];
   var SAMPLE = 'בְּרֵאשִׁית בָּרָא אֱלֹהִים';
   var ownPalette = root.classList.contains('os-own-palette');
-  function fontLink(param) {
-    if (!param || document.querySelector('link[data-os-font="' + param + '"]')) return;
-    document.head.appendChild(el('link', { rel: 'stylesheet', 'data-os-font': param,
-      href: 'https://fonts.googleapis.com/css2?family=' + param + '&display=swap' }));
-  }
+  function fontLink() {}  // the font faces are in os.css (self-hosted); the browser fetches a face when it is used
   var disp = el('button', { type: 'button', 'class': 'os-disp-btn', 'aria-expanded': 'false', 'aria-controls': 'os-disp',
     'aria-label': 'Display settings', title: 'Theme, text size and Hebrew font, for all works' });
   disp.innerHTML = '<span aria-hidden="true" class="os-aa">Aa</span><span class="os-disp-word">Display</span>';

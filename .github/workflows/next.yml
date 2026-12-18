@@ -6,8 +6,11 @@
 # reader's live work.json (openseforim.org/<slug>/work.json, published by the reader's own build) and writes
 # index.html, works.json and the titles in assets/os.js again. So a reader's new status label ("Gates 1-14 of 17")
 # is on the home page within a day, or at once after a manual start, with no local site build. A reader whose
-# work.json cannot be read keeps its entry. Downloads, the search index and new sitemap lines still need the local
-# build (they are made from the built pages).
+# work.json cannot be read keeps its entry.
+# Since kit 0.9.0 the run also writes sitemap.xml from each reader's live lastmod.json (written by the reader's own
+# build, python -m oskit.lastmod): a new page of a reader is in the sitemap within a day, and <lastmod> is the day
+# the page's text changed. A reader that has no lastmod.json yet (an older kit) keeps its sitemap lines.
+# Downloads and the search index still need the local build (they are made from the built pages).
 # After a commit of this workflow, fetch before the next local build of the site.
 name: next
 on:
@@ -34,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.8.0"
+      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.9.0"
       - name: Check the candidate files
         run: python openseforim-candidates/tools/check.py --works openseforim-site/works.json --summary "$GITHUB_STEP_SUMMARY"
       - name: Build the home page (from the readers' live work.json) and /next/
@@ -43,13 +46,13 @@ jobs:
       - name: Commit when the page changed
         working-directory: openseforim-site
         run: |
-          git add next/index.html next/candidates.json index.html works.json assets/os.js
+          git add next/index.html next/candidates.json index.html works.json assets/os.js sitemap.xml
           if git diff --cached --quiet; then
             echo "No change of the home page or /next/." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "home and next: rebuilt from the readers' live work.json and the candidate files ($(git -C ../openseforim-candidates rev-parse --short HEAD))"
+          git commit -m "home, next and sitemap: rebuilt from the live readers and the candidate files ($(git -C ../openseforim-candidates rev-parse --short HEAD))"
           git push
           echo "Rebuilt and committed: $(git show --stat --format= HEAD | tail -1)" >> "$GITHUB_STEP_SUMMARY"

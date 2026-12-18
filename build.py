@@ -245,7 +245,7 @@ def landing(works):
       <p class="os-cta"><a class="os-btn" href="#os-cat">Browse the works</a> <a href="/about/">How the editions are made</a></p>
       <p class="os-cont" id="os-cont" hidden></p>
     </div>
-    <figure class="os-hero-i"><img src="/assets/home-reader.webp" alt="A reader page in the sentence view: each sentence of the Ḥida’s Hebrew diary beside its English, at his visit to Venice in 1776" width="1200" height="677"></figure>
+    <figure class="os-hero-i"><img src="/assets/home-reader.webp" srcset="/assets/home-reader-600.webp 600w, /assets/home-reader.webp 1200w" sizes="(max-width: 760px) 92vw, 560px" fetchpriority="high" alt="A reader page in the sentence view: each sentence of the Ḥida’s Hebrew diary beside its English, at his visit to Venice in 1776" width="1200" height="677"></figure>
   </section>
   <h2 class="os-ways-h">Find your way in</h2>
   <ul class="os-ways">{ways}</ul>
@@ -588,12 +588,27 @@ def is_redirect(page):
         return bool(re.search(r'(?i)<meta\s+http-equiv="refresh"', f.read(3000)))
 
 
+# The chapter download files (6,662 .txt and TEI files on 18-Dec-2026) are the text of the pages again, and a text
+# file cannot name its page as canonical: keep crawlers out of them. The whole-work files stay open.
+ROBOTS = ("User-agent: *\nAllow: /\nDisallow: /downloads/*/chapters/\n"
+          "Sitemap: https://openseforim.org/sitemap.xml\n")
+SM_LINE = re.compile(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>")
+
+
+def write_sitemap(urls):
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
+    (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + body + "</urlset>\n", encoding="utf-8", newline="\n")
+
+
 def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
             for rel in ("", "about/", "help/", "next/", "resources/")]
     old_map = HERE / "sitemap.xml"
-    old = re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", old_map.read_text(encoding="utf-8")) if old_map.exists() else []
+    old = SM_LINE.findall(old_map.read_text(encoding="utf-8")) if old_map.exists() else []
+    old_date = dict(old)
     for w in works:
         if w.get("_absent"):
             keep = [(u, d) for u, d in old if u.startswith(f"https://openseforim.org/{w['slug']}/")]
@@ -609,14 +624,14 @@ def sitemap(works):
         for p in pages:
             rel = p.relative_to(base).as_posix()
             rel = "" if rel == "index.html" else rel.removesuffix("index.html")
-            urls.append((f"https://openseforim.org/{w['slug']}/{rel}", lastmod(p, dates, last)))
+            u = f"https://openseforim.org/{w['slug']}/{rel}"
+            # a page that is not in git (built on GitHub Actions): the date that the sitemap has for it (the daily
+            # workflow sets it from the reader's own lastmod.json, see refresh_sitemap); a new page: the reader's
+            # last content commit
+            urls.append((u, lastmod(p, dates, old_date.get(u) or last)))
         print(f"{w['slug']}: {len(pages)} pages", flush=True)
-    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
-    (HERE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
-                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                      + body + "</urlset>\n", encoding="utf-8")
-    (HERE / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: https://openseforim.org/sitemap.xml\n",
-                                     encoding="utf-8")
+    write_sitemap(urls)
+    (HERE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     print(f"sitemap.xml: {len(urls)} URLs", flush=True)
 
 
@@ -674,6 +689,68 @@ def refresh_from_live(kept):
     return sorted(out, key=lambda w: w.get("order", 999))
 
 
+def refresh_sitemap(ws):
+    """sitemap.xml brought up to date from the readers' live lastmod.json (openseforim.org/<slug>/lastmod.json,
+    written by the reader's build on GitHub Actions: python -m oskit.lastmod). For each reader that has the file:
+    its sitemap lines become the pages of the file, each with the day its text last changed. So a new page is in
+    the sitemap within a day, and <lastmod> is the date of the page, not of the whole reader. A reader with no
+    file, or with a file that is not sound or that lists far fewer pages than the sitemap, keeps its lines."""
+    import urllib.request
+    sm = HERE / "sitemap.xml"
+    old = SM_LINE.findall(sm.read_text(encoding="utf-8"))
+    out, done, notes = [], set(), []
+    slugs = {w["slug"] for w in ws}
+
+    def fresh(slug, lines):
+        try:
+            with urllib.request.urlopen(f"{LIVE}/{slug}/lastmod.json", timeout=30) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            pages = d["pages"]
+            new = [(f"https://openseforim.org/{slug}/{rel}", v["d"]) for rel, v in sorted(pages.items())]
+            if d.get("slug") != slug or "" not in pages or not all(re.fullmatch(r"\d{4}-\d\d-\d\d", x) for _, x in new):
+                raise ValueError("not sound")
+        except Exception as err:  # noqa: BLE001  (no file yet, network, not JSON: keep the lines)
+            if "404" not in str(err):
+                notes.append(f"{slug}: lastmod.json not read ({type(err).__name__}: {err}); lines kept")
+            return lines
+        if len(new) < 0.75 * len(lines):
+            notes.append(f"{slug}: lastmod.json lists {len(new)} pages, the sitemap {len(lines)}; lines kept")
+            return lines
+        was = dict(lines)
+        added = [u for u, _ in new if u not in was]
+        gone = [u for u in was if u not in dict(new)]
+        dated = sum(1 for u, x in new if u in was and was[u] != x)
+        if added or gone or dated:
+            notes.append(f"{slug}: {len(added)} pages added, {len(gone)} removed, {dated} dates changed"
+                         + (": " + ", ".join(u.rsplit("/", 1)[1] or "(home)" for u in added[:8]) if added else ""))
+        return new
+
+    pre = "https://openseforim.org/"
+
+    def section(u):
+        s = u[len(pre):].split("/", 1)[0] if "/" in u[len(pre):] else ""
+        return s if s in slugs else ""
+
+    by = {}
+    for u, d in old:
+        by.setdefault(section(u), []).append((u, d))
+    for u, d in old:  # the order of the sections stays
+        s = section(u)
+        if not s:
+            out.append((u, d))
+        elif s not in done:
+            done.add(s)
+            out += fresh(s, by[s])
+    for w in ws:  # a reader that the sitemap does not have yet
+        if w["slug"] not in done:
+            out += fresh(w["slug"], [])
+    for x in notes:
+        print(x, flush=True)
+    if out != old:
+        write_sitemap(out)
+    print(f"sitemap.xml: {len(out)} URLs ({len(old)} before); {len(notes)} readers with a note", flush=True)
+
+
 def write_titles(ws):
     """Short titles for the strip, for os.js (shown at once, with no flash of the slug)."""
     js = HERE / "assets" / "os.js"
@@ -690,6 +767,7 @@ if __name__ == "__main__":
         (HERE / "works.json").write_text(json.dumps(ws, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         write_titles(ws)
         write_next(ws)
+        refresh_sitemap(ws)
         subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
         sys.exit(0)
     if "--next" in sys.argv:  # only /next/, from works.json as it is: needs no reader clone (the workflow next.yml)

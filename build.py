@@ -8,6 +8,11 @@ py -3.13 build.py --only weiss   (export that one work, changed or not)
 py -3.13 build.py --no-export    (home page, sitemap and the other site pages only)
 py -3.13 build.py --next         (only /next/ and next/candidates.json, from works.json as it is; no reader clone needed.
                                   GitHub Actions runs this each day and after a manual start: .github/workflows/next.yml)
+py -3.13 build.py --home         (the home page, works.json, the titles in os.js and /next/, from each reader's LIVE
+                                  work.json at openseforim.org/<slug>/work.json; no reader clone needed. The workflow
+                                  next.yml runs this each day, so a new status label of a reader comes to the home page
+                                  with no local build. It does not make downloads, the search index or sitemap lines:
+                                  those still need the local build.)
 py -3.13 build.py --allow-unclean arukh,weiss   (or "all": read these readers though their clone is unclean)
 A reader whose clone has files that are not committed, or commits that are not pushed or not pulled, is NOT read:
 its pages can show another session's unfinished work. Its entry, downloads and sitemap lines stay as they are, and
@@ -640,7 +645,53 @@ def changed_entries(ws):
     return [w["slug"] for w in ws if old.get(w["slug"]) != {k: v for k, v in w.items() if not k.startswith("_")}]
 
 
+LIVE = os.environ.get("OS_LIVE_BASE", "https://openseforim.org")  # a file:// folder with <slug>/work.json, for a test
+
+
+def refresh_from_live(kept):
+    """The entries of works.json, each replaced by the reader's live work.json when that can be read and is sound
+    (a JSON object with the same slug and a title). A reader that cannot be read keeps its entry. For CI: on the
+    owner's laptop Python HTTP is not allowed by policy; there the local build reads the clones."""
+    import urllib.request
+    out, changed = [], []
+    for w in kept:
+        slug, new = w["slug"], None
+        try:
+            with urllib.request.urlopen(f"{LIVE}/{slug}/work.json", timeout=30) as r:
+                new = json.loads(r.read().decode("utf-8"))
+        except Exception as err:  # noqa: BLE001  (network, 404, not JSON: keep the entry)
+            print(f"{slug}: live work.json not read ({type(err).__name__}: {err}); entry kept", flush=True)
+        if new is not None and not (isinstance(new, dict) and new.get("slug") == slug and new.get("title")):
+            print(f"{slug}: live work.json is not this work's; entry kept", flush=True)
+            new = None
+        if new is not None and new != w:
+            keys = sorted(k for k in set(w) | set(new) if w.get(k) != new.get(k))
+            print(f"{slug}: entry changed ({', '.join(keys)})"
+                  + (f": {w.get('status_label')} -> {new.get('status_label')}" if "status_label" in keys else ""), flush=True)
+            changed.append(slug)
+        out.append(new if new is not None else w)
+    print(f"works.json: {len(out)} works, {len(changed)} changed from the live readers: {', '.join(changed) or 'none'}", flush=True)
+    return sorted(out, key=lambda w: w.get("order", 999))
+
+
+def write_titles(ws):
+    """Short titles for the strip, for os.js (shown at once, with no flash of the slug)."""
+    js = HERE / "assets" / "os.js"
+    titles = json.dumps({w["slug"]: w.get("short_title", w["title"]) for w in ws}, ensure_ascii=False)  # *...* = italics, rendered by os.js
+    t = js.read_text(encoding="utf-8")
+    t = re.sub(r"/\*TITLES\*/.*?/\*END\*/", lambda m: "/*TITLES*/" + titles + "/*END*/", t, flags=re.S)
+    js.write_text(t, encoding="utf-8")
+
+
 if __name__ == "__main__":
+    if "--home" in sys.argv:  # home page, works.json, titles and /next/ from the readers' live work.json (next.yml)
+        ws = refresh_from_live(json.loads((HERE / "works.json").read_text(encoding="utf-8")))
+        (HERE / "index.html").write_text(landing(ws), encoding="utf-8")
+        (HERE / "works.json").write_text(json.dumps(ws, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        write_titles(ws)
+        write_next(ws)
+        subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+        sys.exit(0)
     if "--next" in sys.argv:  # only /next/, from works.json as it is: needs no reader clone (the workflow next.yml)
         write_next(json.loads((HERE / "works.json").read_text(encoding="utf-8")))
         # the tags in <head> of the site's own pages (theme script, Open Graph), as at the end of a full build
@@ -701,12 +752,7 @@ if __name__ == "__main__":
         for w in todo:  # after the post-build pass, which can change the pages
             state[w["slug"]] = signature(w)
         STATE.write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
-    # short titles for the strip, for os.js (shown at once, with no flash of the slug)
-    js = HERE / "assets" / "os.js"
-    titles = json.dumps({w["slug"]: w.get("short_title", w["title"]) for w in ws}, ensure_ascii=False)  # *...* = italics, rendered by os.js
-    t = js.read_text(encoding="utf-8")
-    t = re.sub(r"/\*TITLES\*/.*?/\*END\*/", lambda m: "/*TITLES*/" + titles + "/*END*/", t, flags=re.S)
-    js.write_text(t, encoding="utf-8")
+    write_titles(ws)
     sitemap(ws)
     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
     if HELD:

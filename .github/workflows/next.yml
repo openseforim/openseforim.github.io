@@ -2,6 +2,12 @@
 # each day, and after a manual start, this builds next/index.html and next/candidates.json (python build.py --next,
 # which reads works.json as it is and needs no reader clone) and commits them when they changed. The date on the page
 # is the day of the last commit of the candidate files, so a day with no change gives the same page and no commit.
+# Since 18-Dec-2026 the same run also brings the home page up to date (python build.py --home): it reads each
+# reader's live work.json (openseforim.org/<slug>/work.json, published by the reader's own build) and writes
+# index.html, works.json and the titles in assets/os.js again. So a reader's new status label ("Gates 1-14 of 17")
+# is on the home page within a day, or at once after a manual start, with no local site build. A reader whose
+# work.json cannot be read keeps its entry. Downloads, the search index and new sitemap lines still need the local
+# build (they are made from the built pages).
 # After a commit of this workflow, fetch before the next local build of the site.
 name: next
 on:
@@ -28,22 +34,22 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.7.1"
+      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.8.0"
       - name: Check the candidate files
         run: python openseforim-candidates/tools/check.py --works openseforim-site/works.json --summary "$GITHUB_STEP_SUMMARY"
-      - name: Build /next/
+      - name: Build the home page (from the readers' live work.json) and /next/
         working-directory: openseforim-site
-        run: python build.py --next
+        run: python build.py --home | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit when the page changed
         working-directory: openseforim-site
         run: |
-          git add next/index.html next/candidates.json
+          git add next/index.html next/candidates.json index.html works.json assets/os.js
           if git diff --cached --quiet; then
-            echo "No change of /next/." >> "$GITHUB_STEP_SUMMARY"
+            echo "No change of the home page or /next/." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "next: rebuilt from the candidate files ($(git -C ../openseforim-candidates rev-parse --short HEAD))"
+          git commit -m "home and next: rebuilt from the readers' live work.json and the candidate files ($(git -C ../openseforim-candidates rev-parse --short HEAD))"
           git push
-          echo "/next/ rebuilt and committed." >> "$GITHUB_STEP_SUMMARY"
+          echo "Rebuilt and committed: $(git show --stat --format= HEAD | tail -1)" >> "$GITHUB_STEP_SUMMARY"

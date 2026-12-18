@@ -277,6 +277,8 @@ def profile_md(works):
     out = ["# Open Seforim", "",
            "Free English translations of Hebrew and Judaica classics, beside the original text and the page scans. "
            "Read them at **[openseforim.org](https://openseforim.org/)**.", "",
+           "[**Watch the 43-second tour of Open Seforim**](https://openseforim.org/about/#tour)", "",
+           "[![Open Seforim video tour](https://openseforim.org/assets/Open-Seforim-poster.jpg)](https://openseforim.org/about/#tour)", "",
            "Why: so that readers who do not read the original language can read these books, with the source always "
            "beside the English. The English is made with AI models from named printed editions, and it is open to "
            "correction: [how the editions are made](https://openseforim.org/about/).", "",

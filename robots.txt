@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /downloads/*/chapters/
+Disallow: /*/downloads/chapters/
 Sitemap: https://openseforim.org/sitemap.xml

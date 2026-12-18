@@ -590,7 +590,7 @@ def is_redirect(page):
 
 # The chapter download files (6,662 .txt and TEI files on 18-Dec-2026) are the text of the pages again, and a text
 # file cannot name its page as canonical: keep crawlers out of them. The whole-work files stay open.
-ROBOTS = ("User-agent: *\nAllow: /\nDisallow: /downloads/*/chapters/\n"
+ROBOTS = ("User-agent: *\nAllow: /\nDisallow: /downloads/*/chapters/\nDisallow: /*/downloads/chapters/\n"
           "Sitemap: https://openseforim.org/sitemap.xml\n")
 SM_LINE = re.compile(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>")
 
@@ -636,6 +636,17 @@ def sitemap(works):
 
 
 STATE = HERE / ".build-state.json"
+
+
+def own_downloads(w):
+    """Is this reader built and deployed on GitHub Actions? Then its build makes the download files and the search
+    index (kit 0.10.0: /<slug>/downloads/, /<slug>/search.json), and the site build does not make them."""
+    yml = ROOT / WORKS[w["slug"]][0] / ".github" / "workflows" / "build.yml"
+    if not yml.is_file():
+        return False
+    t = yml.read_text(encoding="utf-8")
+    return "build-reader.yml@" in t and bool(re.search(r"^\s*deploy:\s*true", t, re.M)) \
+        and not re.search(r"^\s*export:\s*false", t, re.M)
 
 
 def signature(w):
@@ -802,7 +813,7 @@ if __name__ == "__main__":
     todo = []  # the works to export and to index for the search
     if "--no-export" not in sys.argv:
         for w in ws:
-            if w.get("_absent"):
+            if w.get("_absent") or own_downloads(w):
                 continue
             if only is not None:
                 if w["slug"] == only:

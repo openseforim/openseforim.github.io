@@ -230,7 +230,9 @@
     function sFetch() {
       if (!sLoad) {
         sMsg.textContent = 'Loading the text of the work…';
-        sLoad = fetch('/search/' + slug + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        var sGet = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
+        // the reader's own index (made by its build on GitHub Actions); else the one in the site repo
+        sLoad = sGet('/' + slug + '/search.json').catch(function () { return sGet('/search/' + slug + '.json'); })
           .then(function (d) {
             d.u.forEach(function (u) { u[5] = sNorm(u[2]); u[6] = sNorm(u[3]); });
             sData = d; sMsg.textContent = '';

@@ -126,21 +126,34 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 
 ## 6. Build the reader
 
-- [ ] A reader made from the pages of a scan (as `even-bohan`, `frankel-darkhe`): copy `scripts/build_site.py` and
-      `scripts/config.py` of `even-bohan`. The script imports the shared build library from the build kit, `from oskit import oslib` (repo
-      `openseforim/kit`, local clone `openseforim-kit`, installed with
-      `py -3.13 -m pip install --no-build-isolation -e ../openseforim-kit`) (page
-      head, home page, background page, contents, Hebrew formatting); keep in the reader only what differs
-      (`parse_pages`, `fmt_en`, `part_page`). Do not copy a function that is in `oslib`. Citation links: `from oskit import cite` (never a copy of
-      `cite.py` in the reader). A change of shared code goes into the kit (see its README: the rebuild check).
-- [ ] A line-aligned reader (verse or rhymed prose, one row for each line): copy `scripts/build_site.py`,
-      `scripts/config.py` and `BRIEF.md` of `maaseh-shimshon`. The script imports the section "line-aligned
-      readers" of `oskit.oslib` (page head, reading of the English file, the count check, references and ⚠
-      marks, the notes list, the pager, the background page, the contents). Keep in the reader only what differs:
-      the parsing of the source text and the part page. The build must rebuild the whole reader with one command
-      and no arguments. Shared small tools:
+**Use the shared builders of the build kit** (`oskit`, repo `openseforim/kit`, local clone `openseforim-kit`, installed
+with `py -3.13 -m pip install --no-build-isolation -e ../openseforim-kit`). A new reader has a short `build_site.py`
+(about 20 lines) and its settings in `scripts/config.py`. Do not copy the long build script of an older reader, and do
+not copy a function that is in the kit. When a reader needs something of its own, make a small subclass in its
+`build_site.py`; when several readers need it, the change goes into the kit (see its README: the rebuild check).
+
+- [ ] A prose reader made from the pages of a scan (Hebrew page files, English beside them, footnotes, scan links,
+      sentence view): the standard builder **`oskit.prose`**. Copy `scripts/build_site.py` and the shape of
+      `scripts/config.py` from `maggid-meisharim` (plain) or `frankel-darkhe`; for a reader with something of its
+      own see the subclass in `even-bohan` or `glikl`. Citation links: `from oskit import cite` (never a copy of
+      `cite.py` in the reader).
+- [ ] A play in verse (one row for each line; speakers and stage directions in rows of their own; notes of the
+      edition): the builder **`oskit.play`**. Copy `scripts/build_site.py`, `scripts/config.py` and `BRIEF.md` of
+      `maaseh-shimshon`.
+- [ ] Sentence alignment (the Display option "Sentences"): **`oskit.seg`**. Copy `scripts/seg_align.py` (25 lines)
+      and `data/seg/AGENT_BRIEF.md` from `frankel-darkhe`; the commands are `dump`, `check`, `apply`, `refjobs`,
+      `refapply`. Do not copy an old long `seg_align.py` or `seg_agent.py`.
+- [ ] Another line-aligned reader (verse or rhymed prose that is not a play): the section "line-aligned readers" of
+      `oskit.oslib` (page head, reading of the English file, the count check, references and ⚠ marks, the notes
+      list, the pager, the background page, the contents). Keep in the reader only the parsing of the source text
+      and the part page.
+- [ ] Every build rebuilds the whole reader with one command and no arguments. Shared small tools:
       `py -3.13 -m oskit.verses` (Bible references against the Tanakh on disk) and `tools/serve_reader.py` (preview).
-- [ ] Other kinds: copy the structure of a recent reader (`tahkemoni`, `maagal-tov`): `scripts/build_site.py` writes `docs/`,
+- [ ] Publishing: copy `.github/workflows/build.yml` from `frankel-darkhe` and set the slug (kit README, "Build a
+      reader on GitHub Actions"). The workflow builds, makes the downloads and the search index, checks and
+      publishes; the built pages are not committed.
+- [ ] A kind that no shared builder covers: build on `oskit.oslib` and keep the reader's own part small; ask
+      before a new long script. In every case `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).
       `start` (the first reading page) makes the shared script show a "Start reading" button on the work's home page.

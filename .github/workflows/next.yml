@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0.9.0"
+      - run: pip install "oskit @ git+https://github.com/openseforim/kit@v0"
       - name: Check the candidate files
         run: python openseforim-candidates/tools/check.py --works openseforim-site/works.json --summary "$GITHUB_STEP_SUMMARY"
       - name: Build the home page (from the readers' live work.json) and /next/

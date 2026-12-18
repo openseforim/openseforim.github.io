@@ -330,6 +330,7 @@ html:not(#os) .os-toc ol.ch .he{font-family:var(--os-he,"Noto Serif Hebrew",seri
 html:not(#os) .os-toc .toc-note,html:not(#os) .os-toc .toc-extra{font:13px/1.7 var(--os-sans);color:var(--os-muted);margin:18px 0 0}
 html:not(#os) .os-toc .toc-extra summary{cursor:pointer}
 html:not(#os) .os-toc .toc-extra ul{margin:6px 0 0;padding-left:18px}
+html:not(#os) .os-toc .toc-extra li a{display:inline-block;padding:4px 0}  /* a touch target of 24 px or more */
 html:not(#os) details.os-edition{margin:26px 0 32px}
 html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);font:14px/1.6 var(--os-sans)}
 

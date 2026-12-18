@@ -31,12 +31,14 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   `..\openseforim-dotgithub` beside this folder (`git clone https://github.com/openseforim/.github openseforim-dotgithub`).
   Every run of `build.py` writes it; `py -3.13 build.py --profile` writes only the profile. Then commit and push
   `profile/README.md` in that clone. Do not edit the file by hand.
-- `tools/export.py` writes `downloads/<slug>/<slug>.txt|.tei.xml|.epub` from a work's built pages (build.py runs it for
-  every text work; `py -3.13 build.py --no-export` skips it). The footer of each work links them.
+- The downloads (`.txt`, `.tei.xml`, `.epub`) and the search index of a reader are made by the reader's own build
+  on GitHub Actions (`oskit.export`, `oskit.search_index`), published at `/<slug>/downloads/` and
+  `/<slug>/search.json`. `downloads/<slug>/` here holds only the whole-work files of before 18-Dec-2026, kept
+  for old links; `build.py` makes none.
 - `oskit.postbuild` (in the build kit, repo `openseforim/kit`; `tools/postbuild.py` here only loads it; run by
   every reader's build, and the build stops if it fails) writes the head tags (canonical, Open
   Graph, Google Scholar `citation_*`, `?v=` stamps), the work's footer (edition, citation, licence, downloads of the
-  whole work and of the chapter, corrections) and, for the chapters that `export.py` exported, `<link rel="prev/next">`
+  whole work and of the chapter, corrections) and, for the chapters that the export made, `<link rel="prev/next">`
   and a shared pager when the page has no previous/next links of its own. `build.py` runs it again for a work whose
   download files changed.
 - The readers build on GitHub Actions (the kit's `build-reader.yml`), each with its own download files and search

@@ -184,7 +184,7 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       (`https://benyehuda.org/read/<id>#ch<n>`; read the anchors from the page, do not count them), and the
       link at the top of a part to the first section of that part. Give the link the class `self`, which the
       export skips.
-- [ ] Class names: check that a new class does not collide with one that `tools/export.py` treats specially
+- [ ] Class names: check that a new class does not collide with one that the export (`oskit.export`, in the build kit) treats specially
       (scan-page links: use `scanlink`, which the export skips; `.pg` is a page citation in Bochart and Lewysohn and is kept).
 - [ ] Give each row and note a `data-label` with its printed page or scan ("row 7, pp. 2–3", "note 2 (p. 3)"): the
       passage bar and the prefilled "Report a mistake" issue use it as the passage's name.

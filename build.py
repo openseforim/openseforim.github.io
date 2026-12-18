@@ -1,27 +1,24 @@
 """Build the openseforim.org landing page, sitemap.xml and robots.txt from the readers' work.json files.
 
 py -3.13 build.py   (run from this folder; the reader clones are siblings in ..\\)
-    Incremental: the downloads and the search index are made again only for the works whose pages changed since the
-    last run here (content hash of the built pages, kept in .build-state.json, which is not committed).
-py -3.13 build.py --all          (export every work again, as after a change of tools/export.py's output rules)
-py -3.13 build.py --only weiss   (export that one work, changed or not)
-py -3.13 build.py --no-export    (home page, sitemap and the other site pages only)
+    The downloads and the search index of a reader are made by the reader's own build on GitHub Actions (build
+    kit, since 18-Dec-2026 for every reader): this script makes none. downloads/<slug>/ here holds only the
+    whole-work files of before that day, kept for old links.
 py -3.13 build.py --next         (only /next/ and next/candidates.json, from works.json as it is; no reader clone needed.
                                   GitHub Actions runs this each day and after a manual start: .github/workflows/next.yml)
 py -3.13 build.py --home         (the home page, works.json, the titles in os.js and /next/, from each reader's LIVE
                                   work.json at openseforim.org/<slug>/work.json; no reader clone needed. The workflow
                                   next.yml runs this each day, so a new status label of a reader comes to the home page
-                                  with no local build. It does not make downloads, the search index or sitemap lines:
-                                  those still need the local build.)
+                                  with no local build.)
 py -3.13 build.py --allow-unclean arukh,weiss   (or "all": read these readers though their clone is unclean)
 A reader whose clone has files that are not committed, or commits that are not pushed or not pulled, is NOT read:
-its pages can show another session's unfinished work. Its entry, downloads and sitemap lines stay as they are, and
+its pages can show another session's unfinished work. Its entry and sitemap lines stay as they are, and
 the build says so (WARNING lines, and a list at the end). --only SLUG reads that reader in any state. Commit and
 push a reader before the site build.
 At the end the build names the works whose entry in works.json differs from the last commit: commit only your own.
 Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pages or changes work.json.
 """
-import hashlib, html, json, os, re, subprocess, sys
+import html, json, os, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
@@ -635,31 +632,6 @@ def sitemap(works):
     print(f"sitemap.xml: {len(urls)} URLs", flush=True)
 
 
-STATE = HERE / ".build-state.json"
-
-
-def own_downloads(w):
-    """Is this reader built and deployed on GitHub Actions? Then its build makes the download files and the search
-    index (kit 0.10.0: /<slug>/downloads/, /<slug>/search.json), and the site build does not make them."""
-    yml = ROOT / WORKS[w["slug"]][0] / ".github" / "workflows" / "build.yml"
-    if not yml.is_file():
-        return False
-    t = yml.read_text(encoding="utf-8")
-    return "build-reader.yml@" in t and bool(re.search(r"^\s*deploy:\s*true", t, re.M)) \
-        and not re.search(r"^\s*export:\s*false", t, re.M)
-
-
-def signature(w):
-    """Hash of a work's built pages and work.json, and of the export tools: the downloads depend on nothing else."""
-    h = hashlib.sha1()
-    base = w["_base"]
-    files = [p for p in base.rglob("*") if p.is_file() and (p.suffix == ".html" or p.name == "work.json")
-             and not SKIP_PARTS & set(p.relative_to(base).parts)]
-    for p in sorted(files) + [HERE / "tools" / "export.py", HERE / "tools" / "search_index.py"]:
-        h.update(p.name.encode("utf-8")); h.update(p.read_bytes())
-    return h.hexdigest()
-
-
 def changed_entries(ws):
     """Slugs whose entry in works.json differs from the last commit of this repository."""
     old = subprocess.run(["git", "-C", str(HERE), "show", "HEAD:works.json"], capture_output=True, text=True,
@@ -804,43 +776,6 @@ if __name__ == "__main__":
     (HERE / "resources").mkdir(exist_ok=True)
     (HERE / "resources" / "index.html").write_text(resources_page(res), encoding="utf-8")
     print(f"resources/index.html: {sum(len(s['items']) for s in res['sections'])} resources", flush=True)
-    # downloads: plain text, TEI and EPUB of every text work (tools/export.py), in downloads/<slug>/
-    # The pages' footers (written by tools/postbuild.py) list the download files, and their prev/next links follow
-    # the exported chapters: when a work's set of download files changes, its pages get the post-build pass again.
-    # --only SLUG: export only that work (the other works' downloads are left as they are); ~4 min -> seconds
-    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
-    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
-    todo = []  # the works to export and to index for the search
-    if "--no-export" not in sys.argv:
-        for w in ws:
-            if w.get("_absent") or own_downloads(w):
-                continue
-            if only is not None:
-                if w["slug"] == only:
-                    todo.append(w)
-            elif "--all" in sys.argv or state.get(w["slug"]) != signature(w):
-                todo.append(w)
-        print("export: " + (", ".join(w["slug"] for w in todo) or "nothing changed"), flush=True)
-        for w in todo:
-            if w.get("kind") != "catalogue":
-                out = HERE / "downloads" / w["slug"]
-                before = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()) if out.is_dir() else []
-                subprocess.run([sys.executable, str(HERE / "tools" / "export.py"), w["slug"], str(w["_base"]), str(out)],
-                               check=True)
-                after = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file())
-                if after != before:
-                    subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), w["slug"], str(w["_base"])],
-                                   check=True)
-    # the search index of each work (search/<slug>.json), for the search box in the strip
-    if "--no-export" not in sys.argv:
-        if "--all" in sys.argv:
-            subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py")], check=True)
-        else:
-            for w in todo:
-                subprocess.run([sys.executable, str(HERE / "tools" / "search_index.py"), w["slug"]], check=True)
-        for w in todo:  # after the post-build pass, which can change the pages
-            state[w["slug"]] = signature(w)
-        STATE.write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
     write_titles(ws)
     sitemap(ws)
     subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)

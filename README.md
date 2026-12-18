@@ -7,7 +7,7 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
 - `assets/os.css` + `assets/os.js` are the shared theme (v1): one palette (light, paper, dark) mapped onto the
   readers' own variable names, the Open Seforim strip with one theme control (`localStorage` key `os-theme`),
   the display panel, the skip link, and the browser parts of the footer (copy citation, PDF, "accessed" date).
-  Each reader's build script puts this before `</head>`, after its own CSS (`tools/postbuild.py` adds it when missing):
+  Each reader's build script puts this before `</head>`, after its own CSS (the post-build pass of the build kit, `oskit.postbuild`, adds it when missing):
 
   ```html
   <link rel="stylesheet" href="/assets/os.css">
@@ -35,7 +35,7 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   on GitHub Actions (`oskit.export`, `oskit.search_index`), published at `/<slug>/downloads/` and
   `/<slug>/search.json`. `downloads/<slug>/` here holds only the whole-work files of before 18-Dec-2026, kept
   for old links; `build.py` makes none.
-- `oskit.postbuild` (in the build kit, repo `openseforim/kit`; `tools/postbuild.py` here only loads it; run by
+- `oskit.postbuild` (in the build kit, repo `openseforim/kit`; run by
   every reader's build, and the build stops if it fails) writes the head tags (canonical, Open
   Graph, Google Scholar `citation_*`, `?v=` stamps), the work's footer (edition, citation, licence, downloads of the
   whole work and of the chapter, corrections) and, for the chapters that the export made, `<link rel="prev/next">`

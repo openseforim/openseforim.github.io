@@ -751,12 +751,12 @@ if __name__ == "__main__":
         write_titles(ws)
         write_next(ws)
         refresh_sitemap(ws)
-        subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+        subprocess.run([sys.executable, "-m", "oskit.postbuild", "", str(HERE)], check=True)
         sys.exit(0)
     if "--next" in sys.argv:  # only /next/, from works.json as it is: needs no reader clone (the workflow next.yml)
         write_next(json.loads((HERE / "works.json").read_text(encoding="utf-8")))
         # the tags in <head> of the site's own pages (theme script, Open Graph), as at the end of a full build
-        subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+        subprocess.run([sys.executable, "-m", "oskit.postbuild", "", str(HERE)], check=True)
         sys.exit(0)
     # --allow-unclean SLUG[,SLUG] (or "all"): read these readers though their clone has changes that are not
     # committed or not pushed; --only SLUG allows that reader too (the one in work).
@@ -778,7 +778,7 @@ if __name__ == "__main__":
     print(f"resources/index.html: {sum(len(s['items']) for s in res['sections'])} resources", flush=True)
     write_titles(ws)
     sitemap(ws)
-    subprocess.run([sys.executable, str(HERE / "tools" / "postbuild.py"), "", str(HERE)], check=True)
+    subprocess.run([sys.executable, "-m", "oskit.postbuild", "", str(HERE)], check=True)
     if HELD:
         print(f"\nWARNING: {len(HELD)} readers were NOT read, because their clone is unclean (their pages can show "
               "unfinished work):", flush=True)

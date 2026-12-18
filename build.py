@@ -664,7 +664,6 @@ if __name__ == "__main__":
     (HERE / "resources").mkdir(exist_ok=True)
     (HERE / "resources" / "index.html").write_text(resources_page(res), encoding="utf-8")
     print(f"resources/index.html: {sum(len(s['items']) for s in res['sections'])} resources", flush=True)
-    import subprocess
     # downloads: plain text, TEI and EPUB of every text work (tools/export.py), in downloads/<slug>/
     # The pages' footers (written by tools/postbuild.py) list the download files, and their prev/next links follow
     # the exported chapters: when a work's set of download files changes, its pages get the post-build pass again.

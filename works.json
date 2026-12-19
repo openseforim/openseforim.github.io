@@ -551,6 +551,7 @@
     "status_label": "Complete · 7 books, 24 parts",
     "start": "part-01.html",
     "start_label": "Book 1: Why I write",
+    "source_lang": "yi",
     "summary": "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.",
     "base_edition": {
       "label": "ed. Kaufmann, Frankfurt 1896; archive.org scan",
@@ -698,12 +699,12 @@
     "status_label": "In progress · 3 parts: Rav Sherira Gaon on Gittin (112 entries), Rav Hai Gaon on Avodah Zarah (57 entries), three short glossaries (14 entries)",
     "start": "part-01.html",
     "start_label": "Rav Sherira Gaon on Gittin",
-    "summary": "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7) and Rav Hai Gaon's commentary on the words of Avodah Zarah (993), with two short Geonic glossaries and a fragment of Rav Hai's dictionary al-Hawi, with an English translation, the glosses in Arabic script and a comparison with the Arukh.",
+    "summary": "Judeo-Arabic glossaries of the Geonim on the Talmud, in three parts: Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7); Rav Hai Gaon's commentary on the words of Avodah Zarah, Harkavy nos. 46–47 (993); and three short pieces, Harkavy nos. 394 and 245 and Rav Hai's dictionary *al-Ḥawi*. With an English translation, the glosses in Arabic script and a comparison with the Arukh.",
     "base_edition": {
       "label": "J. N. Epstein, Ginzei Kedem 5, Jerusalem 1934, pp. 7–12; A. Harkavy, Teshuvot ha-Geonim, Berlin 1887, pp. 22–24, 122–123, 208–209; B. M. Lewin, Ginzei Kedem 3, Jerusalem 1925, pp. 69–71; scans on HebrewBooks",
       "scan_url": "https://hebrewbooks.org/9304"
     },
-    "method": "The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scan; Epstein's apparatus cited by reference only. The glossary is also offered as a table (CSV, JSON).",
+    "method": "The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scans; the editors' apparatus (Epstein, Harkavy, Lewin) cited by reference only. The glossary is also offered as a table (CSV, JSON).",
     "cite": "*Geonic Glossaries of the Talmud*, Judeo-Arabic text with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/geonic-glossaries/",
     "repo": "https://github.com/openseforim/geonic-glossaries",

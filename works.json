@@ -673,6 +673,33 @@
   },
   {
     "schema": 1,
+    "slug": "geonic-glossaries",
+    "order": 42,
+    "kind": "translation",
+    "title": "*Geonic Glossaries of the Talmud*",
+    "short_title": "*Geonic Glossaries*",
+    "title_he": "תפסיר אלפאטׄ",
+    "author": "Rav Sherira Gaon (10th century) and other Geonim",
+    "source_lang": "Judeo-Arabic and Aramaic",
+    "status_label": "In progress · Rav Sherira Gaon on Gittin 67b–70b (112 entries)",
+    "start": "part-01.html",
+    "start_label": "Rav Sherira Gaon on Gittin",
+    "summary": "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7), with an English translation, the glosses in Arabic script and a comparison with the Arukh.",
+    "base_edition": {
+      "label": "J. N. Epstein, Ginzei Kedem 5, Jerusalem 1934, pp. 7–12; scan on HebrewBooks",
+      "scan_url": "https://hebrewbooks.org/9304"
+    },
+    "method": "The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scan; Epstein's apparatus cited by reference only. The glossary is also offered as a table (CSV, JSON).",
+    "cite": "*Geonic Glossaries of the Talmud*, Judeo-Arabic text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/geonic-glossaries/",
+    "repo": "https://github.com/openseforim/geonic-glossaries",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "bochart",
     "order": 50,
     "kind": "translation",

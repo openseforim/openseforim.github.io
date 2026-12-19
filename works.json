@@ -679,14 +679,14 @@
     "title": "*Geonic Glossaries of the Talmud*",
     "short_title": "*Geonic Glossaries*",
     "title_he": "תפסיר אלפאטׄ",
-    "author": "Rav Sherira Gaon (10th century) and other Geonim",
+    "author": "Rav Sherira Gaon and Rav Hai Gaon (10th century)",
     "source_lang": "Judeo-Arabic and Aramaic",
-    "status_label": "In progress · Rav Sherira Gaon on Gittin 67b–70b (112 entries)",
+    "status_label": "In progress · 2 parts: Rav Sherira Gaon on Gittin (112 entries), Rav Hai Gaon on Avodah Zarah (57 entries)",
     "start": "part-01.html",
     "start_label": "Rav Sherira Gaon on Gittin",
-    "summary": "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7), with an English translation, the glosses in Arabic script and a comparison with the Arukh.",
+    "summary": "Judeo-Arabic glossaries of the Geonim on the Talmud, beginning with Rav Sherira Gaon's explanation of the remedies of Gittin 67b–70b (986/7) and Rav Hai Gaon's commentary on the words of Avodah Zarah (993), with an English translation, the glosses in Arabic script and a comparison with the Arukh.",
     "base_edition": {
-      "label": "J. N. Epstein, Ginzei Kedem 5, Jerusalem 1934, pp. 7–12; scan on HebrewBooks",
+      "label": "J. N. Epstein, Ginzei Kedem 5, Jerusalem 1934, pp. 7–12; A. Harkavy, Teshuvot ha-Geonim, Berlin 1887, pp. 22–24; scans on HebrewBooks",
       "scan_url": "https://hebrewbooks.org/9304"
     },
     "method": "The glossary entry by entry: the headword and the gloss as printed, with an English translation beside them; a note for each entry with the Talmud place, the gloss in Arabic script and the identification, checked against Löw's Flora der Juden (I. M. Itkin's transcription). Text proofread from the scan; Epstein's apparatus cited by reference only. The glossary is also offered as a table (CSV, JSON).",

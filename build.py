@@ -81,7 +81,7 @@ YEAR = {
 }
 PERIODS = [(1500, "Medieval (to 1500)"), (1800, "Early modern (1500–1800)"), (10 ** 6, "Modern (from 1800)")]
 # the language of the source text: work.json's source_lang (a code or a name); with none, Hebrew
-LANG_NAMES = {"he": "Hebrew", "la": "Latin", "de": "German", "syr": "Syriac"}
+LANG_NAMES = {"he": "Hebrew", "la": "Latin", "de": "German", "syr": "Syriac", "yi": "Yiddish"}
 SOURCE_LANG = {"glikl": "Yiddish"}
 SKIP_PARTS = {"pipeline", "node_modules", ".git", "scans"}
 e = html.escape

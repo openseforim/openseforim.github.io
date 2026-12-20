@@ -1,6 +1,6 @@
 {
  "about": "Candidate works of Open Seforim, from github.com/openseforim/candidates (CC BY-SA 4.0)",
- "state": "2026-12-19",
+ "state": "2026-12-20",
  "works": [
   {
    "slug": "alharizi-masaei-yehuda",
@@ -1004,6 +1004,47 @@
    "notes": "Ben-Yehuda's text follows Yonah David's edition. The dump file carries the medieval text only; check that no editor's notes are in it.",
    "page": "https://openseforim.org/next/#jacob-ben-eleazar-meshalim",
    "source": "https://github.com/openseforim/candidates/blob/main/candidates/jacob-ben-eleazar-meshalim.md"
+  },
+  {
+   "slug": "kahana-even-ha-toim",
+   "section": "researched",
+   "language_group": "Hebrew",
+   "stage_shown": "Scan on disk (NLI copy, 20-Dec-2026); no OCR yet",
+   "title": "David Kahana, *Even ha-To'im*",
+   "title_he": "אבן התועים",
+   "author": "David Kahana (Odessa 1838 – Odessa 1915)",
+   "published": "Vienna 1873 (Hebrew title page 5633; German title page 1872), first printed in Smolenskin's *Ha-Shaḥar*, year 3, then as a book with additions by Peretz Smolenskin; 90 pp. Revised as Book 2 of Kahana's *Toldot ha-Mekubbalim, ha-Shabbeta'im ve-ha-Ḥasidim*, vol. 1 (Odessa 1913)",
+   "language": "Hebrew (German title page)",
+   "status": "researched",
+   "stage": "Scan on disk (NLI copy, 20-Dec-2026); no OCR yet",
+   "added": "20-Dec-2026",
+   "checked": "20-Dec-2026: the NLI scan (title pages, extent), archive.org, the Online Books Page, the HathiTrust volumes API, Project Ben-Yehuda (catalogue and lexicon), web search; HebrewBooks and Hebrew Wikipedia were blocked from this laptop",
+   "why": "The first critical history of Shabbetai Tzvi in Hebrew, built on the new sources that Graetz had just used (vol. 10 of his *Geschichte*): Nathan of Gaza, Samuel Primo, Shabbetai Raphael, Daniel Israel, Abraham Miguel Cardozo, Jacob Querido, Berukhyah, Nehemiah Ḥayon. A short Haskalah work (90 pp.) that sits between Sasportas and Emden (readers) and Graetz's *Frank und die Frankisten* (a candidate).",
+   "scans": "Vienna 1873: NLI digital object IE10690120 (shelfmark S 23 V 12806; on disk in `openseforim-scans\\scans\\kahana-even-ha-toim\\`); [HebrewBooks 58128](https://hebrewbooks.org/58128) (Vienna 5633, 93 pp.; not opened). Not on archive.org (checked 20-Dec-2026). The *Ha-Shaḥar* printing: not looked for (JPress or HathiTrust).",
+   "existing": "No English translation found. No digital text found of the 1873 book. Project Ben-Yehuda has only Book 3 of the later *Toldot ha-Mekubbalim* (see [that candidate](https://github.com/openseforim/candidates/blob/main/candidates/kahana-toldot-ha-mekubbalim.md)). A print-on-demand reprint (2023, Amazon) exists.",
+   "notes": "Public domain: Kahana died 1915, Smolenskin 1885.\n\nThe 1873 book and its 1913 revision are two forms of one work. Choose one before work starts:\n\n- **Even ha-To'im (1873) alone:** short (90 pp.), the scan is on disk, and it can be done at once. It is the younger\n  Kahana's text, with Smolenskin's additions and the portrait of Nathan of Gaza.\n- **The revision in *Toldot ha-Mekubbalim* (1913–14):** Kahana's final text, longer and with Books 1, 3 and 4 around\n  it; no scan of the Odessa edition found so far.\n\nContents of the 1873 book (title page): the history of Shabbetai Tzvi and his followers (Nathan of Gaza, Shabbetai\nRaphael, Daniel Israel, Abraham Miguel Cardozo, Berukhyah, Nehemiah Ḥayon and others), \"their deeds, follies and evil\nacts, from new and reliable sources\". The preface says that the tenth volume of Graetz's *Geschichte der Juden* gave\nhim the sources. An afterword (p. 90) prints a note sent by a scholar of Ashkenaz after the book was finished, and an\nerratum to note 11. Text in square letters, notes in Rashi script. Suggested by the owner, 20-Dec-2026.",
+   "page": "https://openseforim.org/next/#kahana-even-ha-toim",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/kahana-even-ha-toim.md"
+  },
+  {
+   "slug": "kahana-toldot-ha-mekubbalim",
+   "section": "researched",
+   "language_group": "Hebrew",
+   "stage_shown": "",
+   "title": "David Kahana, *Toldot ha-Mekubbalim, ha-Shabbeta'im ve-ha-Ḥasidim*",
+   "title_he": "תולדות המקובלים, השבתאים והחסידים",
+   "author": "David Kahana (Odessa 1838 – Odessa 1915)",
+   "published": "Odessa: Moriah, vol. 1 1913 (153 pp.), vol. 2 1914; Tel Aviv: Devir 1925–27 (2 vols., with a biography of the author)",
+   "language": "Hebrew",
+   "status": "researched",
+   "added": "20-Dec-2026",
+   "checked": "20-Dec-2026: Project Ben-Yehuda (text 29979, the lexicon entry, Brenner's review), the Online Books Page, the HathiTrust volumes API, archive.org, web search; HebrewBooks and Hebrew Wikipedia were blocked from this laptop",
+   "why": "Kahana's final history of the Kabbalists, the Sabbateans and the early Ḥasidim, \"from old and new sources\", in four books; reviewed by Y. Ḥ. Brenner (1914) as a sober account that lets the sources speak. A Hebrew survey of the Sabbatean movement from Shabbetai Tzvi to Ḥayyim Malakh and Leibele Prossnitz, close to the Sasportas and Emden readers.",
+   "scans": "Tel Aviv: Devir 1925 (HathiTrust [record 001403313](https://catalog.hathitrust.org/Record/001403313)): vol. 1 [mdp.39015070173581](https://babel.hathitrust.org/cgi/pt?id=mdp.39015070173581), vol. 2 [mdp.39015070173615](https://babel.hathitrust.org/cgi/pt?id=mdp.39015070173615), University of Michigan; rights \"pdus\" (full view in the US only). Odessa 1913–14: no scan found (check the NLI and HebrewBooks).",
+   "existing": "Project Ben-Yehuda, [text 29979](https://benyehuda.org/read/29979): only Book 3, *Even Ofel* (the Kabbalists after Shabbetai Tzvi: the brothers Jacob and Immanuel Frances, Leibele Prossnitz, Ḥayyim Malakh) and the appendices, from the Devir edition (3rd ed., 1926–27), public domain. Review: Y. Ḥ. Brenner, [*Mi-sedeh ha-sifrut*](https://benyehuda.org/read/17857) (*Ha-Po'el ha-Tza'ir*, Tevet 1914). No English translation found.",
+   "notes": "Four books in two volumes. Vol. 1 (Odessa 1913): Book 1 *Even Negef* (contents not checked; by its place, the Kabbalists before Shabbetai Tzvi) and\nBook 2 *Even ha-To'im* (Shabbetai Tzvi and his followers; a revision of the 1873 book, see\n[that candidate](https://github.com/openseforim/candidates/blob/main/candidates/kahana-even-ha-toim.md)). Vol. 2\n(Odessa 1914): Book 3 *Even Ofel* (preface dated Odessa, Iyar 1914) and Book 4 (by the title of the work, on Ḥasidism; title and contents not checked).\n\nPublic domain: Kahana died 1915. The Devir edition adds a biography of the author; check who wrote it before using\nit (Joseph Klausner wrote on Kahana in 1925 and died 1958, so a text of his is in copyright in the EU). Base text: the\nOdessa edition if a scan is found; otherwise the Devir edition without the added biography. Ben-Yehuda's Book 3 can be\nthe digital text for that part (check it against a scan). Suggested by the owner, 20-Dec-2026.",
+   "page": "https://openseforim.org/next/#kahana-toldot-ha-mekubbalim",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/kahana-toldot-ha-mekubbalim.md"
   },
   {
    "slug": "kalonymus-even-bohan",

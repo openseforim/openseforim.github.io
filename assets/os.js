@@ -98,7 +98,14 @@
   // "All parts" link of the page) opens the contents list of the work, read once from its index page (nav.os-toc).
   var crumb = document.querySelector('nav.crumb:not(.foot) > span:first-child');
   var crumbA = crumb && crumb.querySelector('a[href]');
-  var hereTxt = crumbA ? crumb.textContent.replace(crumbA.textContent, '').replace(/^[\s·]+/, '').trim() : '';
+  // the label is the page's own name: the links beside it ("Letters", "People") are other pages
+  var hereTxt = '';
+  if (crumbA) {
+    var own = crumb.cloneNode(true);
+    Array.prototype.forEach.call(own.querySelectorAll('a[href]'), function (a) { a.remove(); });
+    hereTxt = (own.textContent.trim().replace(/[\s·]/g, '') ? own.textContent : crumb.textContent.replace(crumbA.textContent, ''))
+      .replace(/(\s*·\s*)+/g, ' · ').replace(/^[\s·]+|[\s·]+$/g, '').trim();
+  }
   if (workLink && hereTxt) {
     root.classList.add('os-has-ch');
     brandBox.appendChild(el('span', { 'class': 'os-sep os-ch-sep', 'aria-hidden': 'true' }, '/'));

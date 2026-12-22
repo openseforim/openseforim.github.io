@@ -66,7 +66,7 @@ html body{padding-top:var(--os-strip-h)}
 .os-strip{position:absolute;top:0;left:0;right:0;height:var(--os-strip-h);overflow:hidden;z-index:20;
   background:var(--os-chrome);border-top:3px solid var(--os-accent);border-bottom:1px solid var(--os-line);box-sizing:border-box;
   font:15px/1.4 var(--os-sans);color:var(--os-muted)}
-.os-strip-in{display:flex;align-items:center;gap:24px;max-width:1250px;height:100%;margin:0 auto;padding:0 20px;flex-wrap:nowrap;white-space:nowrap}
+.os-strip-in{display:flex;align-items:center;gap:24px;height:100%;padding:0 24px;flex-wrap:nowrap;white-space:nowrap}
 .os-strip .os-brandbox{display:flex;align-items:center;gap:12px;min-width:0}
 .os-strip .os-work{min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--os-fg);font:15px/1.4 var(--os-serif)}
 .os-strip a{color:var(--os-muted);text-decoration:none;padding:6px 2px}
@@ -512,11 +512,14 @@ html:not(#os) .os-ch-menu .os-toc{margin:0;font-size:.92em}
 html:not(#os) .os-ch-menu .os-toc a[aria-current="page"]{font-weight:600;background:color-mix(in srgb,var(--os-accent) 14%,transparent);border-radius:4px}
 html:not(#os) .os-ch-menu .os-toc .os-toc-note,.os-ch-menu .os-toc p{display:none}
 @media (max-width:640px){.os-strip .os-ch-sep,.os-strip .os-ch-btn{display:none}}
-/* the strip gives its room in this order: the brand word, the work title, and only then the chapter label */
+/* the strip has the full width of the window. When room is short, first the brand word goes, then the smaller links
+   (the rules by width), and only then are the work title and the chapter label cut, both alike: the work title never
+   disappears */
 .os-strip .os-brandbox{flex:0 1 auto}
-.os-strip .os-work{flex:0 3 auto}
+.os-strip .os-work{flex:0 1 auto;min-width:6.5rem}
 .os-strip .os-ch-btn{flex:0 1 auto;min-width:6.5rem}
-@media (max-width:1150px){html.os-has-ch .os-strip .os-home span{display:none}}
+@media (max-width:1340px){html.os-has-ch .os-strip .os-home span{display:none}}
+@media (max-width:1220px){html.os-has-ch .os-strip .os-about{display:none}}
 @media print{.os-ch-menu{display:none!important}}
 html:not(#os) .os-ch-menu .os-toc a{text-decoration:none}
 
@@ -548,7 +551,7 @@ mark.os-found{background:color-mix(in srgb,var(--os-accent) 38%,transparent);col
 .os-search-head span{margin-left:.5em;padding:1px 7px;border:1px solid var(--os-line);border-radius:10px;font-size:.72rem;color:var(--os-muted);white-space:nowrap}
 .os-search-foot{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--os-line);font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
 html:not(#os) .os-search-foot a{color:var(--os-accent)}
-@media (max-width:1180px){.os-strip .os-search-scope{display:none}}
+@media (max-width:1420px){.os-strip .os-search-scope{display:none}}
 
 /* ---- Display > Notes > In the margin: a note beside its line (os-verses.js) ---- */
 .os-mv p.os-mn{font:400 .8rem/1.5 var(--os-serif);text-align:left;color:var(--os-muted)}

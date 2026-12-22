@@ -97,19 +97,13 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       build can check that the counts agree.
 - [ ] Biblical and rabbinic phrases: references in [gray brackets]. Uncertain renderings and unresolved
       abbreviations: ⚠n in the text and a note at the end of the page. Do not guess silently.
-- [ ] Medieval names of peoples, lands and eras get their plain modern name: Ishmaelites → Arabs or Muslims,
-      "the language of Ishmael" → Arabic, medieval Edom → the Christians, the era of contracts → the Seleucid era,
-      לשון הקודש → Hebrew. The full rule and its exceptions are in `judaica\AGENTS.md` ("Rules that came out of the
-      work"). Put it in the brief, and search the finished English for the old forms.
-- [ ] The end of a quotation (עכ"ל, ע"כ, עד כאן, "hucusque"): the quotation marks are enough, so leave it out of
-      the English. Not "…," thus far his words. Where the source must be named: "…" (the words of the *Arukh*).
-      Only a quotation without marks keeps "thus far his words" (עכ"ל) or "thus far [his words]" (ע"כ). Put it in
-      the brief (rapoport-toladot issue 5).
-- [ ] Dates in a Jewish era get the common-era year in translator's [brackets], every time, also when the source
-      gives only a century: `the year 4866 [1105/6]`, `5589 [1828/9]` (small count), `1139 of the Seleucid era
-      [827/8]` (CE = SE − 312 / − 311), `3450 [312/311 BCE]`, `the ninth century of the fifth millennium
-      [4800–4899 AM, c. 1040–1140 CE]`. AM y = CE (y − 3761)/(y − 3760). Put it in the brief, and search the
-      finished English for four-digit years and "millennium" with no bracket after them (rapoport-toladot issue 1).
+- [ ] **The rules for the English are in one place:** `openseforim-kit/docs/TRANSLATION-RULES.md` (close and literal
+      style; plain modern names of peoples, lands and eras; a common-era year for every Jewish date; the end of a
+      quotation; references checked on disk; `⚠` notes). The reader's `BRIEF.md` names that file and adds only what is
+      special to the work. A new rule goes into that file.
+- [ ] Several agents on one reader: `py -3.13 -I -m oskit.pagework check <reader> NN` before each part goes to its
+      reviewer (counts, footnotes, note anchors, and the findings of `oskit.lint`); `pagework join` for pages that two
+      parts share; `pagework cut` for a column or a doubtful word.
 - [ ] Credit: "by Claude (Anthropic), directed and reviewed by Ezra Brand".
 - [ ] The owner approves new translation text before it is published.
 - [ ] A work translated by several agents at the same time (model: `maaseh-shimshon`, 10-Dec-2026): write a

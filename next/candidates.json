@@ -1,6 +1,6 @@
 {
  "about": "Candidate works of Open Seforim, from github.com/openseforim/candidates (CC BY-SA 4.0)",
- "state": "2026-12-20",
+ "state": "2026-12-22",
  "works": [
   {
    "slug": "alharizi-masaei-yehuda",
@@ -1488,7 +1488,7 @@
    "slug": "nathan-of-rome-arukh",
    "section": "started",
    "language_group": "Hebrew",
-   "stage_shown": "3 of 22 letters (ו–ח), part of ד",
+   "stage_shown": "8 of 22 letters (ד–כ)",
    "title": "Nathan ben Jehiel of Rome, *Sefer he-Arukh*",
    "title_he": "ספר הערוך",
    "author": "Nathan ben Jehiel of Rome (c. 1035–1106)",
@@ -1789,15 +1789,15 @@
   },
   {
    "slug": "sasportas-tzitzat-novel-tzvi",
-   "section": "started",
+   "section": "done",
    "language_group": "Hebrew",
-   "stage_shown": "Parts 1–31",
+   "stage_shown": "the whole Odessa 1867 print, 40 parts",
    "title": "Jacob Sasportas, *Tzitzat Novel Tzvi*",
    "title_he": "ציצת נובל צבי",
    "author": "Jacob Sasportas (c. 1610–1698)",
    "published": "written from 1665; abridged as *Kitzur Tzitzat Novel Tzvi*, Amsterdam 1737; Altona 1757 (Emden); Odessa 1867; complete ed. I. Tishby, Jerusalem: Bialik Institute 1954",
    "language": "Hebrew",
-   "status": "started",
+   "status": "done",
    "reader": "https://openseforim.org/tzitzat-novel-tzvi/",
    "added": "26-Nov-2026",
    "checked": "26-Nov-2026: web search for editions and translations, archive.org. 16-Dec-2026: full source survey (RESEARCH.md; 1737 Amsterdam / 1757 Altona / 1867 Odessa / 1954 Tishby editions; HebrewBooks 42457, 21275, 661 and HathiTrust 100412800 noted for stamp check; no full text on Ben-Yehuda, Sefaria, Wikisource, or Daat; no full translation; Dweck 2019 & Scholem 1973 partial; Gross 1983 Sinai 93 read on Daat)",

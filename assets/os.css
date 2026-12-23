@@ -558,8 +558,11 @@ html:not(#os) .os-search-foot a{color:var(--os-accent)}
 .os-mv:hover p.os-mn,.os-mv:focus-within p.os-mn{color:var(--os-fg)}
 html:not(#os) .os-mv a.os-mn-ref{font:600 .7rem/1 system-ui,sans-serif;color:var(--os-accent);text-decoration:none}
 .os-mv p.os-mn .he-inline{font-family:"Noto Serif Hebrew","SBL Hebrew","Times New Roman",serif;font-size:1.08em}
-html[data-os-mn]:not([data-os-mv]) header.chapter::after{content:"Notes: point at a note to see all of it."}
-html[data-os-mn][data-os-mv] header.chapter::after{content:"Bible verses and notes: point at one to see all of it. Click a reference for the English."}
+html[data-os-mn]:has(.blk .row a.warn[href^="#n"]) header.chapter::after{content:"Notes: point at a note to see all of it."}
+html[data-os-mn][data-os-mv]:has(.blk .row a.warn[href^="#n"]):has(.blk .row span.ref .os-vref[data-bible="1"]) header.chapter::after{content:"Bible verses and notes: point at one to see all of it. Click a reference for the English."}
+/* no hint on a page that has nothing for the margin (Löw: its references are links to Sefaria) */
+html:not(:has(.blk .row span.ref .os-vref[data-bible="1"],.blk .row a.warn[href^="#n"])) header.chapter::after,html[data-os-mv]:not([data-os-mn]):not(:has(.blk .row span.ref .os-vref[data-bible="1"])) header.chapter::after,
+html[data-os-mn]:not([data-os-mv]):not(:has(.blk .row a.warn[href^="#n"])) header.chapter::after{content:none}
 /* ---- Display > Text > Hebrew / English: one text only; Display > References > Hidden ---- */
 html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he{display:none}
 html[data-os-refs="off"] .blk .row span.ref{display:none}

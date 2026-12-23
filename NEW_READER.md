@@ -164,7 +164,15 @@ not copy a function that is in the kit. When a reader needs something of its own
       before a new long script. In every case `scripts/build_site.py` writes `docs/`,
       and `docs/work.json` (schema 1: slug, order, kind, title, author,
       status_label, start, start_label, summary, base_edition, method, cite, url, repo, licence).
+      `status_label` starts with "In progress" from the first whole chapter or part, and then says what is done
+      ("In progress · 11 of 22 letters (ד–נ)"). "Sample" is only for loose pages.
       `start` (the first reading page) makes the shared script show a "Start reading" button on the work's home page.
+- [ ] **A work in progress says how much is done** (owner, 23-Dec-2026): the note under the contents of its index
+      page ends "About N% of the work is done, counted in words." Count the words of the source text (tags off,
+      without indexes and lists of abbreviations); where there is no full text, count printed pages and say "counted
+      in pages". The build computes N from the parts that are done, never by hand (`percent_done()` in
+      `arukh/scripts/config.py` and `low-flora/build_site.py`). Each new part changes the number; when the work is
+      complete, take the line out.
 - [ ] Style sheet of a prose reader (two columns, a paragraph or a line per row, as `even-bohan`, `glikl`, `weiss`):
       link the shared `/assets/reader.css`. Do not copy a `style.css` from another reader. Add a `docs/style.css`
       only for rules that this work alone needs, and link it after `reader.css`.

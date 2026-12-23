@@ -1,6 +1,6 @@
 {
  "about": "Candidate works of Open Seforim, from github.com/openseforim/candidates (CC BY-SA 4.0)",
- "state": "2026-12-22",
+ "state": "2026-12-23",
  "works": [
   {
    "slug": "alharizi-masaei-yehuda",
@@ -693,6 +693,25 @@
    "source": "https://github.com/openseforim/candidates/blob/main/candidates/geonim-perush-tohorot.md"
   },
   {
+   "slug": "ginzberg-geonica",
+   "section": "researched",
+   "language_group": "English;",
+   "stage_shown": "",
+   "title": "Louis Ginzberg, *Geonica*",
+   "author": "Louis Ginzberg (1873–1953)",
+   "published": "2 vols., New York: Jewish Theological Seminary of America, 1909 (Texts and Studies, vols. 1–2). Vol. 1: *The Geonim and Their Halakic Writings*; vol. 2: *Genizah Studies*",
+   "language": "English; the responsa in vol. 2 in Hebrew, Aramaic and Judeo-Arabic",
+   "status": "researched",
+   "added": "23-Dec-2026",
+   "checked": "23-Dec-2026: the archive.org records, and the contents pages and samples of the machine text of both volumes; Sefaria's list of Hebrew texts (not there). Page images not opened",
+   "why": "The first large edition of Geonic responsa from the Cairo Genizah, with a history of the Geonim and their legal literature. It belongs beside the [*Arukh*](https://openseforim.org/arukh/) and the [Geonic glossaries](https://openseforim.org/geonic-glossaries/), because the Geonim are a main source of Nathan of Rome.",
+   "scans": "archive.org, marked \"not in copyright\": [vol. 1](https://archive.org/details/geonicaginz01ginziala) (234 images), [vol. 2](https://archive.org/details/geonicaginz02ginziala) (446 images); second copies: [vol. 1](https://archive.org/details/geonica_01ginz), [vol. 2](https://archive.org/details/geonica_02ginz).",
+   "existing": "The machine text on archive.org reads the English well, but it has no Hebrew letters at all: the Hebrew comes out as Latin letters. No typed text of the responsa found on Sefaria. A search for a translation of the responsa was not made.",
+   "notes": "**What a reader could be.** Ginzberg's own text is already English. The new work is in vol. 2: the Hebrew and Aramaic text of the fragments (nos. I–XXXVIII, responsa; XXXIX–XLVII, *She'iltot* and *Halakhot Gedolot*), with a translation beside it and Ginzberg's English introduction to each fragment. The Hebrew needs a new OCR (Kraken) or a transcription from the images. Vol. 1 is a clean English text that needs only proofreading, and OCR for its Hebrew quotations.\n\n**Rights.** Published in 1909: public domain in the US. Ginzberg died in 1953: public domain in the EU and Israel since 2024.\n\n**Review of the book:** S. Poznański, \"Ginzberg's *Geonica*\" (1913), [archive.org](https://archive.org/details/jstor-1450849).\n\nSuggested by Ezra 23-Dec-2026.",
+   "page": "https://openseforim.org/next/#ginzberg-geonica",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/ginzberg-geonica.md"
+  },
+  {
    "slug": "glikl-zikhroynes",
    "section": "done",
    "language_group": "Yiddish",
@@ -1111,6 +1130,46 @@
    "source": "https://github.com/openseforim/candidates/blob/main/candidates/karo-maggid-meisharim.md"
   },
   {
+   "slug": "klein-eretz-ha-galil",
+   "section": "proposed",
+   "language_group": "Hebrew",
+   "stage_shown": "",
+   "title": "Samuel Klein, *Eretz ha-Galil* (The Galilee from the Return from Babylonia to the Close of the Talmud)",
+   "title_he": "ארץ הגליל מימי העליה מבבל עד חתימת התלמוד",
+   "author": "Samuel (Shmuel) Klein (1886–1940)",
+   "published": "Jerusalem: Mosad ha-Rav Kook for the World Mizrachi, 1946 (תש\"ו; sometimes given as 1945), edited after the author's death by Yehuda Elitzur; reprinted 1967",
+   "language": "Hebrew, with some Greek and Latin",
+   "status": "proposed",
+   "added": "15-Dec-2026",
+   "checked": "15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 80,000 words with the notes); English Wikipedia on Klein; one web search for an English translation. 23-Dec-2026: archive.org searched by title and author, in Hebrew and Latin letters: no scan. HathiTrust and HebrewBooks refuse automated access: a search by hand is still needed.",
+   "why": "Klein's last book and the summary of his life's work on the Galilee: its Jewish history from the exile of the northern tribes through the Hasmoneans, Roman rule, the war with Rome, the rebuilding after the destruction and the Amoraic period, then its borders and districts, drawn mainly from the Talmud and midrash rather than from New Testament scholarship. Long notes (\"Bi'urim u-Veirurim\") for each chapter and an appendix on whether the Galilee supplied the Temple altar.",
+   "scans": "To find. Not on archive.org (searched 23-Dec-2026); HathiTrust and HebrewBooks to be searched by hand.",
+   "existing": "Full Hebrew text on [Project Ben-Yehuda, work 40601](https://benyehuda.org/read/40601) (plain text in the [public domain dump](https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt/p1251/m40601.txt)), with the editor's preface, a biography of Klein and the notes. No English translation found.",
+   "notes": "For translation: start from the Ben-Yehuda text, checked against a scan of the 1946 edition once one is found. Ten chapters, notes to chapters 1–7, and the appendix. The editor's preface and the biography of Klein are by others (Elitzur died 1997) and can be left out or summarized.\n\nRights: Klein died in 1940, so his text is public domain in the EU and in Israel, and Ben-Yehuda lists it as public domain. The US status needs a check: the book was published after his death, and under the 1911 British Act (then in force in Israel) a posthumous work was protected for 50 years from publication, to the end of 1996, so its US copyright may have been restored in 1996 and run to 2041. Elitzur's preface and editing are his own work and may still be in copyright.\n\nRelated: Klein's *Toldot Ḥakirat Eretz Yisrael* ([klein-toldot-hakirat-eretz-yisrael](https://github.com/openseforim/candidates/blob/main/candidates/klein-toldot-hakirat-eretz-yisrael.md)) and *Eretz Yehudah* (1939), the first part of the same planned series. Suggested by Ezra 15-Dec-2026.",
+   "page": "https://openseforim.org/next/#klein-eretz-ha-galil",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/klein-eretz-ha-galil.md"
+  },
+  {
+   "slug": "klein-toldot-hakirat-eretz-yisrael",
+   "section": "proposed",
+   "language_group": "Hebrew",
+   "stage_shown": "",
+   "title": "Samuel Klein, *Toldot Ḥakirat Eretz Yisrael ba-Sifrut ha-Ivrit veha-Kelalit* (History of the Exploration of the Land of Israel in Hebrew and General Literature)",
+   "title_he": "תולדות חקירת ארץ־ישראל בספרות העברית והכללית",
+   "author": "Samuel (Shmuel) Klein (1886–1940)",
+   "published": "Jerusalem: Mosad Bialik for the Jewish Agency, 1937 (תרצ\"ז)",
+   "language": "Hebrew, with Latin-script titles and some Greek",
+   "status": "proposed",
+   "added": "15-Dec-2026",
+   "checked": "15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 29,500 words with the notes); two web searches for an English translation. 23-Dec-2026: archive.org searched by title and author, in Hebrew and Latin letters: no scan. HathiTrust and HebrewBooks refuse automated access: a search by hand is still needed.",
+   "why": "A short history of the study of the geography of the Land of Israel, from the Bible, Josephus, Eusebius' *Onomasticon* and the Mishnah's identifications, through Estori ha-Parḥi, Reland, Lewysohn and Joseph Schwarz, to Robinson, the Palestine Exploration Fund, Luncz and the new methods of the 1930s, with an appendix on old maps of the Land. By the founder of the historical geography of the Land at the Hebrew University; a guide to the literature that two of our works belong to (*Kaftor va-Feraḥ* and Neubauer's *Géographie du Talmud*).",
+   "scans": "To find. Not on archive.org (searched 23-Dec-2026); HathiTrust and HebrewBooks to be searched by hand.",
+   "existing": "Full Hebrew text on [Project Ben-Yehuda, work 62609](https://benyehuda.org/read/62609) (plain text in the [public domain dump](https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt/p1251/m62609.txt)), with the notes. No English translation found (two web searches).",
+   "notes": "For translation: the Ben-Yehuda text is a proofread transcription, so a reader can start from it and check doubtful readings against a scan of the 1937 edition once one is found. Four chapters (Bible to Talmud; Middle Ages; beginning of the modern period; the modern period and new methods) plus the introduction and the appendix on maps; the notes are long and full of bibliography in European languages, which can stay as printed. The plates (maps, the Madaba map) are not in the Ben-Yehuda text.\n\nRights: Klein died in 1940, so the text is public domain in the EU and in Israel. In the US, a 1937 foreign book is public domain unless its copyright was restored in 1996; under the 1911 British Act then in force in Israel (life + 50 years) its term had ended in 1990, so it was not restored (to confirm). Ben-Yehuda lists it as public domain.\n\nRelated: Klein's *Eretz ha-Galil* ([klein-eretz-ha-galil](https://github.com/openseforim/candidates/blob/main/candidates/klein-eretz-ha-galil.md)) and *Eretz Yehudah* (1939). Suggested by Ezra 15-Dec-2026.",
+   "page": "https://openseforim.org/next/#klein-toldot-hakirat-eretz-yisrael",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/klein-toldot-hakirat-eretz-yisrael.md"
+  },
+  {
    "slug": "krauss-lehnwoerter",
    "section": "researched",
    "language_group": "German",
@@ -1280,7 +1339,7 @@
    "why": "The predecessor of the Flora (cited there as \"Pf.\"): same author, same notation.",
    "scans": "Halle ULB, Public Domain Mark ([opendata.uni-halle.de](https://opendata.uni-halle.de/handle/1981185920/102678?mode=full), [MENADOC](https://menadoc.bibliothek.uni-halle.de/publicdomain/content/structure/591390)); Princeton Theological Seminary ([commons.ptsem.edu](https://commons.ptsem.edu/id/aramischepflanze00lowi), machine text with an estimated 67% error rate).",
    "existing": "No translation found; the existing OCR is unusable. Check whether Halle's scan has a text layer.",
-   "notes": "",
+   "notes": "**Contents** (from the machine text): about 1,200 plant names, Aramaic or borrowed into Aramaic; an appendix on Punic plant names (p. 399); corrections by Löw, P. Ascherson and H. L. Fleischer; indexes of the botanical, Greek, Aramaic and Arabic words (pp. 439–488).\n\n**Use for the *Arukh*:** Nathan of Rome's plant entries can be checked against it (see [openseforim/arukh issue 6](https://github.com/openseforim/arukh/issues/6)).",
    "page": "https://openseforim.org/next/#loew-pflanzennamen",
    "source": "https://github.com/openseforim/candidates/blob/main/candidates/loew-pflanzennamen.md"
   },

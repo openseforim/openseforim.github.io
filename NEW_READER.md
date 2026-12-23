@@ -24,6 +24,14 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       work and what is already known, the list of things to find, "give a URL for each item and say if you opened
       it", and "say what you could not find". When the owner brings the answer back, check each new item yourself
       (open the URL) before it goes into `RESEARCH.md`: the answer is a list of leads, not of facts.
+- [ ] **Put the relevant works on disk before the first part** (owner's rule, 23-Dec-2026). List the works that this
+      work quotes, answers or is about, the author's own other works, and the usual commentaries on them, from the
+      survey and from a look through the text and its notes. For each one: is it in `judaica\CORPORA-ON-DISK.md`? If
+      not, is it in `judaica\corpora\sefaria\export_index.txt`? Then add it to `GROUPS` in
+      `judaica\tools\fetch_sefaria_texts.py`, fetch it (`CLOUDSDK_AUTH_DISABLE_CREDENTIALS=true`), run
+      `py -3.13 -I tools\corpus_index.py build`, and add it to `CORPORA-ON-DISK.md`. A work that Sefaria lacks: look for
+      an open text or scan, and give the owner a short download list. Keep the list, with what is still missing, in
+      `RESEARCH.md`.
 - [ ] Copy the findings that matter to the candidate file (`checked:` with the date) and tell the owner what they
       change: a better scan, a second manuscript, an existing translation, a later edition with a different text.
 
@@ -92,7 +100,13 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 
 ## 5. Translate
 
-- [ ] **Local Sefaria corpora for citation checks:** before translating or reviewing, check whether the key works and commentaries the author cites (e.g., Rashi, Tosafot, Rif, Rosh, Mishneh Torah commentaries, Rishonim, Midrash, Responsa) are already in `judaica\corpora\sefaria\`. Always feel free and lean toward downloading missing relevant works from Sefaria's public GCS bucket (`gs://sefaria-export/json/`) to local disk via `judaica\tools\fetch_sefaria_texts.py` (with `CLOUDSDK_AUTH_DISABLE_CREDENTIALS=true`), and record them in `judaica\AGENTS.md`.
+- [ ] **Texts for the citation checks:** before each run, look again at the list of §0 for the works that the next parts
+      cite, and fetch what is missing (the steps are there; lean toward fetching). **Every agent brief, for makers and
+      reviewers, says:** a cited work that is not on disk goes under the heading "Works needed on disk" in the agent's
+      report and in its last message (title, the places that need it, and its line in `export_index.txt` if there is
+      one). The agent does not cite such a work from memory. The editor fetches these works between the waves, tells the
+      agents that still run, and has the open references checked again. A cloud session has no `judaica\corpora`: its
+      brief says which texts to take from Sefaria.
 - [ ] One English unit per source unit (line, verse, paragraph or section, whatever the print gives), so the
       build can check that the counts agree.
 - [ ] Biblical and rabbinic phrases: references in [gray brackets]. Uncertain renderings and unresolved

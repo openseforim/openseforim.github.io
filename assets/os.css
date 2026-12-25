@@ -563,11 +563,17 @@ html[data-os-mn][data-os-mv]:has(.blk .row a.warn[href^="#n"]):has(.blk .row spa
 /* no hint on a page that has nothing for the margin (Löw: its references are links to Sefaria) */
 html:not(:has(.blk .row span.ref .os-vref[data-bible="1"],.blk .row a.warn[href^="#n"])) header.chapter::after,html[data-os-mv]:not([data-os-mn]):not(:has(.blk .row span.ref .os-vref[data-bible="1"])) header.chapter::after,
 html[data-os-mn]:not([data-os-mv]):not(:has(.blk .row a.warn[href^="#n"])) header.chapter::after{content:none}
-/* ---- Display > Text > Hebrew / English: one text only; Display > References > Hidden ---- */
-html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he{display:none}
+/* ---- Display > Text > Original / English: one text only; Display > References > Hidden ----
+   In Rows: Sentences the two texts of a sentence are inside div.os-pair. A row with no original (a translator's note)
+   goes out with the English, and a heading over such rows only. */
+html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he,
+html[data-os-cols="he"] .blk .row .os-pair>.en,html[data-os-cols="en"] .blk .row .os-pair>.he{display:none!important}
+html[data-os-cols="he"] .blk .row:not(:has(.he)),html[data-os-cols="he"] h2:has(+ .blk):not(:has(+ .blk .he)),
+html[data-os-cols="he"] main:has(.blk .row) h2:has(+ .tn-list),html[data-os-cols="he"] main:has(.blk .row) .tn-list{display:none}
 html[data-os-refs="off"] .blk .row span.ref{display:none}
 @media (min-width:721px){
   html[data-os-cols] .blk .row{grid-template-columns:2.4rem 1fr}
+  html[data-os-cols] .blk .row>:is(.he,.en),html[data-os-cols] .blk .row .os-pair>:is(.he,.en){grid-column:2!important}
   html[data-os-cols] header.chapter:has(~ main .blk .row),html[data-os-cols] main:has(.blk .row){max-width:680px}
 }
 @media (min-width:1240px){

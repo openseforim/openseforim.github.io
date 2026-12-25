@@ -434,7 +434,7 @@
   };
   // "Columns" (os-width, one choice for all works): '' wide, 'narrow', 'narrowest' (assets/os.css: the two columns
   // close together; in the narrowest the Hebrew column is narrower than the English, as its lines are shorter)
-  var WIDTHS = [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The Hebrew and the English close together'],
+  var WIDTHS = [['', 'Wide', 'The full width of the page'], ['narrow', 'Narrow', 'The two texts close together'],
     ['narrowest', 'Narrowest', 'The two columns side by side in the middle of the page, with little space between them']];
   // Sentence pairs (issue #18): a row with class "segd" has <span class="s" data-s="N"> around each sentence group
   // in both columns. Pointing at a sentence lights up its pair; "Rows: Sentences" shows each pair as its own line.
@@ -527,7 +527,7 @@
     window.addEventListener('resize', marginSay);
     document.addEventListener('os-margin', marginSay);   // also sent by os-scan.js when the scan panel opens or closes
     seg('Text', 'os-cols', 'data-os-cols',
-      [['', 'Both', 'The Hebrew and the English side by side'], ['he', 'Hebrew', 'The Hebrew text only'],
+      [['', 'Both', 'The original text and the English side by side'], ['he', 'Original', 'The original text only'],
        ['en', 'English', 'The English translation only']], function () { marginSay(); });
     seg('Columns', 'os-width', 'data-os-width', WIDTHS, function () { marginSay(); });
     if (document.querySelector('.blk .row span.ref')) {

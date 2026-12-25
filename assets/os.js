@@ -501,6 +501,16 @@
     document.addEventListener('mouseover', function (ev) { light(ev, true); });
     document.addEventListener('mouseout', function (ev) { light(ev, false); });
   }
+  // "Text: Both, Original, English" in every reader whose rows have the two texts (the choice is kept for all works).
+  // Not on a page where most rows are one-line entries (.li: the name lists of Zunz, Namen).
+  var allRows = document.querySelectorAll('main .row'), twoTexts = 0;
+  Array.prototype.forEach.call(allRows, function (r) { if (!r.classList.contains('li') && r.querySelector('.he,.cell.de') && r.querySelector('.en')) twoTexts++; });
+  if (twoTexts && twoTexts * 2 >= allRows.length) {
+    root.classList.add('os-two');
+    seg('Text', 'os-cols', 'data-os-cols',
+      [['', 'Both', 'The original text and the English side by side'], ['he', 'Original', 'The original text only'],
+       ['en', 'English', 'The English translation only']], function () { document.dispatchEvent(new CustomEvent('os-margin')); });
+  }
   // Line-aligned readers (Immanuel, Taḥkemoni: .blk .row, short lines). "Columns: Narrow" brings the two columns
   // together; "Bible verses: In the margin" shows the Hebrew of the Bible references beside each line on a wide
   // screen (assets/os-verses.js reads the verses from /assets/tanakh/<Book>.json, a book at a time, when a row comes
@@ -526,9 +536,6 @@
     var marginChanged = function () { document.dispatchEvent(new CustomEvent('os-margin')); marginSay(); };
     window.addEventListener('resize', marginSay);
     document.addEventListener('os-margin', marginSay);   // also sent by os-scan.js when the scan panel opens or closes
-    seg('Text', 'os-cols', 'data-os-cols',
-      [['', 'Both', 'The original text and the English side by side'], ['he', 'Original', 'The original text only'],
-       ['en', 'English', 'The English translation only']], function () { marginSay(); });
     seg('Columns', 'os-width', 'data-os-width', WIDTHS, function () { marginSay(); });
     if (document.querySelector('.blk .row span.ref')) {
       seg('References', 'os-refs', 'data-os-refs',

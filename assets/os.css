@@ -563,18 +563,22 @@ html[data-os-mn][data-os-mv]:has(.blk .row a.warn[href^="#n"]):has(.blk .row spa
 /* no hint on a page that has nothing for the margin (Löw: its references are links to Sefaria) */
 html:not(:has(.blk .row span.ref .os-vref[data-bible="1"],.blk .row a.warn[href^="#n"])) header.chapter::after,html[data-os-mv]:not([data-os-mn]):not(:has(.blk .row span.ref .os-vref[data-bible="1"])) header.chapter::after,
 html[data-os-mn]:not([data-os-mv]):not(:has(.blk .row a.warn[href^="#n"])) header.chapter::after{content:none}
-/* ---- Display > Text > Original / English: one text only; Display > References > Hidden ----
-   In Rows: Sentences the two texts of a sentence are inside div.os-pair. A row with no original (a translator's note)
-   goes out with the English, and a heading over such rows only. */
-html[data-os-cols="he"] .blk .row>.en,html[data-os-cols="en"] .blk .row>.he,
-html[data-os-cols="he"] .blk .row .os-pair>.en,html[data-os-cols="en"] .blk .row .os-pair>.he{display:none!important}
-html[data-os-cols="he"] .blk .row:not(:has(.he)),html[data-os-cols="he"] h2:has(+ .blk):not(:has(+ .blk .he)),
-html[data-os-cols="he"] main:has(.blk .row) h2:has(+ .tn-list),html[data-os-cols="he"] main:has(.blk .row) .tn-list{display:none}
+/* ---- Display > Text > Original / English: one text only (html.os-two: os.js sees rows with two texts); Display >
+   References > Hidden ----
+   In Rows: Sentences the two texts of a sentence are inside div.os-pair. The original is .he, in Bochart and Lewysohn
+   .cell.de (they have a switch of their own for it; "Original" shows it in any case). A row that has only one text
+   stays, and so does a one-line entry of a name list (.li: Zunz, Namen), where the two texts are one line. The list
+   of translator's notes goes out with the English, where its marks stand. */
+html.os-two[data-os-cols="he"] main :is(.row:not(.li),.os-pair):has(>:is(.he,.cell.de))>.en,html.os-two[data-os-cols="en"] main :is(.row:not(.li),.os-pair):has(>.en)>:is(.he,.cell.de){display:none!important}
+html.os-two[data-os-cols="he"] main .row>.cell.de{display:block!important}
+html.os-two[data-os-cols="he"] main h2:has(+ .tn-list),html.os-two[data-os-cols="he"] main .tn-list{display:none}
 html[data-os-refs="off"] .blk .row span.ref{display:none}
 @media (min-width:721px){
-  html[data-os-cols] .blk .row{grid-template-columns:2.4rem 1fr}
-  html[data-os-cols] .blk .row>:is(.he,.en),html[data-os-cols] .blk .row .os-pair>:is(.he,.en){grid-column:2!important}
-  html[data-os-cols] header.chapter:has(~ main .blk .row),html[data-os-cols] main:has(.blk .row){max-width:680px}
+  html.os-two[data-os-cols] main .row:not(.li){grid-template-columns:minmax(0,1fr)!important}
+  html.os-two[data-os-cols] main .row:not(.li):has(>.ln){grid-template-columns:2.4rem minmax(0,1fr)!important}
+  html.os-two[data-os-cols] main .row:not(.li):has(>.ln)>:is(.he,.en),html.os-two[data-os-cols] main .row .os-pair>:is(.he,.en){grid-column:2!important}
+  html.os-two[data-os-cols] header.chapter:has(~ main .row),html.os-two[data-os-cols] main:not(.doc):has(.row){max-width:680px}
+  html.os-two[data-os-cols] main.doc .row{max-width:760px}
 }
 @media (min-width:1240px){
   html:is([data-os-mv],[data-os-mn])[data-os-cols] header.chapter:has(~ main .blk .row),html:is([data-os-mv],[data-os-mn])[data-os-cols] main:has(.blk .row){translate:-10.5rem 0}

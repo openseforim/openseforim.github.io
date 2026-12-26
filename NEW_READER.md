@@ -283,6 +283,10 @@ not copy a function that is in the kit. When a reader needs something of its own
       (home page list, `works.json`, sitemap).
 - [ ] Without a full local build: put the reader's `work.json` into `works.json` once (the workflow `next` only refreshes works that are
       already in it), push, and start `next`. Pages of a new repo: `gh api -X POST repos/openseforim/<slug>/pages -f build_type=workflow`.
+- [ ] Until the work is in `works.json` and in `TITLES` of `assets/os.js`, its pages have no reference popups, no scan panel and no search: `os.js`
+      stops for a slug that it does not know. So push the site at the same time as the reader; for a local test put both entries in first.
+- [ ] Scan links to archive.org: open two of them (one near the end). The number in the viewer's address (`/page/nN`) can differ by one from the number
+      of the image file in the zip.
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
 - [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.

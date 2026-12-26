@@ -865,6 +865,35 @@
   },
   {
     "schema": 1,
+    "slug": "krauss-archaeologie",
+    "order": 72,
+    "kind": "translation",
+    "source_lang": "de",
+    "title": "Samuel Krauss, *Talmudische Archäologie*",
+    "short_title": "*Talmudische Archäologie*",
+    "author": "Samuel Krauss (1866–1948)",
+    "status_label": "In progress · 1 of 41 parts",
+    "start": "i-a.html",
+    "start_label": "Cave, hut, tent",
+    "summary": "Krauss's handbook of daily life in the time of the Mishnah and the Talmud (Leipzig, 1910–1912): house, food, clothing, family, agriculture, crafts, trade, social life, books and school. The German text with its notes beside an English translation.",
+    "base_edition": {
+      "label": "Leipzig 1910–1912, three volumes; scan: Internet Archive",
+      "scan_url": "https://archive.org/details/talmudischearch01krau",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (version 1.3.0, 2026, DOI 10.5281/zenodo.24724901, CC BY 4.0), compared with the scan and corrected; English translation with AI models.",
+    "cite": "Samuel Krauss, *Talmudische Archäologie*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/krauss-archaeologie/",
+    "repo": "https://github.com/openseforim/krauss-archaeologie",
+    "licence": {
+      "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "barhebraeus",
     "order": 80,
     "kind": "source",

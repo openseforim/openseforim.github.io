@@ -485,7 +485,20 @@
       rg.appendChild(b);
     });
     row('Rows').appendChild(rg);
-    if (curRows === 'sent') sentences(true);
+    if (curRows === 'sent') {
+      sentences(true);
+      // the page has another length now: go to the address (#note) again, when the reader did not scroll before that
+      if (location.hash) {
+        var moved = false, mark = function () { moved = true; };
+        ['wheel', 'touchstart', 'keydown'].forEach(function (z) { addEventListener(z, mark, { once: true, passive: true }); });
+        addEventListener('load', function () {
+          setTimeout(function () {
+            var t = moved ? null : document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (t) t.scrollIntoView();
+          }, 150);
+        });
+      }
+    }
     if (document.querySelector('.row.segd.lined') && !document.querySelector('.blk .row')) {
       widthRow = seg('Columns', 'os-width', 'data-os-width', WIDTHS);
       showWidth();

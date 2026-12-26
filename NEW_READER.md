@@ -132,6 +132,43 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 - [ ] Compare vocalized Hebrew strings only after `unicodedata.normalize("NFC", …)` on both sides: the order of
       the vowel points and the dagesh differs between sources, and a search for a string then finds nothing.
 
+### A long work by many agents (model: Löw's *Flora*, `loew`, volumes I to III, December 2026)
+
+What made hundreds of printed pages go through. Set it up at the start, not at the third batch.
+
+- [ ] **Cut the work before the first agent starts.** One script sets up a block of chapters: a dry run first (words, notes, unclear
+      places, the proposed cuts), then `--write`. A chapter has at most about 5,000 words, a piece for one agent 2,000 to 3,500.
+      Cut at a heading, never inside a story, a poem or a quotation: read the first words after each cut.
+- [ ] **Compare the footnote marks with the notes by script before the translation**, page by page (as many marks as notes, no number
+      twice on a page). A wrong mark is repaired one time in the set-up, not by each agent.
+- [ ] **The rules stand in files, the prompt is short.** One file of common rules, one for translators, one for reviewers, one for
+      notes; the prompt names them and adds only the piece, the work folder and the known hard places of that piece. A new rule goes
+      into the file the same day.
+- [ ] **Each agent has its own folder and never edits the source text.** Corrections go into a list beside the piece (page, reading,
+      reason, `fix`, seen on the scan or not); a merge script applies them and refuses a fix that does not match exactly one time. A
+      reviewer never runs the translator's build scripts: they write the piece again and remove the corrections.
+- [ ] **One terms file decides for each family of chapters**, written early by the first agent; the others read it. The live chapters
+      decide over all.
+- [ ] **A second agent reviews every chapter whole**, against the scan, with the translator's own list of uncertain places in its
+      prompt. The reviews find real faults: wrong senses, wrong letters in Syriac, false "corrections" of the author.
+- [ ] **"The author is wrong" needs the text itself on the screen**, and "not on disk" needs a search in all the places (§0, the
+      reference folder, `CORPORA-ON-DISK.md`, Sefaria's list, the Otzaria library). Both claims were wrong more than once.
+- [ ] **Typed or machine-read source text can have invented words in rare scripts.** Read every Syriac, Arabic and Greek word on the
+      enlarged scan, also those without a mark of doubt, and confirm it in a dictionary.
+- [ ] **Addenda and corrections at the end of a volume**: make a list of them by page before the translation starts, and work each one
+      into its chapter (a correction in the English, the source as printed; a useful addendum as a note).
+- [ ] **Publish in blocks with one script** that builds in a clean worktree, runs every check, stops on the first error, pushes only
+      the files of the block and then cleans up. No merge and no change of the build scripts while it runs. Then check the live
+      pages by script (status, rows, each note link has its target, each scan loads, no raw code) and the label on the home page.
+- [ ] **A state file, one line for each step** (translated, reviewed, merged, live, what runs now, the points for the next reviewer):
+      the work can stop at any moment and go on in another session.
+- [ ] **Usage:** measure the first block and size the next with the figure. (Flora: 9 to 24 minutes and 130,000 to 370,000 tokens for
+      an agent; about 26,000 words, the larger part translated and all of it reviewed, took about 3% of the weekly limit.) About
+      eight agents at one time. When a limit is near, let the running agents finish, save the state and set a timer for the reset.
+- [ ] **Wanted works:** collect them from the reports; check Sefaria's list, Otzaria and Wikisource first; then one GitHub issue for the
+      owner with the English and the Hebrew name, the edition, and what it is needed for, most useful first (model: `loew` issues 5
+      and 6).
+
 ## 6. Build the reader
 
 **Use the shared builders of the build kit** (`oskit`, repo `openseforim/kit`, local clone `openseforim-kit`, installed
@@ -259,4 +296,7 @@ text is complete). Do not skip the question.
 - [ ] **Background page** for general readers (drafted in §0 from the source survey): `BACKGROUND.md` in the repo, built as `docs/background.html` and linked
       from the work's index (models: maagal-tov, tahkemoni). History, the author, the form, the world of the book,
       how to read this edition, further reading.
+      For a reference work (a lexicon, a flora, a list of names), add **how an entry is built**: an agent reads some 20 finished
+      entries of different size, notes what each paragraph does, tests the pattern over all entries by script, and describes the
+      usual order with two or three linked examples (owner, 26-Dec-2026, for `loew`). Say what is a count and what is an impression.
 - [ ] **Index of places and people** across the whole text (model: emden).

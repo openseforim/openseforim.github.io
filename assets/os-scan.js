@@ -10,7 +10,11 @@
    A checkbox with class os-scan-toggle on the page works as a second switch.
    In a window narrower than 1000 px (a phone) there is no panel: a tap on a page marker opens the scan over the page. */
 (function () {
-  if (document.documentElement.classList.contains('os-home')) return;  // a work's contents page is not a reading page
+  // a tap on a page marker that came before this file (os.js keeps it): it opens the scan at the end, or its link
+  if (window.osScanEarly) document.removeEventListener('click', window.osScanEarly);
+  var early = window.osScanWaiting; window.osScanWaiting = null;
+  function leave() { if (early) location.href = early.href; }
+  if (document.documentElement.classList.contains('os-home')) return leave();  // a work's contents page is not a reading page
   var W = 900;  // requested image width
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -52,7 +56,7 @@
       function (a) { return fromHref(a.href); });
     if (one.length === 1) single = one[0];
   }
-  if (!marks.length && !single) return;
+  if (!marks.length && !single) return leave();
 
   // ---- interface ----
   var btn = document.createElement('button');
@@ -61,7 +65,7 @@
   btn.innerHTML = '<span aria-hidden="true" class="os-scan-ico">▤</span><span class="os-scan-word">Scan</span>';
   var disp = document.querySelector('.os-disp-btn');
   if (disp && disp.parentNode) disp.parentNode.insertBefore(btn, disp);
-  else return;
+  else return leave();
 
   var panel = document.createElement('aside');
   panel.className = 'os-scan'; panel.setAttribute('aria-label', 'Page scan'); panel.hidden = true;
@@ -192,5 +196,6 @@
     if (!a || !narrow.matches || marks.indexOf(a) < 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
     ev.preventDefault(); vOpen(a);
   });
+  if (early) { if (marks.indexOf(early) >= 0) vOpen(early); else leave(); }
   apply(get('os-scan') === '1' && window.matchMedia('(min-width: 1000px)').matches, true);
 })();

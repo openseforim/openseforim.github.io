@@ -856,6 +856,17 @@
     var sc = document.createElement('script');
     sc.src = '/assets/os-scan.js';
     sc.defer = true;
+    // on a phone, a tap on a page marker before that file has come: wait for it, do not leave for the library
+    window.osScanEarly = function (ev) {
+      var a = ev.target.closest && ev.target.closest('a.pg, a.pb, a.scanlink');
+      if (!a || !window.matchMedia('(max-width: 999px)').matches || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      ev.preventDefault(); window.osScanWaiting = a;
+    };
+    document.addEventListener('click', window.osScanEarly);
+    sc.onerror = function () {
+      document.removeEventListener('click', window.osScanEarly);
+      if (window.osScanWaiting) location.href = window.osScanWaiting.href;
+    };
     document.head.appendChild(sc);
   }
 

@@ -836,6 +836,35 @@
   },
   {
     "schema": 1,
+    "slug": "krauss-lehnwoerter",
+    "order": 71,
+    "kind": "translation",
+    "source_lang": "de",
+    "title": "Samuel Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*",
+    "short_title": "*Lehnwörter*",
+    "author": "Samuel Krauss (1866–1948)",
+    "status_label": "In progress · letter ז (2 of 85 pages)",
+    "start": "zayin-01.html",
+    "start_label": "Zayin, 1",
+    "summary": "Krauss's dictionary of the Greek and Latin words in the Talmud, Midrash and Targum (Berlin, 1899), with the notes of Immanuel Löw: the German text beside an English translation, with links to the sources.",
+    "base_edition": {
+      "label": "Part II, Berlin 1899; scan: Internet Archive",
+      "scan_url": "https://archive.org/details/griechischeundla01krau",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German text from Igor Mendel Itkin (ed.), Samuel Krauss – digital edition (2026, DOI 10.5281/zenodo.24465261, CC BY 4.0), compared with the scan and corrected; English translation with AI models.",
+    "cite": "Samuel Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/krauss-lehnwoerter/",
+    "repo": "https://github.com/openseforim/krauss-lehnwoerter",
+    "licence": {
+      "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "barhebraeus",
     "order": 80,
     "kind": "source",

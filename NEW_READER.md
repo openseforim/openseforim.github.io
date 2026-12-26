@@ -171,6 +171,10 @@ What made hundreds of printed pages go through. Set it up at the start, not at t
 
 ## 6. Build the reader
 
+- [ ] **Greek, Arabic, Syriac or other foreign letters in the work:** use the kit's `oskit.translit` (since 0.19.0): the word shows its
+      transliteration when the reader points at it or taps it (Syriac in Hebrew letters, the others in Latin letters). Hebrew has
+      none. In the English a bracket behind a foreign word is its *sense* and stays visible: do not let the build take it for a
+      transliteration (Löw's reader hid some 1,600 of them until 26-Dec-2026).
 **Use the shared builders of the build kit** (`oskit`, repo `openseforim/kit`, local clone `openseforim-kit`, installed
 with `py -3.13 -m pip install --no-build-isolation -e ../openseforim-kit`). A new reader has a short `build_site.py`
 (about 20 lines) and its settings in `scripts/config.py`. Do not copy the long build script of an older reader, and do

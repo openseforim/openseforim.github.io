@@ -1,9 +1,9 @@
-/* Open Seforim: click a reference to see its text (Hebrew and English) from the Sefaria API.
+/* Open Seforim: click a reference to see its text (Hebrew and English): from our own copy at /texts/, else from the Sefaria API.
    Loaded by os.js on pages that have references:
    - span.ref "[Gen 1:2; cf. b. Shabbat 31a]" (Taḥkemoni, Immanuel, Me'or Einayim): the references inside become buttons;
    - a.ref with a Sefaria URL (Emden): a click opens the popup; ctrl/cmd/middle click still opens Sefaria.
-   Bible: Hebrew "Miqra according to the Masorah" (CC BY-SA), English the Koren Jerusalem Bible (CC BY-NC, shown
-   from Sefaria, not copied), with JPS 1917 (public domain) where Koren has no text.
+   Bible: Hebrew "Miqra according to the Masorah" (CC BY-SA), English the Koren Jerusalem Bible (CC BY-NC),
+   with JPS 1917 (public domain) where Koren has no text.
    Other texts: Sefaria's default Hebrew and English versions (the popup names them).
    Words of the text that also occur in the Hebrew of the same row are marked. */
 (function () {
@@ -173,13 +173,36 @@
     return walk(d).replace(/\s+/g, " ").trim();
   }
 
+  // our own copy of the cited passages (openseforim.org/texts/, repository openseforim/texts, scripts/build_texts.py): one file for each
+  // chapter or leaf; "Shabbat.2a.5" and "Shabbat 2a:5" are the same address. What is not there comes from Sefaria's API.
+  var files = {};
+  function fetchOwn(s) {
+    var m = /^(.*?)[ .](\d+[ab]?(?:[.:]\d+[ab]?)*(?:-\d+[ab]?(?:[.:]\d+[ab]?)*)?)$/.exec(s.ref.replace(/_/g, " ").replace(/–/g, "-").trim());
+    if (!m) return Promise.reject(new Error("no address"));
+    var at = m[2].replace(/\./g, ":"), title = m[1].trim();
+    var u = "/texts/" + title.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") + "/" + /^\d+[ab]?/.exec(at)[0] + ".json";
+    files[u] = files[u] || fetch(u).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+    return files[u].then(function (j) {
+      var x = j.b === title && j.r[at];
+      if (!x) throw new Error("not in our copy");
+      function version(i) { return i < 0 ? "" : j.v[i][0] + " (" + j.v[i][1] + ")"; }
+      return { ref: title + " " + at, heRef: x[4], he: clean(x[1]), en: clean(x[3]), enHtml: cleanRich(x[3]), heT: version(x[0]), enT: version(x[2]) };
+    });
+  }
+
   function fetchRef(s) {
     if (cache[s.ref]) return cache[s.ref];
+    cache[s.ref] = fetchOwn(s).catch(function () { return fetchApi(s); });
+    cache[s.ref].catch(function () { delete cache[s.ref]; });
+    return cache[s.ref];
+  }
+
+  function fetchApi(s) {
     var u = "https://www.sefaria.org/api/v3/texts/" + encodeURIComponent(s.ref) +
       (s.bible ? "?version=hebrew|" + encodeURIComponent(HE_BIBLE) + "&version=english|" + encodeURIComponent(EN_BIBLE) +
                  "&version=english|" + encodeURIComponent(EN_BIBLE_2)
                : "?version=hebrew&version=english");
-    cache[s.ref] = fetch(u).then(function (r) {
+    return fetch(u).then(function (r) {
       if (!r.ok) throw new Error(r.status === 404 ? "not found" : "HTTP " + r.status);
       return r.json();
     }).then(function (j) {
@@ -194,8 +217,6 @@
       if (!d.he && !d.en) throw new Error("no text");
       return d;
     });
-    cache[s.ref].catch(function () { delete cache[s.ref]; });
-    return cache[s.ref];
   }
 
   function markHebrew(text, line) {

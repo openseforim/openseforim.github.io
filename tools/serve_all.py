@@ -12,6 +12,7 @@ sys.path.insert(0, str(HERE))
 from build import WORKS, ROOT  # noqa: E402
 
 MOUNTS = {slug: ROOT / folder / src for slug, (folder, src) in WORKS.items()}
+MOUNTS["texts"] = Path("D:/Claude/judaica/openseforim-texts/docs")      # the texts of the reference popups (repository openseforim/texts)
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):

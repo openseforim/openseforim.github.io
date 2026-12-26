@@ -241,6 +241,7 @@ not copy a function that is in the kit. When a reader needs something of its own
       | `main` > `.blk` > `.row` with `.he` and `.en` (line-aligned readers) | the Display options Text, Columns, References, and the margin for Bible verses and notes |
       | `a.pg`, `a.pb`, `a.scanlink` or any element with `data-scan-img` (and `data-scan-label`) | the Scan button and panel (`os-scan.js`) |
       | `span.ref` (a Bible reference), `a.warn[href^="#n"]` (a note call) inside a row | the verse and the note in the margin (`os-verses.js`) |
+      | a link `a.ref` to sefaria.org | the popup with the passage, from our own copy (`/texts/`, repository `openseforim/texts`), else from Sefaria's API. After a new reader or many new references: run `scripts\build_texts.py` there (its README) and push |
       | `data-label` on a row or note | the passage bar and the prefilled "Report a mistake" issue |
 
       Rule: the Display options that change the layout work only on pages with `main .blk .row`, and the panel

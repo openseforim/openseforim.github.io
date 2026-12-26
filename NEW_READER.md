@@ -280,6 +280,8 @@ not copy a function that is in the kit. When a reader needs something of its own
       written or first printed; it gives the order in the subject and the period). Without these the work goes
       to "Other" at the end of the home page. Run `tools/citation_files.py`, then `build.py`
       (home page list, `works.json`, sitemap).
+- [ ] Without a full local build: put the reader's `work.json` into `works.json` once (the workflow `next` only refreshes works that are
+      already in it), push, and start `next`. Pages of a new repo: `gh api -X POST repos/openseforim/<slug>/pages -f build_type=workflow`.
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
 - [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.

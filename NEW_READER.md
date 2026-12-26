@@ -136,6 +136,12 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 
 What made hundreds of printed pages go through. Set it up at the start, not at the third batch.
 
+**The tools are in the kit since 0.20.0 (26-Dec-2026); do not copy the scripts of `loew`.** `oskit.pieces` cuts the work, checks and merges
+the pieces, applies the lists of corrections and counts the footnote marks; `oskit.publish` is the one publish script; `oskit.scans` makes
+the page images; `oskit.pagework view` shows a page or a line of a scan enlarged. The rules for the agents and the prompts are templates in
+`openseforim-kit/docs/agent-rules/` (start with its README). `oskit.check --strict` stops a publish on a lost footnote mark, a gap in the
+scan links, a double id or raw code. First user: `krauss-lehnwoerter`.
+
 - [ ] **Cut the work before the first agent starts.** One script sets up a block of chapters: a dry run first (words, notes, unclear
       places, the proposed cuts), then `--write`. A chapter has at most about 5,000 words, a piece for one agent 2,000 to 3,500.
       Cut at a heading, never inside a story, a poem or a quotation: read the first words after each cut.
@@ -157,6 +163,9 @@ What made hundreds of printed pages go through. Set it up at the start, not at t
       enlarged scan, also those without a mark of doubt, and confirm it in a dictionary.
 - [ ] **Addenda and corrections at the end of a volume**: make a list of them by page before the translation starts, and work each one
       into its chapter (a correction in the English, the source as printed; a useful addendum as a note).
+- [ ] **Before you call the work complete, compare the whole source with the reader by script**: every run of five words of the source,
+      addenda and corrections too, must stand somewhere in the reader's source text. In Löw's *Flora* this found eight pages of an
+      addendum that were cut off in the notes; all other checks were green.
 - [ ] **Publish in blocks with one script** that builds in a clean worktree, runs every check, stops on the first error, pushes only
       the files of the block and then cleans up. No merge and no change of the build scripts while it runs. Then check the live
       pages by script (status, rows, each note link has its target, each scan loads, no raw code) and the label on the home page.

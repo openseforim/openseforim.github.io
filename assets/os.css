@@ -635,3 +635,6 @@ html:not(#os) .row:hover>a.ln,html:not(#os) a.ln:hover,html:not(#os) a.ln:focus-
 .os-strip .os-nav a[aria-current="page"]{color:var(--os-fg);font-weight:600}
 .os-toc-legend{margin:-14px 0 24px;font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
 .os-hero-method{font-size:.95em;color:var(--os-muted)}
+/* Display > Transliteration: In the line (span.nl[data-tr] of oskit.translit) */
+html[data-os-tr] .nl[data-tr]::after{content:" [" attr(data-tr) "]";position:static;display:inline;width:auto;max-width:none;padding:0;border-radius:0;background:none;box-shadow:none;color:var(--muted,#777);font:inherit;font-size:.88em;text-align:inherit;white-space:normal;unicode-bidi:isolate}
+html[data-os-tr] .nl[data-tr]{border-bottom:0;cursor:inherit}

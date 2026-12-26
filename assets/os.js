@@ -511,6 +511,13 @@
       [['', 'Both', 'The original text and the English side by side'], ['he', 'Original', 'The original text only'],
        ['en', 'English', 'The English translation only']], function () { document.dispatchEvent(new CustomEvent('os-margin')); });
   }
+  // "Transliteration: On tap, In the line" on a page whose Greek, Arabic, Syriac words have one (oskit.translit:
+  // span.nl[data-tr]). Not where the reader has its own switch for it (Hierozoicon, Lewysohn).
+  if (document.querySelector('.nl[data-tr]') && !document.querySelector('[data-toggle="show-tr"]')) {
+    seg('Transliteration', 'os-tr', 'data-os-tr',
+      [['', 'On tap', 'Point at a Greek, Arabic or Syriac word, or tap it, to see it in Latin or Hebrew letters'],
+       ['1', 'In the line', 'The transliteration stands in brackets after each word']]);
+  }
   // Line-aligned readers (Immanuel, Taḥkemoni: .blk .row, short lines). "Columns: Narrow" brings the two columns
   // together; "Bible verses: In the margin" shows the Hebrew of the Bible references beside each line on a wide
   // screen (assets/os-verses.js reads the verses from /assets/tanakh/<Book>.json, a book at a time, when a row comes

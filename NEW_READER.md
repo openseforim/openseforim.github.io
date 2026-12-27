@@ -281,6 +281,10 @@ not copy a function that is in the kit. When a reader needs something of its own
       written or first printed; it gives the order in the subject and the period). Without these the work goes
       to "Other" at the end of the home page. Run `tools/citation_files.py`, then `build.py`
       (home page list, `works.json`, sitemap).
+- [ ] **English title** (since 27-Dec-2026): add the work to `openseforim-kit\src\oskit\data\titles.json`: `en` (the title in English) and `desc` (at most ten words that
+      say what the book is), and release the kit. The home page shows it first, and the EPUB, PDF and text files carry it in their title and file name.
+- [ ] **Addenda and corrections of the author** stand also as notes at their places in the text, not only on a page of their own (Krauss's *Archäologie*:
+      `data/addenda-places.json`, `put_mark` and `add_section` in its `scripts/build_site.py`).
 - [ ] Without a full local build: put the reader's `work.json` into `works.json` once (the workflow `next` only refreshes works that are
       already in it), push, and start `next`. Pages of a new repo: `gh api -X POST repos/openseforim/<slug>/pages -f build_type=workflow`.
 - [ ] Until the work is in `works.json` and in `TITLES` of `assets/os.js`, its pages have no reference popups, no scan panel and no search: `os.js`

@@ -161,12 +161,12 @@ def ital(s):
 # "Find your way in" on the home page: (for whom, slug, title HTML, date and language, one-line reason).
 # The owner chose these three on 15-Dec-2026.
 HOME_PICKS = [
-    ("For a first read", "tahkemoni", "Judah al-Ḥarizi, <i>Taḥkemoni</i>", "about 1220 · Hebrew",
+    ("For a first read", "tahkemoni", "Judah al-Ḥarizi, <i>The Book of Taḥkemoni</i>", "about 1220 · Hebrew",
      "Rhymed tales of wit, travel and word play: the Hebrew maqamat, with the English line by line."),
-    ("For history and travel", "maagal-tov", "The Ḥida, <i>Ma'agal Tov</i>", "1753–1778 · Hebrew",
+    ("For history and travel", "maagal-tov", "The Ḥida, <i>The Good Path</i> (<i>Ma'agal Tov</i>)", "1753–1778 · Hebrew",
      "A Jerusalem emissary’s diary of two journeys through Italy, France, Holland and England: "
      "communities, libraries and manuscripts."),
-    ("For students of the Talmud", "weiss", "I. H. Weiss, <i>Dor Dor ve-Dorshav</i>", "1871–1891 · Hebrew",
+    ("For students of the Talmud", "weiss", "I. H. Weiss, <i>Each Generation and Its Interpreters</i> (<i>Dor Dor ve-Dorshav</i>)", "1871–1891 · Hebrew",
      "The classic history of the Oral Law, from the Bible to the sixteenth century, in five volumes."),
 ]
 
@@ -193,17 +193,11 @@ def title_cell(w):
     """The titles of a row (since 27-Dec-2026): the English title (the link colour), a few words that say what the
     book is, then the original title and the Hebrew one. The list of the English titles is in the kit (oskit.titles)."""
     en, desc = titles.english(w)
-    orig = (w.get("short_title") or w["title"]).split(": ")[0]  # "*Toladot*: Nathan of Rome"
-    if not w.get("short_title") and (m := re.search(r"\*.+?\*", orig)):  # "Menaḥem ha-Meiri, *Introduction to Avot*"
-        orig = m[0]
+    orig = titles.original(w)
     he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
     if not en:
         return f'<span class="tt">{ital(orig)}</span><span class="ot">{he}</span>'
-    if len(orig) < 20 and "*" in orig and w["title"].count("*") == 2:  # "*Flora der Juden*" stays; the full title is better when it fits
-        full = re.search(r"\*.+?\*", w["title"])[0]
-        orig = full if len(full) < 50 else orig
-    same = titles.says_same(en, orig)  # "The Book of Taḥkemoni"
-    ot = " · ".join(x for x in ("" if same else ital(orig), he) if x)
+    ot = " · ".join(x for x in (ital(orig), he) if x)
     return (f'<span class="tt"><i>{e(en)}</i></span>' + (f'<span class="ds">{e(desc)}</span>' if desc else "")
             + (f'<span class="ot">{ot}</span>' if ot else ""))
 

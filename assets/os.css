@@ -141,6 +141,8 @@ html:not(.os-own-palette):not(#os-none) body{font-family:var(--os-serif);font-si
 html:not(.os-own-palette):not(#os-none) :is(.he,.sub-he,.heb,[lang="he"]):not(.os-fsample){font-family:var(--os-he)}
 html:not(.os-own-palette):not(#os-none) :is(h1,h2,h3,h4){font-family:var(--os-serif)}
 html:not(.os-own-palette):not(#os-none) :is(h1,h2,h3,h4):is(.he,.sub-he,[lang="he"]){font-family:var(--os-he)}
+/* under the English title of a work's index page: the original and the Hebrew title (kit 0.23.0) */
+.os-orig{margin:-.2em 0 .5em;font-size:1.08em;color:var(--os-muted)}
 .os-foot .os-status{display:inline-block;background:var(--os-badge);color:var(--os-fg);border-radius:4px;padding:0 7px;font-size:12px}
 .os-foot .os-copy{font:12px/1.4 var(--os-sans);color:var(--os-fg);background:var(--os-card);border:1px solid var(--os-line);border-radius:4px;padding:3px 10px;margin:0 0 8px;cursor:pointer}
 .os-foot .os-copy:hover{border-color:var(--os-accent)}

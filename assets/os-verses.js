@@ -1,6 +1,7 @@
 /* Open Seforim: click a reference to see its text (Hebrew and English): from our own copy at /texts/, else from the Sefaria API.
    Loaded by os.js on pages that have references:
    - span.ref "[Gen 1:2; cf. b. Shabbat 31a]" (Taḥkemoni, Immanuel, Me'or Einayim): the references inside become buttons;
+   - a.ref with a data-ref and a link to the Dicta library (oskit.dicta_refs): a work that Sefaria does not have, only from /texts/;
    - a.ref with a Sefaria URL (Emden): a click opens the popup; ctrl/cmd/middle click still opens Sefaria.
    Bible: Hebrew "Miqra according to the Masorah" (CC BY-SA), English the Koren Jerusalem Bible (CC BY-NC),
    with JPS 1917 (public domain) where Koren has no text.
@@ -181,6 +182,13 @@
     a.setAttribute("aria-haspopup", "dialog");
     a.setAttribute("aria-expanded", "false");
   });
+  // 3. a.ref with data-ref: a section of a work from the Dicta library
+  Array.prototype.forEach.call(document.querySelectorAll('a.ref[data-ref][href*="dicta.org.il/"]'), function (a) {
+    a.dataset.own = 1;
+    a.classList.add("os-vref");
+    a.setAttribute("aria-haspopup", "dialog");
+    a.setAttribute("aria-expanded", "false");
+  });
   if (!document.querySelector(".os-vref")) return;
 
   var cache = {}, pop = null, openBtn = null;
@@ -248,13 +256,13 @@
       var x = j.b === title && j.r[at];
       if (!x) throw new Error("not in our copy");
       function version(i) { return i < 0 ? "" : j.v[i][0] + " (" + j.v[i][1] + ")"; }
-      return { ref: title + " " + at, heRef: x[4], he: clean(x[1]), en: clean(x[3]), enHtml: cleanRich(x[3]), heT: version(x[0]), enT: version(x[2]) };
+      return { ref: title + " " + at, heRef: x[4], he: clean(x[1]), en: clean(x[3]), enHtml: cleanRich(x[3]), heT: version(x[0]), enT: version(x[2]), src: j.s };
     });
   }
 
   function fetchRef(s) {
     if (cache[s.ref]) return cache[s.ref];
-    cache[s.ref] = fetchOwn(s).catch(function () { return fetchApi(s); });
+    cache[s.ref] = fetchOwn(s).catch(function (e) { if (s.own) throw e; return fetchApi(s); });
     cache[s.ref].catch(function () { delete cache[s.ref]; });
     return cache[s.ref];
   }
@@ -333,7 +341,7 @@
     close(false);
     openBtn = btn;
     btn.setAttribute("aria-expanded", "true");
-    var s = { ref: btn.dataset.ref, bible: !!btn.dataset.bible }, line = rowHebrew(btn);
+    var s = { ref: btn.dataset.ref, bible: !!btn.dataset.bible, own: !!btn.dataset.own }, line = rowHebrew(btn);
     pop = document.createElement("div");
     pop.className = "os-vpop";
     pop.setAttribute("role", "dialog");
@@ -343,13 +351,13 @@
     place(btn);
     fetchRef(s).then(function (d) {
       if (!pop || openBtn !== btn) return;
-      var link = "https://www.sefaria.org/" + encodeURIComponent(d.ref.replace(/ /g, "_")).replace(/%3A/g, ".") + "?lang=bi";
+      var link = d.src ? d.src[1] : "https://www.sefaria.org/" + encodeURIComponent(d.ref.replace(/ /g, "_")).replace(/%3A/g, ".") + "?lang=bi";
       pop.innerHTML = head(d.ref, d.heRef) + '<div class="os-vpop-body">' +
         (d.he ? '<p class="os-vpop-he" lang="he" dir="rtl">' + markHebrew(d.he, line) + "</p>" : "") +
         (d.en ? '<p class="os-vpop-en" lang="en">' + (d.enHtml || esc(d.en)) + "</p>" : "") + "</div>" +
         (d.enHtml.indexOf("<b>") >= 0 ? '<p class="os-vpop-src">Bold: the words of the text. Plain: the translator’s additions.</p>' : "") +
         '<p class="os-vpop-src">' + esc([d.heT, d.enT].filter(Boolean).join(" · ")) +
-        ' · <a href="' + link + '" target="_blank" rel="noopener">Sefaria ↗</a></p>';
+        ' · <a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(d.src ? d.src[0] : "Sefaria") + " ↗</a></p>";
       place(btn);
       // a long text (a Talmud page): scroll to the densest group of marked words, not to the first one
       var body = pop.querySelector(".os-vpop-body"), mks = pop.querySelectorAll("mark");
@@ -364,6 +372,11 @@
       }
     }).catch(function (e) {
       if (!pop || openBtn !== btn) return;
+      if (s.own) {
+        pop.querySelector(".os-vpop-msg").innerHTML = "Could not load the text (" + esc(e.message) + "). " +
+          '<a href="' + esc(btn.href) + '" target="_blank" rel="noopener">The book in the Dicta library ↗</a>';
+        return;
+      }
       pop.querySelector(".os-vpop-msg").innerHTML = "Could not load the text from Sefaria (" + esc(e.message) + "). " +
         '<a href="https://www.sefaria.org/' + encodeURIComponent(s.ref.replace(/ /g, "_")) + '" target="_blank" rel="noopener">Search Sefaria ↗</a>';
     });

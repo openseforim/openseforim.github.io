@@ -41,6 +41,12 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
       can be in copyright; use only its readings that the scan shows, never its notes or added passages.
 - [ ] Existing text first: Project Ben-Yehuda (public-domain dump), Sefaria, Wikisource (he, de), Daat. A text layer
       in a PDF is not a text: test a page (the Daat layer of *Dor Dor ve-Dorshav* was reversed and scrambled).
+- [ ] **The Dicta library, before any OCR of our own** (27-Dec-2026). Look for the work in our list of its 1,205 books,
+      `judaica\corpora\dicta-library\dicta-library-index.csv` (search the Hebrew title and the author). Its texts are read
+      from the prints by machine, with vowels added by machine, and are CC BY-SA 4.0: a text to publish may start from
+      them, corrected against the scan, with Dicta named as the source. Even when we take another print as the base,
+      Dicta's text is a free second witness. Read a page first: the column with the uncertain words (0.5% to 10%) shows
+      the quality. The Otzaria library has most of the same books, but use it only to check, not as a source to publish.
 - [ ] Existing translations: note them and their copyright in the candidate file. A reader adds value when it gives an
       open text with an open translation, not only when it is the first translation.
 - [ ] Update the candidate file (`status: researched`, `checked:` with the date and what was checked).
@@ -56,6 +62,9 @@ comes before any OCR or translation run. Model: `maaseh-shimshon/RESEARCH.md` (1
 ## 3. OCR
 
 - [ ] One script per page (Hebrew, Syriac, Latin): Kraken with the PP-OCRv6 medium model.
+      For Rashi script, also test Dicta's Tesseract model *DictaRashi* on a few pages (github.com/Dicta-Israel-Center-for-
+      Text-Analysis/dicta_ocr; Dicta reports 0.62% wrong letters; not tested by us; Tesseract must be installed first;
+      licence CC BY-NC 4.0, so settle first whether it fits a text that we also sell).
       Find lines with the row-profile splitter and read with `ocr --no-segmentation -B 16 --base-dir R`
       (`maagal-tov/scripts/split_image.py`, `ocr_images.py`); Kraken's own segmenter drops lines on 1-bit print.
       `--base-dir R` gives logical order, with numbers the right way round.

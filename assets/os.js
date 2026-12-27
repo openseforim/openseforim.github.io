@@ -844,7 +844,7 @@
     document.body.appendChild(bar);
   }
   // references in [gray brackets] or Sefaria links: a click shows the text (assets/os-verses.js, loaded only when needed)
-  if (document.querySelector('span.ref, a.ref[href*="sefaria.org/"]')) {
+  if (document.querySelector('span.ref, a.ref[href*="sefaria.org/"], a.ref[data-ref]')) {
     var vs = document.createElement('script');
     vs.src = '/assets/os-verses.js';
     vs.defer = true;

@@ -237,7 +237,7 @@ def landing(works):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open Seforim: Hebrew and Judaica classics in English translation</title>
-<meta name="description" content="Free English translations of classic Hebrew and Judaica books (Weiss, Hyman, Frankel, Emden, the Ḥida, al-Ḥarizi and more), beside the original text and the page scans.">
+<meta name="description" content="Free English translations of classic Hebrew and Judaica books (Weiss, Hyman, Frankel, Emden, the Ḥida and more), beside the original text and the page scans.">
 <meta property="og:title" content="Open Seforim"><meta property="og:type" content="website">
 <link rel="canonical" href="https://openseforim.org/">
 <link rel="stylesheet" href="/assets/os.css">
@@ -537,7 +537,7 @@ def resources_page(data):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Open resources: scans, texts and catalogues · Open Seforim</title>
-<meta name="description" content="Where to find open scans and digital texts of Hebrew and Judaica books: Internet Archive, HathiTrust, the National Library of Israel, HebrewBooks, Sefaria, Wikisource, Project Ben-Yehuda and more, with notes from our work.">
+<meta name="description" content="Where to find open scans and digital texts of Hebrew and Judaica books: Internet Archive, HathiTrust, the National Library of Israel, Sefaria and more.">
 <link rel="canonical" href="https://openseforim.org/resources/">
 <link rel="stylesheet" href="/assets/os.css">
 <script src="/assets/os.js" defer></script>

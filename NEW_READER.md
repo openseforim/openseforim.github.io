@@ -195,6 +195,8 @@ not copy a function that is in the kit. When a reader needs something of its own
       `scripts/config.py` from `maggid-meisharim` (plain) or `frankel-darkhe`; for a reader with something of its
       own see the subclass in `even-bohan` or `glikl`. Citation links: `from oskit import cite` (never a copy of
       `cite.py` in the reader).
+- [ ] A German scholarly work with notes (Krauss, *Archäologie*; next Bacher): the builder **`oskit.german`** (kit 0.24.0). Copy
+      `scripts/build_site.py` (150 lines) of `krauss-archaeologie`; the data files that it needs are listed at the top of the module.
 - [ ] A play in verse (one row for each line; speakers and stage directions in rows of their own; notes of the
       edition): the builder **`oskit.play`**. Copy `scripts/build_site.py`, `scripts/config.py` and `BRIEF.md` of
       `maaseh-shimshon`.

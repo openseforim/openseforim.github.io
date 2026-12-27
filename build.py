@@ -21,6 +21,8 @@ Add a line to WORKS when a repo moves into the org. Rerun after a reader adds pa
 import html, json, os, re, subprocess, sys
 from datetime import date
 from pathlib import Path
+
+from oskit import titles
 sys.stdout.reconfigure(encoding="utf-8")
 
 HERE = Path(__file__).resolve().parent
@@ -187,14 +189,32 @@ def home_facts(w):
             "period": next(i for i, (end, _) in enumerate(PERIODS) if year < end)}
 
 
+def title_cell(w):
+    """The titles of a row (since 27-Dec-2026): the English title (the link colour), a few words that say what the
+    book is, then the original title and the Hebrew one. The list of the English titles is in the kit (oskit.titles)."""
+    en, desc = titles.english(w)
+    orig = (w.get("short_title") or w["title"]).split(": ")[0]  # "*Toladot*: Nathan of Rome"
+    if not w.get("short_title") and (m := re.search(r"\*.+?\*", orig)):  # "Menaḥem ha-Meiri, *Introduction to Avot*"
+        orig = m[0]
+    he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
+    if not en:
+        return f'<span class="tt">{ital(orig)}</span><span class="ot">{he}</span>'
+    if len(orig) < 20 and "*" in orig and w["title"].count("*") == 2:  # "*Flora der Juden*" stays; the full title is better when it fits
+        full = re.search(r"\*.+?\*", w["title"])[0]
+        orig = full if len(full) < 50 else orig
+    same = titles.says_same(en, orig)  # "The Book of Taḥkemoni"
+    ot = " · ".join(x for x in ("" if same else ital(orig), he) if x)
+    return (f'<span class="tt"><i>{e(en)}</i></span>' + (f'<span class="ds">{e(desc)}</span>' if desc else "")
+            + (f'<span class="ot">{ot}</span>' if ot else ""))
+
+
 def card(w):
-    """One work, one row: the book title (the link colour) and the Hebrew title; the author, the dates and the
+    """One work, one row: the titles (title_cell); the author, the dates and the
     language; the status mark and the extent. The summary is in the row but hidden until "Summaries" is on."""
     f = home_facts(w)
-    he = f'<span class="he" lang="he" dir="rtl">{e(w["title_he"])}</span>' if w.get("title_he") else ""
     dates = f' · {e(f["dates"])}' if f["dates"] else ""
     return (f'    <li data-st="{f["status"]}" data-lang="{e(f["lang"])}" data-y="{f["year"]}" data-p="{f["period"]}">'
-            f'<a class="os-ct" href="/{w["slug"]}/"><span class="ti"><span class="tt">{ital(w.get("short_title") or w["title"])}</span>{he}</span>'
+            f'<a class="os-ct" href="/{w["slug"]}/"><span class="ti">{title_cell(w)}</span>'
             f'<span class="au"><b>{e(f["author"])}</b>{dates}<span class="lgm"> · {e(f["lang"])}</span></span>'
             f'<span class="lg">{e(f["lang"])}</span>'
             f'<span class="sx"><span class="os-st {f["status"]}">{e(f["word"])}</span><span class="ex">{ital(f["extent"])}</span></span>'

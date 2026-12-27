@@ -412,7 +412,9 @@ html:not(#os) details.os-edition>summary{cursor:pointer;color:var(--os-muted);fo
 html:not(#os) a.os-ct{display:grid;grid-template-columns:minmax(0,4.6fr) minmax(0,3.3fr) 5.2em minmax(0,4.6fr);gap:4px 20px;align-items:baseline;
   padding:9px 10px;margin:0 -10px;border-radius:6px;text-decoration:none;color:var(--os-fg)}
 html:not(#os) a.os-ct:hover,html:not(#os) a.os-ct:focus-visible{background:var(--os-card)}
-a.os-ct .ti{display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-width:0}
+a.os-ct .ti{display:block;min-width:0}
+a.os-ct :is(.ds,.ot){display:block;font-size:.92rem;line-height:1.45}
+a.os-ct .ot{color:var(--os-muted)}
 a.os-ct .tt{font-weight:600;color:var(--os-accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;
   text-decoration-color:color-mix(in srgb,var(--os-accent) 45%,transparent)}
 a.os-ct:hover .tt{text-decoration-color:var(--os-accent)}
@@ -433,8 +435,7 @@ a.os-ct .sm{grid-column:1/-1;font-size:.9rem;opacity:.8;display:none}
    title comes before the English title */
 @media (max-width:820px){
   html:not(#os) a.os-ct{grid-template-columns:minmax(0,1fr);gap:1px;padding:10px}
-  a.os-ct .ti{flex-direction:column;gap:0}
-  a.os-ct .ti .he{order:-1;white-space:normal}
+  a.os-ct .ti .he{white-space:normal}
   a.os-ct .lg{display:none}
   a.os-ct .au .lgm{display:inline}
   .os-cat-bar input{max-width:none;flex-basis:100%}

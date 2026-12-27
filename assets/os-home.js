@@ -15,7 +15,7 @@
       var tt = li.querySelector('.tt');
       rows.push({ el: li, subject: subject, st: li.getAttribute('data-st'), lang: li.getAttribute('data-lang'),
         y: +li.getAttribute('data-y'), p: +li.getAttribute('data-p'),
-        key: plain(tt ? tt.textContent : '').replace(/^(die|the) /, ''), text: plain(li.textContent) });
+        key: plain(tt ? tt.textContent : '').replace(/^(the|a|die) /, ''), text: plain(li.textContent) });
     });
   });
   var q = $('os-cat-q'), order = $('os-cat-order'), status = $('os-cat-status'), lang = $('os-cat-lang'),

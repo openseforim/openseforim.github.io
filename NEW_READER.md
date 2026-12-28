@@ -307,6 +307,7 @@ not copy a function that is in the kit. When a reader needs something of its own
 - [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.
 - [ ] Reading tools (28-Dec-2026): `tools\reading_test.js` on three pages at 390, 768 and 1440 px: each note mark opens its note in place, a passage has its link and citation on a phone too, and nothing moves the page.
       A new form of note mark needs a line in `os.js` (`noteBox`).
+- [ ] Each passage and each note has an ID on the page (`id=` on its row), before the first publication: from then on it never changes (`oskit.ids`).
 - [ ] The source has its true language tag (`yi`, `la`, `syr`, `de`), not `he` for every text from right to left.
 - [ ] The status word is one of four: *Complete*, *Selected chapters*, *In progress*, *Prototype*. *Complete* = the whole work, or the whole work without a section that the label names.
 - [ ] "Before you read" on the index page: three to five sentences: what the book is, how it is built, what a new reader must know.

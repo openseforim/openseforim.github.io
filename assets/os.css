@@ -193,6 +193,20 @@ body:has(.os-pager) footer:has(> nav.crumb.foot:only-child:not(:has(> span:first
 .os-foot a{color:var(--os-accent)}
 .os-foot .os-cite{font-family:var(--os-serif);font-size:13px;background:var(--os-card);border:1px solid var(--os-line);border-radius:6px;padding:8px 10px;user-select:all}
 .os-foot .os-brand{grid-column:1/-1;border-top:1px solid var(--os-line);padding-top:10px;font-size:13px}
+.os-foot .os-brand:only-child{border-top:0}
+.os-landing .os-foot-in{max-width:1100px}  /* as wide as .wrap */
+/* the site's part of the footer in groups (written by os.js): two columns on a phone, one row on a wide screen */
+.os-foot .os-fg{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px;padding-top:18px;font-size:14px}
+.os-fg .os-fg-i{grid-column:1/-1;max-width:34rem}
+.os-foot .os-fg-n{font:600 17px/1.4 var(--os-serif);margin:0 0 4px}
+.os-foot .os-fg-n a{color:var(--os-fg);text-decoration:none}
+.os-foot .os-fg-h{font:600 12px/1.4 var(--os-sans);text-transform:uppercase;letter-spacing:.05em;color:var(--os-fg);margin:0 0 4px}
+.os-fg ul{list-style:none;margin:0;padding:0}
+.os-fg li{margin:0}
+.os-fg li a{display:inline-block;padding:6px 0;line-height:1.4;text-decoration:none}
+.os-fg li a:hover,.os-fg li a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.os-fg li a[aria-current]{color:var(--os-fg)}
+@media (min-width:900px){.os-foot .os-fg{grid-template-columns:2.2fr 1fr 1.2fr 1.2fr}.os-fg .os-fg-i{grid-column:auto;padding-right:24px}}
 
 /* ---- landing page ---- */
 .os-landing{background:var(--os-bg);color:var(--os-fg);font:17px/1.6 var(--os-serif)}

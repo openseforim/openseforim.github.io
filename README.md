@@ -25,6 +25,8 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   order (subject, period, title) and the filters for status and language. A row shows `short_title` (or `title`),
   `title_he`, `author`, the language (`source_lang`; Hebrew if there is none) and `status_label`: a label that
   starts with "In progress" gets the in-progress mark, and the text after " · " is the extent.
+- The site part of the footer (three groups of links, on every page and in every work) is written by `assets/os.js`: change the links there, once. The line of links in the
+  HTML (`FOOT` in `build.py`; `os-brand` in the kit) is the fallback without JavaScript.
 - `contents_page.py` makes `/contents/`, every work with its chapters, for people. The daily workflow reads the chapters from the contents list (`.os-toc`) on the live
   home page of each work; `contents/toc.json` keeps the last good lists, and a local build uses them. The find box is `assets/os-contents.js`.
 - `build.py` also writes `llms.txt`, the entry for AI agents, from `works.json` (the daily workflow does it too). The files that it names, and the guide at

@@ -196,6 +196,12 @@ def home_facts(w):
             "period": next(i for i, (end, _) in enumerate(PERIODS) if year < end)}
 
 
+def author_cell(f):
+    """The author, the dates and (on a phone) the language, with a dot between those that are there."""
+    who = (f'<b>{e(f["author"])}</b>' if f["author"] else "") + (f' · {e(f["dates"])}' if f["dates"] else "")
+    return who + f'<span class="lgm">{" · " if who else ""}{e(f["lang"])}</span>'
+
+
 def title_cell(w):
     """The titles of a row (since 27-Dec-2026): the English title (the link colour), a few words that say what the
     book is, then the original title and the Hebrew one. The list of the English titles is in the kit (oskit.titles)."""
@@ -264,10 +270,9 @@ def card(w):
     """One work, one row: the titles (title_cell); the author, the dates and the
     language; the status mark and the extent. The summary is in the row but hidden until "Summaries" is on."""
     f = home_facts(w)
-    dates = f' · {e(f["dates"])}' if f["dates"] else ""
     return (f'    <li data-st="{f["status"]}" data-lang="{e(f["lang"])}" data-y="{f["year"]}" data-p="{f["period"]}">'
             f'<a class="os-ct" href="/{w["slug"]}/"><span class="ti">{title_cell(w)}</span>'
-            f'<span class="au"><b>{e(f["author"])}</b>{dates}<span class="lgm"> · {e(f["lang"])}</span></span>'
+            f'<span class="au">{author_cell(f)}</span>'
             f'<span class="lg">{e(f["lang"])}</span>'
             f'<span class="sx"><span class="os-st {f["status"]}">{e(f["word"])}</span><span class="ex">{ital(f["extent"])}</span></span>'
             f'<span class="sm">{ital(w.get("summary", ""))}</span></a></li>')
@@ -345,7 +350,6 @@ def landing(works):
   <div id="os-cat" data-periods="{periods}">
 {sections}
   </div>
-  <p class="os-hm-more"><a href="/contents/">All works with their chapters</a> · <a href="/about/">How the editions are made</a> · <a href="/help/">Help and corrections</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>
@@ -515,7 +519,6 @@ def cand_facts(c, labels):
 
 def cand_row(c, f, mark):
     he = f'<span class="he" lang="he" dir="rtl">{e(c["title_he"])}</span>' if c.get("title_he") else ""
-    dates = f' · {e(f["dates"])}' if f["dates"] else ""
     qn = f'<span class="qn">{f["queue"]}</span>' if f["queue"] else ""
     rows = [f'<p>{md_inline(c.get("why", ""))}</p>']
     for key, label in (("published", "Editions"), ("language", "Language"), ("scans", "Scans"),
@@ -529,7 +532,7 @@ def cand_row(c, f, mark):
         rows.insert(0, f'<p><a class="open" href="{e(c["reader"])}">Open the reader →</a></p>')
     return (f'    <details class="os-nx" id="{c["slug"]}" data-st="{f["key"]}" data-lang="{e(f["lang"])}">'
             f'<summary><span class="ti"><span class="tt">{qn}{md_inline(f["title"])}</span>{he}</span>'
-            f'<span class="au"><b>{e(f["author"])}</b>{dates}<span class="lgm"> · {e(f["lang"])}</span></span>'
+            f'<span class="au">{author_cell(f)}</span>'
             f'<span class="lg">{e(f["lang"])}</span>'
             f'<span class="sx"><span class="os-st {mark[1]}">{mark[0]}</span><span class="ex">{md_inline(f["stage"])}</span></span></summary>'
             f'<div class="nx-d">{"".join(rows)}</div></details>')
@@ -581,7 +584,6 @@ def next_page(cands, works=()):
   <div id="os-nx">
 {chr(10).join(parts)}
   </div>
-  <p class="os-hm-more"><a href="/">The readers</a> · <a href="/about/">How the editions are made</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>

@@ -50,6 +50,32 @@
 
   var slug =location.pathname.split('/').filter(Boolean)[0] || '';
   if (!Object.prototype.hasOwnProperty.call(TITLES, slug)) slug = '';  // site pages such as /about/ are not works
+
+  // The site's part of the footer, on every page: three groups of links. This is the one place to change them. The line of links in the HTML
+  // (FOOT in build.py, os-brand in the kit's postbuild.py) is what a program or a reader without JavaScript sees.
+  (function () {
+    var groups = [
+      ['Read', [['/contents/', 'All contents'], ['/search/', 'Search all works'], ['/next/', 'Planned works']]],
+      ['About', [['/about/', 'How the editions are made'], ['/help/', 'Help and corrections'], ['https://www.ezrabrand.com/', 'ezrabrand.com']]],
+      ['Data and sources', [['/data/', 'Data and AI'], ['https://github.com/openseforim', 'Code on GitHub'], ['/resources/', 'Scans and texts elsewhere']]]
+    ];
+    var brand = document.querySelector('footer.os-foot .os-brand');
+    if (!brand) {
+      if (slug || document.querySelector('footer')) return;
+      document.body.insertAdjacentHTML('beforeend', '<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"></div></div></footer>');
+      brand = document.querySelector('footer.os-foot .os-brand');
+    }
+    brand.className = 'os-brand os-fg';
+    brand.innerHTML = '<div class="os-fg-i"><p class="os-fg-n"><a href="/">Open Seforim</a></p>' +
+      '<p>Hebrew and Judaica classics in English, beside the original. Edited by Ezra Brand.</p>' +
+      // a work states its own license above
+      (slug ? '' : '<p>Texts and translations are free to reuse, with credit: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>') +
+      '</div>' + groups.map(function (g) {
+        return '<nav aria-label="' + g[0] + '"><p class="os-fg-h">' + g[0] + '</p><ul>' + g[1].map(function (x) {
+          return '<li><a href="' + x[0] + '"' + (x[0] === location.pathname ? ' aria-current="page"' : '') + '>' + x[1] + '</a></li>';
+        }).join('') + '</ul></nav>';
+      }).join('');
+  })();
   var base = slug ? '/' + slug + '/' : '/';
 
   // work.json marks book titles as *Title*: show them in italics, and drop the marks in plain text

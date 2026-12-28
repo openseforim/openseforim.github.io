@@ -200,11 +200,13 @@
     window.addEventListener('scroll', function () { if (!chMenu.hidden && chAnchor === crumbA) chOpen(false); }, { passive: true });
   }
   // ---- search in this work (Hebrew or English) ----
-  // tools/search_index.py writes /search/<slug>.json: one record for each aligned unit (a line, a paragraph), the same
-  // units as the downloads. The file is fetched at the first search. A query with Hebrew letters is looked for in the
-  // source text, any other query in the English and in the source (Latin, German). Vowel points, accents and
-  // diacritics (ḥ, ṭ) are ignored on both sides. A result links to the unit's anchor, with a text fragment, so
-  // browsers that know it mark the words.
+  // The words are looked for in the index of the library search (/search/, repository openseforim/search), only in the
+  // passages of this work: a question reads small files of the index, not the text of the work. It knows Hebrew prefixes,
+  // plurals, other spellings, and words that do not stand side by side. "Also inside words" is the older way: it loads
+  // the whole text (/<slug>/search.json, made by the work's own build) and compares letter by letter, so it also finds
+  // a part of a word. It is used without a click when the index does not load or does not have this work yet.
+  // The index is made once a day, so a work can be newer: the passage IDs never change, so its hits still open at the
+  // right place; words added since then are found by "Also inside words" only, and the text for "not found" says so.
   if (slug) {
     var sBtn = el('button', { type: 'button', 'class': 'os-search-btn', 'aria-expanded': 'false', 'aria-controls': 'os-search',
       title: 'Search in this work only, in Hebrew or in English ( / )' });
@@ -222,14 +224,17 @@
     var sFoot = el('p', { 'class': 'os-search-foot' });
     // the search in all the works (repository openseforim/search) takes over what is typed here
     var sAll = el('a', { href: '/search/' }, 'Search in all the works →');
-    sFoot.appendChild(sAll);
+    var sIns = el('button', { type: 'button', title: 'Compares letter by letter. Loads the whole text of the work.' }, 'Also inside words');
+    sIns.hidden = true;
+    sIns.addEventListener('click', function () { clearTimeout(sTimer); sRunAll(); });
+    sFoot.appendChild(sAll); sFoot.appendChild(sIns);
     sAll.addEventListener('mousedown', function () { sAllTo(); });
     sAll.addEventListener('focus', function () { sAllTo(); });
     function sAllTo() { var v = sIn.value.trim(); sAll.href = '/search/' + (v ? '?q=' + encodeURIComponent(v) : ''); }
     sIn.setAttribute('aria-label', 'Search in ' + sName + ' (this work only)');
     sBox.appendChild(sHead); sBox.appendChild(sIn); sBox.appendChild(sMsg); sBox.appendChild(sOut); sBox.appendChild(sFoot);
     document.body.appendChild(sBox);
-    var sData = null, sLoad = null, sTimer = null, S_MAX = 150;
+    var sData = null, sLoad = null, sLib = null, sTimer = null, sTurn = 0, sMore = null, S_MAX = 150;
     var sEsc = function (t) { return t.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     // [text for comparing, place of each of its characters in the original]; made only for the units that are shown
     var sNorm = function (t) { return t.normalize('NFD').replace(/־/g, ' ').replace(/[̀-֑ͯ-ֽֿ-ׇ]/g, '').toLowerCase(); };
@@ -245,8 +250,7 @@
       if (!sLoad) {
         sMsg.textContent = 'Loading the text of the work…';
         var sGet = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
-        // the reader's own index (made by its build on GitHub Actions); else the one in the site repo
-        sLoad = sGet('/' + slug + '/search.json').catch(function () { return sGet('/search/' + slug + '.json'); })
+        sLoad = sGet('/' + slug + '/search.json')
           .then(function (d) {
             d.u.forEach(function (u) { u[5] = sNorm(u[2]); u[6] = sNorm(u[3]); });
             sData = d; sMsg.textContent = '';
@@ -266,22 +270,86 @@
       return { html: (from > 0 ? '… ' : '') + sEsc(orig.slice(from, a)) + '<mark>' + sEsc(orig.slice(a, b)) + '</mark>' +
         sEsc(orig.slice(b, to)) + (to < orig.length ? ' …' : ''), hit: orig.slice(a, b) };
     }
+    function sOpenLib() {
+      if (!sLib) {
+        sLib = Promise.all([import('/search/library.js'), import('/search/show.js')]).then(function (m) {
+          return m[0].openLibrary('/search/index/').then(function (L) {
+            if (!L.few) throw new Error('an older library.js');    // from the browser's cache
+            return { L: L, show: m[1] };
+          });
+        });
+        sLib.catch(function () { sLib = null; });
+      }
+      return sLib;
+    }
+    function sCount(n) { return n.toLocaleString('en-US') + (n === 1 ? ' passage' : ' passages'); }
     function sRun() {
-      var raw = sIn.value.trim(), q = sNorm(raw).replace(/\s+/g, ' ');
-      sOut.innerHTML = '';
-      if (q.length < 2) { sMsg.textContent = raw ? 'Type two letters or more.' : ''; return; }
+      var raw = sIn.value.trim(), me = ++sTurn;
+      sOut.innerHTML = ''; sMore = null; sMsg.textContent = '';
+      sIns.hidden = sNorm(raw).length < 2;
+      if (sIns.hidden) { sMsg.textContent = raw ? 'Type two letters or more.' : ''; return; }
+      var slow = setTimeout(function () { if (me === sTurn) sMsg.textContent = 'Searching…'; }, 250);
+      sOpenLib().then(function (x) {
+        return me === sTurn && x.L.search(raw, { only: slug }).then(function (r) { return me === sTurn && sHits(x, r, me, raw); });
+      }).then(function () { clearTimeout(slow); }, function (e) {
+        clearTimeout(slow);
+        if (me === sTurn) { console.warn('search index:', e); sRunAll(); }
+      });
+    }
+    function sHits(x, r, me, raw) {
+      var he = /[א-ת]/.test(raw), also = r.also.flat(), last = '', groups = [r.list, r.some], busy = false;
+      sMsg.textContent = r.total
+        ? sCount(r.total) + ' in ' + sName + (r.side && r.sure && r.side < r.total ? ', ' + r.side.toLocaleString('en-US') + ' with the words together' : '') + '.' +
+          (also.length ? ' Also searched: ' + also.filter(function (y, i) { return also.indexOf(y) === i; }).slice(0, 6).join(', ') + '.' : '')
+        : r.some.length ? 'No passage of ' + sName + ' has all the words. These have some of them.'
+        : 'Not found in ' + sName + '. Try one word, or “Also inside words”: it reads the newest text, and finds parts of words.';
+      var btn = el('button', { type: 'button', 'class': 'os-search-more' }, 'Show more');
+      btn.addEventListener('click', function () { more(true); });
+      // the first passages: as many as stand in four files of texts (about 28 KB each), at most ten; in two files when the
+      // question itself was long, so that a first search stays under 0.5 MB; then more at a time
+      function more(focus) {
+        if (busy) return;
+        busy = true;
+        var g = groups[0].length ? 0 : 1, n = x.L.few(groups[g], last ? 8 : r.files > 9 ? 2 : 4, last ? 20 : 10), first = null;
+        return x.L.read(groups[g].slice(0, n)).then(function (rows) {
+          if (me !== sTurn) return;
+          groups[g] = groups[g].slice(n);
+          rows.forEach(function (u) {
+            var src = x.show.excerpt(u.src, r.marks), en = x.show.excerpt(u.en, r.marks), s = (he ? src.n || !en.n : !en.n && src.n) ? src : en;
+            var head = (g && r.total ? 'Some of the words · ' : '') + u.chapter;
+            if (head !== last) { last = head; sOut.insertBefore(el('h3', { 'class': 'os-search-ch' }, head), btn.parentNode ? btn : null); }
+            var a = el('a', { 'class': 'os-search-hit', href: base + u.page + '#' + (u.id || ':~:text=' + encodeURIComponent(s.hit).replace(/-/g, '%2D')) });
+            if (u.id && s.hit) a.setAttribute('data-find', x.show.toFind(u, s.hit, r.marks).replace(/"page":"[^"]*"/, '"page":' + JSON.stringify(base + u.page)));
+            var t = el('span', { 'class': 'os-search-sn' });
+            if (s === src && /[א-תܐ-݊]/.test(s.hit || u.src.slice(0, 200))) { t.lang = 'he'; t.dir = 'rtl'; }
+            t.appendChild(s.f);
+            a.appendChild(t);
+            sOut.insertBefore(a, btn.parentNode ? btn : null);
+            first = first || a;
+          });
+          if (groups[0].length + groups[1].length) sOut.appendChild(btn); else { btn.remove(); sMore = null; }
+          if (focus && first) first.focus();
+          busy = false;
+        }, function (e) { busy = false; if (!last) throw e; sMsg.textContent = 'More passages did not load. Try again.'; });
+      }
+      sMore = more;
+      if (r.total + r.some.length) return more();
+    }
+    // letter by letter in the whole text of the work, also inside words
+    function sRunAll() {
+      var raw = sIn.value.trim(), q = sNorm(raw).replace(/\s+/g, ' '), me = ++sTurn;
+      sOut.innerHTML = ''; sMore = null; sIns.hidden = true;
       sFetch().then(function () {
-        if (sNorm(sIn.value.trim()).replace(/\s+/g, ' ') !== q) return;   // the reader typed more
-        var he = /[א-ת]/.test(q), hits = [], total = 0, pages = {};
+        if (me !== sTurn) return;   // the reader typed more
+        var he = /[א-ת]/.test(q), hits = [], total = 0;
         sData.u.forEach(function (u) {
           var inEn = !he && u[5].indexOf(q) >= 0, inSrc = u[6].indexOf(q) >= 0;
           if (!inEn && !inSrc) return;
-          total++; pages[u[0]] = 1;
+          total++;
           if (hits.length < S_MAX) hits.push([u, inEn]);
         });
-        sMsg.textContent = total ? total + (total === 1 ? ' place' : ' places') + ' in ' + Object.keys(pages).length +
-          (Object.keys(pages).length === 1 ? ' part' : ' parts') + ' of ' + sName + (total > S_MAX ? '; the first ' + S_MAX + ' are shown' : '')
-          : 'Not found in ' + sName + '. Hebrew is compared without points; try one word, or part of a word.';
+        sMsg.textContent = total ? sCount(total) + ' of ' + sName + (total === 1 ? ' has' : ' have') + ' these letters, also inside words' + (total > S_MAX ? '; the first ' + S_MAX + ' are shown' : '') + '.'
+          : 'These letters are not in ' + sName + '. Hebrew is compared without points; try one word, or part of a word.';
         var last = -1, frag = document.createDocumentFragment();
         hits.forEach(function (h) {
           var u = h[0], ch = sData.ch[u[0]], sn = sSnip(h[1] ? u[2] : u[3], q);
@@ -298,7 +366,7 @@
         });
         sOut.appendChild(frag);
         sOut.scrollTop = 0;
-      });
+      }, function () {});
     }
     function sOpen(open) {
       if (open) {
@@ -309,19 +377,21 @@
       }
       sBox.hidden = !open;
       sBtn.setAttribute('aria-expanded', String(open));
-      if (open) { sIn.focus(); sIn.select(); sFetch(); }
+      if (open) { sIn.focus(); sIn.select(); sOpenLib().catch(function () {}); }
     }
     sBtn.addEventListener('click', function () { sOpen(sBox.hidden); });
-    sIn.addEventListener('input', function () { sAllTo(); clearTimeout(sTimer); sTimer = setTimeout(sRun, 220); });
+    sIn.addEventListener('input', function () { sAllTo(); clearTimeout(sTimer); sTimer = setTimeout(sRun, 350); });
     sIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { clearTimeout(sTimer); sRun(); } });
     // the place found: the unit comes to the middle of the screen and the words are marked in it
-    function sShow() {
-      var f = null;
-      try { f = JSON.parse(sessionStorage.getItem('os-find') || 'null'); sessionStorage.removeItem('os-find'); } catch (e) {}
+    var sFound = null;
+    function sShow(again) {
+      var f = again || null;
+      if (!f) try { f = JSON.parse(sessionStorage.getItem('os-find') || 'null'); sessionStorage.removeItem('os-find'); } catch (e) {}
       if (!f || location.pathname.replace(/\/$/, '/index.html') !== f.page.replace(/\/$/, '/index.html')) return;
       var box = document.getElementById(f.id);
       if (!box) return;
-      Array.prototype.forEach.call(document.querySelectorAll('mark.os-found'), function (m) {
+      sFound = f;
+      if (!again) Array.prototype.forEach.call(document.querySelectorAll('mark.os-found'), function (m) {
         m.replaceWith(document.createTextNode(m.textContent));
       });
       var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [], n;
@@ -329,7 +399,8 @@
       // f.q: the words side by side, as found; f.w (from the library search): each word found, marked wherever it stands
       var letter = /[\p{L}\p{N}]/u, best = null, bestIn = null;
       nodes.forEach(function (t) {
-        if (!t.parentNode || t.parentNode.closest('script,style,button')) return;
+        if (!t.parentNode || t.parentNode.closest('script,style,button:not(.os-vref)' + (again ? ',mark' : ''))) return;   // a verse reference is a button
+        if (again && !t.parentNode.closest('.os-vref')) return;
         var m = sMap(t.data), s = m[0], at = s.indexOf(f.q), hits = [];
         (f.w || []).forEach(function (x) {
           for (var i = s.indexOf(x); x && i >= 0; i = s.indexOf(x, i + x.length)) {
@@ -350,6 +421,7 @@
           if (at >= 0 && h[0] >= at && h[0] < at + f.q.length && (!best || bestIn === t)) { best = mk; bestIn = t; }  // the first place
         });
       });
+      if (again) return;
       box.classList.add('os-found-in');
       // to the best place, and again after the load (the browser or the sentence view goes to the address then),
       // unless the reader has scrolled
@@ -360,15 +432,18 @@
       setTimeout(go, 60);
       if (document.readyState !== 'complete') addEventListener('load', function () { setTimeout(go, 60); });
     }
+    sOut.addEventListener('scroll', function () { if (sMore && sOut.scrollTop + sOut.clientHeight > sOut.scrollHeight - 200) sMore(); }, { passive: true });
     sOut.addEventListener('click', function (e) {
       var a = e.target.closest('a');
       if (!a) return;
       var f = a.getAttribute('data-find');
       if (f) { try { sessionStorage.setItem('os-find', f); } catch (x) {} }
       sOpen(false);
-      if (f && a.pathname === location.pathname) setTimeout(sShow, 30);   // the same page: no load follows
+      if (f && a.pathname === location.pathname) setTimeout(function () { sShow(); }, 30);   // the same page: no load follows
     });
     sShow();
+    // os-verses.js writes the references of the page new, a little later; the marks in them are made again
+    document.addEventListener('os-refs', function () { if (sFound) sShow(sFound); });
     document.addEventListener('click', function (e) {
       if (!sBox.hidden && !sBox.contains(e.target) && !sBtn.contains(e.target)) sOpen(false);
     });

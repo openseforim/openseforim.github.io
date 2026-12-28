@@ -565,6 +565,10 @@ mark.os-found{background:color-mix(in srgb,var(--os-accent) 38%,transparent);col
 .os-search-head span{margin-left:.5em;padding:1px 7px;border:1px solid var(--os-line);border-radius:10px;font-size:.72rem;color:var(--os-muted);white-space:nowrap}
 .os-search-foot{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--os-line);font:500 .76rem/1.4 system-ui,sans-serif;color:var(--os-muted)}
 html:not(#os) .os-search-foot a{color:var(--os-accent)}
+.os-search-foot button,.os-search-more{padding:5px 10px;border:1px solid var(--os-line);border-radius:6px;background:transparent;color:var(--os-fg);font:500 .76rem/1.4 system-ui,sans-serif;cursor:pointer}
+.os-search-foot{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.os-search-foot button[hidden]{display:none}
+.os-search-more{display:block;margin:10px auto 4px}
 @media (max-width:1420px){.os-strip .os-search-scope{display:none}}
 
 /* ---- Display > Notes > In the margin: a note beside its line (os-verses.js) ---- */

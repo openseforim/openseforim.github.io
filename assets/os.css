@@ -694,6 +694,12 @@ html.os-passage-on .os-top{display:none}
 @media print{.os-npop,.os-top{display:none!important}}
 /* a note in Latin letters in a cell for Hebrew letters (Glikl: Kaufmann's German notes) */
 html:not(#os) .row>p.he[lang="de"][dir="ltr"]{text-align:left}
+/* home page: the search in all the works */
+.os-hm-s{display:flex;gap:8px;margin:26px 0 0}
+.os-hm-s :is(input,button){font:16px/1.3 var(--os-sans);height:44px;box-sizing:border-box;border-radius:8px}
+.os-hm-s input{flex:1 1 auto;min-width:0;padding:0 14px;border:1px solid var(--os-line);background:var(--os-card);color:var(--os-fg)}
+.os-hm-s button{flex:none;padding:0 18px;border:0;background:var(--os-accent);color:var(--os-bg);cursor:pointer}
+.os-hm-s :is(input,button):focus-visible{outline:2px solid var(--os-accent);outline-offset:2px}
 /* home page, 28-Dec-2026: the picture is a link and fades at its lower edge; the three cards show that they are links */
 .os-hero-i a{display:block;position:relative;border-radius:8px;overflow:hidden}
 .os-hero-i a::after{content:"";position:absolute;left:1px;right:1px;bottom:0;height:56px;background:linear-gradient(#fbfaf700,#fbfaf7);pointer-events:none}

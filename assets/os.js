@@ -87,6 +87,7 @@
   nav.appendChild(el('a', { href: '/#works' }, 'All works'));
   nav.appendChild(el('a', { href: '/next/', 'class': 'os-about' }, 'Planned'));
   nav.appendChild(el('a', { href: '/resources/', 'class': 'os-about' }, 'Resources'));
+  if (!slug) nav.appendChild(el('a', { href: '/search/', 'class': 'os-lsearch' }, 'Search'));  // a work has its own search button
   nav.appendChild(el('a', { href: '/about/', 'class': 'os-about' }, 'About'));
   nav.appendChild(el('a', { href: '/help/', 'class': 'os-about' }, 'Help'));
   Array.prototype.forEach.call(nav.querySelectorAll('a'), function (a) {
@@ -219,7 +220,12 @@
     var sHead = el('p', { 'class': 'os-search-head' });
     sHead.innerHTML = 'Search in <b>' + ital(TITLES[slug] || slug) + '</b> <span>this work only</span>';
     var sFoot = el('p', { 'class': 'os-search-foot' });
-    sFoot.innerHTML = 'The other works are not searched. Open another work from <a href="/#works">All works</a> to search in it.';
+    // the search in all the works (repository openseforim/search) takes over what is typed here
+    var sAll = el('a', { href: '/search/' }, 'Search in all the works →');
+    sFoot.appendChild(sAll);
+    sAll.addEventListener('mousedown', function () { sAllTo(); });
+    sAll.addEventListener('focus', function () { sAllTo(); });
+    function sAllTo() { var v = sIn.value.trim(); sAll.href = '/search/' + (v ? '?q=' + encodeURIComponent(v) : ''); }
     sIn.setAttribute('aria-label', 'Search in ' + sName + ' (this work only)');
     sBox.appendChild(sHead); sBox.appendChild(sIn); sBox.appendChild(sMsg); sBox.appendChild(sOut); sBox.appendChild(sFoot);
     document.body.appendChild(sBox);
@@ -306,7 +312,7 @@
       if (open) { sIn.focus(); sIn.select(); sFetch(); }
     }
     sBtn.addEventListener('click', function () { sOpen(sBox.hidden); });
-    sIn.addEventListener('input', function () { clearTimeout(sTimer); sTimer = setTimeout(sRun, 220); });
+    sIn.addEventListener('input', function () { sAllTo(); clearTimeout(sTimer); sTimer = setTimeout(sRun, 220); });
     sIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { clearTimeout(sTimer); sRun(); } });
     // the place found: the unit comes to the middle of the screen and the words are marked in it
     function sShow() {
@@ -574,7 +580,7 @@
     marginSay();
   }
   var moreLinks = el('p', { 'class': 'os-disp-links' });
-  [['/about/', 'About'], ['/help/', 'Help'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
+  [['/search/', 'Search all works'], ['/about/', 'About'], ['/help/', 'Help'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
     moreLinks.appendChild(el('a', { href: x[0] }, x[1]));
   });
   panel.appendChild(moreLinks);

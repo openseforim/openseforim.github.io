@@ -265,6 +265,10 @@ def landing(works):
     </div>
     <figure class="os-hero-i"><a href="/maagal-tov/full-09.html#fr84-1" aria-label="Open this page of the Ḥida’s diary"><img src="/assets/home-reader.webp" srcset="/assets/home-reader-600.webp 600w, /assets/home-reader.webp 1200w" sizes="(max-width: 760px) 92vw, 560px" fetchpriority="high" alt="A reader page in the sentence view: each sentence of the Ḥida’s Hebrew diary beside its English, at his visit to Venice in 1776" width="1200" height="677"></a></figure>
   </section>
+  <form class="os-hm-s" role="search" action="/search/">
+    <input name="q" type="search" dir="auto" autocomplete="off" enterkeyhint="search" placeholder="Search inside all the works" aria-label="Search inside all the works">
+    <button type="submit">Search</button>
+  </form>
   <h2 class="os-ways-h">Find your way in</h2>
   <ul class="os-ways">{ways}</ul>
   <div class="os-ed"><span class="os-av" aria-hidden="true">EB</span><p><b>Edited by Ezra Brand,</b> who chooses the works and checks the editions. The English is made with AI models from named printed editions, and it is open to correction. <a href="/about/">About the project</a></p></div>
@@ -620,6 +624,7 @@ def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
             for rel in ("", "about/", "help/", "next/", "resources/")]
+    urls.append(("https://openseforim.org/search/", "2026-12-28"))   # the library search: its own repository
     old_map = HERE / "sitemap.xml"
     old = SM_LINE.findall(old_map.read_text(encoding="utf-8")) if old_map.exists() else []
     old_date = dict(old)

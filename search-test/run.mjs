@@ -64,7 +64,7 @@ for (const m of ['own', 'pf-raw', 'pf-prep']) for (const q of qs) {
     if (m === 'own') {
       const { ownSearch } = await import('/own.js');
       const s = await ownSearch('/own/'), x = await s.search(text, 10);
-      window.__all = async () => Promise.all(x.all.slice(0, 1000).map(y => s.id(y[0])));
+      window.__all = async () => Promise.all(x.all.slice(0, 1000).map(y => x.id(y[0])));
       return { ms: performance.now() - t, total: x.total, top: x.hits.map(h => h.id) };
     }
     const pf = await import(`/${m}/pagefind.js`);

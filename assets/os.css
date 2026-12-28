@@ -714,3 +714,20 @@ html:not(#os) a.os-self{position:relative;color:var(--os-muted);text-decoration:
 html:not(#os) a.os-self::before{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%)}
 html:not(#os) a.os-self:hover,html:not(#os) a.os-self:focus-visible{color:var(--os-accent)}
 @media print{a.os-self{display:none!important}}
+
+/* /contents/ (contents_page.py): every work with its chapters */
+.os-ct [hidden]{display:none!important}
+.os-ct-sec{margin:0 0 34px}
+.os-ct-find{position:sticky;top:var(--os-bar-h,0px);z-index:2;background:var(--os-bg);margin:18px 0 0;padding:10px 0}
+.os-ct-find input{font:16px/1.3 var(--os-sans);height:44px;width:min(100%,26rem);box-sizing:border-box;padding:0 14px;border:1px solid var(--os-line);border-radius:8px;background:var(--os-card);color:var(--os-fg)}
+.os-ct-find input:focus-visible{outline:2px solid var(--os-accent);outline-offset:2px}
+.os-ct-find span{font:13px/1.6 var(--os-sans);color:var(--os-muted);margin-left:8px}
+.os-ct .grp{scroll-margin-top:8rem}
+.os-ct .os-cat-h{scroll-margin-top:8rem;margin-top:0;border-bottom:0}
+.os-ct-one a{display:flex;flex-direction:column;gap:2px;padding:14px 0;text-decoration:none}
+html:not(#os) .os-ct-one .vt::after{content:none}
+html:not(#os) .os-ct-one.grp.flat{padding-bottom:0}
+.os-ct-go{font:14px/1.6 var(--os-sans);margin:0 0 6px}
+html:not(#os) .os-ct .os-toc h3.os-ct-g{font:600 1.05rem/1.4 var(--os-serif);letter-spacing:0;text-transform:none;color:var(--os-fg);margin:18px 0 4px}
+.os-ct h4{font:600 12px/1.4 var(--os-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--os-muted);margin:14px 0 4px}
+.os-ct-s,.os-ct .cnt{color:var(--os-muted);font:13px/1.6 var(--os-sans)}

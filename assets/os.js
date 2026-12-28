@@ -678,7 +678,7 @@
     marginSay();
   }
   var moreLinks = el('p', { 'class': 'os-disp-links' });
-  [['/search/', 'Search all works'], ['/about/', 'About'], ['/help/', 'Help'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
+  [['/search/', 'Search all works'], ['/contents/', 'All contents'], ['/about/', 'About'], ['/help/', 'Help'], ['/next/', 'Planned works'], ['/resources/', 'Resources']].forEach(function (x) {
     moreLinks.appendChild(el('a', { href: x[0] }, x[1]));
   });
   panel.appendChild(moreLinks);

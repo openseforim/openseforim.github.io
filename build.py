@@ -23,6 +23,7 @@ from datetime import date
 from pathlib import Path
 
 from oskit import titles
+import contents_page
 sys.stdout.reconfigure(encoding="utf-8")
 
 HERE = Path(__file__).resolve().parent
@@ -272,15 +273,24 @@ def card(w):
             f'<span class="sm">{ital(w.get("summary", ""))}</span></a></li>')
 
 
-def landing(works):
+def by_subject(works):
+    """[(subject, its works from the oldest to the newest)], for the home page and /contents/."""
     by = {w["slug"]: w for w in works}
     listed = {s for _, slugs in GROUPS for s in slugs}
     groups = [(t, [by[s] for s in slugs if s in by]) for t, slugs in GROUPS]
     groups.append(("Other", [w for w in works if w["slug"] not in listed]))
-    # in each subject, from the oldest work to the newest
+    return [(t, sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999))) for t, ws in groups if ws]
+
+
+def write_contents(works, network=True):
+    contents_page.write(works, HERE, LIVE, by_subject(works), home_facts, ital, FOOT, network)
+
+
+def landing(works):
+    groups = by_subject(works)
     sections = "\n".join(f'  <h2 class="os-cat-h">{e(t)}<span class="n">{len(ws)}</span></h2>\n  <ul class="os-cat-list">\n'
-                         + "\n".join(card(w) for w in sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999)))
-                         + "\n  </ul>" for t, ws in groups if ws)
+                         + "\n".join(card(w) for w in ws)
+                         + "\n  </ul>" for t, ws in groups)
     facts = [home_facts(w) for w in works]
     st_opts = "".join(f'<option value="{k}">{name} ({n})</option>' for k, name in
                       (("complete", "Complete"), ("selected", "Selected chapters"), ("progress", "In progress"), ("sample", "Prototype"))
@@ -335,7 +345,7 @@ def landing(works):
   <div id="os-cat" data-periods="{periods}">
 {sections}
   </div>
-  <p class="os-hm-more"><a href="/about/">How the editions are made</a> · <a href="/help/">Help and corrections</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
+  <p class="os-hm-more"><a href="/contents/">All works with their chapters</a> · <a href="/about/">How the editions are made</a> · <a href="/help/">Help and corrections</a> · <a href="/next/">Planned works</a> · <a href="/resources/">Open scans and texts elsewhere</a></p>
 </main>
 {FOOT}
 </body></html>
@@ -391,8 +401,8 @@ def write_profile(works):
 
 
 FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><p>Open Seforim — open readers for Hebrew '
-        'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/help/">Help</a> · <a href="/next/">Planned works</a> · '
-        '<a href="/resources/">Resources</a> · '
+        'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/help/">Help</a> · <a href="/contents/">All contents</a> · '
+        '<a href="/next/">Planned works</a> · <a href="/resources/">Resources</a> · <a href="/data/">Data and AI</a> · '
         '<a href="https://www.ezrabrand.com/">ezrabrand.com</a> · <a href="https://github.com/openseforim">GitHub</a></p></div></div></footer>')
 
 # ---- /next/: planned and proposed works, from the openseforim/candidates repo (local clone ..\openseforim-candidates)
@@ -680,7 +690,7 @@ def write_sitemap(urls):
 def sitemap(works):
     site_dates = commit_dates(HERE)
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
-            for rel in ("", "about/", "help/", "next/", "resources/")]
+            for rel in ("", "about/", "help/", "contents/", "next/", "resources/")]
     urls.append(("https://openseforim.org/search/", "2026-12-28"))   # the library search: its own repository
     urls.append(("https://openseforim.org/data/", "2026-12-28"))     # the guide for developers and AI agents: its own repository
     old_map = HERE / "sitemap.xml"
@@ -831,6 +841,7 @@ if __name__ == "__main__":
         (HERE / "llms.txt").write_text(llms_txt(ws), encoding="utf-8", newline="\n")
         write_titles(ws)
         write_next(ws)
+        write_contents(ws)
         refresh_sitemap(ws)
         subprocess.run([sys.executable, "-m", "oskit.postbuild", "", str(HERE)], check=True)
         sys.exit(0)
@@ -854,6 +865,7 @@ if __name__ == "__main__":
     (HERE / "llms.txt").write_text(llms_txt(ws), encoding="utf-8", newline="\n")
     print(f"index.html, llms.txt: {len(ws)} works", flush=True)
     write_next(ws)
+    write_contents(ws, network=False)  # the lists come from the live pages: the daily next.yml reads them
     res = json.loads((HERE / "resources.json").read_text(encoding="utf-8"))
     (HERE / "resources").mkdir(exist_ok=True)
     (HERE / "resources" / "index.html").write_text(resources_page(res), encoding="utf-8")

@@ -11,6 +11,7 @@
 # build, python -m oskit.lastmod): a new page of a reader is in the sitemap within a day, and <lastmod> is the day
 # the page's text changed. A reader that has no lastmod.json yet (an older kit) keeps its sitemap lines.
 # Downloads and the search index still need the local build (they are made from the built pages).
+# The same run writes /contents/ (every work with its chapters, contents_page.py) from the live home page of each work.
 # After a commit of this workflow, fetch before the next local build of the site.
 name: next
 on:
@@ -46,7 +47,7 @@ jobs:
       - name: Commit when the page changed
         working-directory: openseforim-site
         run: |
-          git add next/index.html next/candidates.json index.html llms.txt works.json assets/os.js sitemap.xml
+          git add contents/index.html contents/toc.json next/index.html next/candidates.json index.html llms.txt works.json assets/os.js sitemap.xml
           if git diff --cached --quiet; then
             echo "No change of the home page or /next/." >> "$GITHUB_STEP_SUMMARY"
             exit 0

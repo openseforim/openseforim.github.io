@@ -1,0 +1,36 @@
+# A test of two search methods (branch search-test only; it publishes nothing).
+name: search-test
+on:
+  push:
+    branches: [search-test]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: search-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Passages of the five works, from the live site
+        run: |
+          mkdir -p data
+          for w in tahkemoni weiss maagal-tov arukh krauss-lehnwoerter; do curl -sSf --compressed -o data/$w.json https://openseforim.org/$w/search.json; done
+          ls -la data
+      - run: python truth.py && python build_own.py
+      - run: npm init -y > /dev/null && npm install --no-audit --no-fund pagefind@1 playwright-core@1 && npx pagefind --version
+      - run: node run.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results
+          path: |
+            search-test/results.json
+            search-test/results.md
+            search-test/truth.json

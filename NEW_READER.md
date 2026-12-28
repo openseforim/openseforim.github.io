@@ -305,6 +305,11 @@ not copy a function that is in the kit. When a reader needs something of its own
 - [ ] Read `git diff --stat` before committing: only the new work, `index.html`, `works.json`, `sitemap.xml`,
       `assets/os.js` and EPUB dates should change. Changes in other works' txt or TEI files mean a regression.
 - [ ] Candidates: `status: started` and `reader:` URL, no `queue` and no `stage` line; run `py -3.13 tools/check.py --roadmap` there; push. /next/ is rebuilt by `py -3.13 build.py --next` here, or each day by the workflow `next`.
+- [ ] Reading tools (28-Dec-2026): `tools\reading_test.js` on three pages at 390, 768 and 1440 px: each note mark opens its note in place, a passage has its link and citation on a phone too, and nothing moves the page.
+      A new form of note mark needs a line in `os.js` (`noteBox`).
+- [ ] The source has its true language tag (`yi`, `la`, `syr`, `de`), not `he` for every text from right to left.
+- [ ] The status word is one of four: *Complete*, *Selected chapters*, *In progress*, *Prototype*. *Complete* = the whole work, or the whole work without a section that the label names.
+- [ ] "Before you read" on the index page: three to five sentences: what the book is, how it is built, what a new reader must know.
 - [ ] Check live after the Pages builds: rows, links, notes, canonical URL, the row on the home page (subject, status, language), /next/, downloads.
 
 ## 8. After publishing

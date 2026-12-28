@@ -84,6 +84,33 @@
   },
   {
     "schema": 1,
+    "slug": "golden-age-poems",
+    "order": 40,
+    "kind": "translation",
+    "title": "*Sha'ar ha-Shir*",
+    "short_title": "*Sha'ar ha-Shir*",
+    "title_he": "שער השיר",
+    "author": "Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · 11 poems by 4 poets",
+    "start": "part-01.html",
+    "start_label": "Samuel ha-Nagid",
+    "summary": "Wine, love, war and grief: famous worldly poems of the Hebrew Golden Age, with an English translation line by line.",
+    "base_edition": {
+      "label": "Brody and Albrecht, Sha'ar ha-Shir, 1906; text from Project Ben-Yehuda",
+      "scan_url": "https://archive.org/details/newhebrewschoolo00brod"
+    },
+    "method": "Line-aligned Hebrew and English; the typed Hebrew text compared with the scan.",
+    "cite": "*Secular Hebrew Poems of Medieval Spain* (*Sha'ar ha-Shir*), Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/golden-age-poems/",
+    "repo": "https://github.com/openseforim/golden-age-poems",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "tahkemoni",
     "order": 25,
     "kind": "translation",

@@ -11,6 +11,7 @@
   "use strict";
   if (window.__osVerses) return;
   window.__osVerses = true;
+  if (window.osRefEarly) document.removeEventListener("click", window.osRefEarly);  // os.js held the clicks until now
 
   var BOOKS = {
     "Gen": "Genesis", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers", "Deut": "Deuteronomy",
@@ -503,4 +504,6 @@
     ".os-vpop.os-vpop-sheet{position:fixed;left:8px;right:8px;bottom:8px;top:auto;z-index:1000}" +
     ".os-vpop-sheet .os-vpop-body{max-height:45vh}";
   document.head.appendChild(css);
+  var early = window.osRefWaiting;
+  if (early && early.isConnected && early.classList.contains("os-vref")) open(early);
 })();

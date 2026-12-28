@@ -146,10 +146,18 @@ html:not(.os-own-palette):not(#os-none) :is(h1,h2,h3,h4):is(.he,.sub-he,[lang="h
 .os-foot .os-status{display:inline-block;background:var(--os-badge);color:var(--os-fg);border-radius:4px;padding:0 7px;font-size:12px}
 .os-foot .os-copy{font:12px/1.4 var(--os-sans);color:var(--os-fg);background:var(--os-card);border:1px solid var(--os-line);border-radius:4px;padding:3px 10px;margin:0 0 8px;cursor:pointer}
 .os-foot .os-copy:hover{border-color:var(--os-accent)}
-.os-passage{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:50;max-width:calc(100vw - 24px);
-  display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:8px 10px 8px 14px;border-radius:8px;
-  background:var(--os-card);color:var(--os-fg);border:1px solid var(--os-line);box-shadow:0 4px 18px rgba(0,0,0,.18);
-  font:13px/1.4 var(--os-sans)}
+/* the bar of a passage: one line at the lower edge, with room for it under the text */
+.os-passage{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:6px 10px;
+  padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--os-card);color:var(--os-fg);border-top:1px solid var(--os-line);
+  box-shadow:0 -2px 12px rgba(0,0,0,.1);font:13px/1.4 var(--os-sans)}
+.os-passage>*{flex:none}
+.os-passage .os-passage-label{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+html.os-passage-on:not(#os-none) body{padding-bottom:64px}
+html.os-scan-on .os-passage{right:var(--os-scan-w)}
+@media (max-width:999px){html.os-scan-on .os-passage{right:0}}
+@media (max-width:560px){.os-passage{flex-wrap:wrap;justify-content:flex-start;padding-left:10px;padding-right:10px}
+  .os-passage .os-passage-label{flex:1 0 calc(100% - 60px);max-width:calc(100% - 60px)}.os-passage .os-passage-x{order:-1;margin-left:auto}
+  .os-passage .os-passage-label{order:-2}.os-passage .os-copy{padding:8px 10px}html.os-passage-on:not(#os-none) body{padding-bottom:110px}}
 .os-passage .os-copy{font:12px/1.4 var(--os-sans);color:var(--os-fg);background:var(--os-bg);border:1px solid var(--os-line);border-radius:4px;padding:3px 10px;cursor:pointer}
 .os-passage .os-copy:hover{border-color:var(--os-accent)}
 .os-passage-x{background:none;border:0;color:var(--os-muted);font-size:18px;line-height:1;cursor:pointer;padding:0 4px}
@@ -644,3 +652,42 @@ html:not(#os) .row:hover>a.ln,html:not(#os) a.ln:hover,html:not(#os) a.ln:focus-
 html[data-os-tr] .nl[data-tr]::after{content:" [" attr(data-tr) "]";position:static;display:inline;width:auto;max-width:none;padding:0;border-radius:0;background:none;box-shadow:none;color:var(--muted,#777);font:inherit;font-size:.88em;text-align:inherit;white-space:normal;unicode-bidi:isolate}
 html[data-os-tr] .nl[data-tr]{border-bottom:0;cursor:inherit}
 .nl[data-tr]{unicode-bidi:isolate}  /* two Syriac words with " = " between them keep their order in the English line */
+
+/* ---- a note opens at its place (os.js) ---- */
+.os-npop{position:absolute;z-index:890;background:var(--os-bg);color:var(--os-fg);border:1px solid var(--os-line);border-radius:8px;
+  box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 14px 10px;font:.95rem/1.55 var(--os-serif);text-align:left}
+.os-npop:focus{outline:none}
+.os-npop-h{display:flex;gap:14px;align-items:center;font:.8rem/1.4 var(--os-sans);color:var(--os-muted)}
+.os-npop-h b{color:var(--os-fg)}
+html:not(#os) .os-npop-go{color:var(--os-accent);text-decoration:none;padding:4px 0}
+html:not(#os) .os-npop-go:hover{text-decoration:underline}
+.os-npop-x{margin-left:auto;background:none;border:0;color:var(--os-muted);font-size:1.25rem;line-height:1;min-width:28px;min-height:28px;cursor:pointer}
+.os-npop-body{max-height:min(50vh,380px);overflow:auto;overflow-wrap:anywhere;margin-top:4px}
+.os-npop-body p{margin:.35em 0;font-size:1em;line-height:1.55}
+.os-npop-body p.he[dir="rtl"]{font-family:var(--os-he,"Noto Serif Hebrew",serif);font-size:1.12em;line-height:1.7;text-align:right}
+.os-npop-body p.he:not([dir="rtl"]){text-align:left;font-family:inherit;font-size:.95em;line-height:1.5;color:var(--os-muted)}
+.os-npop.os-npop-sheet{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:990}
+.os-npop-sheet .os-npop-body{max-height:45vh}
+@media (pointer:coarse){.os-npop-x{min-width:40px;min-height:40px}html:not(#os) .os-npop-go{padding:10px 0}}
+/* a note mark is small: the area that takes the tap is larger than the mark, the line stays as it is */
+html:not(#os) :is(main a.warn[href^="#n"],main sup a[href^="#"],main a.fn[href^="#"]){position:relative}
+html:not(#os) :is(main a.warn[href^="#n"],main sup a[href^="#"],main a.fn[href^="#"])::before{content:"";position:absolute;
+  left:50%;top:50%;width:max(100%,26px);height:26px;transform:translate(-50%,-50%)}
+/* ---- a phone: the number of a passage is a small button at the end of the passage ---- */
+@media (max-width:720px){
+  html.os-ln-all:not(#os) main .row>a.ln.os-pn,
+  html.os-ln-tap:not(#os) main .row.os-tapped>a.ln.os-pn{display:inline-block;order:9;grid-row:auto;justify-self:end;align-self:flex-end;
+    position:static;width:auto;min-height:28px;box-sizing:border-box;margin:4px 0 2px;padding:5px 10px;border:1px solid var(--os-line);border-radius:6px;
+    background:var(--os-card);color:var(--os-muted);font:12px/1.4 var(--os-sans);text-align:center;opacity:1}
+  html.os-ln-all:not(#os) main .row>a.ln.os-pn::after,
+  html.os-ln-tap:not(#os) main .row.os-tapped>a.ln.os-pn::after{content:" ⋯"}
+}
+/* ---- back to the top ---- */
+.os-top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:45;min-height:40px;padding:8px 14px;border:1px solid var(--os-line);
+  border-radius:20px;background:var(--os-card);color:var(--os-fg);font:13px/1.4 var(--os-sans);box-shadow:0 2px 10px rgba(0,0,0,.14);cursor:pointer}
+.os-top[hidden]{display:none}
+.os-top:hover{border-color:var(--os-accent)}
+html.os-scan-on .os-top{right:calc(var(--os-scan-w) + 14px)}
+@media (max-width:999px){html.os-scan-on .os-top{right:14px}}
+html.os-passage-on .os-top{display:none}
+@media print{.os-npop,.os-top{display:none!important}}

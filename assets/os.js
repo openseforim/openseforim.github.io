@@ -7,6 +7,7 @@
   var TITLES = /*TITLES*/{"meiri-avot-introduction": "Menaḥem ha-Meiri, *Introduction to Avot*", "emden": "*Megillat Sefer*", "immanuel": "*Maḥberot*", "tahkemoni": "*Taḥkemoni*", "maaseh-shimshon": "*Ma'aseh Shimshon*", "even-bohan": "*Even Boḥan*", "migdal-oz": "*Migdal Oz*", "la-yesharim-tehillah": "*La-Yesharim Tehillah*", "ari-nohem": "*Ari Nohem*", "tzitzat-novel-tzvi": "*Kitzur Tzitzat Novel Tzvi*", "maggid-meisharim": "*Maggid Meisharim*", "maagal-tov": "*Ma'agal Tov*", "meor-einayim": "*Me'or Einayim*", "weiss": "*Dor Dor ve-Dorshav*", "frankel-mevo": "*Mevo ha-Yerushalmi*", "iggerot-kenaot": "*Iggerot Kena'ot*", "frankel-darkhe": "*Darkhe ha-Mishnah*", "mishnat-eretz-yisrael": "*Mishnat Eretz Yisrael*", "kaftor-va-ferah": "*Kaftor va-Feraḥ*", "hyman": "*Toldot Tannaim ve-Amoraim*", "glikl": "*Zikhroynes*", "zunz-namen": "*Namen der Juden*", "krochmal-moreh": "*Moreh Nevukhei ha-Zeman*", "arukh": "*Arukh*", "zunz-vortraege": "*Die gottesdienstlichen Vorträge der Juden*", "geonic-glossaries": "*Geonic Glossaries*", "bochart": "*Hierozoicon*", "rapoport-toladot": "*Toladot*: Nathan of Rome", "lewysohn": "*Zoologie des Talmuds*", "loew": "*Flora der Juden*", "krauss-lehnwoerter": "*Lehnwörter*", "krauss-archaeologie": "*Talmudische Archäologie*", "barhebraeus": "*Chronography*", "defus": "Defus"}/*END*/;
   // GoatCounter site code (privacy-friendly page counts, no cookies). Empty = off.
   var GOATCOUNTER = 'openseforim';  // dashboard: https://openseforim.goatcounter.com/ (switched on 23-Nov-2026)
+  var REPORT_MAIL = '';  // the address for corrections by e-mail (site issue 49). Empty = no e-mail link.
   var KEY = 'os-theme';
   var OLD_KEYS = ['ms-theme', 'me-theme', 'bh-theme', 'lz-theme'];
   var root = document.documentElement;
@@ -788,6 +789,11 @@
     return work.repo + '/issues/new?template=correction.yml&title=' + encodeURIComponent(title) +
       '&passage=' + encodeURIComponent(url);
   }
+  // the same report as an e-mail, for a reader with no GitHub account
+  function mailUrl(where, url) {
+    return 'mailto:' + REPORT_MAIL + '?subject=' + encodeURIComponent('Correction: ' + plain(work.short_title || work.title) + ': ' + where) +
+      '&body=' + encodeURIComponent('Passage: ' + url + '\n\nWhat is wrong:\n\nWhat it should be:\n');
+  }
   function passageLabel(t, id) {
     if (t.getAttribute('data-label')) return t.getAttribute('data-label');
     var m;
@@ -814,7 +820,7 @@
     return b;
   }
   function showPassage(onLoad) {
-    if (bar) { bar.remove(); bar = null; }
+    closePassage();
     if (reportLink && work && work.repo) {
       var ch0 = chapterTitle();
       reportLink.href = issueUrl(ch0 || 'whole work', location.origin + location.pathname);
@@ -829,25 +835,39 @@
     var c = plain(work.cite || work.title) + '. ' + (ch ? ch + ', ' : '') + label + '. ' + url + ' (accessed ' + today() + ').' +
       (work.doi ? ' https://doi.org/' + work.doi : '');
     bar = el('div', { 'class': 'os-passage', role: 'region', 'aria-label': 'Cite this passage' });
-    bar.appendChild(el('span', { 'class': 'os-passage-label' }, 'This passage: ' + (ch ? ch + ', ' : '') + label));
+    bar.appendChild(el('span', { 'class': 'os-passage-label', title: (ch ? ch + ', ' : '') + label },
+      label.charAt(0).toUpperCase() + label.slice(1)));
     bar.appendChild(copyBtn('Copy citation', c));
     bar.appendChild(copyBtn('Copy link', url));
     if (work.repo) {
       var where = (ch ? ch + ', ' : '') + label;
       var rl = el('a', { 'class': 'os-copy os-report', href: issueUrl(where, url), target: '_blank', rel: 'noopener' }, 'Report a mistake');
       bar.appendChild(rl);
+      if (REPORT_MAIL) bar.appendChild(el('a', { 'class': 'os-copy os-report', href: mailUrl(where, url) }, 'Report by e-mail'));
       if (reportLink) reportLink.href = issueUrl(where, url);
     }
     var x = el('button', { type: 'button', 'class': 'os-passage-x', 'aria-label': 'Close' }, '×');
-    x.addEventListener('click', function () { bar.remove(); bar = null; });
+    x.addEventListener('click', closePassage);
     bar.appendChild(x);
     document.body.appendChild(bar);
+    root.classList.add('os-passage-on');  // os.css: room under the text, so that the bar covers none of it
   }
   // references in [gray brackets] or Sefaria links: a click shows the text (assets/os-verses.js, loaded only when needed)
   if (document.querySelector('span.ref, a.ref[href*="sefaria.org/"], a.ref[data-ref]')) {
     var vs = document.createElement('script');
     vs.src = '/assets/os-verses.js';
     vs.defer = true;
+    // a click on a Sefaria link before that file has come: wait for it, do not leave the page
+    window.osRefEarly = function (ev) {
+      var a = ev.target.closest && ev.target.closest('a.ref[href*="sefaria.org/"], a.ref[data-ref]');
+      if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      ev.preventDefault(); window.osRefWaiting = a;
+    };
+    document.addEventListener('click', window.osRefEarly);
+    vs.onerror = function () {
+      document.removeEventListener('click', window.osRefEarly);
+      if (window.osRefWaiting) location.href = window.osRefWaiting.href;
+    };
     document.head.appendChild(vs);
   }
 
@@ -873,7 +893,7 @@
   // The bar opens only when the reader asks for this passage: a permalink (a link inside its own target,
   // such as a paragraph number) is clicked, or the page opens at a passage address. Footnote jumps, the
   // jump back from a note, and Back/Forward do not open it.
-  function closePassage() { if (bar) { bar.remove(); bar = null; } }
+  function closePassage() { if (bar) { bar.remove(); bar = null; } root.classList.remove('os-passage-on'); }
   function isPassage(t) {
     return t && !t.matches('a, sup, span, li') && !t.closest('ol, ul, aside, .notes, footer, .os-foot, nav');
   }
@@ -885,8 +905,14 @@
   });
   document.addEventListener('click', function (e) {
     var l = e.target.closest && e.target.closest('a[href^="#"]');
+    if (bar && !bar.contains(e.target) && !l) closePassage();
     if (!l) return;
     lastLink = l;
+    var own = document.getElementById(decodeURIComponent(l.getAttribute('href').slice(1)));
+    if (own && own.contains(l) && isPassage(own)) {  // the browser scrolls the passage to its scroll margin: that is where it is now
+      own.style.scrollMarginTop = (own.getBoundingClientRect().top - (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0)) + 'px';
+      setTimeout(function () { own.style.scrollMarginTop = ''; }, 400);
+    }
     if (l.getAttribute('href') === location.hash) {  // same anchor clicked again: no hashchange
       lastLink = null;
       var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
@@ -931,6 +957,130 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll('a[href*="/issues/new"]'), newTab);
   document.addEventListener('click', function (ev) { newTab(ev.target.closest && ev.target.closest('a[href]')); }, true);
+
+  // ---- a note opens at its place ----
+  // A click on a note mark shows the note in a box at the mark (on a phone: a sheet at the lower edge), so the reader
+  // keeps their place. The list of notes at the end of the page stays, and the box has a link to it. The readers have
+  // these marks: a.warn (#n7), sup > a (#fn-7, #tn-a), a.fn (#en-n7, #de-n7). A page without scripts, and a click with
+  // Ctrl, Shift or Cmd, follow the link as before.
+  var npop = null, nmark = null;
+  function noteBox(a) {   // the element that holds the note of a mark; null = this link is not a note mark
+    var id = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+    var t = id && document.getElementById(id);
+    if (!t) return null;
+    var box = t.closest('li, .fnrow, .row');
+    if (!box || box.contains(a)) return null;
+    // a real note: an item of a list of notes, or a row that has its link back to the text
+    if (!box.matches('.fnrow') && !box.querySelector('.fnback, .fnup, .os-fnlink, a.back') &&
+        !box.closest('#notes, .notes, .tn-list, .trans-notes, .notes-blk')) return null;
+    return box;
+  }
+  function closeNote(refocus) {
+    if (npop) { npop.remove(); npop = null; }
+    if (nmark) { nmark.setAttribute('aria-expanded', 'false'); if (refocus) nmark.focus({ preventScroll: true }); nmark = null; }
+  }
+  function placeNote() {
+    if (!npop || !nmark) return;
+    var body = npop.querySelector('.os-npop-body');
+    npop.style.cssText = ''; body.style.maxHeight = '';
+    if (innerWidth < 600) { npop.classList.add('os-npop-sheet'); return; }
+    npop.classList.remove('os-npop-sheet');
+    var r = nmark.getBoundingClientRect(), w = Math.min(460, innerWidth - 24);
+    npop.style.width = w + 'px';
+    npop.style.left = Math.max(12, Math.min(r.left + scrollX - 24, scrollX + document.documentElement.clientWidth - w - 12)) + 'px';
+    var below = innerHeight - r.bottom - 20, above = r.top - 66, room = Math.max(below, above), h = npop.offsetHeight;
+    if (h > room) { body.style.maxHeight = Math.max(100, body.offsetHeight - (h - room)) + 'px'; h = npop.offsetHeight; }
+    npop.style.top = (h > below && above > below ? r.top + scrollY - h - 6 : r.bottom + scrollY + 6) + 'px';
+  }
+  function openNote(a, box, byKey) {
+    closeNote(false);
+    var c = box.cloneNode(true);
+    // out: the links back to the text, the number in the margin, page numbers of the print, and all ids
+    var ref = '#' + (a.id || (a.closest('sup[id]') || {}).id || '');
+    Array.prototype.forEach.call(c.querySelectorAll('a[href^="#"]'), function (x) {
+      if (x.matches('.ln, .fnback, .fnup, .os-fnlink, .back') || (ref !== '#' && x.getAttribute('href') === ref)) x.remove();
+    });
+    Array.prototype.forEach.call(c.querySelectorAll('.os-mv, .fnpage'), function (x) { x.remove(); });
+    Array.prototype.forEach.call(c.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
+    nmark = a;
+    a.setAttribute('aria-expanded', 'true');
+    var label = 'Note ' + a.textContent.replace(/[⚠\s*()\[\]]/g, '');
+    npop = el('div', { 'class': 'os-npop', role: 'dialog', 'aria-label': label, tabindex: '-1' });
+    var head = el('div', { 'class': 'os-npop-h' });
+    head.appendChild(el('b', {}, label));
+    var go = el('a', { 'class': 'os-npop-go', href: a.getAttribute('href') }, 'In the list of notes ↓');
+    go.addEventListener('click', function () { setTimeout(function () { closeNote(false); }, 0); });
+    head.appendChild(go);
+    var x = el('button', { type: 'button', 'class': 'os-npop-x', 'aria-label': 'Close' }, '×');
+    x.addEventListener('click', function () { closeNote(true); });
+    head.appendChild(x);
+    npop.appendChild(head);
+    var body = el('div', { 'class': 'os-npop-body' });
+    while (c.firstChild) body.appendChild(c.firstChild);
+    npop.appendChild(body);
+    document.body.appendChild(npop);
+    placeNote();
+    if (byKey) npop.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t.closest) return;
+    var a = t.closest('a.warn[href^="#"], sup a[href^="#"], a.fn[href^="#"]');
+    var box = a && !ev.defaultPrevented && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey ? noteBox(a) : null;
+    if (box) {
+      ev.preventDefault();
+      if (a === nmark) closeNote(true); else openNote(a, box, ev.detail === 0);
+      return;
+    }
+    if (npop && !npop.contains(t) && !t.closest('.os-vpop')) closeNote(false);
+  });
+  document.addEventListener('keydown', function (ev) {   // Escape: first a verse opened out of the note, then the note
+    if (ev.key === 'Escape' && npop && !document.querySelector('.os-vpop')) closeNote(true);
+  }, true);
+  window.addEventListener('resize', placeNote);
+
+  // ---- a phone: the door to the link, citation and report of a passage ----
+  // The number of a passage is hidden there. With few passages on the page, each one shows it as a small button at its
+  // end. With many (verse, dictionaries) it shows on the passage that the reader taps.
+  (function () {
+    // a.os-pn = the number of a passage (its link goes to its own row); in some readers a.ln is also a note's link back
+    var lns = Array.prototype.filter.call(document.querySelectorAll('main .row > a.ln[href^="#"]'), function (a) {
+      return decodeURIComponent(a.getAttribute('href').slice(1)) === a.parentNode.id;
+    });
+    lns.forEach(function (a) { a.classList.add('os-pn'); });
+    if (!lns.length) return;
+    root.classList.add(lns.length > 120 ? 'os-ln-tap' : 'os-ln-all');
+    if (lns.length <= 120) return;
+    document.addEventListener('click', function (ev) {
+      if (!ev.target.closest || ev.target.closest('a, button, input, select, .os-npop, .os-vpop, .os-passage')) return;
+      var row = ev.target.closest('main .row'), old = document.querySelector('.row.os-tapped');
+      if (old) old.classList.remove('os-tapped');
+      if (row && row !== old && !String(getSelection())) row.classList.add('os-tapped');
+    });
+  })();
+
+  // ---- long pages: back to the top; the button shows while the reader scrolls up ----
+  (function () {
+    if (ownPalette || document.documentElement.scrollHeight < innerHeight * 5) return;
+    var top = el('button', { type: 'button', 'class': 'os-top', hidden: '' }, '↑ Top'), last = scrollY, wait = false;
+    top.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      top.hidden = true;
+      var m = document.querySelector('.os-skip'); if (m) m.focus({ preventScroll: true });
+    });
+    document.body.appendChild(top);
+    window.addEventListener('scroll', function () {
+      if (wait) return;
+      wait = true;
+      requestAnimationFrame(function () {
+        wait = false;
+        var y = scrollY;
+        if (Math.abs(y - last) < 8) return;
+        top.hidden = !(y < last && y > innerHeight * 3);
+        last = y;
+      });
+    }, { passive: true });
+  })();
 
   if (document.readyState === 'complete') setTimeout(freshen, 1500);
   else window.addEventListener('load', function () { setTimeout(freshen, 1500); });

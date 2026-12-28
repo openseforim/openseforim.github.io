@@ -913,7 +913,9 @@
     var own = document.getElementById(decodeURIComponent(l.getAttribute('href').slice(1)));
     if (own && own.contains(l) && isPassage(own)) {  // the browser scrolls the passage to its scroll margin: that is where it is now
       own.style.scrollMarginTop = (own.getBoundingClientRect().top - (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0)) + 'px';
-      setTimeout(function () { own.style.scrollMarginTop = ''; }, 400);
+      setTimeout(function () {   // not before the browser has drawn the page two times: a slow phone scrolls late
+        requestAnimationFrame(function () { requestAnimationFrame(function () { own.style.scrollMarginTop = ''; }); });
+      }, 400);
     }
     if (l.getAttribute('href') === location.hash) {  // same anchor clicked again: no hashchange
       lastLink = null;

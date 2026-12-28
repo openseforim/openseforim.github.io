@@ -13,6 +13,7 @@ from build import WORKS, ROOT  # noqa: E402
 
 MOUNTS = {slug: ROOT / folder / src for slug, (folder, src) in WORKS.items()}
 MOUNTS["texts"] = Path("D:/Claude/judaica/openseforim-texts/docs")      # the texts of the reference popups (repository openseforim/texts)
+MOUNTS["search"] = ROOT / "openseforim-search/site"                     # the library search (its own repository)
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):

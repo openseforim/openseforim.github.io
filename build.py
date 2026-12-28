@@ -163,7 +163,7 @@ def ital(s):
 # The owner chose these three on 15-Dec-2026.
 HOME_PICKS = [
     ("For a first read", "tahkemoni", "Judah al-Ḥarizi, <i>The Book of Taḥkemoni</i>", "about 1220 · Hebrew",
-     "Rhymed tales of wit, travel and word play: the Hebrew maqamat, with the English line by line."),
+     "Rhymed tales of wit, travel and wordplay: the Hebrew maqamat, with the English line by line."),
     ("For history and travel", "maagal-tov", "The Ḥida, <i>The Good Path</i> (<i>Ma'agal Tov</i>)", "1753–1778 · Hebrew",
      "A Jerusalem emissary’s diary of two journeys through Italy, France, Holland and England: "
      "communities, libraries and manuscripts."),
@@ -176,11 +176,15 @@ def home_facts(w):
     """What a row of the home page shows, and what its filters read."""
     st = w.get("status_label", "")
     word, _, extent = st.partition(" · ")
+    # the four status words (28-Dec-2026): Complete = the whole work, or all of it but a section that the label names;
+    # Selected chapters = finished, but only a part of the work; In progress; Prototype
     if word.startswith("In progress"):
         key, word = "progress", "In progress"
+    elif word.startswith("Selected chapters"):
+        key = "selected"
     elif word.startswith(("Sample", "Prototype")):
         key = "sample"
-    else:  # "Complete", or a status such as "Imrei Binah complete": the whole label is then the extent
+    else:
         key, word, extent = "complete", "Complete", (extent if word == "Complete" else st)
     m = re.match(r"(.*?)\s*\(([^()]*\d[^()]*)\)\s*$", w.get("author", ""))
     lang = w.get("source_lang") or SOURCE_LANG.get(w["slug"], "he")
@@ -226,7 +230,9 @@ def landing(works):
                          + "\n".join(card(w) for w in sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999)))
                          + "\n  </ul>" for t, ws in groups if ws)
     facts = [home_facts(w) for w in works]
-    n_st = {k: sum(f["status"] == k for f in facts) for k in ("complete", "progress")}
+    st_opts = "".join(f'<option value="{k}">{name} ({n})</option>' for k, name in
+                      (("complete", "Complete"), ("selected", "Selected chapters"), ("progress", "In progress"), ("sample", "Prototype"))
+                      if (n := sum(f["status"] == k for f in facts)))
     langs = {}
     for f in facts:
         langs[f["lang"]] = langs.get(f["lang"], 0) + 1
@@ -248,17 +254,16 @@ def landing(works):
 <main class="wrap os-hm" id="works">
   <section class="hero os-hero2">
     <div class="os-hero-t">
-      <p class="os-kicker"><img class="logo" src="/apple-touch-icon.png" alt="" width="28" height="28">Open Seforim</p>
       <h1>Most of these books were never in English.<br>Now you can read them, free.</h1>
       <ul class="os-gains">
         <li><b>In English</b>, most of them for the first time.</li>
         <li><b>The original as digital text</b>, not only a scan: search it, copy it, set the font and the size.</li>
-        <li><b>Open and online</b>, also where a printed translation exists: no paywall, no sign-up, an open licence.</li>
+        <li><b>Open and online</b>, even where a printed translation exists: no paywall, no sign-up, an open license.</li>
       </ul>
       <p class="os-cta"><a class="os-btn" href="#os-cat">Browse the works</a> <a href="/about/">How the editions are made</a></p>
       <p class="os-cont" id="os-cont" hidden></p>
     </div>
-    <figure class="os-hero-i"><img src="/assets/home-reader.webp" srcset="/assets/home-reader-600.webp 600w, /assets/home-reader.webp 1200w" sizes="(max-width: 760px) 92vw, 560px" fetchpriority="high" alt="A reader page in the sentence view: each sentence of the Ḥida’s Hebrew diary beside its English, at his visit to Venice in 1776" width="1200" height="677"></figure>
+    <figure class="os-hero-i"><a href="/maagal-tov/full-09.html#fr84-1" aria-label="Open this page of the Ḥida’s diary"><img src="/assets/home-reader.webp" srcset="/assets/home-reader-600.webp 600w, /assets/home-reader.webp 1200w" sizes="(max-width: 760px) 92vw, 560px" fetchpriority="high" alt="A reader page in the sentence view: each sentence of the Ḥida’s Hebrew diary beside its English, at his visit to Venice in 1776" width="1200" height="677"></a></figure>
   </section>
   <h2 class="os-ways-h">Find your way in</h2>
   <ul class="os-ways">{ways}</ul>
@@ -266,7 +271,7 @@ def landing(works):
   <div class="os-cat-bar" id="os-cat-bar" hidden>
     <input id="os-cat-q" type="search" placeholder="Find a title or an author" aria-label="Find a work by title or author">
     <select id="os-cat-order" aria-label="Order of the list"><option value="subject">By subject</option><option value="period">By period</option><option value="title">By title, A–Z</option></select>
-    <select id="os-cat-status" aria-label="Status"><option value="">Any status</option><option value="complete">Complete ({n_st["complete"]})</option><option value="progress">In progress ({n_st["progress"]})</option></select>
+    <select id="os-cat-status" aria-label="Status"><option value="">Any status</option>{st_opts}</select>
     <select id="os-cat-lang" aria-label="Language of the source text"><option value="">Any language</option>{lang_opts}</select>
     <button id="os-cat-sum" type="button" aria-pressed="false">Summaries</button>
     <span class="os-cat-count" id="os-cat-count" aria-live="polite"></span>

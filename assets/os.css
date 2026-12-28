@@ -440,6 +440,7 @@ a.os-ct .sm{grid-column:1/-1;font-size:.9rem;opacity:.8;display:none}
 .os-st{font:600 11px/1.3 var(--os-sans);letter-spacing:.03em;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .os-st.complete{color:var(--os-muted);background:var(--os-badge)}
 .os-st.progress{color:var(--os-accent);border:1px solid var(--os-accent);padding:1px 7px}
+.os-st.selected{color:var(--os-fg);background:var(--os-badge)}
 .os-st.sample{color:var(--os-muted);border:1px dashed var(--os-muted);padding:1px 7px}
 /* phone: the find box on its own line, the menus on the next; each work is a small block, and the source-language
    title comes before the English title */
@@ -691,3 +692,10 @@ html.os-scan-on .os-top{right:calc(var(--os-scan-w) + 14px)}
 @media (max-width:999px){html.os-scan-on .os-top{right:14px}}
 html.os-passage-on .os-top{display:none}
 @media print{.os-npop,.os-top{display:none!important}}
+/* a note in Latin letters in a cell for Hebrew letters (Glikl: Kaufmann's German notes) */
+html:not(#os) .row>p.he[lang="de"][dir="ltr"]{text-align:left}
+/* home page, 28-Dec-2026: the picture is a link and fades at its lower edge; the three cards show that they are links */
+.os-hero-i a{display:block;position:relative;border-radius:8px;overflow:hidden}
+.os-hero-i a::after{content:"";position:absolute;left:1px;right:1px;bottom:0;height:56px;background:linear-gradient(#fbfaf700,#fbfaf7);pointer-events:none}
+.os-hero-i a:focus-visible{outline:2px solid var(--os-accent);outline-offset:3px}
+.os-ways a .r::after{content:"\a0→";color:var(--os-accent);font-weight:400}

@@ -714,7 +714,7 @@
   var here = location.pathname.slice(base.length) || 'index.html';
   var KLAST = 'os-last:' + slug, KSEEN = 'os-seen:' + slug;
   function seenList() { try { return JSON.parse(get(KSEEN) || '[]'); } catch (e) { return []; } }
-  if (!isHome && /\.html$/.test(here) && !/^(introduction|background|about|abbreviations|404)\b/.test(here)) {
+  if (!isHome && !document.querySelector('meta[name="robots"][content*="noindex"]') && /\.html$/.test(here) && !/^(introduction|background|about|abbreviations|404)\b/.test(here)) {
     var h = document.querySelector('h1');
     set(KLAST, JSON.stringify({ p: here, t: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 140) : here, d: Date.now() }));
     var s = seenList();

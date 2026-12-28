@@ -326,17 +326,39 @@
       });
       var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), nodes = [], n;
       while ((n = w.nextNode())) nodes.push(n);
+      // f.q: the words side by side, as found; f.w (from the library search): each word found, marked wherever it stands
+      var letter = /[\p{L}\p{N}]/u, best = null, bestIn = null;
       nodes.forEach(function (t) {
-        var m = sMap(t.data), at = m[0].indexOf(f.q);
-        if (at < 0 || !t.parentNode || t.parentNode.closest('script,style,button')) return;
-        var a = m[1][at], b = m[1][at + f.q.length - 1] + 1;
-        while (b < t.data.length && sNorm(t.data[b]) === '') b++;
-        var r = document.createRange(), mk = el('mark', { 'class': 'os-found' });
-        r.setStart(t, a); r.setEnd(t, b);
-        try { r.surroundContents(mk); } catch (e) {}
+        if (!t.parentNode || t.parentNode.closest('script,style,button')) return;
+        var m = sMap(t.data), s = m[0], at = s.indexOf(f.q), hits = [];
+        (f.w || []).forEach(function (x) {
+          for (var i = s.indexOf(x); x && i >= 0; i = s.indexOf(x, i + x.length)) {
+            if (!(i && letter.test(s[i - 1])) && !letter.test(s[i + x.length] || ' ')) hits.push([i, i + x.length]);
+          }
+        });
+        if (!f.w && at >= 0) hits.push([at, at + f.q.length]);
+        hits.sort(function (x, y) { return y[0] - x[0] || y[1] - x[1]; });
+        var end = Infinity;                                        // from the last to the first: the places before stay right
+        hits.forEach(function (h) {
+          if (h[1] > end) return;
+          end = h[0];
+          var a = m[1][h[0]], b = m[1][h[1] - 1] + 1;
+          while (b < t.data.length && sNorm(t.data[b]) === '') b++;
+          var r = document.createRange(), mk = el('mark', { 'class': 'os-found' });
+          r.setStart(t, a); r.setEnd(t, b);
+          try { r.surroundContents(mk); } catch (e) { return; }
+          if (at >= 0 && h[0] >= at && h[0] < at + f.q.length && (!best || bestIn === t)) { best = mk; bestIn = t; }  // the first place
+        });
       });
       box.classList.add('os-found-in');
-      setTimeout(function () { (box.querySelector('mark.os-found') || box).scrollIntoView({ block: 'center' }); }, 60);
+      // to the best place, and again after the load (the browser or the sentence view goes to the address then),
+      // unless the reader has scrolled
+      var goal = best || box.querySelector('mark.os-found'), moved = false;
+      if (goal) goal.classList.add('os-found-goal');
+      var go = function () { if (!moved) (goal || box).scrollIntoView({ block: 'center' }); };
+      ['wheel', 'touchstart', 'keydown'].forEach(function (z) { addEventListener(z, function () { moved = true; }, { once: true, passive: true }); });
+      setTimeout(go, 60);
+      if (document.readyState !== 'complete') addEventListener('load', function () { setTimeout(go, 60); });
     }
     sOut.addEventListener('click', function (e) {
       var a = e.target.closest('a');
@@ -500,8 +522,9 @@
         ['wheel', 'touchstart', 'keydown'].forEach(function (z) { addEventListener(z, mark, { once: true, passive: true }); });
         addEventListener('load', function () {
           setTimeout(function () {
-            var t = moved ? null : document.getElementById(decodeURIComponent(location.hash.slice(1)));
-            if (t) t.scrollIntoView();
+            var g = document.querySelector('.os-found-goal');      // a word found by the search goes before its passage
+            var t = moved ? null : g || document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (t) t.scrollIntoView(g ? { block: 'center' } : undefined);
           }, 150);
         });
       }

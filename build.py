@@ -224,8 +224,9 @@ def llms_txt(works):
            "## Find a passage", "",
            f"1. Choose a work below. Its link is a Markdown list of its chapters. All the works with their files and numbers: {D}/works.json",
            f"2. Read the chapter in Markdown: the address of the page with `/data` before the work and `.md` for `.html`. The page "
-           f"https://openseforim.org/weiss/part-18.html is {D}/weiss/part-18.md. In it, each passage has its ID in a heading (`### u5`), then the original and the English.",
-           f"3. To search by program: `{D}/<work>.jsonl` has one passage a line. The whole library, as JSONL and as SQLite with a text index: see the guide.",
+           f"https://openseforim.org/weiss/part-18.html is {D}/weiss/part-18.md. In it, each passage has its ID in a heading (`### u5`), then the original and the English. "
+           "A long chapter lists its parts at the top; each part has less than 50,000 characters and holds the notes on its passages.",
+           f"3. To search by program: `{D}/<work>.jsonl` has one passage a line. The whole library, as JSONL, Parquet, and SQLite with a text index: see the guide.",
            "4. To search in a browser with JavaScript, all works at once, in Hebrew or English: `https://openseforim.org/search/?q=living+water`", "",
            "## Cite a passage", "",
            "- The address of a passage is `https://openseforim.org/<work>/<page>.html#<ID>`, for example https://openseforim.org/weiss/part-18.html#u5. It is lasting. Cite this "

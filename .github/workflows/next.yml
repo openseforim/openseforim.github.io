@@ -46,7 +46,7 @@ jobs:
       - name: Commit when the page changed
         working-directory: openseforim-site
         run: |
-          git add next/index.html next/candidates.json index.html works.json assets/os.js sitemap.xml
+          git add next/index.html next/candidates.json index.html llms.txt works.json assets/os.js sitemap.xml
           if git diff --cached --quiet; then
             echo "No change of the home page or /next/." >> "$GITHUB_STEP_SUMMARY"
             exit 0

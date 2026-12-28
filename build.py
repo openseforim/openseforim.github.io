@@ -207,6 +207,52 @@ def title_cell(w):
             + (f'<span class="ot">{ot}</span>' if ot else ""))
 
 
+def llms_txt(works):
+    """/llms.txt, the entry for AI agents (site issue 50), from works.json: what the library is, how a passage is addressed and cited, and the
+    works. The files that it names are made by the repository openseforim/data each day, for each work that has passages (not a catalogue)."""
+    D = "https://openseforim.org/data"
+    by = {w["slug"]: w for w in works}
+    listed = {s for _, slugs in GROUPS for s in slugs}
+    groups = [(t, [by[s] for s in slugs if s in by]) for t, slugs in GROUPS] + [("Other", [w for w in works if w["slug"] not in listed])]
+    plain = lambda s: re.sub(r"\*(.+?)\*", r"\1", s or "").replace("[", "(").replace("]", ")")  # noqa: E731
+    texts = [w for w in works if w.get("kind") != "catalogue"]
+    out = ["# Open Seforim", "",
+           f"> A free library of {len(texts)} Hebrew and Judaica works, and older scholarship about them: the original text (Hebrew, Aramaic, Yiddish, German, Latin, "
+           "Syriac) with an English translation beside it, passage by passage.", "",
+           "The original texts come from named printed editions. The English is made with AI models and corrected by the editor, Ezra Brand; ⚠ notes mark uncertain "
+           "readings and renderings. Texts and translations: CC BY-SA 4.0.", "",
+           "## Find a passage", "",
+           f"1. Choose a work below. Its link is a Markdown list of its chapters. All the works with their files and numbers: {D}/works.json",
+           f"2. Read the chapter in Markdown: the address of the page with `/data` before the work and `.md` for `.html`. The page "
+           f"https://openseforim.org/weiss/part-18.html is {D}/weiss/part-18.md. In it, each passage has its ID in a heading (`### u5`), then the original and the English.",
+           f"3. To search by program: `{D}/<work>.jsonl` has one passage a line. The whole library, as JSONL and as SQLite with a text index: see the guide.",
+           "4. To search in a browser with JavaScript, all works at once, in Hebrew or English: `https://openseforim.org/search/?q=living+water`", "",
+           "## Cite a passage", "",
+           "- The address of a passage is `https://openseforim.org/<work>/<page>.html#<ID>`, for example https://openseforim.org/weiss/part-18.html#u5. It is lasting. Cite this "
+           "address, not the Markdown copy.",
+           "- Give the citation of the work, the chapter, the ID and the address. The line `cite` at the top of each Markdown chapter has them ready.",
+           "- Quote only words that you have read in the file. Leave out the marks `[^n3]` (a note of the same page) and `[p. 343]` (a page of the printed book).",
+           "- Say that the English is the translation of Open Seforim, and look at the notes on the passage: they say what is uncertain, and some are by the author, some by "
+           "Open Seforim.", "",
+           "## Guide", "",
+           f"- [Guide for developers and AI agents]({D}/guide.md): all the files and fields, search with SQLite, examples, a check of a quotation", ""]
+    for t, ws in groups:
+        if not ws:
+            continue
+        out += [f"## {t}", ""]
+        for w in sorted(ws, key=lambda w: YEAR.get(w["slug"], 9999)):
+            en, desc = titles.english(w)
+            f = home_facts(w)
+            url = w.get("url") or f"https://openseforim.org/{w['slug']}/"
+            name = plain(w["title"]) + (f" ({plain(en)})" if en and titles.key(en) not in titles.key(w["title"]) else "") + (f", {w['title_he']}" if w.get("title_he") else "")
+            to = url if w.get("kind") == "catalogue" else f"{D}/{w['slug']}/index.md"
+            bits = [plain(desc) or plain(w.get("summary")), f["lang"] if w.get("kind") != "catalogue" else "", plain(w.get("status_label") or f["word"]),
+                    "a catalogue, with no text" if w.get("kind") == "catalogue" else f"to read: {url}"]
+            out.append(f"- [{name}]({to}): " + "; ".join(b.rstrip(".") for b in bits if b))
+        out.append("")
+    return "\n".join(out)
+
+
 def card(w):
     """One work, one row: the titles (title_cell); the author, the dates and the
     language; the status mark and the extent. The summary is in the row but hidden until "Summaries" is on."""
@@ -608,7 +654,12 @@ def is_redirect(page):
 
 # The chapter download files (6,662 .txt and TEI files on 18-Dec-2026) are the text of the pages again, and a text
 # file cannot name its page as canonical: keep crawlers out of them. The whole-work files stay open.
-ROBOTS = ("User-agent: *\nAllow: /\nDisallow: /downloads/*/chapters/\nDisallow: /*/downloads/chapters/\n"
+# The Markdown and JSONL copies under /data/ are open to all programs, but closed to the search engines: they are the same text as the pages, and
+# GitHub Pages cannot send a canonical or noindex header for them (README of openseforim/data).
+ENGINES = ("Googlebot", "Bingbot", "DuckDuckBot", "Slurp", "YandexBot", "Baiduspider", "Applebot")
+_NO_CHAPTERS = "Allow: /\nDisallow: /downloads/*/chapters/\nDisallow: /*/downloads/chapters/\n"
+ROBOTS = ("User-agent: *\n" + _NO_CHAPTERS + "\n" + "".join(f"User-agent: {x}\n" for x in ENGINES) + _NO_CHAPTERS
+          + "Disallow: /data/*.md\nDisallow: /data/*.jsonl\n\n"
           "Sitemap: https://openseforim.org/sitemap.xml\n")
 SM_LINE = re.compile(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>")
 
@@ -625,6 +676,7 @@ def sitemap(works):
     urls = [(f"https://openseforim.org/{rel}", lastmod(HERE / rel / "index.html", site_dates))
             for rel in ("", "about/", "help/", "next/", "resources/")]
     urls.append(("https://openseforim.org/search/", "2026-12-28"))   # the library search: its own repository
+    urls.append(("https://openseforim.org/data/", "2026-12-28"))     # the guide for developers and AI agents: its own repository
     old_map = HERE / "sitemap.xml"
     old = SM_LINE.findall(old_map.read_text(encoding="utf-8")) if old_map.exists() else []
     old_date = dict(old)
@@ -770,6 +822,7 @@ if __name__ == "__main__":
         ws = refresh_from_live(json.loads((HERE / "works.json").read_text(encoding="utf-8")))
         (HERE / "index.html").write_text(landing(ws), encoding="utf-8")
         (HERE / "works.json").write_text(json.dumps(ws, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (HERE / "llms.txt").write_text(llms_txt(ws), encoding="utf-8", newline="\n")
         write_titles(ws)
         write_next(ws)
         refresh_sitemap(ws)
@@ -792,7 +845,8 @@ if __name__ == "__main__":
     (HERE / "index.html").write_text(landing(ws), encoding="utf-8")
     (HERE / "works.json").write_text(json.dumps([{k: v for k, v in w.items() if not k.startswith("_")} for w in ws],
                                                 ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"index.html: {len(ws)} works", flush=True)
+    (HERE / "llms.txt").write_text(llms_txt(ws), encoding="utf-8", newline="\n")
+    print(f"index.html, llms.txt: {len(ws)} works", flush=True)
     write_next(ws)
     res = json.loads((HERE / "resources.json").read_text(encoding="utf-8"))
     (HERE / "resources").mkdir(exist_ok=True)

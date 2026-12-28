@@ -25,6 +25,8 @@ Landing site for https://openseforim.org (org site of the `openseforim` GitHub o
   order (subject, period, title) and the filters for status and language. A row shows `short_title` (or `title`),
   `title_he`, `author`, the language (`source_lang`; Hebrew if there is none) and `status_label`: a label that
   starts with "In progress" gets the in-progress mark, and the text after " · " is the extent.
+- `build.py` also writes `llms.txt`, the entry for AI agents, from `works.json` (the daily workflow does it too). The files that it names, and the guide at
+  <https://openseforim.org/data/>, are made each day by the repository [openseforim/data](https://github.com/openseforim/data).
 - The org profile on GitHub (<https://github.com/openseforim>, file `profile/README.md` of the repo
   `openseforim/.github`) is also made by `build.py`, from the same list as the home page: subjects from `GROUPS`,
   order from `YEAR`, and title, links and `status_label` from each `work.json`. It needs the clone

@@ -1,0 +1,78 @@
+# Open Seforim
+
+> A free library of 33 Hebrew and Judaica works, and older scholarship about them: the original text (Hebrew, Aramaic, Yiddish, German, Latin, Syriac) with an English translation beside it, passage by passage.
+
+The original texts come from named printed editions. The English is made with AI models and corrected by the editor, Ezra Brand; ⚠ notes mark uncertain readings and renderings. Texts and translations: CC BY-SA 4.0.
+
+## Find a passage
+
+1. Choose a work below. Its link is a Markdown list of its chapters. All the works with their files and numbers: https://openseforim.org/data/works.json
+2. Read the chapter in Markdown: the address of the page with `/data` before the work and `.md` for `.html`. The page https://openseforim.org/weiss/part-18.html is https://openseforim.org/data/weiss/part-18.md. In it, each passage has its ID in a heading (`### u5`), then the original and the English.
+3. To search by program: `https://openseforim.org/data/<work>.jsonl` has one passage a line. The whole library, as JSONL and as SQLite with a text index: see the guide.
+4. To search in a browser with JavaScript, all works at once, in Hebrew or English: `https://openseforim.org/search/?q=living+water`
+
+## Cite a passage
+
+- The address of a passage is `https://openseforim.org/<work>/<page>.html#<ID>`, for example https://openseforim.org/weiss/part-18.html#u5. It is lasting. Cite this address, not the Markdown copy.
+- Give the citation of the work, the chapter, the ID and the address. The line `cite` at the top of each Markdown chapter has them ready.
+- Quote only words that you have read in the file. Leave out the marks `[^n3]` (a note of the same page) and `[p. 343]` (a page of the printed book).
+- Say that the English is the translation of Open Seforim, and look at the notes on the passage: they say what is uncertain, and some are by the author, some by Open Seforim.
+
+## Guide
+
+- [Guide for developers and AI agents](https://openseforim.org/data/guide.md): all the files and fields, search with SQLite, examples, a check of a quotation
+
+## History of the Mishnah and the Talmud
+
+- [Menaḥem ha-Meiri, Introduction to Avot, הקדמה למסכת אבות](https://openseforim.org/data/meiri-avot-introduction/index.md): A medieval history of the chain of tradition; Hebrew; Complete · all 36 pages (ff. 1r–18v), through the Rabbanim and colophon; to read: https://openseforim.org/meiri-avot-introduction/
+- [Leopold Zunz, Die gottesdienstlichen Vorträge der Juden (The Synagogue Sermons of the Jews)](https://openseforim.org/data/zunz-vortraege/index.md): A history of midrash and preaching; German; In progress · chapters 1–5 of 24 (pp. 1–86); to read: https://openseforim.org/zunz-vortraege/
+- [Zacharias Frankel, Darkhe ha-Mishnah (The Ways of the Mishnah), דרכי המשנה](https://openseforim.org/data/frankel-darkhe/index.md): A history of the Mishnah and its sages; Hebrew; Complete · 41 parts; to read: https://openseforim.org/frankel-darkhe/
+- [Zacharias Frankel, Mevo ha-Yerushalmi (Introduction to the Jerusalem Talmud), מבוא הירושלמי](https://openseforim.org/data/frankel-mevo/index.md): A 19th-century study of the Jerusalem Talmud; Hebrew; Complete · 13 parts (without the lexicon of Chapter Four); to read: https://openseforim.org/frankel-mevo/
+- [I. H. Weiss, Dor Dor ve-Dorshav (Each Generation and Its Interpreters), דור דור ודורשיו](https://openseforim.org/data/weiss/index.md): A history of the Oral Law; Hebrew; Complete · 5 volumes, 146 parts; to read: https://openseforim.org/weiss/
+- [Aaron Hyman, Toldot Tannaim ve-Amoraim (History of the Tannaim and Amoraim), תולדות תנאים ואמוראים](https://openseforim.org/data/hyman/index.md): A biographical dictionary of the sages; Hebrew; Complete · 1,889 entries; to read: https://openseforim.org/hyman/
+- [Mishnat Eretz Yisrael, the Tractate Introductions (The Mishnah of the Land of Israel: Introductions to the Tractates), משנת ארץ ישראל](https://openseforim.org/data/mishnat-eretz-yisrael/index.md): From a modern commentary on the Mishnah; Hebrew; Complete · 24 tractate introductions and the general Preface; to read: https://openseforim.org/mishnat-eretz-yisrael/
+
+## Kabbalah, philosophy and controversy
+
+- [Iggerot Kena'ot, Letters of Zeal, אגרות קנאות](https://openseforim.org/data/iggerot-kenaot/index.md): The controversy over Maimonides; Hebrew; Complete · 21 letters and documents; to read: https://openseforim.org/iggerot-kenaot/
+- [Joseph Karo, Maggid Meisharim (Preacher of Righteousness), מגיד משרים](https://openseforim.org/data/maggid-meisharim/index.md): Joseph Karo's mystical diary; Hebrew and Aramaic; Complete · the whole Vilna 1875 print (pp. 3–104): the preface, the Admonitions, the Torah portions, the Prophets and the Writings; to read: https://openseforim.org/maggid-meisharim/
+- [Azariah de' Rossi, Me'or Einayim (The Light of the Eyes), מאור עינים](https://openseforim.org/data/meor-einayim/index.md): Critical studies of Jewish history; Hebrew; Selected chapters · Imrei Binah (the third part), all 60 chapters; to read: https://openseforim.org/meor-einayim/
+- [Leone Modena, Ari Nohem (The Roaring Lion), ארי נוהם](https://openseforim.org/data/ari-nohem/index.md): A case against the Kabbalah and the age of the Zohar; Hebrew; Complete · the whole edition of 1840: the text, the introductions, the key and the notes; to read: https://openseforim.org/ari-nohem/
+- [Jacob Sasportas, Kitzur Tzitzat Novel Tzvi (The Fading Flower of Tzvi, Abridged), קצור ציצת נובל צבי](https://openseforim.org/data/tzitzat-novel-tzvi/index.md): Letters and reports against Shabbetai Tzvi; Hebrew; Complete · the whole Odessa 1867 print, 40 parts; to read: https://openseforim.org/tzitzat-novel-tzvi/
+- [Naḥman Krochmal, Moreh Nevukhei ha-Zeman (Guide for the Perplexed of the Time), מורה נבוכי הזמן](https://openseforim.org/data/krochmal-moreh/index.md): A philosophy of Jewish history; Hebrew; Complete · all 17 gates, notes and letters; to read: https://openseforim.org/krochmal-moreh/
+
+## Memoirs and travel
+
+- [Glikl of Hameln, Zikhroynes (Memoirs), זכרונות מרת גליקל האמיל](https://openseforim.org/data/glikl/index.md): The life of a Jewish merchant woman, 1646–1724; Yiddish; Complete · 7 books, 24 parts; to read: https://openseforim.org/glikl/
+- [Jacob Emden, Megillat Sefer (The Scroll of the Book), מגילת ספר](https://openseforim.org/data/emden/index.md): Jacob Emden's autobiography; Hebrew; Complete; to read: https://openseforim.org/emden/
+- [Ḥida, Ma'agal Tov (The Good Path), מעגל טוב](https://openseforim.org/data/maagal-tov/index.md): The Ḥida's travel diary; Hebrew; Complete · both journeys (Freimann) and the 1885 printing; to read: https://openseforim.org/maagal-tov/
+
+## Jewish history and names
+
+- [Solomon Judah Rapoport, Toladot: Rabbi Nathan of Rome (The Life of Rabbi Nathan of Rome), תולדות רבנו נתן איש רומי](https://openseforim.org/data/rapoport-toladot/index.md): A biography of the author of the Arukh; Hebrew; Complete · the biography of Rabbi Nathan with its notes, lists and additions (pp. 9–127), 13 parts; to read: https://openseforim.org/rapoport-toladot/
+- [Leopold Zunz, Namen der Juden (The Names of the Jews)](https://openseforim.org/data/zunz-namen/index.md): A history of Jewish personal names; German; Complete · 13 parts (the whole book, pp. 1–125); to read: https://openseforim.org/zunz-namen/
+
+## Hebrew literature
+
+- [Judah al-Ḥarizi, Taḥkemoni (The Book of Taḥkemoni), ספר תחכמוני](https://openseforim.org/data/tahkemoni/index.md): Fifty rhymed tales of wit and travel; Hebrew; Complete · introduction and 50 gates; to read: https://openseforim.org/tahkemoni/
+- [Kalonymus ben Kalonymus, Even Boḥan (The Touchstone), אבן בחן](https://openseforim.org/data/even-bohan/index.md): A satire on the author's own generation; Hebrew; Complete · the rhymed half (pp. 1–62), with the lament and the closing note; to read: https://openseforim.org/even-bohan/
+- [Immanuel of Rome, Maḥberot (The Compositions of Immanuel), מחברות עמנואל](https://openseforim.org/data/immanuel/index.md): Rhymed tales and poems, with a journey to hell and paradise; Hebrew; Complete · 28 maḥberot; to read: https://openseforim.org/immanuel/
+- [Moses Ḥayyim Luzzatto, Ma'aseh Shimshon (The Story of Samson), מעשה שמשון](https://openseforim.org/data/maaseh-shimshon/index.md): A play in three acts; Hebrew; Complete · 3 acts, 1,030 lines of verse; to read: https://openseforim.org/maaseh-shimshon/
+- [Moses Ḥayyim Luzzatto, Migdal Oz (Tower of Strength), מגדל עוז](https://openseforim.org/data/migdal-oz/index.md): A pastoral play of love in four acts; Hebrew; Complete · 4 acts, 2,829 rows of verse; to read: https://openseforim.org/migdal-oz/
+- [Moses Ḥayyim Luzzatto, La-Yesharim Tehillah (Praise Befits the Upright), לישרים תהלה](https://openseforim.org/data/la-yesharim-tehillah/index.md): An allegorical wedding play of Praise, Uprightness and Pride; Hebrew; Complete · 3 acts, 15 scenes, 1,392 lines of verse; to read: https://openseforim.org/la-yesharim-tehillah/
+
+## Daily life, land, animals and plants
+
+- [Estori ha-Parḥi, Kaftor va-Feraḥ (Knob and Flower), כפתור ופרח](https://openseforim.org/data/kaftor-va-ferah/index.md): A 14th-century book on the Land of Israel and its laws; Hebrew; Selected chapters · 6–9, 11, 16 and 47 (Transjordan); to read: https://openseforim.org/kaftor-va-ferah/
+- [Samuel Bochart, Hierozoicon (Hierozoicon: The Animals of Scripture)](https://openseforim.org/data/bochart/index.md): A 1663 Latin work on the animals of the Bible; Latin; In progress · 94 chapters; to read: https://openseforim.org/bochart/
+- [Ludwig Lewysohn, Die Zoologie des Talmuds (The Zoology of the Talmud)](https://openseforim.org/data/lewysohn/index.md): Animals in the Talmud and Midrash; German; Complete; to read: https://openseforim.org/lewysohn/
+- [Samuel Krauss, Talmudische Archäologie (Talmudic Archaeology)](https://openseforim.org/data/krauss-archaeologie/index.md): Daily life in late antiquity; German; Complete · three volumes; to read: https://openseforim.org/krauss-archaeologie/
+- [Immanuel Löw, Die Flora der Juden (The Flora of the Jews)](https://openseforim.org/data/loew/index.md): Plants and their names in Jewish sources; German; Complete · 4 volumes, 205 chapters; to read: https://openseforim.org/loew/
+
+## Source texts and tools
+
+- [Geonic Glossaries of the Talmud, תפסיר אלפאטׄ](https://openseforim.org/data/geonic-glossaries/index.md): Geonic explanations of Talmudic words; Judeo-Arabic and Aramaic; In progress · 3 parts: Rav Sherira Gaon on Gittin (112 entries), Rav Hai Gaon on Avodah Zarah (57 entries), three short glossaries (14 entries); to read: https://openseforim.org/geonic-glossaries/
+- [Nathan ben Jehiel of Rome, Sefer he-Arukh (The Arukh), ספר הערוך](https://openseforim.org/data/arukh/index.md): A medieval dictionary of the Talmud and Midrash; Hebrew and Aramaic; Complete · 22 letters (א–ת); to read: https://openseforim.org/arukh/
+- [Barhebraeus, Chronography](https://openseforim.org/data/barhebraeus/index.md): A Syriac history of the world; Syriac; Complete · 599 pages; to read: https://openseforim.org/barhebraeus/
+- [Samuel Krauss, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum (Greek and Latin Loanwords in the Talmud, Midrash and Targum)](https://openseforim.org/data/krauss-lehnwoerter/index.md): A study and dictionary of loanwords; German; Complete · part II, the dictionary (22 letters and the addenda); to read: https://openseforim.org/krauss-lehnwoerter/
+- [Defus: open scans of printed Hebrew books, דפוס](https://openseforim.org/defus/): Open scans of printed Hebrew books and Judaica, 1469–1920, gathered from the libraries that hold them; Prototype; a catalogue, with no text

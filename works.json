@@ -198,6 +198,33 @@
   },
   {
     "schema": 1,
+    "slug": "la-yesharim-tehillah",
+    "order": 28,
+    "kind": "translation",
+    "title": "Moses Ḥayyim Luzzatto, *La-Yesharim Tehillah*",
+    "short_title": "*La-Yesharim Tehillah*",
+    "title_he": "לישרים תהלה",
+    "author": "Moses Ḥayyim Luzzatto (Ramḥal, 1707–1746)",
+    "source_lang": "Hebrew",
+    "status_label": "Complete · 3 acts, 15 scenes, 1,392 lines of verse",
+    "start": "part-01.html",
+    "start_label": "Dedication and plot",
+    "summary": "Ramḥal's allegorical wedding play of 1743, on Praise, Uprightness and Pride: Hebrew verse with an English translation line by line.",
+    "base_edition": {
+      "label": "Amsterdam 1743; Hebrew text: Baal Shem Tov House Press (2026)",
+      "scan_url": "https://hebrewbooks.org/43065"
+    },
+    "method": "Line-aligned Hebrew and English; the Hebrew text of Baal Shem Tov House Press (CC BY-SA 4.0), with our own transcription of the front matter from the scan.",
+    "cite": "Moses Ḥayyim Luzzatto, *La-Yesharim Tehillah*, Hebrew text (Baal Shem Tov House Press) with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/la-yesharim-tehillah/",
+    "repo": "https://github.com/openseforim/la-yesharim-tehillah",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "ari-nohem",
     "order": 28,
     "kind": "translation",

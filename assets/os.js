@@ -196,6 +196,10 @@
     document.addEventListener('click', function (e) {
       if (!chMenu.hidden && !chMenu.contains(e.target) && !chBtn.contains(e.target) && !chBar.contains(e.target)) chOpen(false);
     });
+    chMenu.addEventListener('click', function (e) {   // a link to a place on this same page: the page stays, so the menu closes
+      var x = e.target.closest && e.target.closest('a[href]');
+      if (x && x.hash && x.pathname === location.pathname) chOpen(false);
+    });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !chMenu.hidden) { chOpen(false); chBtn.focus(); } });
     window.addEventListener('scroll', function () { if (!chMenu.hidden && chAnchor === crumbA) chOpen(false); }, { passive: true });
   }

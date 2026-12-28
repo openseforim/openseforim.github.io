@@ -1,0 +1,215 @@
+{
+ "note": "30 outside questions. rx runs on norm() text of English and source (truth.py). lang counts: he 10, arc 3, en 11, de 2, grc 2, none 2.",
+ "queries": [
+  {
+   "id": "b01",
+   "kind": "half-remembered Hebrew phrase, no points",
+   "lang": "he",
+   "q": "הזמן בוגד",
+   "rx": "\\b[ושהכלבמד]{0,3}זמן בוגד|בוגד(ת)? הזמן|בגידות? הזמן|treacherous time|time is treacherous"
+  },
+  {
+   "id": "b02",
+   "kind": "name of a book's character, unpointed",
+   "lang": "he",
+   "q": "חבר הקיני",
+   "rx": "\\b[ושהכלבמד]{0,3}חבר הקיני|\\b(heber|hever) the kenite"
+  },
+  {
+   "id": "b03",
+   "kind": "pointed Hebrew word, stands with prefixes and suffixes",
+   "lang": "he",
+   "q": "נְדִיבוּת",
+   "rx": "\\b[ושהכלבמד]{0,3}נדיבות(ו|ם|יו|ך)?\\b"
+  },
+  {
+   "id": "b04",
+   "kind": "place, stands mostly with prefixes",
+   "lang": "he",
+   "q": "פומבדיתא",
+   "rx": "\\b[ושהכלבמד]{0,3}פומבדיתא\\b|\\bpumbeditha?\\b"
+  },
+  {
+   "id": "b05",
+   "kind": "place typed in another spelling",
+   "lang": "he",
+   "q": "ליורנו",
+   "rx": "\\b[ושהכלבמד]{0,3}ליוו?רנ[וה]\\b|\\blivorno\\b|\\bleghorn\\b"
+  },
+  {
+   "id": "b06",
+   "kind": "half a quotation",
+   "lang": "he",
+   "q": "לא בשמים",
+   "rx": "לא בשמים (היא|הוא)|\\bnot in (the )?heaven\\b"
+  },
+  {
+   "id": "b07",
+   "kind": "two-word phrase, also with article",
+   "lang": "he",
+   "q": "ספרי מינים",
+   "rx": "\\b[ושהכלבמד]{0,3}ספרי ה?מינים|\\bbooks of (the )?(minim|heretics)\\b|\\bheretical books\\b"
+  },
+  {
+   "id": "b08",
+   "kind": "unfinished word",
+   "lang": "he",
+   "q": "אספקלר",
+   "rx": "ספקלר"
+  },
+  {
+   "id": "b09",
+   "kind": "phone typing, one word with many forms",
+   "lang": "he",
+   "q": "קמיע",
+   "rx": "\\b[ושהכלבמד]{0,3}קמיע(א|ות|ין|ים|ה|ו|תו)?\\b|\\bamulets?\\b"
+  },
+  {
+   "id": "b10",
+   "kind": "place name, two words",
+   "lang": "he",
+   "q": "בני ברק",
+   "rx": "בני ברק\\b|\\bbne[iy] ?b(e)?ra[kq]\\b"
+  },
+  {
+   "id": "b11",
+   "kind": "Talmudic formula",
+   "lang": "arc",
+   "q": "איבעיא להו",
+   "rx": "איבעיא להו"
+  },
+  {
+   "id": "b12",
+   "kind": "Talmudic formula",
+   "lang": "arc",
+   "q": "מאי משמע",
+   "rx": "מאי משמע"
+  },
+  {
+   "id": "b13",
+   "kind": "phrase: comet",
+   "lang": "arc",
+   "q": "כוכבא דשביט",
+   "rx": "כוכבא דשביט|כוכב ה?שביט|\\bcomets?\\b"
+  },
+  {
+   "id": "b14",
+   "kind": "name in another English spelling",
+   "lang": "en",
+   "q": "Rav Shrira Gaon",
+   "rx": "\\bsherira\\b|\\bshrira\\b|(רב|ר|רבנו) שרירא|שרירא (גאון|ורב)"
+  },
+  {
+   "id": "b15",
+   "kind": "name in another English spelling",
+   "lang": "en",
+   "q": "Shabtai Tzvi",
+   "rx": "\\bshabb?(e)?t(h)?ai (tz|z|ts)e?v[iy]\\b|שבתי צבי|\\bsabbateans?\\b|\\bsabbat(h)?ai (tz|z)e?v[iy]\\b"
+  },
+  {
+   "id": "b16",
+   "kind": "historian: a community",
+   "lang": "en",
+   "q": "Jews of Tunis",
+   "rx": "\\btunis(ians?)?\\b|\\b[ושהכלבמד]{0,3}תוניס?\\b|\\b[ושהכלבמד]{0,3}תונס\\b"
+  },
+  {
+   "id": "b17",
+   "kind": "half a quotation in English",
+   "lang": "en",
+   "q": "four who entered the orchard",
+   "rx": "\\bfour (men |sages )?(who )?entered\\b|\\bentered (the )?(pardes|orchard)|(ארבעה|ד) (ש)?נכנסו|נכנסו (ל|ב)פרדס"
+  },
+  {
+   "id": "b18",
+   "kind": "curious reader, no Hebrew",
+   "lang": "en",
+   "q": "stories about misers",
+   "rx": "\\bmiser(s|ly|liness)?\\b|\\bstingy\\b|\\bstinginess\\b|\\bniggard(s|ly|liness)?\\b"
+  },
+  {
+   "id": "b19",
+   "kind": "curious reader: an animal",
+   "lang": "en",
+   "q": "ostrich",
+   "rx": "\\bostrich(es)?\\b|\\b[ושהכלבמד]{0,3}(בת|בנות) ה?יענה\\b|\\b[ושהכלבמד]{0,3}נעמית\\b"
+  },
+  {
+   "id": "b20",
+   "kind": "modern word for a thing in a diary",
+   "lang": "en",
+   "q": "quarantine",
+   "rx": "quarantin|\\blazaret|לאזאריט|לזאריט"
+  },
+  {
+   "id": "b21",
+   "kind": "woman's name, phone spelling",
+   "lang": "en",
+   "q": "Bruria",
+   "rx": "\\bberuri?ah?\\b|\\bbruriah?\\b|ברוריה"
+  },
+  {
+   "id": "b22",
+   "kind": "historian's question",
+   "lang": "en",
+   "q": "burning of Maimonides books",
+   "rx": "(\\bburn(t|ed|s)?\\b|\\bburning (of|upon|in fire)\\b|\\bto burning\\b).{0,160}(maimonides|moreh nevukhim|sefer ha madda)|(maimonides|moreh nevukhim|sefer ha madda).{0,160}(\\bburn(t|ed|s)?\\b|\\bburning (of|upon|in fire)\\b|\\bto burning\\b)|\\bburn (his|the) books? like the books of sorcerers|(שרפ|שרוף)[א-ת]* .{0,60}(מורה נבוכים|ספרי הרמבם)|(מורה נבוכים|ספרי הרמבם) .{0,60}(שרפ|שרוף)"
+  },
+  {
+   "id": "b23",
+   "kind": "Talmud student: a famous case",
+   "lang": "en",
+   "q": "oven of Akhnai",
+   "rx": "akhnai|תנורו? של (ע|ח)כנאי"
+  },
+  {
+   "id": "b24",
+   "kind": "unfinished word",
+   "lang": "en",
+   "q": "Karai",
+   "rx": "\\bkarai(t|s)|karaisch|\\b(ה|וה|שה|מה|לה|בה|ו|ב|מ)?קראים\\b|\\bו?הקראי\\b"
+  },
+  {
+   "id": "b25",
+   "kind": "German word",
+   "lang": "de",
+   "q": "Statthalter",
+   "rx": "\\bstatthalter"
+  },
+  {
+   "id": "b26",
+   "kind": "German word",
+   "lang": "de",
+   "q": "Mantel",
+   "rx": "\\bmantel[ns]?\\b"
+  },
+  {
+   "id": "b27",
+   "kind": "Greek word with accent",
+   "lang": "grc",
+   "q": "στρατηγός",
+   "rx": "στρατηγ"
+  },
+  {
+   "id": "b28",
+   "kind": "Greek word with accent",
+   "lang": "grc",
+   "q": "διαθήκη",
+   "rx": "διαθηκ|\\bdiatheke\\b"
+  },
+  {
+   "id": "b29",
+   "kind": "no answer: modern discovery",
+   "lang": "none",
+   "q": "Dead Sea Scrolls",
+   "rx": "\\bdead sea scrolls?\\b|\\bqumran\\b|קומראן|המגילות הגנוזות"
+  },
+  {
+   "id": "b30",
+   "kind": "no answer: modern thing",
+   "lang": "none",
+   "q": "telephone on Shabbat",
+   "rx": "\\btelephones?\\b|טלפון|טלעפאן"
+  }
+ ]
+}

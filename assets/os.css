@@ -699,3 +699,8 @@ html:not(#os) .row>p.he[lang="de"][dir="ltr"]{text-align:left}
 .os-hero-i a::after{content:"";position:absolute;left:1px;right:1px;bottom:0;height:56px;background:linear-gradient(#fbfaf700,#fbfaf7);pointer-events:none}
 .os-hero-i a:focus-visible{outline:2px solid var(--os-accent);outline-offset:3px}
 .os-ways a .r::after{content:"\a0→";color:var(--os-accent);font-weight:400}
+/* the link of a passage that has no number in the margin (os.js) */
+html:not(#os) a.os-self{position:relative;color:var(--os-muted);text-decoration:none;font:.8em var(--os-sans);padding:0 2px}
+html:not(#os) a.os-self::before{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%)}
+html:not(#os) a.os-self:hover,html:not(#os) a.os-self:focus-visible{color:var(--os-accent)}
+@media print{a.os-self{display:none!important}}

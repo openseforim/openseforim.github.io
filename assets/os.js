@@ -798,7 +798,9 @@
     if (t.getAttribute('data-label')) return t.getAttribute('data-label');
     var m;
     if ((m = /^l(\d+)$/.exec(id))) return 'line ' + m[1];
-    if ((m = /^s(\d+)$/.exec(id))) return slug === 'meor-einayim' ? 'segment ' + m[1] : '§ ' + m[1];
+    if ((m = /^s(\d+)$/.exec(id))) return slug === 'meor-einayim' || slug === 'barhebraeus' ? 'segment ' + m[1] : '§ ' + m[1];
+    if ((m = /^s(\d+)-(\d+)$/.exec(id))) return '§ ' + m[1] + ', paragraph ' + m[2];
+    if ((m = /^p(\d+)$/.exec(id)) && slug === 'hyman') return 'paragraph ' + m[1];
     if ((m = /^p(\d+)$/.exec(id)) && slug === 'bochart') return 'paragraph ' + (+m[1] + 1);
     var h = t.querySelector('h1,h2,h3,h4');
     return h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 80) : '#' + id;
@@ -1038,6 +1040,16 @@
     if (ev.key === 'Escape' && npop && !document.querySelector('.os-vpop')) closeNote(true);
   }, true);
   window.addEventListener('resize', placeNote);
+
+  // ---- a passage with an ID but no link of its own (Hyman, the paragraphs of Lewysohn): a small # at its end ----
+  if (slug) Array.prototype.forEach.call(document.querySelectorAll('main .row[id]:not(.note):not(.fnrow)'), function (r) {
+    if (r.querySelector('a[href="#' + r.id + '"]')) return;
+    var en = r.querySelectorAll('.en p, p.en'), at = en[en.length - 1];
+    if (!at) return;
+    var t = 'Link and citation of this passage';
+    at.appendChild(document.createTextNode(' '));
+    at.appendChild(el('a', { 'class': 'os-self', href: '#' + r.id, title: t, 'aria-label': t }, '#'));
+  });
 
   // ---- a phone: the door to the link, citation and report of a passage ----
   // The number of a passage is hidden there. With few passages on the page, each one shows it as a small button at its

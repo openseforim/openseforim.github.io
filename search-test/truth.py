@@ -2,7 +2,8 @@
 import json, pathlib, re, sys, unicodedata
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = pathlib.Path(__file__).resolve().parent
-WORKS = ["tahkemoni", "weiss", "maagal-tov", "arukh", "krauss-lehnwoerter"]
+FIVE = ["tahkemoni", "weiss", "maagal-tov", "arukh", "krauss-lehnwoerter"]
+WORKS = sorted(p.stem for p in (HERE / "data").glob("*.json"))
 
 
 def norm(t):

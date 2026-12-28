@@ -6,7 +6,7 @@ import zlib from 'node:zlib';
 import * as pagefind from 'pagefind';
 import { chromium } from 'playwright-core';
 
-const WORKS = ['tahkemoni', 'weiss', 'maagal-tov', 'arukh', 'krauss-lehnwoerter'];
+const WORKS = fs.readdirSync('data').map(x => x.replace('.json', '')).sort();
 const qs = JSON.parse(fs.readFileSync('queries.json', 'utf8')).queries, truth = JSON.parse(fs.readFileSync('truth.json', 'utf8'));
 const norm = t => t.normalize('NFD').replace(/[\u05be-]/g, ' ').replace(/\p{Mn}/gu, '').replace(/["'’‘ʼʾʿ`׳״“”]/g, '').replace(/ς/g, 'σ');
 

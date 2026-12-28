@@ -8,7 +8,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     defaults:
       run:
         working-directory: search-test
@@ -21,7 +21,7 @@ jobs:
       - name: Passages of the five works, from the live site
         run: |
           mkdir -p data
-          for w in tahkemoni weiss maagal-tov arukh krauss-lehnwoerter; do curl -sSf --compressed -o data/$w.json https://openseforim.org/$w/search.json; done
+          for w in $(curl -sSf --compressed https://openseforim.org/works.json | jq -r '(.works? // .)[].slug' | grep -v defus); do curl -sSf --compressed -o data/$w.json https://openseforim.org/$w/search.json; done
           ls -la data
       - run: python truth.py && python build_own.py
       - run: npm init -y > /dev/null && npm install --no-audit --no-fund pagefind@1 playwright-core@1 && npx pagefind --version

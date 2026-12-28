@@ -117,8 +117,9 @@ def work_html(w, groups, facts, ital):
     sub = " · ".join(x for x in (orig if en else "", e(facts["author"]), ital(facts["extent"]) or facts["word"]) if x)
     head = f'<span class="vt">{title}</span><span class="vs">{sub}</span>'
     home = f'/{w["slug"]}/'
+    he = f' data-he="{e(w["title_he"])}"' if w.get("title_he") else ""  # for the find box
     if not links(groups):
-        return f'<div class="grp flat os-ct-one" id="{w["slug"]}"><a href="{home}">{head}</a></div>'
+        return f'<div class="grp flat os-ct-one" id="{w["slug"]}"{he}><a href="{home}">{head}</a></div>'
     body = []
     if links(groups) > MANY:
         firsts = [(g, next(i[1] for i in g["items"] if i[0] == "a")) for g in groups if links([g])]
@@ -140,7 +141,7 @@ def work_html(w, groups, facts, ital):
                 body.append(row(i[1], i[2]))
             if is_open:
                 body.append("</ol>")
-    return (f'<details class="grp" id="{w["slug"]}"><summary>{head}</summary>\n<p class="os-ct-go"><a href="{home}">Open the work</a></p>\n'
+    return (f'<details class="grp" id="{w["slug"]}"{he}><summary>{head}</summary>\n<p class="os-ct-go"><a href="{home}">Open the work</a></p>\n'
             + "\n".join(body) + "\n</details>")
 
 

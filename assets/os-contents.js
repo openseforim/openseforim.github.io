@@ -1,5 +1,5 @@
 /* /contents/ (contents_page.py): the find box. It hides the chapters that do not match and opens the works that do.
-   A match in the title of a work or of a volume shows all its chapters. */
+   A match in the title of a work (also the Hebrew one) or in a heading inside it shows all the chapters under that title. */
 (function () {
   var box = document.getElementById('os-ct-find'), q = document.getElementById('os-ct-q'), n = document.getElementById('os-ct-n');
   var list = document.getElementById('os-ct-list');
@@ -9,9 +9,13 @@
     return String(s || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05bd\u05bf-\u05c7]/g, '').replace(/[’‘ʼ]/g, "'").toLowerCase();
   }
   var works = all('.grp').map(function (g) {
-    return { el: g, text: plain((g.querySelector('summary') || g).textContent), li: all('li', g).map(function (li) {
-      return { el: li, text: plain(li.textContent) };
-    }), was: false };
+    var h3 = '', h4 = '', li = [];
+    all('h3,h4,li', g).forEach(function (x) {
+      var t = plain(x.textContent);
+      if (x.tagName === 'H3') { h3 = t; h4 = ''; } else if (x.tagName === 'H4') h4 = t;
+      else li.push({ el: x, text: [t, h3, h4].join('\n') });
+    });
+    return { el: g, text: plain((g.querySelector('summary') || g).textContent + '\n' + (g.getAttribute('data-he') || '')), li: li, was: false };
   });
   var on = false;
   function draw() {
@@ -39,7 +43,7 @@
     });
     all('.os-ct-sec').forEach(function (s) { s.hidden = !s.querySelector('.grp:not([hidden])'); });
     on = !!f;
-    n.textContent = f ? (nw ? nc + (nc === 1 ? ' chapter' : ' chapters') + ' in ' + nw + (nw === 1 ? ' work' : ' works') : 'No title has these words') : '';
+    n.textContent = f ? (nw ? (nc ? nc + (nc === 1 ? ' chapter' : ' chapters') + ' in ' : '') + nw + (nw === 1 ? ' work' : ' works') : 'No title has these words') : '';
   }
   box.hidden = false;
   q.addEventListener('input', draw);

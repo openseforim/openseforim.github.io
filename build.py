@@ -227,7 +227,11 @@ def llms_txt(works):
            f"https://openseforim.org/weiss/part-18.html is {D}/weiss/part-18.md. In it, each passage has its ID in a heading (`### u5`), then the original and the English. "
            "A long chapter lists its parts at the top; each part has less than 50,000 characters and holds the notes on its passages.",
            f"3. To search by program: `{D}/<work>.jsonl` has one passage a line. The whole library, as JSONL, Parquet, and SQLite with a text index: see the guide.",
-           "4. To search in a browser with JavaScript, all works at once, in Hebrew or English: `https://openseforim.org/search/?q=living+water`", "",
+           "4. To search all the works at once, use JavaScript, in a browser or in Node: `const { openLibrary } = await import('https://openseforim.org/search/library.js'); "
+           "const library = await openLibrary('https://openseforim.org/search/index/'); const found = await library.search('מים חיים'); "
+           "await library.read(found.list.slice(0, 5))` gives the passages, with `href`, `en` and the original (Node: see the guide). "
+           "The page for people: `https://openseforim.org/search/?q=living+water`",
+           "5. Search in Hebrew and in English, and with synonyms: the translation can have another word than the one you think of.", "",
            "## Cite a passage", "",
            "- The address of a passage is `https://openseforim.org/<work>/<page>.html#<ID>`, for example https://openseforim.org/weiss/part-18.html#u5. It is lasting. Cite this "
            "address, not the Markdown copy.",

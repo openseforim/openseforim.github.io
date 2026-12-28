@@ -406,7 +406,7 @@ def write_profile(works):
 
 FOOT = ('<footer class="os-foot"><div class="os-foot-in"><div class="os-brand"><p>Open Seforim — open readers for Hebrew '
         'and Judaica texts, by Ezra Brand · <a href="/about/">About</a> · <a href="/help/">Help</a> · <a href="/contents/">All contents</a> · '
-        '<a href="/next/">Planned works</a> · <a href="/resources/">Resources</a> · <a href="/data/">Data and AI</a> · '
+        '<a href="/next/">Planned works</a> · <a href="/resources/">Resources</a> · <a href="/data/">For developers and AI</a> · '
         '<a href="https://www.ezrabrand.com/">ezrabrand.com</a> · <a href="https://github.com/openseforim">GitHub</a></p></div></div></footer>')
 
 # ---- /next/: planned and proposed works, from the openseforim/candidates repo (local clone ..\openseforim-candidates)

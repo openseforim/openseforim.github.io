@@ -57,7 +57,7 @@
     var groups = [
       ['Read', [['/contents/', 'All contents'], ['/search/', 'Search all works'], ['/next/', 'Planned works']]],
       ['About', [['/about/', 'How the editions are made'], ['/help/', 'Help and corrections'], ['https://www.ezrabrand.com/', 'ezrabrand.com']]],
-      ['Data and sources', [['/data/', 'Data and AI'], ['https://github.com/openseforim', 'Code on GitHub'], ['/resources/', 'Scans and texts elsewhere']]]
+      ['Data and sources', [['/data/', 'For developers and AI'], ['https://github.com/openseforim', 'Code on GitHub'], ['/resources/', 'Scans and texts elsewhere']]]
     ];
     var brand = document.querySelector('footer.os-foot .os-brand');
     if (!brand) {

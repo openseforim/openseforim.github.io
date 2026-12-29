@@ -606,6 +606,33 @@
   },
   {
     "schema": 1,
+    "slug": "hai-ben-mekitz",
+    "order": 41,
+    "kind": "translation",
+    "title": "Abraham ibn Ezra, *Ḥai ben Mekitz*",
+    "short_title": "*Ḥai ben Mekitz*",
+    "title_he": "חי בן מקיץ",
+    "author": "Abraham ibn Ezra (1089/1092–1164)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · the meeting with Ḥai",
+    "start": "part-01.html",
+    "start_label": "The meeting with Ḥai",
+    "summary": "A journey through the universe in rhymed prose, 12th century, after an Arabic tale of Avicenna: Hebrew with an English translation row by row.",
+    "base_edition": {
+      "label": "Berlin State Library, Ms. or. fol. 1233, leaves 69v–73r",
+      "scan_url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN859684350&PHYSID=PHYS_0144"
+    },
+    "method": "Row-aligned Hebrew and English; the Hebrew copied from the images of the manuscript.",
+    "cite": "Abraham ibn Ezra, *Ḥai ben Mekitz*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/hai-ben-mekitz/",
+    "repo": "https://github.com/openseforim/hai-ben-mekitz",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "hyman",
     "order": 40,
     "kind": "translation",

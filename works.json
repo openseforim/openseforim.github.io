@@ -139,6 +139,37 @@
   },
   {
     "schema": 1,
+    "slug": "meshal-ha-kadmoni",
+    "order": 29,
+    "kind": "translation",
+    "title": "Isaac ibn Sahula, *Meshal ha-Kadmoni*",
+    "short_title": "*Meshal ha-Kadmoni*",
+    "title_he": "משל הקדמוני",
+    "author": "Isaac ibn Sahula (13th century)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · preface, introduction and the first half of Gate 1",
+    "start": "part-01.html",
+    "start_label": "Preface",
+    "summary": "Hebrew animal fables and debates in rhymed prose, Castile, about 1281: Hebrew with an English translation row by row.",
+    "base_edition": {
+      "label": "Venice, about 1546 (Library of Congress, Rosenwald 845); Hebrew text: Baal Shem Tov House Press (2026)",
+      "scan_url": "https://hdl.loc.gov/loc.rbc/Rosenwald.0845"
+    },
+    "method": "Row-aligned Hebrew and English; the Hebrew text of Baal Shem Tov House Press (CC BY-SA 4.0).",
+    "cite": "Isaac ibn Sahula, *Meshal ha-Kadmoni*, Hebrew text (Baal Shem Tov House Press) with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/meshal-ha-kadmoni/",
+    "repo": "https://github.com/openseforim/meshal-ha-kadmoni",
+    "text_credit": {
+      "label": "Hebrew text: Baal Shem Tov House Press",
+      "url": "https://baalshemtovhouse.com/manuscripts/mashal-hakadmoni-venice-1546"
+    },
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "even-bohan",
     "order": 27,
     "kind": "translation",

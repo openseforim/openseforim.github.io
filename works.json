@@ -846,16 +846,20 @@
     "title_he": "יסוד עולם",
     "author": "Moses Zacuto (about 1625–1697)",
     "source_lang": "Hebrew",
-    "status_label": "In progress · about 10%, Part One, chapters 1–2",
+    "status_label": "Complete · 11 parts",
     "start": "part-01.html",
     "start_label": "The broken idols",
     "summary": "The young Abraham breaks his father's idols: a Hebrew play in verse of the 17th century, with an English translation line by line.",
     "base_edition": {
-      "label": "J. Schirmann, Berlin 1934 (Project Ben-Yehuda)",
+      "label": "Livorno 1874 (scan); Hebrew text: Baal Shem Tov House Press (2026)",
       "scan_url": "https://books.google.com/books?id=fiHOSxSlxV8C"
     },
-    "method": "Line-aligned Hebrew and English.",
+    "method": "Line-aligned Hebrew and English; the Hebrew text based on the working text of Baal Shem Tov House Press (CC BY-SA 4.0), with changes by Open Seforim.",
     "cite": "Moses Zacuto, *Yesod Olam*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "text_credit": {
+      "label": "Hebrew text based on the working text of Baal Shem Tov House Press",
+      "url": "https://www.baalshemtovhouse.com/"
+    },
     "url": "https://openseforim.org/yesod-olam/",
     "repo": "https://github.com/openseforim/yesod-olam",
     "licence": {

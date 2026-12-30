@@ -1,6 +1,6 @@
 {
  "about": "Candidate works of Open Seforim, from github.com/openseforim/candidates (CC BY-SA 4.0)",
- "state": "2026-12-29",
+ "state": "2026-12-30",
  "works": [
   {
    "slug": "alharizi-masaei-yehuda",
@@ -2277,6 +2277,26 @@
    "notes": "**Which edition.** Filipowski's 1857 *Yuḥasin ha-Shalem* (or Freimann's 1924 Frankfurt re-edition, which reprints Filipowski with a critical introduction) is the standard scholarly text. The Constantinople 1566 first edition (ed. Samuel Shalom) abridged and omitted substantial material from the sixth treatise (*Ma'amar Shishi*), which Filipowski restored from the Oxford manuscript. Use Filipowski 1857 (or Freimann 1924 if a clean scan is obtained) as the base text, with the notes of R. Jacob Emden.\n\n**Copyright.** Zacuto died c. 1515, Filipowski died in 1872, and Freimann died in 1948; both the 1857 London/Edinburgh print and the 1924 Frankfurt print are public domain in the US (pre-1931) and the EU (70+ years after author/editor death). Shamir's 2005 English translation is in copyright and must not be used as a base or copied.\n\n**Companion works.** Natural companion to Weiss (*Dor Dor ve-Dorshav*), Rapoport (*Toladot*), and *Shalshelet ha-Kabbalah*.",
    "page": "https://openseforim.org/next/#zacuto-sefer-yuhasin",
    "source": "https://github.com/openseforim/candidates/blob/main/candidates/zacuto-sefer-yuhasin.md"
+  },
+  {
+   "slug": "zacuto-yesod-olam",
+   "section": "researched",
+   "language_group": "Hebrew",
+   "stage_shown": "",
+   "title": "Moses Zacuto, *Yesod Olam*",
+   "title_he": "יסוד עולם",
+   "author": "Moses Zacuto (Ramaz, about 1625–1697; Amsterdam, Venice, Mantua)",
+   "published": "written in the 17th century (the date is disputed; often given as about 1642); first printed in 1874, twice: ed. Abraham Berliner, Berlin (printed in Altona), and ed. D. J. Maroni, Livorno; critical edition by Y. Melkman, *Sefunot* 10 (1966), pp. 299–333",
+   "language": "Hebrew",
+   "status": "researched",
+   "added": "30-Dec-2026",
+   "checked": "30-Dec-2026: opened: Maroni's print (introduction, first and last pages), Berliner's print (overview), the first four pages of the Columbia manuscript, the text of Project Ben-Yehuda, the page of Baal Shem Tov House Press on the manuscript of the Library of Congress, the lists of Sefaria and of the Dicta library. Not opened: Melkman 1966",
+   "why": "The young Abraham breaks his father's idols, blames the largest one, and is handed over to King Nimrod: the legend of the Midrash as a play in verse by a kabbalist. It is often called the first biblical drama in Hebrew.",
+   "scans": "Prints: [Maroni, Livorno 1874](https://books.google.com/books?id=fiHOSxSlxV8C), 103 pages, with vowels and notes; [Berliner, Berlin 1874](https://books.google.com/books?id=pJthAAAAcAAJ), 38 pages of Hebrew without vowels, German introduction and notes (also on [HebrewBooks](https://hebrewbooks.org/44112)). Manuscripts: [Columbia University, MS X893 Z1](https://archive.org/details/ldpd_15995393_000), Italy, about 1750; [Library of Congress, Hebr. Ms 14](https://www.baalshemtovhouse.com/manuscripts/yesod-olam-zacuto-loc-hebr-ms-14), 24 leaves, 17th–18th century.",
+   "existing": "Hebrew: one scene, with vowels, on [Project Ben-Yehuda](https://benyehuda.org/read/40767) (after J. Schirmann, 1934); not on Sefaria or in the Dicta library. Baal Shem Tov House Press plans an edition of the whole play. English: an excerpt of the first scene by Avi Steinhart in the [Posen Library](https://www.posenlibrary.com/entry/yesod-olam-foundation-world), in copyright; no complete translation found.",
+   "notes": "**Recommendation:** go. It is old, literary and by a well-known kabbalist, and it stands beside the three plays of Ramḥal that Open Seforim already has. A reader would give the first complete English, as far as found.\n\n**The work.** A play in verse, in octaves, sonnets and long speeches on one rhyme. The division into parts and chapters is that of Maroni, who also added the vowels. Terah finds his idols broken and accuses Abram before Nimrod; the king's wise men argue with him; Haran wavers; the fire follows. In the last pages Abram, saved, argues with Nahor. The Columbia manuscript lists many more speakers (Lot's shepherds, Amraphel, Hagar, Ishmael, Isaac, Keturah), so the plan may have been longer; what we have breaks off before they appear.\n\n**What it needs.** A transcription of Maroni's 99 pages of verse (clear square type with vowels, up to about 21 lines a page), compared with Berliner's print and the Columbia manuscript. The first two chapters (pp. 5–14, 160 lines) are on Project Ben-Yehuda with vowels. All the scans are on our disk.",
+   "page": "https://openseforim.org/next/#zacuto-yesod-olam",
+   "source": "https://github.com/openseforim/candidates/blob/main/candidates/zacuto-yesod-olam.md"
   },
   {
    "slug": "zunz-gottesdienstliche-vortraege",

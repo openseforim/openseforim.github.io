@@ -39,6 +39,7 @@ WORKS = {
     "tahkemoni": ("tahkemoni", "docs"),
     "meshal-ha-kadmoni": ("meshal-ha-kadmoni", "docs"),
     "even-bohan": ("even-bohan", "docs"),
+    "yesod-olam": ("yesod-olam", "docs"),
     "maaseh-shimshon": ("maaseh-shimshon", "docs"),
     "migdal-oz": ("migdal-oz", "docs"),
     "la-yesharim-tehillah": ("la-yesharim-tehillah", "docs"),
@@ -75,7 +76,7 @@ GROUPS = [
     ("Kabbalah, philosophy and controversy", ["maggid-meisharim", "ari-nohem", "tzitzat-novel-tzvi", "iggerot-kenaot", "meor-einayim", "krochmal-moreh"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Jewish history and names", ["rapoport-toladot", "zunz-namen"]),
-    ("Hebrew literature", ["golden-age-poems", "hai-ben-mekitz", "tahkemoni", "meshal-ha-kadmoni", "immanuel", "even-bohan", "maaseh-shimshon", "migdal-oz", "la-yesharim-tehillah"]),
+    ("Hebrew literature", ["golden-age-poems", "hai-ben-mekitz", "tahkemoni", "meshal-ha-kadmoni", "immanuel", "even-bohan", "yesod-olam", "maaseh-shimshon", "migdal-oz", "la-yesharim-tehillah"]),
     ("Daily life, land, animals and plants", ["kaftor-va-ferah", "bochart", "lewysohn", "loew", "krauss-archaeologie"]),
     ("Source texts and tools", ["arukh", "krauss-lehnwoerter", "geonic-glossaries", "barhebraeus", "defus"]),
 ]
@@ -83,7 +84,7 @@ GROUPS = [
 # A work with no year here goes last.
 YEAR = {
     "geonic-glossaries": 987, "arukh": 1101, "golden-age-poems": 1140, "hai-ben-mekitz": 1139, "tahkemoni": 1220, "iggerot-kenaot": 1232, "meshal-ha-kadmoni": 1281, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
-    "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639,
+    "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639, "yesod-olam": 1642,
     "bochart": 1663, "tzitzat-novel-tzvi": 1665, "glikl": 1691, "maaseh-shimshon": 1724, "migdal-oz": 1727, "la-yesharim-tehillah": 1743, "emden": 1752, "maagal-tov": 1753,
     "rapoport-toladot": 1829, "zunz-vortraege": 1832, "zunz-namen": 1837, "krochmal-moreh": 1851, "lewysohn": 1858, "frankel-darkhe": 1859, "frankel-mevo": 1870, "weiss": 1871, "krauss-lehnwoerter": 1899, "krauss-archaeologie": 1910, "hyman": 1910, "loew": 1924,
     "mishnat-eretz-yisrael": 2008, "defus": 2026,

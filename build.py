@@ -68,10 +68,11 @@ WORKS = {
     "krauss-archaeologie": ("krauss-archaeologie", "docs"),
     "barhebraeus": ("barhebraeus-chronography", "docs"),
     "defus": ("defus", "."),
+    "bacher-tannaiten": ("bacher-tannaiten", "docs"),
 }
 # the home page lists the works by subject; a work not listed here goes to "Other"
 GROUPS = [
-    ("History of the Mishnah and the Talmud", ["zunz-vortraege", "weiss", "frankel-darkhe", "frankel-mevo", "hyman", "mishnat-eretz-yisrael",
+    ("History of the Mishnah and the Talmud", ["zunz-vortraege", "weiss", "frankel-darkhe", "frankel-mevo", "bacher-tannaiten", "hyman", "mishnat-eretz-yisrael",
                                                "meiri-avot-introduction"]),
     ("Kabbalah, philosophy and controversy", ["maggid-meisharim", "ari-nohem", "tzitzat-novel-tzvi", "iggerot-kenaot", "meor-einayim", "krochmal-moreh"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
@@ -83,6 +84,7 @@ GROUPS = [
 # the year a work was written or first printed (approximate): the order inside a subject, and the order by period.
 # A work with no year here goes last.
 YEAR = {
+    "bacher-tannaiten": 1884,
     "geonic-glossaries": 987, "arukh": 1101, "golden-age-poems": 1140, "hai-ben-mekitz": 1139, "tahkemoni": 1220, "iggerot-kenaot": 1232, "meshal-ha-kadmoni": 1281, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,
     "kaftor-va-ferah": 1322, "immanuel": 1328, "maggid-meisharim": 1550, "meor-einayim": 1573, "ari-nohem": 1639, "yesod-olam": 1642,
     "bochart": 1663, "tzitzat-novel-tzvi": 1665, "glikl": 1691, "maaseh-shimshon": 1724, "migdal-oz": 1727, "la-yesharim-tehillah": 1743, "emden": 1752, "maagal-tov": 1753,

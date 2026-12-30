@@ -1052,6 +1052,35 @@
   },
   {
     "schema": 1,
+    "slug": "bacher-tannaiten",
+    "order": 73,
+    "kind": "translation",
+    "source_lang": "de",
+    "title": "Wilhelm Bacher, *Die Agada der Tannaiten*",
+    "short_title": "*Die Agada der Tannaiten*",
+    "author": "Wilhelm Bacher (1850–1913)",
+    "status_label": "In progress · about 1% done",
+    "start": "hillel.html",
+    "start_label": "Hillel",
+    "summary": "The aggadah of the Tannaim, sage by sage, from Hillel to Judah the Prince (Strassburg, 1890–1903): the German text with its notes and an English translation.",
+    "base_edition": {
+      "label": "Strassburg: vol. I, 2nd ed., 1903; vol. II, 1890; scan: Internet Archive",
+      "scan_url": "https://archive.org/details/dieagadadertanna01bach",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German text from Igor Mendel Itkin (ed.), Wilhelm Bacher – digital transcriptions (version 1.0.1, 2026, CC BY 4.0), compared with the scan and corrected; English translation with AI models.",
+    "cite": "Wilhelm Bacher, *Die Agada der Tannaiten*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/bacher-tannaiten/",
+    "repo": "https://github.com/openseforim/bacher-tannaiten",
+    "licence": {
+      "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "barhebraeus",
     "order": 80,
     "kind": "source",

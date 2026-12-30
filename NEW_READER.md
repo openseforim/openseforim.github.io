@@ -189,6 +189,12 @@ scan links, a double id or raw code. First user: `krauss-lehnwoerter`.
 
 ## 6. Build the reader
 
+- [ ] **Begin with the command, not with a copy of another reader** (since 30-Dec-2026, in `openseforim-kit`):
+      `py -3.13 -I scripts/new_reader.py spec <slug> --candidate <file>`, fill in `new-reader.json`, then `make <slug>`. It makes every file of
+      a play (`oskit.play`) or a prose reader (`oskit.prose`) and the entries in the kit, `build.py`, the candidate file and the preview list.
+      `check <slug>` says what is missing or still TODO, and finds local paths and private addresses in files that go public; run it before the
+      first push, and with `--live` after it. `steps <slug>` prints the commands that publish. For another kind of work, make the nearer one and change it.
+
 - [ ] **Greek, Arabic, Syriac or other foreign letters in the work:** use the kit's `oskit.translit` (since 0.19.0): the word shows its
       transliteration when the reader points at it or taps it (Syriac in Hebrew letters, the others in Latin letters). Hebrew has
       none. In the English a bracket behind a foreign word is its *sense* and stays visible: do not let the build take it for a
@@ -207,8 +213,8 @@ not copy a function that is in the kit. When a reader needs something of its own
 - [ ] A German scholarly work with notes (Krauss, *Archäologie*; next Bacher): the builder **`oskit.german`** (kit 0.24.0). Copy
       `scripts/build_site.py` (150 lines) of `krauss-archaeologie`; the data files that it needs are listed at the top of the module.
 - [ ] A play in verse (one row for each line; speakers and stage directions in rows of their own; notes of the
-      edition): the builder **`oskit.play`**. Copy `scripts/build_site.py`, `scripts/config.py` and `BRIEF.md` of
-      `maaseh-shimshon`.
+      edition): the builder **`oskit.play`**, with the files of the command above. The text goes into `source/text.txt` (marks: `@ACT`, `@SCENE`,
+      `@SPEAKER`, `@STAGE`, `@PAGE`). A brief for the translators: `BRIEF.md` of `maaseh-shimshon`.
 - [ ] Sentence alignment (the Display option "Sentences"): **`oskit.seg`**. Copy `scripts/seg_align.py` (25 lines)
       and `data/seg/AGENT_BRIEF.md` from `frankel-darkhe`; the commands are `dump`, `check`, `apply`, `refjobs`,
       `refapply`. Do not copy an old long `seg_align.py` or `seg_agent.py`.

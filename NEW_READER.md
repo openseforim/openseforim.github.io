@@ -279,8 +279,8 @@ not copy a function that is in the kit. When a reader needs something of its own
       (scan-page links: use `scanlink`, which the export skips; `.pg` is a page citation in Bochart and Lewysohn and is kept).
 - [ ] Give each row and note a `data-label` with its printed page or scan ("row 7, pp. 2–3", "note 2 (p. 3)"): the
       passage bar and the prefilled "Report a mistake" issue use it as the passage's name.
-- [ ] Preview with `tools/serve_all.py` (all readers at their live paths). To preview a work that is not yet in
-      `WORKS`, add its folder to `MOUNTS` locally and do not commit that change.
+- [ ] Preview with `tools/serve_all.py` (all readers at their live paths). A work that is not yet in `WORKS` is an argument:
+      `py -3.13 tools/serve_all.py 8767 <slug>=<docs folder>`; it gets the scan panel, the search and the popups too.
 
 ## 7. Publish
 

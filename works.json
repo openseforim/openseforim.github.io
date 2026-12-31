@@ -579,34 +579,6 @@
   },
   {
     "schema": 1,
-    "slug": "golden-age-poems",
-    "order": 40,
-    "kind": "translation",
-    "title": "*Sha'ar ha-Shir*",
-    "short_title": "*Sha'ar ha-Shir*",
-    "title_he": "שער השיר",
-    "author": "Dunash ben Labrat, Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra",
-    "source_lang": "Hebrew",
-    "status_label": "In progress · 45 poems by 6 poets",
-    "start": "part-01.html",
-    "start_label": "Samuel ha-Nagid",
-    "summary": "Wine, love, war and grief: famous worldly poems of the Hebrew Golden Age, with an English translation line by line.",
-    "base_edition": {
-      "label": "Brody and Albrecht, Sha'ar ha-Shir, 1906, and six other prints; text from Project Ben-Yehuda",
-      "scan_url": "https://archive.org/details/newhebrewschoolo00brod"
-    },
-    "method": "Line-aligned Hebrew and English; the typed Hebrew text compared with the scan.",
-    "cite": "*Secular Hebrew Poems of Medieval Spain* (*Sha'ar ha-Shir*), Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-    "url": "https://openseforim.org/golden-age-poems/",
-    "repo": "https://github.com/openseforim/golden-age-poems",
-    "doi": "10.5281/zenodo.25727626",
-    "licence": {
-      "name": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
-  },
-  {
-    "schema": 1,
     "slug": "hyman",
     "order": 40,
     "kind": "translation",
@@ -632,6 +604,34 @@
     "doi": "10.5281/zenodo.24458131",
     "licence": {
       "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
+    "slug": "golden-age-poems",
+    "order": 40,
+    "kind": "translation",
+    "title": "*Sha'ar ha-Shir*",
+    "short_title": "*Sha'ar ha-Shir*",
+    "title_he": "שער השיר",
+    "author": "Dunash ben Labrat, Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · 45 poems by 6 poets",
+    "start": "part-01.html",
+    "start_label": "Samuel ha-Nagid",
+    "summary": "Wine, love, war and grief: famous worldly poems of the Hebrew Golden Age, with an English translation line by line.",
+    "base_edition": {
+      "label": "Brody and Albrecht, Sha'ar ha-Shir, 1906, and six other prints; text from Project Ben-Yehuda",
+      "scan_url": "https://archive.org/details/newhebrewschoolo00brod"
+    },
+    "method": "Line-aligned Hebrew and English; the typed Hebrew text compared with the scan.",
+    "cite": "*Secular Hebrew Poems of Medieval Spain* (*Sha'ar ha-Shir*), Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/golden-age-poems/",
+    "repo": "https://github.com/openseforim/golden-age-poems",
+    "doi": "10.5281/zenodo.25727626",
+    "licence": {
+      "name": "CC BY-SA 4.0",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   },
@@ -1074,6 +1074,35 @@
     "cite": "Wilhelm Bacher, *Die Agada der Tannaiten*, German text with English translation, ed. Ezra Brand. Open Seforim",
     "url": "https://openseforim.org/bacher-tannaiten/",
     "repo": "https://github.com/openseforim/bacher-tannaiten",
+    "licence": {
+      "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
+    "slug": "bacher-pal-amoraeer",
+    "order": 74,
+    "kind": "translation",
+    "source_lang": "de",
+    "title": "Wilhelm Bacher, *Die Agada der palästinensischen Amoräer*",
+    "short_title": "*Die Agada der palästinensischen Amoräer*",
+    "author": "Wilhelm Bacher (1850–1913)",
+    "status_label": "In progress · about 6% done",
+    "start": "hanina-ben-hama.html",
+    "start_label": "Ḥanina ben Ḥama",
+    "summary": "The aggadah of the Amoraim of the Land of Israel, sage by sage (Strassburg, 1892–1899): the German text with its notes and an English translation.",
+    "base_edition": {
+      "label": "Strassburg: vol. I, 1892; vol. II, 1896; vol. III, 1899; scan: Internet Archive",
+      "scan_url": "https://archive.org/details/dieagadaderpalas01bach",
+      "scan_rights": {
+        "name": "public domain"
+      }
+    },
+    "method": "German text from Igor Mendel Itkin (ed.), Wilhelm Bacher – digital transcriptions (version 1.0.1, 2026, CC BY 4.0), compared with the scan and corrected; English translation with AI models.",
+    "cite": "Wilhelm Bacher, *Die Agada der palästinensischen Amoräer*, German text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/bacher-pal-amoraeer/",
+    "repo": "https://github.com/openseforim/bacher-pal-amoraeer",
     "licence": {
       "name": "CC BY-SA 4.0 (texts and translations); code: MIT",
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"

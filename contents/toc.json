@@ -3948,6 +3948,125 @@
    ]
   }
  ],
+ "hyman": [
+  {
+   "t": "Reviewed entries",
+   "s": "A summary at the top, and each quoted source set out with the Hebrew first",
+   "items": [
+    [
+     "a",
+     "/hyman/r-abba-stam.html",
+     "<span class=\"n\"></span><span class=\"t\">R' Abba (stam)</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר' אבא (סתם)</span>"
+    ],
+    [
+     "a",
+     "/hyman/r-yohanan.html",
+     "<span class=\"n\"></span><span class=\"t\">R' Yoḥanan</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר' יוחנן</span>"
+    ]
+   ]
+  },
+  {
+   "t": "All entries, by letter",
+   "s": "1,889 entries in English machine translation, next to the Hebrew",
+   "items": [
+    [
+     "a",
+     "/hyman/mt/index.html#letter-alef",
+     "<span class=\"n\"></span><span class=\"t\">Alef · 626 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">א</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-bet",
+     "<span class=\"n\"></span><span class=\"t\">Bet · 205 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ב</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-gimel",
+     "<span class=\"n\"></span><span class=\"t\">Gimel · 55 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ג</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-dalet",
+     "<span class=\"n\"></span><span class=\"t\">Dalet · 59 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ד</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-he",
+     "<span class=\"n\"></span><span class=\"t\">He · 105 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ה</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-vav",
+     "<span class=\"n\"></span><span class=\"t\">Vav · 4 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ו</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-zayin",
+     "<span class=\"n\"></span><span class=\"t\">Zayin · 90 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ז</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-ḥet",
+     "<span class=\"n\"></span><span class=\"t\">Ḥet · 315 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ח</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-tet",
+     "<span class=\"n\"></span><span class=\"t\">Tet · 36 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ט</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-yod",
+     "<span class=\"n\"></span><span class=\"t\">Yod · 17 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">י</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-kaf",
+     "<span class=\"n\"></span><span class=\"t\">Kaf · 36 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">כ</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-lamed",
+     "<span class=\"n\"></span><span class=\"t\">Lamed · 6 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ל</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-nun",
+     "<span class=\"n\"></span><span class=\"t\">Nun · 6 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">נ</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-samekh",
+     "<span class=\"n\"></span><span class=\"t\">Samekh · 60 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ס</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-tsadi",
+     "<span class=\"n\"></span><span class=\"t\">Tsadi · 7 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">צ</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-qof",
+     "<span class=\"n\"></span><span class=\"t\">Qof · 26 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ק</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-resh",
+     "<span class=\"n\"></span><span class=\"t\">Resh · 137 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-shin",
+     "<span class=\"n\"></span><span class=\"t\">Shin · 39 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ש</span>"
+    ],
+    [
+     "a",
+     "/hyman/mt/index.html#letter-tav",
+     "<span class=\"n\"></span><span class=\"t\">Tav · 60 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ת</span>"
+    ]
+   ]
+  }
+ ],
  "golden-age-poems": [
   {
    "t": "",
@@ -4252,125 +4371,6 @@
      "a",
      "/tahkemoni/gate-50.html",
      "gate 50, epigrams"
-    ]
-   ]
-  }
- ],
- "hyman": [
-  {
-   "t": "Reviewed entries",
-   "s": "A summary at the top, and each quoted source set out with the Hebrew first",
-   "items": [
-    [
-     "a",
-     "/hyman/r-abba-stam.html",
-     "<span class=\"n\"></span><span class=\"t\">R' Abba (stam)</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר' אבא (סתם)</span>"
-    ],
-    [
-     "a",
-     "/hyman/r-yohanan.html",
-     "<span class=\"n\"></span><span class=\"t\">R' Yoḥanan</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר' יוחנן</span>"
-    ]
-   ]
-  },
-  {
-   "t": "All entries, by letter",
-   "s": "1,889 entries in English machine translation, next to the Hebrew",
-   "items": [
-    [
-     "a",
-     "/hyman/mt/index.html#letter-alef",
-     "<span class=\"n\"></span><span class=\"t\">Alef · 626 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">א</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-bet",
-     "<span class=\"n\"></span><span class=\"t\">Bet · 205 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ב</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-gimel",
-     "<span class=\"n\"></span><span class=\"t\">Gimel · 55 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ג</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-dalet",
-     "<span class=\"n\"></span><span class=\"t\">Dalet · 59 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ד</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-he",
-     "<span class=\"n\"></span><span class=\"t\">He · 105 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ה</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-vav",
-     "<span class=\"n\"></span><span class=\"t\">Vav · 4 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ו</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-zayin",
-     "<span class=\"n\"></span><span class=\"t\">Zayin · 90 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ז</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-ḥet",
-     "<span class=\"n\"></span><span class=\"t\">Ḥet · 315 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ח</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-tet",
-     "<span class=\"n\"></span><span class=\"t\">Tet · 36 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ט</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-yod",
-     "<span class=\"n\"></span><span class=\"t\">Yod · 17 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">י</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-kaf",
-     "<span class=\"n\"></span><span class=\"t\">Kaf · 36 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">כ</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-lamed",
-     "<span class=\"n\"></span><span class=\"t\">Lamed · 6 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ל</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-nun",
-     "<span class=\"n\"></span><span class=\"t\">Nun · 6 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">נ</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-samekh",
-     "<span class=\"n\"></span><span class=\"t\">Samekh · 60 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ס</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-tsadi",
-     "<span class=\"n\"></span><span class=\"t\">Tsadi · 7 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">צ</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-qof",
-     "<span class=\"n\"></span><span class=\"t\">Qof · 26 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ק</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-resh",
-     "<span class=\"n\"></span><span class=\"t\">Resh · 137 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ר</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-shin",
-     "<span class=\"n\"></span><span class=\"t\">Shin · 39 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ש</span>"
-    ],
-    [
-     "a",
-     "/hyman/mt/index.html#letter-tav",
-     "<span class=\"n\"></span><span class=\"t\">Tav · 60 entries</span> <span class=\"he\" lang=\"he\" dir=\"rtl\">ת</span>"
     ]
    ]
   }
@@ -9753,6 +9753,49 @@
      "a",
      "/bacher-tannaiten/additions-2.html",
      "<span class=\"n\"></span><span class=\"t\">Additions to the first volume <span class=\"cnt\">pp. 562–564</span></span>"
+    ]
+   ]
+  }
+ ],
+ "bacher-pal-amoraeer": [
+  {
+   "t": "Volume I",
+   "s": "From the completion of the Mishnah to the death of Yoḥanan, 220 to 279 CE",
+   "items": [
+    [
+     "a",
+     "/bacher-pal-amoraeer/hanina-ben-hama.html",
+     "<span class=\"n\">I</span><span class=\"t\">Ḥanina ben Ḥama <span class=\"cnt\">pp. 1–34</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/yannai.html",
+     "<span class=\"n\">II</span><span class=\"t\">Yannai <span class=\"cnt\">pp. 35–47</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/sons-of-hiyya.html",
+     "<span class=\"n\">III</span><span class=\"t\">The sons of Ḥiyya <span class=\"cnt\">pp. 48–57</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/jonathan-ben-eleazar.html",
+     "<span class=\"n\">IV</span><span class=\"t\">Jonathan ben Eleazar <span class=\"cnt\">pp. 58–88</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/hoshaya.html",
+     "<span class=\"n\">V</span><span class=\"t\">Hoshaya <span class=\"cnt\">pp. 89–108</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/yose-ben-zimra.html",
+     "<span class=\"n\">VI</span><span class=\"t\">Yose ben Zimra <span class=\"cnt\">pp. 109–118</span></span>"
+    ],
+    [
+     "a",
+     "/bacher-pal-amoraeer/shimon-ben-yehotzadak.html",
+     "<span class=\"n\">VII</span><span class=\"t\">Shimon ben Yehotzadak <span class=\"cnt\">pp. 119–123</span></span>"
     ]
    ]
   }

@@ -70,12 +70,13 @@ WORKS = {
     "defus": ("defus", "."),
     "bacher-tannaiten": ("bacher-tannaiten", "docs"),
     "bacher-pal-amoraeer": ("bacher-pal-amoraeer", "docs"),
+    "tzarfati-yeriah": ("tzarfati-yeriah", "docs"),
 }
 # the home page lists the works by subject; a work not listed here goes to "Other"
 GROUPS = [
     ("History of the Mishnah and the Talmud", ["zunz-vortraege", "weiss", "frankel-darkhe", "frankel-mevo", "bacher-tannaiten", "bacher-pal-amoraeer", "hyman", "mishnat-eretz-yisrael",
                                                "meiri-avot-introduction"]),
-    ("Kabbalah, philosophy and controversy", ["maggid-meisharim", "ari-nohem", "tzitzat-novel-tzvi", "iggerot-kenaot", "meor-einayim", "krochmal-moreh"]),
+    ("Kabbalah, philosophy and controversy", ["tzarfati-yeriah", "maggid-meisharim", "ari-nohem", "tzitzat-novel-tzvi", "iggerot-kenaot", "meor-einayim", "krochmal-moreh"]),
     ("Memoirs and travel", ["emden", "maagal-tov", "glikl"]),
     ("Jewish history and names", ["rapoport-toladot", "zunz-namen"]),
     ("Hebrew literature", ["golden-age-poems", "hai-ben-mekitz", "tahkemoni", "meshal-ha-kadmoni", "immanuel", "even-bohan", "yesod-olam", "maaseh-shimshon", "migdal-oz", "la-yesharim-tehillah"]),
@@ -85,6 +86,7 @@ GROUPS = [
 # the year a work was written or first printed (approximate): the order inside a subject, and the order by period.
 # A work with no year here goes last.
 YEAR = {
+    "tzarfati-yeriah": 1350,
     "bacher-pal-amoraeer": 1892,
     "bacher-tannaiten": 1884,
     "geonic-glossaries": 987, "arukh": 1101, "golden-age-poems": 1140, "hai-ben-mekitz": 1139, "tahkemoni": 1220, "iggerot-kenaot": 1232, "meshal-ha-kadmoni": 1281, "barhebraeus": 1286, "meiri-avot-introduction": 1300, "even-bohan": 1322,

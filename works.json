@@ -812,6 +812,33 @@
   },
   {
     "schema": 1,
+    "slug": "tzarfati-yeriah",
+    "order": 41,
+    "kind": "translation",
+    "title": "Reuven Tzarfati, *Perush ha-Yeri‘ah ha-Gedolah*",
+    "short_title": "*Perush ha-Yeri‘ah ha-Gedolah*",
+    "title_he": "פירוש היריעה הגדולה",
+    "author": "Reuven Tzarfati (14th century)",
+    "source_lang": "Hebrew",
+    "status_label": "In progress · 2 of 16 stories",
+    "start": "part-01.html",
+    "start_label": "The first story: Eden to Elijah",
+    "summary": "A key to the Great Parchment, a kabbalistic work that tells Bible stories as riddles of the ten sefirot.",
+    "base_edition": {
+      "label": "New York, JTS MS 2367 (1392)",
+      "scan_url": "https://www.nli.org.il/he/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990001050100205171&vid=MANUSCRIPTS"
+    },
+    "method": "The Hebrew was transcribed from the manuscript and compared with three other copies.",
+    "cite": "Reuven Tzarfati, *Perush ha-Yeri‘ah ha-Gedolah*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+    "url": "https://openseforim.org/tzarfati-yeriah/",
+    "repo": "https://github.com/openseforim/tzarfati-yeriah",
+    "licence": {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "schema": 1,
     "slug": "geonic-glossaries",
     "order": 42,
     "kind": "translation",
